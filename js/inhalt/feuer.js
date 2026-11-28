@@ -151,7 +151,7 @@ export default {
       'Funkenwerfer wie Fichte und Lärche brennen Löcher in Schlafsack und Plane. Abstand halten oder für die Nacht Laubholz nehmen.',
       'Nasses und harziges Holz setzt in Ofenrohr und Kamin Russ an, der sich entzünden kann. Siehe «Heizen in Unterkünften».',
     ],
-    tipp: 'Merksatz für müde Köpfe: Nadelholz zum Anzünden, Laubholz zum Dranbleiben. Und was beim Brechen knackt wie eine Rüebli, ist trocken genug.',
+    tipp: 'Merksatz für müde Köpfe: Nadelholz zum Anzünden, Laubholz zum Dranbleiben. Und was beim Brechen knackt wie ein Rüebli, ist trocken genug.',
   },
 
   'feuerboegen-und-feuerdrills': {
@@ -354,7 +354,7 @@ export default {
       'Boden im Umkreis von zwei Schritten bis auf die Erde freiräumen.',
       'Feuer fertig aufschichten, aber noch nicht anzünden: unten viel Zunder und Reisig, darüber trockenes Holz als luftige Pyramide.',
       'Daneben einen grossen Haufen Rauchmaterial legen: grüne Tannenäste, feuchtes Laub, Gras, Moos.',
-      'Den Stoss mit Rinde, Plane oder Ästen gegen Regen abdecken, Feuerzeug in der Tasse behalten.',
+      'Den Stoss mit Rinde, Plane oder Ästen gegen Regen abdecken, Feuerzeug in der Hosentasche behalten.',
       'Sobald du Helikopter, Flugzeug oder Leute hörst oder siehst: anzünden. Wenn es gut brennt, am Tag das Grünzeug auflegen.',
       'Wenn du genug Holz und Platz hast: drei Feuer bauen, je etwa 25 grosse Schritte auseinander, in einer Linie oder als Dreieck.',
     ],
