@@ -214,7 +214,7 @@ export default {
       'Eine leere Hütte gehört trotzdem jemandem, oder jemand zählt auf sie. Such Schutz, wenn du ihn brauchst, aber frag im nächsten Hof oder Dorf nach, hinterlass sie ordentlich und ersetz, was du verbraucht hast.',
     ],
     tipp: 'Bau klein und verbessere jeden Tag eine Sache: heute eine Fuge, morgen ein Haken, übermorgen ein Tablar. Eine Hütte wird nie fertig, aber jede Woche gemütlicher.',
-    stichworte: ['Hütte bauen', 'Haus', 'Alphütte', 'Stall', 'Blockhaus', 'wohnen', 'überwintern', 'Winterquartier', 'verlassenes Haus', 'Dach flicken', 'Ziegel', 'Fenster kaputt', 'Haus reparieren'],
+    stichworte: ['Hütte bauen', 'Haus', 'Alphütte', 'Stall', 'Blockhaus', 'wohnen', 'überwintern', 'Winterquartier', 'verlassenes Haus', 'Dach flicken', 'Ziegel', 'Fenster kaputt', 'Haus reparieren', 'Dach undicht', 'Dach rinnt'],
   },
 
   'dach-und-isolierung': {
@@ -277,7 +277,7 @@ export default {
       'Altes Heu und Laub aus Ställen kann schimmlig sein und Mäusekot enthalten. Beim Einbringen nicht einatmen, Tuch vor Mund und Nase.',
     ],
     tipp: 'Giess einen Becher Wasser oben aufs fertige Dach und schau innen zu, wo es herauskommt. Besser jetzt ein nasser Finger als um drei Uhr nachts ein nasser Nacken.',
-    stichworte: ['Dach undicht', 'es tropft', 'dämmen', 'isolieren', 'kalte Hütte', 'Rinde', 'Stroh', 'Schnee auf dem Dach', 'feucht'],
+    stichworte: ['Dach decken', 'es tropft', 'dämmen', 'isolieren', 'kalte Hütte', 'Rinde', 'Stroh', 'Schnee auf dem Dach', 'feucht'],
   },
 
   'tueren-und-fenster': {

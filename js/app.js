@@ -660,6 +660,8 @@ window.addEventListener('appinstalled', () => { zustand.installFrage = null; rou
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
+  // Den Browser bitten, die gespeicherten Daten nicht von sich aus wegzuräumen.
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   navigator.serviceWorker.ready.then(() => {
     zustand.offlineBereit = true;
     if (letzterPfad !== '/suche') route();

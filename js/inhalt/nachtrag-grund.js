@@ -282,7 +282,7 @@ export default {
       {
         titel: 'Gehen im tiefen Schnee',
         punkte: [
-          'Knietiefer Schnee halbiert dein Tempo, hüfttiefer lässt dich als Erfahrungswert in einer Stunde nur wenige hundert Schritte weit kommen. Rechne mit der dreifachen Zeit, kehr früh um und geh auf der eigenen Spur zurück: Sie trägt besser.',
+          'Rechne im knietiefen Schnee mit der doppelten bis dreifachen Zeit. Hüfttiefer Schnee lässt dich als Erfahrungswert in einer Stunde nur wenige hundert Schritte weit kommen. Kehr früh um und geh auf der eigenen Spur zurück: Sie trägt besser.',
           'Schnellster Behelf: Bind unter jeden Schuh einen dichten, frischen Tannenast, gut armlang, das dicke Ende nach vorn. Das hält einen Tag.',
           'Schneeschuh aus Ästen: Eine frische, daumendicke Rute von Hasel oder Weide, so lang wie du gross bist, langsam zu einer Schlaufe biegen und die Enden hinten fest zusammenbinden. Der Rahmen wird etwa so lang wie dein Arm und so breit, wie dein Fuss lang ist.',
           'Zwei fingerdicke Querstäbe festbinden: einen dort, wo der Fussballen steht, einen unter der Ferse. Den Rest mit Schnur, Draht oder dünnen Ruten so eng verflechten, dass keine Faust durchpasst.',
@@ -315,7 +315,7 @@ export default {
           'Bist du draussen, steh nicht auf. Roll oder robb vom Loch weg bis ans Ufer.',
           'Du hast etwa zehn Minuten, bis Hände und Arme nicht mehr gehorchen. Kommst du nicht hinaus: Arme weit auf das Eis legen und still halten, bis die nassen Ärmel anfrieren. So bleibt der Kopf oben, auch wenn dir die Kraft ausgeht. Rufen.',
           'Jemand anders ist eingebrochen: nicht hinrennen. Ruf ihm zu: «Dreh dich zu mir, Arme aufs Eis, strampeln!» Reich vom Ufer aus etwas Langes hin: Ast, Stange, Leiter, Seil mit Schlaufe, zusammengeknotete Jacken. Musst du aufs Eis: nur liegend, am besten auf einem Brett oder einer Leiter, und jemand hält dich an den Füssen. Streck nie die blosse Hand hin, er zieht dich hinein.',
-          'Danach zählt jede Minute: aus dem Wind, nasse Kleider aus, trocken einpacken. Zittert die Person und ist klar: ans Feuer, warm und süss trinken. Zittert sie nicht mehr, ist benommen: flach lagern, nicht ans Feuer, einpacken, am Rumpf langsam wärmen. Weiter unter «Kälte, Hitze und Bisse».',
+          'Danach zählt jede Minute: aus dem Wind und ins Trockene. Zittert die Person und ist klar: nasse Kleider aus, trocken einpacken, ans Feuer, warm und süss trinken. Zittert sie nicht mehr, ist benommen: flach lagern, kaum bewegen, nasse Kleider aufschneiden statt ausziehen, nicht ans Feuer, trocken einpacken, am Rumpf langsam wärmen. Weiter unter «Kälte, Hitze und Bisse».',
         ],
       },
       {
@@ -349,7 +349,7 @@ export default {
     achtung: [
       'Bei einer Lawine kommt niemand von aussen. Die Menschen, die danebenstehen, sind die ganze Rettung, und sie haben eine Viertelstunde. Trotzdem gilt: Wer in den nächsten Hang rennt und selbst verschüttet wird, rettet niemanden.',
       'Kaltes Wasser lähmt auch gute Schwimmer in Minuten. Unter 15 Grad (kälter als ein Bergsee im Sommer) schwimmt niemand weit.',
-      'Wer aus Eiswasser oder einer Lawine kommt, ist unterkühlt. Zittert er und ist klar: nasse Kleider aus, trocken einpacken, ans Feuer, warm und süss trinken. Zittert er nicht mehr, ist benommen: flach lagern, kaum bewegen, nicht reiben, nicht ans Feuer, einpacken und am Rumpf langsam wärmen (lauwarme Flaschen im Tuch an Brust und Achseln).',
+      'Wer aus Eiswasser oder einer Lawine kommt, ist unterkühlt. Zittert er und ist klar: nasse Kleider aus, trocken einpacken, ans Feuer, warm und süss trinken. Zittert er nicht mehr, ist benommen: flach lagern, kaum bewegen, nasse Kleider aufschneiden statt ausziehen, nicht reiben, nicht ans Feuer, einpacken und am Rumpf langsam wärmen (lauwarme Flaschen im Tuch an Brust und Achseln).',
       'Kinder gehen nie selbst durch einen Bach, der ihnen über die Knie reicht. Sie werden getragen oder ihr sucht eine andere Stelle.',
     ],
     tipp: 'Im Zweifel gilt bei Schnee, Eis und Wasser dieselbe Regel wie beim Pilzesammeln: Wer nicht sicher ist, lässt es. Der Berg ist morgen auch noch da, und der See trägt nächste Woche besser.',

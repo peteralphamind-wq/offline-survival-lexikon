@@ -252,7 +252,7 @@ export default {
           "Fieber ohne Thermometer: Ohren und Maul fühlen sich heiss an (bei schwerem Verlauf eiskalt), das Tier atmet in Ruhe deutlich schneller als die anderen, zittert, steht mit hängendem Kopf, frisst nicht und käut nicht wieder. Vergleich immer mit einem gesunden Tier daneben.",
           "Krank: steht abseits, frisst nicht, Ohren hängen, knirscht mit den Zähnen, Durchfall, Husten, weiche Schwellung unter dem Kiefer (schwere Verwurmung).",
           "Lahmt es und kniet beim Fressen, ist es oft Moderhinke: fauliger Geruch zwischen den Klauen. Loses Horn wegschneiden, trocken stellen, von den anderen trennen. Sie steckt die ganze Herde an: Klauenmesser und Hände nach jedem Tier waschen, das abgeschnittene Horn verbrennen, die Weide zwei Wochen leer lassen. Aus einer befallenen Herde gibst du keine Tiere weiter, und die Nachbarn sollen es wissen.",
-          "Linke Flanke prall wie eine Trommel heisst Blähung, das ist ein Notfall. Tier vorne hoch stellen, in Bewegung halten, ein Stück Holz quer ins Maul binden, damit es kaut und rülpst, etwas Speiseöl langsam und schluckweise eingeben, damit nichts in die Lunge läuft.",
+          "Linke Flanke prall wie eine Trommel heisst Blähung, das ist ein Notfall. Tier vorne hoch stellen, in Bewegung halten, ein Stück Holz quer ins Maul binden, damit es kaut und rülpst, eine halbe Tasse Speiseöl (rund 1 dl) langsam und schluckweise eingeben, damit nichts in die Lunge läuft.",
           "Fehler: alte Lecksteine oder Mineralfutter für Rinder und Ziegen aufbrauchen. Sie enthalten Kupfer, und Kupfer vergiftet Schafe schleichend. Schafe bekommen nur reines Salz.",
           "Ein krankes Tier kommt mit einem ruhigen Gefährten in ein trockenes Abteil, bekommt Wasser und das beste Heu, und die erfahrenste Person, die ihr habt, schaut es an. Liegt es fest, frisst es tagelang nicht und leidet, erlöst du es. Ein Tier mit gebrochenem Bein, das sonst gesund und ohne Fieber ist, kannst du sofort schlachten und essen. Beides steht unter «Schaf, Ziege und Schwein schlachten». Ein fiebriges oder krank gestorbenes nicht.",
           "Fehler: zu wenig Heu einlagern, Klauen vergessen, zu lange auf der gleichen Weide, Bock als Lamm verhätscheln. Der zahme Bock greift später an.",
@@ -292,7 +292,7 @@ export default {
       "Giftig für Schafe: Eibe (schon eine Handvoll tötet), Rhododendron, Thuja, Kirschlorbeer, Herbstzeitlose, Jakobskreuzkraut. Gartenschnitt gehört nie auf die Weide.",
     ],
     tipp: "Mach einen Kessel mit etwas Getreide zu deinem Zeichen. Schafe, die dem Kessel nachlaufen, zügelst du allein. Schafe, die du treiben musst, zügeln dich.",
-    stichworte: ["Schaf","Lamm","lammen","Wolle","Aue","Widder","Moderhinke","lahmt","aufgebläht","Würmer beim Schaf","Schaf halten","Maden in der Wolle","Schaf krank"],
+    stichworte: ["Schaf","Lamm","lammen","Wolle","Aue","Widder","Moderhinke","lahmt","aufgebläht","Würmer beim Schaf","Schaf halten","Maden in der Wolle","Schaf krank","Tier in Not","Tier krank","Wunde beim Tier"],
   },
 
   "ziegen": {
@@ -331,7 +331,7 @@ export default {
         titel: "Zaun bauen und flicken",
         schritte: [
           "Zuerst bergen, was da ist: An alten Weiden stehen Pfähle, Rollen mit Knotengitter (Drahtgeflecht mit Maschen), glatter Draht und Krampen (U-förmige Nägel). Roll Draht und Gitter auf und nimm Zange, Hammer und Krampen aus den Scheunen mit. Ein Pfahl, der unten morsch ist, wird abgesägt und kürzer wieder gesetzt.",
-          "Pfähle: armdick und so lang wie der Zaun hoch ist plus die Hälfte. Eiche, Kastanie, Lärche und Robinie halten zehn Jahre und länger, Fichte und Hasel nur wenige. Spitz das untere Ende an. Kohlst du es im Feuer schwarz an, bis eine Handbreit über den späteren Boden, fault es langsamer (Erfahrungswert).",
+          "Pfähle: armdick, so lang wie der Zaun hoch ist plus 60 cm für den Boden, Eck- und Torpfähle plus 80 cm. Das sind für Schafe 1,5 m, für Ziegen 1,8 m, Eckpfähle 2 m. Eiche, Kastanie, Lärche und Robinie halten zehn Jahre und länger, Fichte und Hasel nur wenige. Spitz das untere Ende an. Kohlst du es im Feuer schwarz an, bis eine Handbreit über den späteren Boden, fault es langsamer (Erfahrungswert).",
           "Setzen: alle zwei bis drei Schritte ein Pfahl, 60 cm tief, das ist bis zu deinem Knie. Stoss das Loch mit einer Eisenstange vor und schlag den Pfahl mit dem schweren Hammer oder einem Holzschlegel ein. Wer hält, hält tief unten und nie die Hand obendrauf. Probe: Rüttle mit aller Kraft. Er darf sich nicht bewegen.",
           "Eck- und Torpfähle tragen den ganzen Zug. Nimm die dicksten, setz sie 80 cm tief und stütz jeden mit einer schrägen Strebe ab: oben auf zwei Dritteln der Höhe in eine Kerbe gestellt, unten in Zaunrichtung gegen einen Stein oder einen eingeschlagenen Pflock.",
           "Draht oder Stangen: für Schafe fünf Lagen bis 90 cm, für Ziegen sechs bis sieben bis 1,2 m. Unten eng, oben weiter: die unterste Lage eine Handbreit über dem Boden, die nächsten zwei je eine gute Handbreit höher (10 bis 15 cm), darüber je eine Handspanne (20 bis 25 cm). Lämmer und Gitzi schlüpfen unten durch, nicht oben.",
@@ -379,7 +379,7 @@ export default {
           "Würmer sind das häufigste Problem: Tier magert ab trotz Futter, Augenlider innen blass statt rosa, Schwellung unter dem Kiefer. Weide wechseln und nicht zu kurz abfressen lassen. Was mager und blass bleibt, schlachtest du im Herbst zuerst und nimmst es nicht zur Zucht.",
           "Fliegenmaden, Durchfall, offene Wunden und Bisse: Was die Hände tun, steht unter «Schafe» im Abschnitt «Maden, Durchfall, Wunden: was du tust». Es gilt für Ziegen genauso, nur wird bei ihnen Haar statt Wolle weggeschnitten.",
           "Heisses, hartes Euter oder flockige Milch: Euterentzündung. Mehrmals täglich ganz ausmelken, Milch wegschütten.",
-          "Pralle linke Flanke: Blähung, Notfall. Vorgehen wie beim Schaf: vorne hoch stellen, bewegen, Holzstück quer ins Maul, etwas Speiseöl langsam und schluckweise eingeben.",
+          "Pralle linke Flanke: Blähung, Notfall. Vorgehen wie beim Schaf: vorne hoch stellen, bewegen, Holzstück quer ins Maul, eine halbe Tasse Speiseöl (rund 1 dl) langsam und schluckweise eingeben.",
           "Beulen an Hals, Schulter oder vor dem Euter können ansteckende Abszesse sein. Nicht im Stall aufstechen, Tier absondern und nicht weitergeben.",
           "Für jede kranke Ziege gilt: absondern, aber in Sichtweite der anderen, trocken und warm stellen, Wasser und Laub anbieten, die erfahrenste Person holen, die ihr habt. Leidet sie ohne Aussicht, erlöst du sie («Schaf, Ziege und Schwein schlachten»). Fleisch von fiebrigen oder krank gestorbenen Tieren isst niemand.",
         ],
@@ -739,7 +739,7 @@ export default {
           "Die Königin musst du nicht finden. Siehst du Eier (winzige weisse Stifte, einer pro Zelle) oder ganz kleine Würmchen, war sie in den letzten Tagen da. Eine geschlossene Brutfläche fast ohne Lücken ist ein gutes Zeichen.",
           "Schliessen: Waben in gleicher Reihenfolge und Richtung zurück, zusammenschieben, zudecken. Länger als eine Viertelstunde bleibt der Kasten nicht offen. Werden die Bienen laut und fliegen dir ans Gesicht: Rauch geben, zumachen und ruhig durch Büsche weggehen. Nicht um dich schlagen.",
           "Übernimmst du das Volk erst im Herbst: nichts ernten und die Waben nicht mehr auseinandernehmen. Prüf nur den Vorrat. Heb das Magazin hinten zwei Fingerbreit an und vergleich mit einem leeren Kasten gleicher Art: Der volle muss sich so viel schwerer anfühlen wie ein voller Wassereimer. Lässt er sich mit einer Hand leicht kippen, reicht das Futter nicht. Im Bienenhaus schaust du an einem warmen Tag kurz von hinten: Die hintersten Waben sollen schwer und zum grössten Teil verdeckelt sein (Erfahrungswert).",
-          "Zu leicht und kein Zucker da: zwei schwache Völker vom gleichen Stand vereinigen. Dann das Flugloch gegen Mäuse verengen, bis nur noch ein Bleistift knapp hindurchpasst, oder ein Gitter davornageln, durch dessen Maschen gerade ein Bleistift geht. Danach Ruhe bis zum Frühling.",
+          "Zu leicht und kein Zucker da: zwei schwache Völker vom gleichen Stand vereinigen. Dafür legst du am Abend ein Blatt Papier mit ein paar Nagellöchern auf das stärkere Volk und stellst die Kiste des schwächeren darauf. Die Bienen nagen sich in zwei, drei Tagen durch und haben dann denselben Geruch; die Königinnen regeln es selbst. Dann das Flugloch gegen Mäuse in der Höhe verengen, bis ein Bleistift nur noch knapp darunter passt. In der Breite bleibt es mindestens eine Handbreit offen. Oder ein Gitter davornageln, durch dessen Maschen gerade ein Bleistift geht. Danach Ruhe bis zum Frühling.",
         ],
       },
       {
@@ -1154,6 +1154,6 @@ export default {
       "Das hier gilt für Tiere. Für Menschen steht alles unter «Geburt und Neugeborenes».",
     ],
     tipp: "Die meisten Fehler bei der Geburt entstehen aus Ungeduld. Setz dich mit etwas Abstand hin und schau zu. Die Auen machen das seit ein paar tausend Jahren, die meisten ohne Publikum.",
-    stichworte: ["lammen", "Lamm kommt nicht", "Gitzi", "kalben", "Fehllage", "Biestmilch", "Nachgeburt", "trinkt nicht", "Flaschenlamm", "lahmt", "trächtig frisst nicht", "liegt fest"],
+    stichworte: ["lammen", "Lamm kommt nicht", "Gitzi", "kalben", "Fehllage", "Biestmilch", "Nachgeburt", "trinkt nicht", "Flaschenlamm", "lahmt", "trächtig frisst nicht", "liegt fest", "Hufe", "Hufe schneiden"],
   },
 };

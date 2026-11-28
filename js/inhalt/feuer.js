@@ -76,6 +76,7 @@ export default {
           'Dürre Fichtenästchen: die toten, zündholzdünnen Zweige ganz unten am Stamm. Sie bleiben auch bei Regen lange trocken und brechen mit einem hellen Knacken.',
           'Harz: Klumpen von Fichte, Föhre oder Lärche brennen lange und heiss. Auf den Zunder legen.',
           'Kienholz: mit Harz vollgesogenes Holz aus alten Föhren- und Fichtenstrünken oder Astansätzen. Riecht stark nach Terpentin, glänzt speckig, brennt wie eine Kerze.',
+          'Zunderschwamm: der graue, harte, hufförmige Baumpilz an toten oder kranken Buchen und Birken. Brauchbar ist nur die weiche, braune Schicht direkt unter der harten Kruste, sie fühlt sich an wie Wildleder. Sie brennt nicht mit Flamme, glimmt aber lange: gut, um Glut zu halten und zu tragen, siehe «Kohle und Glut erhalten». Trocken und zu Flaum geschabt fängt sie auch Funken.',
           'Trockenes Gras, Farn vom Vorjahr, Waldrebe-Samenwolle, Rohrkolben- und Distelwolle: fangen Funken, brennen aber kurz. Viel davon nehmen.',
         ],
       },
@@ -155,7 +156,7 @@ export default {
       },
       {
         titel: 'Was hinter dem Brennwert steckt',
-        text: 'Pro Kilo liefert trockenes Holz fast gleich viel Wärme, egal von welchem Baum: etwa 4 Kilowattstunden. Der Unterschied liegt im Gewicht. Ein Buchenscheit ist viel schwerer als ein gleich grosses Fichtenscheit und brennt darum fast doppelt so lang. Frisches Holz besteht etwa zur Hälfte aus Wasser. Das muss zuerst verdampfen, darum gibt nasses Holz kaum Wärme, dafür viel Rauch.',
+        text: 'Pro Kilo liefert trockenes Holz fast gleich viel Wärme, egal von welchem Baum: etwa 4 Kilowattstunden. Der Unterschied liegt im Gewicht. Ein Buchenscheit ist viel schwerer als ein gleich grosses Fichtenscheit und brennt darum gut anderthalbmal so lang. Frisches Holz besteht etwa zur Hälfte aus Wasser. Das muss zuerst verdampfen, darum gibt nasses Holz kaum Wärme, dafür viel Rauch.',
       },
       {
         titel: 'Vorrat anlegen',
@@ -383,7 +384,7 @@ export default {
           'Wann: Wenn du täglich heizt, das Ofenrohr alle vier bis sechs Wochen, den Kamin mindestens vor dem Winter und einmal mittendrin. Sofort, wenn der Ofen schlechter zieht, beim Öffnen raucht oder im Rohr eine schwarze, glänzende Kruste sitzt.',
           'Nur bei kaltem Ofen. Tuch vor Mund und Nase, Boden mit einem alten Tuch abdecken.',
           'Ofenrohr: Stück für Stück auseinanderziehen, waagrecht hinaustragen, draussen mit einem Stock ausklopfen und mit einem Büschel Tannreisig an einer Stange durchstossen. Wieder so zusammenstecken, dass das obere Rohrstück im unteren steckt, dann läuft nichts aus den Fugen.',
-          'Kamin von oben: Bind an ein Seil, das länger ist als der Kamin, ein dichtes Bündel Tannreisig oder einen Besen aus Reisig, so dick, dass es die Wände rundum streift. Unten dran ein faustgrosser Stein oder ein Stück Kette als Gewicht. Vom Dach aus hinunterlassen und fünf- bis zehnmal auf und ab ziehen. Steig nur auf ein Dach, das trocken ist, und sichere dich mit einem Seil um den Kamin oder über den First.',
+          'Kamin von oben: Bind an ein Seil, das länger ist als der Kamin, ein dichtes Bündel Tannreisig oder einen Besen aus Reisig, so dick, dass es die Wände rundum streift. Unten dran ein faustgrosser Stein oder ein Stück Kette als Gewicht. Vom Dach aus hinunterlassen und fünf- bis zehnmal auf und ab ziehen. Steig nur auf ein Dach, das trocken ist, und sichere dich mit einem Seil um den Kamin oder über den First. Die Regeln fürs Dach (nie allein, Leiter flach aufs Dach gelegt und über den First angebunden, graue Wellplatten nicht betreten) stehen unter «Langzeitunterkunft».',
           'Geht es nicht aufs Dach: vom Putztürchen aus mit zusammengebundenen Haselruten und einem Reisigbündel an der Spitze von unten stossen.',
           'Den Russ unten am Putztürchen herausschaufeln, in den Blechkübel. Türchen wieder fest schliessen.',
           'Bleibt eine harte, glänzende Schicht (Pech), die sich nicht abbürsten lässt: Das ist der Stoff für einen Kaminbrand. Dann nur noch mit trockenem Holz und viel Luft heizen und öfter fegen.',
@@ -391,7 +392,7 @@ export default {
       },
       {
         titel: 'Holzbedarf für einen Winter',
-        text: 'Gemessen wird in Ster: ein Stapel, der einen grossen Schritt lang, breit und hoch ist. Als Erfahrungswert braucht ein kleiner, gut gestopfter Raum mit Ofen im Mittelland etwa 5 bis 8 Ster trockenes Holz für einen Winter. Dazu kommen 2 bis 3 Ster im Jahr für Kochen und Wasser. Als Bild: ein Stapel, so hoch wie du, einen Schritt tief und vier bis sieben Schritte lang, für eine zugige Hütte oder über 1000 Meter das Doppelte. Buche und Esche geben pro Ster fast doppelt so viel Wärme wie Fichte. Frisches Holz muss ein bis zwei Jahre trocknen: Im ersten Winter sammelst du darum dürres, stehendes Totholz und holst Holz aus Schöpfen und alten Stapeln. Das Holz für den nächsten Winter schlägst du schon im ersten. Mehr unter «Holzarten und Brennwert» und «Axt, Beil und Säge».',
+        text: 'Gemessen wird in Ster: ein Stapel, der einen grossen Schritt lang, breit und hoch ist. Als Erfahrungswert braucht ein kleiner, gut gestopfter Raum mit Ofen im Mittelland etwa 5 bis 8 Ster trockenes Holz für einen Winter. Dazu kommen 2 bis 3 Ster im Jahr für Kochen und Wasser. Als Bild: ein Stapel, so hoch wie du, einen Schritt tief und vier bis sieben Schritte lang, für eine zugige Hütte oder über 1000 Meter das Doppelte. Buche und Esche geben pro Ster gut anderthalbmal so viel Wärme wie Fichte. Frisches Holz muss ein bis zwei Jahre trocknen: Im ersten Winter sammelst du darum dürres, stehendes Totholz und holst Holz aus Schöpfen und alten Stapeln. Das Holz für den nächsten Winter schlägst du schon im ersten. Mehr unter «Holzarten und Brennwert» und «Axt, Beil und Säge».',
       },
       {
         titel: 'Kohlenmonoxid erkennen',

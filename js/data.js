@@ -227,6 +227,9 @@ export const NOTFALL = [
   ['medizin', 'Giftpflanzen erkennen', 'Bei Verdacht auf Vergiftung', 'Etwas Giftiges gegessen', 'Reste aus dem Mund, Pflanze aufheben, nicht zum Erbrechen bringen.'],
   ['medizin', 'Erste Hilfe ohne Werkzeug', 'Verbrennung', 'Verbrannt', '10 bis 15 Minuten mit kühlem Wasser übergiessen, kein Eis. Blasen nicht öffnen.'],
   ['medizin', 'Erste Hilfe ohne Werkzeug', 'Schienen und Verbände', 'Knochen gebrochen', 'Ruhig stellen und schienen, über beide Gelenke. Finger und Zehen prüfen: warm, rosa, Gefühl?'],
+  ['medizin', 'Geburt und Neugeborenes', 'Starke Blutung nach der Geburt', 'Geburt: sie blutet stark', 'Gebärmutter durch die Bauchdecke fest reiben, Kind an die Brust.'],
+  ['medizin', 'Kälte, Hitze und Bisse', 'Bienen- und Wespenstich', 'Stich: schwillt zu, bekommt kaum Luft', 'Aufrecht hinsetzen, beruhigen, Notfallmittel suchen, falls vorhanden.'],
+  ['medizin', 'Kälte, Hitze und Bisse', 'Schlangenbiss', 'Schlangenbiss', 'Ruhig halten, Arm oder Bein schienen. Nicht aussaugen, nicht abbinden.'],
   ['feuer', 'Heizen in Unterkünften', 'Bei Verdacht sofort', 'Kopfweh und Schwindel am Ofen', 'Sofort alle an die frische Luft. Das ist Kohlenmonoxid.'],
   ['seele', 'Schock erkennen und behandeln', null, 'Blass, kalt, schwacher Puls', 'Hinlegen, warm halten, Blutung suchen und stoppen.'],
   ['seele', 'Panikattacken beruhigen', 'Schritt für Schritt', 'Panik', 'Länger ausatmen als einatmen: 4 ein, 6 aus.'],
@@ -242,13 +245,14 @@ export const ERSTE_STUNDEN = [
   ['orientierung', 'Notfall-Signale', null, 'Andere Menschen erreichen', '6 Zeichen pro Minute, 1 Minute Pause'],
   ['energie', 'Dieses Handy am Leben halten', null, 'Dieses Handy am Leben halten', 'Flugmodus, dunkel stellen, das Wichtigste auf Papier abschreiben'],
   ['wetter', 'Wolkenformen lesen', 'Gewitter in den Bergen', 'Gewitter', 'Weg von Grat und Gipfel, Füsse zusammen, klein machen.'],
-  ['orientierung', 'Lawinen, Eis und Wasser', null, 'Lawine oder ins Eis eingebrochen', 'Verschüttete sofort suchen und graben. Eis: flach hinlegen, zum Ufer robben.'],
+  ['orientierung', 'Lawinen, Eis und Wasser', 'Verschüttete suchen ohne Gerät', 'Lawine: jemand ist verschüttet', 'Sofort suchen und graben. Jede Minute zählt.'],
+  ['orientierung', 'Lawinen, Eis und Wasser', 'Ins Eis eingebrochen', 'Ins Eis eingebrochen', 'Flach hinlegen, zum Ufer robben, dorthin, woher du kamst.'],
 ].map(notfallEintrag);
 
 export const TIER_IN_NOT = [
   ['tiere', 'Geburt und Klauenpflege', 'Wann und wie du eingreifst', 'Geburt stockt', 'Erst warten und schauen, dann mit sauberer, eingefetteter Hand nachfühlen.'],
-  ['tiere', 'Geburt und Klauenpflege', 'Unterkühlt oder verwaist', 'Lamm oder Gitzi kalt und schlaff', 'Trocken reiben, wärmen, dann erste Milch geben.'],
-  ['tiere', 'Rinder', 'Kranke Rinder erkennen', 'Linke Flanke prall wie eine Trommel', 'Tier auf die Beine, vorn höher stellen, bewegen. Es eilt.'],
+  ['tiere', 'Geburt und Klauenpflege', 'Unterkühlt oder verwaist', 'Lamm oder Gitzi kalt und schlaff', 'Frisch geboren: trocken reiben, wärmen, dann erste Milch. Schon Stunden alt: zuerst warme Milch, wenn es schluckt, dann wärmen.'],
+  ['tiere', 'Schafe', 'Krank erkennen, Fehler vermeiden', 'Linke Flanke prall wie eine Trommel', 'Vorn höher stellen, bewegen, Öl eingeben: Schaf und Ziege eine halbe Tasse, Kuh einen halben Liter. Es eilt.'],
   ['tiere', 'Schafe', 'Maden, Durchfall, Wunden: was du tust', 'Maden, Durchfall oder Wunde', 'Wolle wegschneiden, auswaschen, Tier absondern.'],
   ['tierprodukte', 'Schaf, Ziege und Schwein schlachten', 'Ein Tier erlösen', 'Ein Tier erlösen', 'Wenn es nicht mehr aufsteht und leidet: ruhig, schnell, sicher.'],
 ].map(notfallEintrag);
