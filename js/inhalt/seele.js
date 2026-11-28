@@ -28,14 +28,14 @@ export default {
       {
         titel: 'Kreislaufschock behandeln',
         schritte: [
-          'Sichtbare Blutung sofort stoppen: fest draufdrücken, Druckverband.',
+          'Sichtbare Blutung sofort stoppen: fest draufdrücken, Druckverband (siehe «Wunden und Blutungen»).',
           'Jemanden aus der Gruppe rufen, der Decken und Wasser bringt. Du selbst bleibst bei der Person.',
           'Flach auf den Rücken legen, auf eine Unterlage, nicht auf den nackten Boden.',
           'Nur wenn sicher nichts verletzt ist (zum Beispiel nach einem Kreislaufkollaps): Beine 20 bis 30 cm hochlagern, etwa auf einen Rucksack. Das hilft nur kurz. Nach einem Unfall bleiben die Beine flach.',
           'Warm halten: Decke oder Jacke unter und über die Person, Mütze, lauwarme Flaschen im Tuch an den Rumpf.',
           'Trinken: nur wenn die Person wach und klar ist, sicher schluckt, nicht erbricht und der Bauch nicht verletzt ist. Dann alle paar Minuten einen Schluck Wasser oder Trinklösung (siehe «Verdauung und Magen»). Sonst nur die Lippen befeuchten.',
           'Dableiben, ruhig reden, alle paar Minuten Atmung, Puls und Ansprechbarkeit prüfen. Besser: Puls wird langsamer und kräftiger, Haut wärmer, die Person klarer. Schlechter: Puls schneller und schwächer, sie wird still und schläfrig.',
-          'Reagiert die Person nicht mehr, atmet aber: in die Seitenlage drehen. Atmet sie nicht normal: Herzdruckmassage, 100 bis 120 Mal pro Minute, mitten auf dem Brustkorb.',
+          'Reagiert die Person nicht mehr, atmet aber: in die Seitenlage drehen. Atmet sie nicht normal: Herzdruckmassage, 100 bis 120 Mal pro Minute, mitten auf dem Brustkorb (siehe «Erste Hilfe ohne Werkzeug»).',
         ],
       },
       {
@@ -75,6 +75,7 @@ export default {
       'Seelischer Schock: Spricht jemand davon, nicht mehr leben zu wollen, erkennt er dich oder die Umgebung nicht mehr oder bleibt er über Stunden nicht ansprechbar, bleibt ab jetzt immer jemand bei ihm, auch nachts. Mehr dazu im Artikel «Trauma nach Unfällen».',
     ],
     tipp: 'Der ruhigste Mensch am Platz ist ansteckend. Bevor du zu jemandem hingehst, atme selbst einmal lang aus. Das dauert vier Sekunden und macht dich für die nächste Stunde brauchbarer.',
+    stichworte: ['blass', 'kalter Schweiss', 'schwacher Puls', 'Kreislauf', 'kollabiert', 'umgekippt', 'unter Schock', 'steht starr da', 'zittert'],
   },
 
   'panikattacken-beruhigen': {
@@ -136,6 +137,7 @@ export default {
       'Kommen Attacken immer wieder oder traut sich jemand deswegen nichts mehr zu: Das lässt sich üben. Die Atemübung täglich machen, auch an guten Tagen. Jemanden in der Gruppe einweihen, der weiss, was zu tun ist. Dem Gefürchteten in kleinen Schritten wieder nähern statt ausweichen. Wenig Kaffee, kein Alkohol, genug Schlaf. Rechne mit Wochen bis Monaten. Kommen Gedanken dazu, nicht mehr leben zu wollen: siehe «Trauma nach Unfällen».',
     ],
     tipp: 'Kaltes Wasser über die Handgelenke oder ein nasses Tuch im Nacken bremst erstaunlich gut. Und wer mitzählt, kann nicht gleichzeitig Katastrophen ausrechnen. Das Hirn ist da zum Glück ziemlich einspurig.',
+    stichworte: ['Angst', 'Panik', 'Herzrasen', 'hyperventilieren', 'Atemübung', 'Todesangst', 'durchdrehen', 'Kribbeln in den Händen'],
   },
 
   'trauma-nach-unfaellen': {
@@ -161,6 +163,19 @@ export default {
           'Erzählen, wenn dir danach ist, und so viel, wie du willst. Aufschreiben geht auch.',
           'Kommen Bilder hoch: Füsse auf den Boden, lang ausatmen, laut sagen, wo du bist und welcher Tag heute ist. «Das war damals. Jetzt bin ich hier.»',
           'Grosse Entscheidungen ein paar Wochen aufschieben, wenn es geht.',
+        ],
+      },
+      {
+        titel: 'Wenn du nicht schlafen kannst',
+        punkte: [
+          'Der Schlaf fängt am Morgen an: jeden Tag zur gleichen Zeit aufstehen, auch nach einer schlechten Nacht. Am Vormittag ans Tageslicht und den Körper müde arbeiten. Tagsüber höchstens ein kurzes Nickerchen, nicht nach dem frühen Nachmittag.',
+          'Abends herunterfahren: in der letzten Stunde keine schweren Gespräche und keine Pläne, wenig Licht. Was dich umtreibt, vorher aufschreiben oder jemandem sagen: «Darum kümmere ich mich morgen.» Warme Füsse, weder hungrig noch übervoll.',
+          'Kein Alkohol zum Einschlafen. Er macht müde, aber den Schlaf flach, und mitten in der Nacht bist du wach. Kaffee und Schwarztee nur bis zum Mittag.',
+          'Liegst du wach und merkst, dass du grübelst oder dich ärgerst: nicht liegen bleiben und kämpfen. Steh auf, setz dich an die Glut oder ins schwache Licht, tu etwas Ruhiges mit den Händen und leg dich erst wieder hin, wenn die Augen schwer werden. So bleibt der Schlafplatz der Ort, an dem du schläfst.',
+          'Im Liegen: bis 4 einatmen, bis 6 ausatmen (siehe «Panikattacken beruhigen»). Oder geh den Körper durch, von den Füssen bis zum Gesicht: jedes Stück einmal fest anspannen und loslassen.',
+          'Wache teilen: Wer weiss, dass jemand anderes wacht und das Feuer hütet, kann loslassen. Legt feste Wachen fest und löst euch so ab, dass jede Person ein langes Stück am Stück schlafen kann.',
+          'Albträume: Erzähl den Traum am Tag jemandem und erfinde ein anderes Ende. Geh dieses neue Ende vor dem Einschlafen ein paar Mal im Kopf durch. Das nimmt vielen Träumen innert Wochen die Wucht.',
+          'Ruhen zählt auch. Wer still und warm im Dunkeln liegt, erholt sich, selbst ohne Schlaf. Ein, zwei schlechte Nächte holt der Körper von selbst nach. Mehrere Nächte ganz ohne Schlaf: siehe Achtung.',
         ],
       },
       {
@@ -209,6 +224,7 @@ export default {
       'Helfen belastet auch. Wenn du selbst nicht mehr schläfst oder nur noch funktionierst, gilt das alles genauso für dich.',
     ],
     tipp: 'Die beste Frage ist selten «Wie geht es dir?», sondern «Was brauchst du gerade?». Und wenn die Antwort «Weiss nicht» ist: einen Tee hinstellen und sitzen bleiben. Das ist schon ziemlich viel Notfallpsychologie.',
+    stichworte: ['Suizid', 'Selbstmord', 'will nicht mehr', 'nicht mehr leben', 'kann nicht schlafen', 'Schlaflosigkeit', 'Albtraum', 'Trauer', 'Schuldgefühle', 'schlimme Bilder'],
   },
 
   'langeweile-und-isolation-vorbeugen': {
@@ -250,12 +266,12 @@ export default {
       },
       {
         titel: 'Enge in der Gruppe',
-        text: 'Wer auf engem Raum zusammensitzt, geht sich nach ein paar Tagen auf die Nerven. Das ist normal. Gebt jedem einen eigenen Platz, und sei es nur eine Ecke mit Decke, und jedem täglich eine Stunde für sich, in der niemand etwas will. Wechselt bei lästigen Arbeiten ab. Kinder brauchen feste Zeiten für Spiel, Lernen und Austoben, sonst toben sie den ganzen Tag.',
+        text: 'Wer auf engem Raum zusammensitzt, geht sich nach ein paar Tagen auf die Nerven. Das ist normal. Gebt jedem einen eigenen Platz, und sei es nur eine Ecke mit Decke, und jedem täglich eine Stunde für sich, in der niemand etwas will. Wechselt bei lästigen Arbeiten ab. Kinder brauchen feste Zeiten für Spiel, Lernen und Austoben, sonst toben sie den ganzen Tag. Wie ihr Streit austragt, bevor er die Gruppe spaltet, steht in «Konflikte lösen».',
       },
       {
         titel: 'Warnzeichen bei dir und anderen',
         punkte: [
-          'Tag und Nacht verschieben sich, jemand bleibt liegen.',
+          'Tag und Nacht verschieben sich, jemand bleibt liegen. Was gegen schlaflose Nächte hilft, steht in «Trauma nach Unfällen» im Abschnitt zum Schlafen.',
           'Waschen, Essen und Aufräumen werden egal.',
           'Jemand zieht sich zurück und redet kaum noch.',
           'Dauerndes Grübeln, Gereiztheit wegen Kleinigkeiten.',
@@ -269,6 +285,7 @@ export default {
       'Alkohol macht lange Tage kurzfristig kürzer und die Stimmung danach deutlich schlechter. Halt ihn knapp.',
     ],
     tipp: 'Schreib den Plan für morgen am Abend auf einen Zettel, drei Punkte reichen. Wer am Morgen schon weiss, wofür er aufsteht, steht auf. Und häng den Zettel auf: Durchstreichen ist das billigste Vergnügen, das es gibt.',
+    stichworte: ['einsam', 'Lagerkoller', 'Tagesplan', 'Spiele', 'niedergeschlagen', 'Depression', 'antriebslos', 'eingesperrt', 'Streit'],
   },
 
   'mentale-staerke-aufbauen': {
@@ -299,7 +316,7 @@ export default {
       {
         titel: 'Der Körper trägt den Kopf',
         punkte: [
-          'Schlaf: Nach einer schlechten Nacht sieht alles schwärzer aus, als es ist. Triff grosse Entscheidungen wenn möglich ausgeschlafen.',
+          'Schlaf: Nach einer schlechten Nacht sieht alles schwärzer aus, als es ist. Triff grosse Entscheidungen wenn möglich ausgeschlafen. Was hilft, wenn der Schlaf nicht kommt, steht in «Trauma nach Unfällen».',
           'Trinken und essen: Durst und Hunger fühlen sich an wie Verzweiflung. Erst einen Schluck und einen Bissen, dann urteilen.',
           'Wärme: Wer friert, denkt eng. Trockene Schicht anziehen, bevor du planst.',
           'Bewegung: Zehn Minuten zügig gehen vertreibt Grübeln besser als jede Überlegung.',
@@ -324,5 +341,6 @@ export default {
       'Mentale Stärke ersetzt keine Vorsicht. Wer sich einredet, Kälte, Erschöpfung oder Schmerzen seien nur Kopfsache, übersieht echte Warnsignale des Körpers.',
     ],
     tipp: 'Ein guter Satz für schlechte Momente: «So fühlt es sich jetzt an, nicht für immer.» Stimmt praktisch immer. Meistens reicht schon eine Suppe, um es zu beweisen.',
+    stichworte: ['durchhalten', 'Mut', 'Angst', 'aufgeben', 'überfordert', 'verzweifelt', 'Hoffnung', 'erschöpft', 'Stress', 'Nerven'],
   },
 };

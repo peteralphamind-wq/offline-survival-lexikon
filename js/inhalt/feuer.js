@@ -4,7 +4,7 @@ export default {
     kurz: 'Eine gute Feuerstelle steht auf nacktem Boden, windgeschützt und mit Abstand zu allem, was brennt. Zehn Minuten Vorbereitung sparen dir eine Stunde Ärger.',
     brauchst: ['Stock oder Schaufel zum Freiräumen', 'Trockene Steine oder grüne Stämme', 'Wasser oder Erde zum Löschen'],
     schritte: [
-      'Platz wählen: eben, windgeschützt, mindestens 3 grosse Schritte weg von Zelt, Unterschlupf, Bäumen und trockenem Gras. Nach oben schauen: keine Äste über dem Feuer.',
+      'Platz wählen: eben, windgeschützt, mindestens 3 grosse Schritte weg von Laubhütte, Zelt, Schlafsack, Bäumen und trockenem Gras. Einzige Ausnahme: Vor einem offenen Unterstand aus Stangen oder Plane darf das Feuer auf 2 grosse Schritte an die Dachkante heran, siehe «Notunterschlupf». Nach oben schauen: keine Äste über dem Feuer.',
       'Boden im Umkreis von gut einem Meter bis auf Erde, Sand oder Fels freikratzen. Laub, Nadeln und Wurzeln müssen weg.',
       'Feuerstelle mit trockenen Steinen einfassen oder eine flache Mulde graben, so tief wie deine Hand breit ist.',
       'Bei nassem Boden oder Schnee eine Unterlage aus armdicken, grünen Ästen dicht nebeneinander legen und das Feuer darauf bauen.',
@@ -19,14 +19,23 @@ export default {
           zeilen: [
             ['Pyramide', 'Hölzer wie ein Zelt aneinanderstellen', 'Anzünden, Licht, schnelle Wärme'],
             ['Gitter', 'Lagen kreuzweise stapeln', 'Viel Glut zum Kochen'],
-            ['Stern', 'Dicke Äste wie Speichen, innen brennt es', 'Holz sparen, lange Nacht'],
+            ['Stern', 'Dicke Äste wie Speichen, innen brennt es', 'Holz sparen, lange Abende mit Wache'],
             ['Grube', 'Feuer in einem knietiefen Loch', 'Wind, Kochen, wenig Lichtschein'],
           ],
         },
       },
       {
         titel: 'Mehr Wärme herausholen',
-        text: 'Ein Feuer strahlt nach allen Seiten. Stell auf der Seite gegenüber von dir eine Wand aus gestapelten grünen Stämmen oder Steinen auf, etwa kniehoch und einen Schritt hinter dem Feuer. Sie wirft Wärme zurück und lenkt den Rauch nach oben. Am besten sitzt du zwischen Feuer und einer zweiten Rückwand, etwa einem Felsen oder deinem Unterstand.',
+        text: 'Ein Feuer strahlt nach allen Seiten. Stell auf der Seite gegenüber von dir eine Wand aus gestapelten grünen Stämmen oder Steinen auf, etwa kniehoch und einen Schritt hinter dem Feuer. Sie wirft Wärme zurück und lenkt den Rauch nach oben. Am wärmsten ist es, wenn du auch im Rücken eine Wand hast: einen Felsen oder deinen offenen Unterstand. Die Abstände sind dann: Rückwand, ein Schritt, Feuer, zwei grosse Schritte, Dachkante des Unterstands, dahinter das Bett. Wie du den Unterstand baust, steht unter «Notunterschlupf».',
+      },
+      {
+        titel: 'Feuer in der Nacht',
+        punkte: [
+          'Offene Flammen brennen nur, solange jemand wach danebensitzt. Wer schläft und keine Wache hat, lässt das Feuer vorher herunterbrennen und deckt die Glut zwei Finger dick mit Asche. Auch das nur bei Windstille, auf freigeräumtem Boden und nie bei Trockenheit: Sonst wird ganz gelöscht.',
+          'Mit Wache: Wechselt euch ab, zum Beispiel alle zwei Stunden. Die Wache legt nach, schaut nach Funken und weckt die anderen, wenn Wind aufkommt.',
+          'Allein: Mach vor dem Schlafen ein kräftiges Feuer aus Hartholz, wärm dich und heisse Steine oder eine Bettflasche daran auf und nimm die Wärme mit ins Bett. Wie die Glut bis zum Morgen hält, steht unter «Kohle und Glut erhalten».',
+          'Vor Laubhütte, Zelt und allem aus Kunstfaser gilt auch für die Glut der Abstand von 3 grossen Schritten.',
+        ],
       },
       {
         titel: 'Richtig löschen',
@@ -44,6 +53,7 @@ export default {
       'Nie auf Torf, Waldboden mit dicker Nadelschicht oder über Wurzeln feuern: Die Glut frisst sich unterirdisch weiter und kommt Tage später anderswo heraus.',
     ],
     tipp: 'Sammle das Holz, bevor es dunkel wird, und dann nochmals so viel. Kein Mensch hat je am Morgen gesagt: «Schade, wir haben zu viel Holz gehabt.»',
+    stichworte: ['Lagerfeuer', 'Feuer machen', 'Feuerplatz', 'Feuer löschen', 'Feuer über Nacht', 'neben dem Feuer schlafen', 'Abstand zum Feuer', 'Wärme', 'kalt'],
   },
 
   'zunder-und-anzuendhilfen': {
@@ -74,9 +84,20 @@ export default {
         punkte: [
           'Stehendes Totholz suchen, nicht das am Boden. Tote Äste, die noch am Baum hängen, sind innen trocken.',
           'Armdicke Äste spalten: Das Innere ist trocken. Mit dem Messer davon dünne Späne und Locken schnitzen.',
-          'Lockenstab: An einem trockenen Stück viele dünne Späne anschneiden, die am Holz hängen bleiben. Das ist Zunder und Anfeuerholz in einem.',
+          'Lockenstab: Nimm ein daumendickes, trockenes Spaltstück, stütz es vorn auf einen Holzklotz und schieb das Messer flach und mit wenig Druck vom Körper weg. Kurz vor dem Ende anhalten, damit die Locke am Holz hängen bleibt. Zwanzig bis dreissig dünne Locken an einem Stab sind Zunder und Anfeuerholz in einem. Mach drei bis vier solche Stäbe, bevor du zündest.',
           'Zunder und Reisig vor dem Regen sammeln und in der Jacke am Körper trocken halten.',
           'Unter dichten Fichten, überhängenden Felsen und umgestürzten Stämmen findest du am ehesten Trockenes.',
+        ],
+      },
+      {
+        titel: 'Feuerstahl: so gibt er Funken',
+        schritte: [
+          'Ein Feuerstahl ist ein grauer Metallstab, meist mit Griff und einem kleinen Stahlplättchen als Schaber. Ist der Stab neu und schwarz, kratz zuerst die Schutzschicht ab, bis er silbern glänzt.',
+          'Leg feinen, flauschigen Zunder bereit: Zunderstoff, Birkenrinde, zu Flaum geschabt, Samenwolle, dürres Gras. Auf Holz oder Reisig springt der Funke nicht an.',
+          'Stell die Spitze des Stabs schräg mitten in den Zunder und halt ihn dort fest.',
+          'Setz den Schaber oder den kantigen Messerrücken (nie die Schneide) steil und fest auf den Stab, nahe am Griff.',
+          'Jetzt zieh den Stab mit einem Ruck zu dir zurück, während die Hand mit dem Schaber stehen bleibt. So fallen die Funken genau in den Zunder, und du schlägst dein Nest nicht auseinander.',
+          'Fest drücken ist wichtiger als schnell sein. Glimmt oder brennt der Zunder, weiter wie in den Schritten oben.',
         ],
       },
       {
@@ -85,7 +106,8 @@ export default {
           'Feuerzeuge und Zündhölzer sind ein Vorrat, der zu Ende geht. Brauch sie nur, wenn keine Glut da ist, und halt das Feuer am Leben, siehe «Kohle und Glut erhalten».',
           'Zwei Feuerzeuge an verschiedenen Orten, eines davon am Körper. Ein kaltes Gasfeuerzeug zuerst in der Hand oder Hosentasche aufwärmen.',
           'Zündhölzer in einer dichten Dose, zusammen mit der Reibfläche.',
-          'Feuerstahl: funktioniert auch nass und nach Jahren. Braucht feinen, flauschigen Zunder und etwas Übung.',
+          'Feuerstahl: funktioniert auch nass und nach Jahren und gibt Tausende von Funken. Wie du ihn brauchst, steht im Abschnitt oben.',
+          'Leeres Feuerzeug nicht wegwerfen: Das Reibrad gibt weiter Funken. Auf Zunderstoff oder feine Samenwolle gehalten, reicht das für Glut.',
           'Wattebausch mit Vaseline eingerieben, falls du beides noch hast: fängt jeden Funken und brennt mehrere Minuten. Ersatz ist Zunderstoff, siehe «Kohle und Glut erhalten».',
           'Kerzenstummel: Die Flamme hält lange genug, um feuchtes Reisig zu trocknen.',
           'Aus alten Beständen auch: Velo-Schlauchstücke, Wachspapier, Handdesinfektionsmittel, Fusseln aus Taschen und Wollsachen.',
@@ -98,6 +120,7 @@ export default {
       'Bei Trockenheit und Wind reicht ein Funke im Gras. Boden zuerst freiräumen, siehe «Feuerstellen bauen».',
     ],
     tipp: 'Wenn du denkst, du hast genug Zunder und Reisig, sammle noch einmal so viel. Wer mit dem brennenden Zündholz in der Hand nach dünnen Ästchen sucht, kennt das Gefühl.',
+    stichworte: ['Feuer machen', 'anzünden', 'anfeuern', 'Feuerzeug leer', 'Zündhölzer', 'Feuerstahl', 'Lockenstab', 'nasses Holz', 'brennt nicht', 'Birkenrinde'],
   },
 
   'holzarten-und-brennwert': {
@@ -122,7 +145,7 @@ export default {
             ['Föhre, Arve', 'schnell, harzig, russt', 'Anfeuern, Kienholz als Zunder'],
             ['Lärche', 'heiss, spritzt stark', 'Wärme, aber nicht nah am Schlafplatz'],
             ['Birke', 'hell, ruhig, auch nicht ganz trocken', 'Alles, Rinde als Zunder'],
-            ['Buche, Hagebuche', 'lang, heiss, viel Glut', 'Kochen, Nachtfeuer'],
+            ['Buche, Hagebuche', 'lang, heiss, viel Glut', 'Kochen, Glut für die Nacht'],
             ['Eiche', 'sehr lang, zündet schwer', 'Glut halten'],
             ['Esche, Ahorn', 'lang, ruhig, gute Glut', 'Kochen, Heizen'],
             ['Hasel, Erle, Weide', 'rasch, mittlere Wärme', 'Kochfeuer am Tag'],
@@ -141,28 +164,30 @@ export default {
           'Luftig stapeln, vom Boden weg (auf zwei Stangen), oben abgedeckt, an den Seiten offen. Am besten an eine sonnige, windige Wand.',
           'Frisch geschlagenes Holz braucht ein bis zwei Jahre, bis es richtig trocken ist. Fichte eher ein Jahr, Buche und Eiche zwei.',
           'Kurzfristig: Feuchte Scheite rund ums Feuer aufstellen und vortrocknen, bevor sie drankommen.',
-          'Für eine Winternacht am offenen Feuer brauchst du einen Stapel etwa so gross wie du selbst. Rechne grosszügig.',
+          'Für eine Winternacht am offenen Feuer mit Wache brauchst du einen Stapel etwa so gross wie du selbst. Rechne grosszügig.',
+          'Wie viel Holz ein Ofen über einen ganzen Winter frisst, steht unter «Heizen in Unterkünften».',
         ],
       },
     ],
     achtung: [
       'Kein gestrichenes, lackiertes, imprägniertes oder verleimtes Holz verbrennen, auch keine Spanplatten, Bahnschwellen oder Paletten mit Farbresten. Der Rauch ist giftig, und das Gift landet im Essen.',
       'Nicht auf Eibe, Goldregen, Thuja oder Efeu kochen und keine Spiesse daraus schnitzen. Sichere Spiesse geben Hasel, Buche, Ahorn und Weide.',
-      'Funkenwerfer wie Fichte und Lärche brennen Löcher in Schlafsack und Plane. Abstand halten oder für die Nacht Laubholz nehmen.',
+      'Funkenwerfer wie Fichte und Lärche brennen Löcher in Schlafsack und Plane. Abstand halten und am Abend Laubholz nehmen.',
       'Nasses und harziges Holz setzt in Ofenrohr und Kamin Russ an, der sich entzünden kann. Siehe «Heizen in Unterkünften».',
     ],
     tipp: 'Merksatz für müde Köpfe: Nadelholz zum Anzünden, Laubholz zum Dranbleiben. Und was beim Brechen knackt wie ein Rüebli, ist trocken genug.',
+    stichworte: ['Brennholz', 'welches Holz', 'nasses Holz', 'trockenes Holz', 'Holz stapeln', 'Holzvorrat', 'Scheite', 'Buche', 'Fichte', 'giftiges Holz'],
   },
 
   'feuerboegen-und-feuerdrills': {
     kurz: 'Feuer durch Reibung funktioniert, ist aber die schwierigste Art, Feuer zu machen. Ohne Übung und knochentrockenes Holz klappt es selten. Der Feuerbogen ist die Methode mit den besten Chancen.',
-    brauchst: ['Spindel und Brett aus weichem, trockenem Holz', 'Leicht gebogener Ast, armlang', 'Reissfeste Schnur oder Schuhbändel', 'Handstück aus hartem Holz oder Stein mit Mulde', 'Zundernest und ein Stück Rinde', 'Messer'],
+    brauchst: ['Spindel und Brett aus weichem, trockenem Holz', 'Leicht gebogener Ast, armlang', 'Reissfeste Schnur, etwa 3 bis 5 mm dick (dicker Schuhbändel, Zeltschnur)', 'Handstück aus hartem Holz oder Stein mit Mulde', 'Zundernest und ein Stück Rinde', 'Messer'],
     schritte: [
       'Holz suchen: totes, trockenes Weichholz wie Linde, Weide, Pappel, Hasel oder Fichte. Es stimmt, wenn dein Daumennagel eine Delle hinterlässt, das Holz aber nicht bröselt.',
       'Brett schnitzen: etwa fingerdick, handbreit, flach aufliegend. Spindel schnitzen: daumendick, gerade, so lang wie deine Handspanne, unten stumpf gerundet, oben spitz.',
-      'Nahe am Brettrand mit dem Messer eine kleine Mulde bohren. Bogen bespannen, Spindel einmal in die Schnur drehen, einbohren, bis die Mulde schwarz ist und raucht.',
-      'Eine Kerbe wie ein Tortenstück vom Rand bis fast in die Mitte der Mulde schneiden. Dort sammelt sich der heisse Holzstaub. Rindenstück darunterlegen.',
-      'Hinknien: linker Fuss fest auf das Brett, dicht neben der Mulde. Linke Hand mit dem Handstück drückt die Spindel von oben, das Handgelenk fest am Schienbein abgestützt.',
+      'Mit dem Messer eine kleine Mulde bohren, ihre Mitte etwa einen Daumen breit vom Brettrand. Bogen bespannen, Spindel einmal in die Schnur drehen, einbohren, bis die Mulde schwarz ist, raucht und so breit ist wie die Spindel.',
+      'Die Kerbe schneiden, an ihr scheitert es am häufigsten: ein Keil wie ein schmales Tortenstück, ein Achtel des Kreises, vom Brettrand bis knapp vor die Mitte der Mulde, durch die ganze Brettdicke, mit sauberen, glatten Wänden. Dort fällt der heisse Holzstaub hinaus und sammelt sich. Rindenstück oder trockenes Blatt unter die Kerbe legen.',
+      'Hinknien (für Rechtshänder beschrieben): linker Fuss fest auf das Brett, dicht neben der Mulde. Linke Hand mit dem Handstück drückt die Spindel von oben, das Handgelenk fest am Schienbein abgestützt. Die rechte Hand führt den Bogen. Linkshänder machen alles seitenverkehrt: rechter Fuss aufs Brett, rechte Hand oben, linke am Bogen.',
       'Bogen in langen, ruhigen Zügen über die ganze Länge führen. Erst mässiger Druck, bis es raucht, dann schneller und fester, noch 20 bis 30 Züge.',
       'Aufhören, Spindel wegnehmen. Raucht das Staubhäufchen von selbst weiter, hast du Glut. Ruhig durchatmen, ihr mit der Hand sanft Luft zufächeln, bis sie rot glimmt.',
       'Glut mit der Rinde ins Zundernest kippen, Nest locker schliessen und mit langen, sanften Atemzügen hineinblasen, bis es aufflammt.',
@@ -175,7 +200,8 @@ export default {
           'Es quietscht und glänzt: Die Flächen sind poliert. Etwas Sand in die Mulde oder die Spindelspitze aufrauen.',
           'Spindel springt heraus: Handgelenk fester ans Schienbein, Spindel senkrecht halten, Mulde tiefer vorbohren.',
           'Es raucht oben am Handstück: Dort schmieren mit Fett, Harz, Ohrenschmalz oder einem grünen Blatt. Unten muss es trocken bleiben.',
-          'Schnur rutscht: straffer spannen oder die Spindel kantig schnitzen.',
+          'Schnur rutscht: straffer spannen oder die Spindel kantig schnitzen. Eine Schnur dünner als 3 mm schneidet ein und reisst, eine dickere als 5 mm greift schlecht.',
+          'Staub bleibt in der Mulde liegen statt herauszufallen: Die Kerbe ist zu schmal oder reicht nicht weit genug zur Mitte. Nachschneiden.',
           'Viel Rauch, aber keine Glut: Das Holz ist zu feucht oder zu harzig. Anderes Holz suchen statt weiterschuften.',
         ],
       },
@@ -190,11 +216,16 @@ export default {
       'Die Schnur leidet stark. Nimm dafür nicht die einzige Schnur, an der dein Unterschlupf hängt.',
     ],
     tipp: 'Üb das an einem trockenen Sommerabend im Garten, nicht zum ersten Mal im Novemberregen. Und wenn die erste Glut kommt: nicht vor Freude draufhusten.',
+    stichworte: ['Feuer ohne Feuerzeug', 'Feuer bohren', 'Reibung', 'Holz reiben', 'Bogen', 'Spindel', 'Lupe', 'Brennglas', 'Batterie Stahlwolle', 'Linkshänder'],
   },
 
   'kohle-und-glut-erhalten': {
     kurz: 'Glut zu bewahren ist viel einfacher, als jeden Tag neu Feuer zu machen. Mit Hartholz und einer Decke aus Asche hält ein Glutbett über Nacht, mit etwas Glück bis zu einem ganzen Tag.',
     abschnitte: [
+      {
+        titel: 'Die Regel für die Nacht',
+        text: 'Offene Flammen brennen nur, solange jemand wach danebensitzt. Wer schläft und keine Wache hat, lässt das Feuer vorher herunterbrennen und deckt die Glut zwei Finger dick mit Asche. Auch das nur bei Windstille, auf freigeräumtem Boden und nie bei Trockenheit: Sonst wird ganz gelöscht.',
+      },
       {
         titel: 'Glut über Nacht halten',
         schritte: [
@@ -231,15 +262,16 @@ export default {
     achtung: [
       'Glimmende Glut und Holzkohle geben viel Kohlenmonoxid ab, ein Gas ohne Geruch. Nie eine Glutschale, einen Grill oder zugedeckte Glut in einen geschlossenen Raum, ein Zelt oder eine Schneehöhle nehmen. Siehe «Heizen in Unterkünften».',
       'Asche kann zwei bis drei Tage lang Glut verstecken. Nie in Plastik, Karton oder auf Waldboden kippen. In einen Metallkübel oder auf nackte Erde, und wässern.',
-      'Ein Glutbett über Nacht im Freien lässt du nur bei Windstille, auf freigeräumtem Boden und nie bei Trockenheit zurück.',
+      'Ein zugedecktes Glutbett über Nacht im Freien gibt es nur bei Windstille, auf freigeräumtem Boden und nie bei Trockenheit. Kommt in der Nacht Wind auf: aufstehen und löschen.',
       'Glutdose beim Tragen weg vom Körper und nicht in den Rucksack.',
     ],
     tipp: 'Leg am Abend schon Zunder und Reisig für den Morgen trocken neben den Schlafplatz. Mit klammen Fingern und halb offenen Augen willst du nur noch auflegen und pusten.',
+    stichworte: ['Feuer über Nacht', 'Feuer am Leben halten', 'Feuer ausgegangen', 'Asche', 'Holzkohle', 'Zunderstoff', 'Glut tragen', 'am Morgen anfeuern'],
   },
 
   'kochen-auf-dem-feuer': {
     kurz: 'Gekocht wird auf der Glut, nicht in den Flammen. Flammen verrussen den Topf und verbrennen das Essen aussen, während es innen roh bleibt.',
-    brauchst: ['Hartholz für Glut', 'Topf oder Pfanne ohne Plastikteile', 'Trockene Steine oder grüne Äste als Auflage', 'Langer Stock oder Zange', 'Lappen oder Handschuh'],
+    brauchst: ['Hartholz für Glut', 'Topf oder Pfanne ohne Plastikteile (aus Häusern), zur Not eine ausgebrannte Konservendose', 'Trockene Steine oder grüne Äste als Auflage', 'Langer Stock oder Zange', 'Lappen oder Handschuh'],
     schritte: [
       'Feuer eine halbe bis ganze Stunde vor dem Kochen anzünden, mit Laubholz wie Buche oder Esche.',
       'Herunterbrennen lassen, bis ein dickes, rot glühendes Bett da ist.',
@@ -279,13 +311,15 @@ export default {
       },
     ],
     achtung: [
-      'Nicht in verzinktem Blech (Giesskanne, Eimer, Gitter mit mattgrauem Überzug) und nicht in Dosen mit Farbe oder Kunststoffschicht kochen. In der Hitze lösen sich giftige Stoffe.',
+      'Nicht in verzinktem Blech kochen (Giesskanne, Eimer, Gitter mit mattgrauem, oft blumig gemustertem Überzug): In der Hitze lösen sich giftige Stoffe. Auch nicht in Farbkübeln, Spraydosen oder Kanistern, in denen Chemie war.',
+      'Konservendosen sind innen fast immer dünn lackiert. Als Nottopf taugen sie trotzdem, wenn du sie zuerst leer in der Glut ausbrennst, bis nichts mehr raucht, und dann ausscheuerst. So steht es unter «Kochen» im Kapitel Wasser. Für Wasser und Suppe geht das wochenlang. Saures (Essig, Früchte) und alles, was lange köchelt, gehört auf Dauer in einen Topf aus Stahl, Guss oder Email: In Küchen verlassener Häuser findest du welche.',
       'Nasse Steine und Bachsteine können platzen. Geschlossene Konservendosen ebenfalls: vor dem Erhitzen öffnen.',
       'Heisses Fett, das ins Feuer tropft, gibt Stichflammen. Brennendes Fett nie mit Wasser löschen, sondern Deckel drauf.',
       'Kochstelle und Schlafplatz trennen: Essensgeruch lockt Füchse, Mäuse und Marder an. Reste nicht ins Feuer werfen, wenn sie nicht ganz verbrennen.',
       'Spiesse nur aus bekannten, ungiftigen Hölzern, siehe «Holzarten und Brennwert».',
     ],
     tipp: 'Reib den Topf aussen vor dem Kochen mit Seife oder nassem Lehm ein. Der Russ geht nachher fast von selbst ab, und dein Rucksack sieht nicht aus wie ein Kaminfeger.',
+    stichworte: ['Essen kochen', 'braten', 'grillieren', 'Topf', 'Pfanne', 'Konservendose', 'Fladenbrot', 'Kartoffeln in der Glut', 'Fleisch durch', 'Suppe'],
   },
 
   'heizen-in-unterkuenften': {
@@ -297,7 +331,7 @@ export default {
           'Zuerst der Körper: trockene Kleider, Mütze, dicke Unterlage, essen, warm trinken. Das bringt mehr als jedes Feuer.',
           'Dann der Raum: klein machen, abdichten, Boden isolieren. Siehe Kapitel «Unterschlupf».',
           'Dann Wärme ohne Flamme: Bettflasche, warme Steine.',
-          'Dann Feuer draussen vor dem offenen Unterstand, mit Rückwand, die Wärme hineinwirft.',
+          'Dann Feuer draussen vor dem offenen Unterstand, zwei grosse Schritte vor der Dachkante, mit Rückwand, die Wärme hineinwirft. Flammen nur mit Wache, zum Schlafen nur zugedeckte Glut: Die Regel steht unter «Feuerstellen bauen».',
           'Feuer drinnen nur in einem Ofen oder an einer Feuerstelle mit funktionierendem Abzug.',
         ],
       },
@@ -317,8 +351,47 @@ export default {
           'Ofen auf Steine, Sand oder Blech stellen. Eine Armlänge Abstand zu Holzwänden, Stoff und Schlafplatz, beim Ofenrohr dasselbe. Wo das Rohr durch Wand oder Dach geht, mit Blech, Lehm oder Stein vom Holz trennen.',
           'Nur trockenes Holz verbrennen und das Feuer mit Luft brennen lassen. Ein gedrosseltes, schwelendes Feuer macht am meisten Gift und Russ.',
           'Offene Feuerstelle nur in hohen Räumen mit Rauchloch im First und nie unter einem Dach aus Laub, Reisig oder Stroh in Reichweite der Funken.',
-          'Vor dem Schlafen herunterbrennen lassen. Wenn das Feuer durchbrennen soll, hält jemand Wache.',
+          'Vor dem Schlafen herunterbrennen lassen. Wenn das Feuer durchbrennen soll, hält jemand Wache. Das ist dieselbe Regel wie draussen: Flammen nur mit Wache.',
         ],
+      },
+      {
+        titel: 'Fremden Ofen und Kamin prüfen',
+        schritte: [
+          'Bevor du in einer fremden Hütte das erste Mal anfeuerst: Ofen innen und aussen ansehen. Risse im Guss oder in den Ofensteinen, durch die Licht scheint, eine Tür, die nicht schliesst, oder ein durchgerostetes Loch heissen: nicht brauchen oder zuerst mit Lehm flicken.',
+          'Dem Rohr vom Ofen bis zur Wand nachgehen. Es muss überall steigen, die Stücke stecken fest ineinander. Klopf mit dem Fingerknöchel daran: Bröselt Rost oder gibt das Blech nach, ist es durch.',
+          'In den Kamin schauen: Unten am Kamin (im Keller oder hinter dem Ofen) ist meist ein kleines Putztürchen. Aufmachen, einen Spiegel oder ein blankes Blech schräg hineinhalten und nach oben schauen. Siehst du einen hellen Fleck Himmel, ist er frei. Siehst du nichts: Vogelnest, Laub oder eingestürzte Steine. Dann zuerst fegen wie unten beschrieben.',
+          'Rund um Rohr und Kamin nachsehen, ob Holz, Heu, Stoff oder Papier näher als eine Armlänge liegt. Wegräumen.',
+          'Zugprobe: Tür und ein Fenster öffnen, ein brennendes Stück Papier oder einen brennenden Span in die Ofentür halten. Zieht es Flamme und Rauch nach hinten ins Rohr, stimmt der Zug. Schlägt der Rauch in den Raum, ist der Kamin verstopft oder noch kalt: eine Handvoll Papier oder Späne ganz hinten im Ofen abbrennen und nochmals prüfen.',
+          'Probefeuer: klein anfangen, eine Person geht hinaus und schaut. Rauch muss oben aus dem Kamin kommen und nirgends sonst, nicht aus Fugen, unter dem Dach oder in den Nachbarraum.',
+        ],
+      },
+      {
+        titel: 'Ofen im Alltag',
+        punkte: [
+          'Die zwei Klappen: Die Luftklappe sitzt unten an der Ofentür oder am Aschenfach und lässt Luft ans Feuer. Die Rohrklappe ist ein Drehgriff am Ofenrohr und bremst den Abzug. Nicht jeder Ofen hat beide.',
+          'Anfeuern: beide Klappen ganz auf. Zwei, drei Scheite unten, darauf kreuzweise fingerdickes Holz, zuoberst Zunder und Späne. Oben anzünden. Das Feuer brennt sich wie eine Kerze nach unten und raucht viel weniger.',
+          'Brennen lassen: Die ersten zehn Minuten (bis das dicke Holz rundum brennt) bleibt alles offen. Erst dann die Luftklappe etwa zur Hälfte schliessen. Die Flammen sollen hell und lebhaft bleiben. Werden sie dunkelrot und träge oder qualmt es aus dem Kamin: mehr Luft.',
+          'Rohrklappe: höchstens halb schliessen und nur, wenn das Feuer zu stark zieht. Nie ganz schliessen, solange Flammen oder Glut im Ofen sind. Sonst drückt das Kohlenmonoxid in den Raum.',
+          'Nachlegen: wenige Scheite auf die Glut, bevor sie ganz zusammenfällt, dazu die Luft für ein paar Minuten ganz öffnen. Lieber oft wenig als selten viel.',
+          'Für die Nacht: letztes Holz mit offener Luft abbrennen lassen, bis nur noch Glut da ist. Dann Luftklappe fast zu, Rohrklappe bleibt offen. Den Ofen nicht mit Holz vollstopfen und drosseln: Das schwelt, macht Gift und verpecht den Kamin.',
+          'Asche: In einem Ofen ohne Rost zwei Finger dick liegen lassen, darauf hält die Glut besser. Mit Rost das Aschenfach leeren, bevor die Asche den Rost berührt. Immer in einen Blechkübel mit Deckel, draussen auf Stein oder Erde: Asche versteckt tagelang Glut. Kalte Holzasche heb auf, siehe «Seife und Lauge».',
+        ],
+      },
+      {
+        titel: 'Rohr und Kamin reinigen',
+        schritte: [
+          'Wann: Wenn du täglich heizt, das Ofenrohr alle vier bis sechs Wochen, den Kamin mindestens vor dem Winter und einmal mittendrin. Sofort, wenn der Ofen schlechter zieht, beim Öffnen raucht oder im Rohr eine schwarze, glänzende Kruste sitzt.',
+          'Nur bei kaltem Ofen. Tuch vor Mund und Nase, Boden mit einem alten Tuch abdecken.',
+          'Ofenrohr: Stück für Stück auseinanderziehen, waagrecht hinaustragen, draussen mit einem Stock ausklopfen und mit einem Büschel Tannreisig an einer Stange durchstossen. Wieder so zusammenstecken, dass das obere Rohrstück im unteren steckt, dann läuft nichts aus den Fugen.',
+          'Kamin von oben: Bind an ein Seil, das länger ist als der Kamin, ein dichtes Bündel Tannreisig oder einen Besen aus Reisig, so dick, dass es die Wände rundum streift. Unten dran ein faustgrosser Stein oder ein Stück Kette als Gewicht. Vom Dach aus hinunterlassen und fünf- bis zehnmal auf und ab ziehen. Steig nur auf ein Dach, das trocken ist, und sichere dich mit einem Seil um den Kamin oder über den First.',
+          'Geht es nicht aufs Dach: vom Putztürchen aus mit zusammengebundenen Haselruten und einem Reisigbündel an der Spitze von unten stossen.',
+          'Den Russ unten am Putztürchen herausschaufeln, in den Blechkübel. Türchen wieder fest schliessen.',
+          'Bleibt eine harte, glänzende Schicht (Pech), die sich nicht abbürsten lässt: Das ist der Stoff für einen Kaminbrand. Dann nur noch mit trockenem Holz und viel Luft heizen und öfter fegen.',
+        ],
+      },
+      {
+        titel: 'Holzbedarf für einen Winter',
+        text: 'Gemessen wird in Ster: ein Stapel, der einen grossen Schritt lang, breit und hoch ist. Als Erfahrungswert braucht ein kleiner, gut gestopfter Raum mit Ofen im Mittelland etwa 5 bis 8 Ster trockenes Holz für einen Winter, eine zugige Hütte oder ein Ort über 1000 Meter leicht das Doppelte. Dazu kommen 2 bis 3 Ster im Jahr für Kochen und Wasser. Als Bild: ein Stapel, so hoch wie du, einen Schritt tief und acht bis zwölf Schritte lang. Buche und Esche geben pro Ster fast doppelt so viel Wärme wie Fichte. Frisches Holz muss ein bis zwei Jahre trocknen: Im ersten Winter sammelst du darum dürres, stehendes Totholz und holst Holz aus Schöpfen und alten Stapeln. Das Holz für den nächsten Winter schlägst du schon im ersten. Mehr unter «Holzarten und Brennwert» und «Axt, Beil und Säge».',
       },
       {
         titel: 'Kohlenmonoxid erkennen',
@@ -340,10 +413,11 @@ export default {
       'Kohlenmonoxid riecht nicht. Kein Rauch heisst nicht keine Gefahr: Saubere Glut ist am gefährlichsten. Eine brennende Kerze ist kein Warngerät.',
       'Kochen im Zelt oder in der Schneehöhle nur im Eingang bei offener Lüftung, kurz und wach.',
       'Kerzen wärmen eine Schneehöhle ein wenig, brauchen aber eine offene Lüftung und einen sicheren Stand. Vor dem Schlafen löschen.',
-      'Knistert und röhrt es im Ofenrohr und glüht es rot: Kaminbrand. Luftzufuhr am Ofen schliessen, alles Brennbare vom Rohr wegnehmen, hinaus. Nie Wasser in Ofen oder Kamin giessen, der Dampf sprengt ihn. Draussen Wasser und nasse Tücher bereitstellen und Dach und Balken rund ums Rohr beobachten, bis alles kalt ist. Vor dem nächsten Heizen das Rohr vom Russ reinigen.',
+      'Knistert und röhrt es im Ofenrohr und glüht es rot: Kaminbrand. Luftzufuhr am Ofen schliessen, alles Brennbare vom Rohr wegnehmen, hinaus. Nie Wasser in Ofen oder Kamin giessen, der Dampf sprengt ihn. Draussen Wasser und nasse Tücher bereitstellen und Dach und Balken rund ums Rohr beobachten, bis alles kalt ist. Vor dem nächsten Heizen Rohr und Kamin vom Russ reinigen, wie es oben unter «Rohr und Kamin reinigen» steht, und nach Rissen absuchen.',
       'Schwangere, Kinder, Herzkranke und Schlafende trifft das Gas zuerst und am schwersten.',
     ],
     tipp: 'Mit kalten Füssen einschlafen ist unangenehm. Mit warmen Füssen neben einem Holzkohlegrill einschlafen ist das Letzte, was man tut. Im Zweifel: Bettflasche.',
+    stichworte: ['Ofen', 'Holzofen', 'Kamin', 'Kaminfeger', 'Kamin putzen', 'Kopfweh', 'Schwindel', 'Rauch im Zimmer', 'Kohlenmonoxid', 'Holz für den Winter'],
   },
 
   'signalfeuer': {
@@ -371,13 +445,7 @@ export default {
       },
       {
         titel: 'Zusätzlich auffallen',
-        punkte: [
-          'Alpines Notsignal: sechs Zeichen pro Minute (Pfiff, Ruf, Lichtblitz), dann eine Minute Pause, wiederholen. Die Antwort sind drei Zeichen pro Minute.',
-          'Auf Sichtdistanz zu Menschen: Beide Arme schräg nach oben wie ein Y heisst «Ja, wir brauchen Hilfe». Ein Arm oben, einer unten heisst «Nein».',
-          'Spiegel, blankes Blech oder Rettungsdecke werfen Sonnenlicht kilometerweit.',
-          'Bunte Kleider, Rettungsdecke oder Zeichen aus Ästen und Steinen auf offenem Boden auslegen, möglichst gross und kantig.',
-          'Mehr dazu im Kapitel «Orientierung» unter «Notfall-Signale».',
-        ],
+        text: 'Das Feuer ist nur eines von mehreren Zeichen. Alle anderen (sechs Zeichen pro Minute, Armzeichen Y und N, Zeichen am Boden, SOS) stehen an einem Ort beisammen: unter «Notfall-Signale». Wie du den Rauch hell oder dunkel machst, steht unter «Rauchzeichen-Muster», das Blinken mit dem Spiegel unter «Spiegel-Signale».',
       },
     ],
     achtung: [
@@ -387,6 +455,7 @@ export default {
       'Ein Notzeichen ohne Not holt Menschen von ihrer Arbeit und auf gefährliche Wege, und beim nächsten Mal kommt vielleicht niemand mehr. Nur im Ernstfall.',
     ],
     tipp: 'Bau das Signalfeuer, solange du noch Kraft und Tageslicht hast, auch wenn du hoffst, es nie zu brauchen. Wenn drüben am Hang endlich jemand auftaucht, willst du nur noch anzünden und nicht erst trockenes Holz suchen.',
+    stichworte: ['Hilfe rufen', 'gefunden werden', 'Rauch', 'Notzeichen', 'drei Feuer', 'sichtbar machen', 'Zeichen geben'],
   },
 
   'brandschutz': {
@@ -399,7 +468,8 @@ export default {
           'Kein Feuer bei starkem oder böigem Wind, auch nicht bei Föhn.',
           'Boden freiräumen, Abstand zu Bäumen, Gras und Unterschlupf halten. Siehe «Feuerstellen bauen».',
           'Feuer klein halten. Du brauchst Wärme, keinen Scheiterhaufen.',
-          'Immer jemand beim Feuer. Wer weggeht oder schläft, löscht vorher.',
+          'Immer jemand beim Feuer. Wer weggeht, löscht vorher.',
+          'In der Nacht: Offene Flammen brennen nur, solange jemand wach danebensitzt. Wer schläft und keine Wache hat, lässt das Feuer vorher herunterbrennen und deckt die Glut zwei Finger dick mit Asche. Auch das nur bei Windstille, auf freigeräumtem Boden und nie bei Trockenheit: Sonst wird ganz gelöscht.',
           'Löschen: giessen, rühren, giessen, mit dem Handrücken fühlen. Kalt heisst fertig.',
         ],
       },
@@ -439,7 +509,7 @@ export default {
         punkte: [
           'Brennende Kleider: nicht rennen. Hinlegen und am Boden rollen, oder jemand erstickt die Flammen mit Decke oder Jacke, vom Kopf weg nach unten.',
           'Brennendes Fett oder Öl: Deckel drauf, vom Feuer nehmen. Nie Wasser, das gibt eine Feuerwolke.',
-          'Verbrennung: sofort 10 bis 15 Minuten mit handwarmem, sauberem Wasser kühlen (15 bis 20 Grad, nicht eiskalt, kein Eis), bei Kindern 5 bis 10 Minuten. Nur die verbrannte Stelle kühlen, den Rest warm halten. Grosse Flächen (mehr als ein ganzer Arm) und Säuglinge nicht kühlen, sie kühlen sonst aus: sauber zudecken und warm halten.',
+          'Verbrennung: sofort 10 bis 15 Minuten mit kühlem bis lauwarmem, sauberem Wasser kühlen, etwa wie Brunnenwasser im Sommer, kein Eis und kein Schnee. Langsam aus einem Gefäss darübergiessen oder die Stelle eintauchen. Bei Kindern 5 bis 10 Minuten. Nur die verbrannte Stelle kühlen, den Rest warm halten. Grosse Flächen (mehr als ein ganzer Arm) und Säuglinge nicht kühlen, sie kühlen sonst aus: sauber zudecken und warm halten.',
           'Festgeklebte Kleider nicht abreissen, Blasen nicht aufstechen, sauber und locker abdecken. Weiter im Kapitel «Medizin» unter «Salben und Umschläge».',
         ],
       },
@@ -451,5 +521,6 @@ export default {
       'Ein Waldbrand nimmt nicht nur dir etwas, sondern allen: Holz, Wild, Weide und vielleicht das Dach der Nachbarn. Löschen kann ihn niemand mehr.',
     ],
     tipp: 'Bevor du anzündest, stell dir eine einzige Frage: «Womit lösche ich das, und zwar jetzt gleich?» Wenn dir nichts einfällt, ist die Antwort: noch nicht anzünden.',
+    stichworte: ['Waldbrand', 'es brennt', 'löschen', 'Kleider brennen', 'verbrannt', 'Verbrennung', 'Brandwunde', 'Fett brennt', 'Feuer über Nacht', 'Flucht'],
   },
 };

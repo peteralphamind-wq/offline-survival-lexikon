@@ -44,13 +44,24 @@ export default {
         titel: 'Fremde, die vorbeikommen',
         text: 'Wer an eurem Hof vorbeikommt, ist meistens müde, hungrig und auf der Suche, so wie ihr es an seiner Stelle wärt. Geht zu zweit hinaus, grüsst zuerst, fragt nach Namen, Woher und Wohin, und bietet Wasser an. Hört zu: Fremde bringen Nachrichten, Können und manchmal Saatgut. Wer bleiben will, arbeitet ein paar Tage mit, bevor die Runde entscheidet. Wer weiterzieht, bekommt den Weg gezeigt. Krank wirkende Reisende versorgt ihr mit etwas Abstand und eigenem Geschirr. Macht vorher ab, wie viel ihr geben könnt, dann muss es niemand allein an der Tür entscheiden.',
       },
+      {
+        titel: 'Wenn Fremde nehmen oder drohen',
+        punkte: [
+          'Die meisten Fremden wollen nichts Böses. Für die wenigen anderen gilt: nie allein hinausgehen, eine Person bleibt im Hintergrund und kann Alarm geben.',
+          'Macht mit den Nachbarhöfen ein Alarmzeichen ab, bei dem alle kommen: Glocke oder Horn, lang und anhaltend. Probiert es einmal aus, damit jeder weiss, wie es klingt und wie lange der Weg ist.',
+          'Vorrat und Saatgut liegen verteilt, das Vieh steht nachts beim Haus. Wer gibt und ausweicht, statt zu kämpfen, lebt am nächsten Tag noch.',
+          'Nach jedem Vorfall trifft sich die Dorfrunde noch am selben Tag, und ein Bote warnt die Nachbardörfer.',
+          'Die ganze Abmachung samt Nachtwache steht in «Gruppenbildung».',
+        ],
+      },
     ],
     achtung: [
       'Was dir Nachbarn anvertrauen (Krankheit, Sorgen, Vorräte), bleibt bei dir. Ein Dorf, in dem alles herumerzählt wird, erzählt sich bald nichts mehr.',
-      'Wenn du bei einem Besuch merkst, dass jemand verwirrt ist, nicht mehr isst, verwahrlost oder davon spricht, nicht mehr leben zu wollen: nicht wegschauen. Bleib da, sprich es an und sorg dafür, dass ab jetzt jeden Tag jemand vorbeikommt. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Wenn du bei einem Besuch merkst, dass jemand verwirrt ist, nicht mehr isst, verwahrlost oder davon spricht, nicht mehr leben zu wollen: nicht wegschauen. Bleib da, sprich es an und sorg dafür, dass ab jetzt jeden Tag jemand vorbeikommt. Wie du fragst und was du tust, steht in «Trauma nach Unfällen».',
       'Siehst du bei jemandem, der sonst immer da ist, einen Tag lang keinen Rauch, kein Licht und keine Spur vor der Tür: hingehen, klopfen, rufen, und wenn niemand antwortet, zu zweit hineingehen. Lieber einmal zu viel.',
     ],
     tipp: 'Leih dir etwas aus, das du eigentlich selbst hast. Klingt verkehrt, funktioniert aber: Zurückbringen ist ein zweiter Besuch, und beim zweiten Besuch bleibt man meistens sitzen.',
+    stichworte: ['Nachbar', 'Fremde', 'kennenlernen', 'misstrauisch', 'Dorf', 'Besuch', 'Reisende', 'Fremde am Hof', 'Alarm', 'wem trauen'],
   },
 
   'austausch-ohne-geheimnisverrat': {
@@ -119,9 +130,10 @@ export default {
       'Zurückhaltung darf nicht in Wegschauen kippen. Wer in Lebensgefahr ist, bekommt Hilfe, auch der Fremde und auch der, mit dem du Streit hast. Davon lebt jedes Dorf, und morgen bist vielleicht du es.',
       'Alte Medikamente tauscht und verschenkt man nicht blind. Was dem einen hilft, kann dem anderen schaden. Was noch da ist, zeigt ihr der erfahrensten Person, die ihr habt. Ausnahme ist die Hilfe mit dem eigenen Notfallmedikament der betroffenen Person.',
       'Bei selbst Eingemachtem, Fleisch und Pilzen ehrlich sagen, was es ist und wie alt. Im Zweifel nicht weitergeben.',
-      'Wenn du merkst, dass jemand aus Not, Scham oder Verzweiflung nicht mehr um Hilfe fragt, sich zurückzieht oder davon spricht, nicht mehr leben zu wollen: hingehen, ansprechen, dableiben und dafür sorgen, dass jeden Tag jemand vorbeikommt.',
+      'Wer aus Scham nicht mehr um Hilfe fragt und sich zurückzieht, bekommt Besuch statt Ruhe: hingehen, etwas mitbringen, fragen.',
     ],
     tipp: 'Die eleganteste Art zu helfen: «Ich habe zu viel gekocht, nimmst du mir etwas ab?» Niemand muss bitten, niemand muss danken, und der Topf kommt sauber zurück.',
+    stichworte: ['tauschen', 'Tauschhandel', 'handeln', 'Geld', 'teilen', 'betteln', 'Vorrat verraten', 'schenken', 'Preis', 'was ist es wert'],
   },
 
   'gegenseitige-hilfe-organisieren': {
@@ -156,9 +168,9 @@ export default {
             ['Wasser und Wärme', 'Holen, tragen, Holz, ein warmer Raum für alle'],
             ['Kochen', 'Gemeinsame Kochstelle, eine warme Mahlzeit'],
             ['Kranke und Alte', 'Pflegen, waschen, Essen bringen, ablösen'],
-            ['Nachtwache', 'Feuer, Vieh und Kranke im Blick, im Wechsel'],
+            ['Nachtwache', 'Feuer, Vieh, Kranke und Hof im Blick, im Wechsel'],
             ['Botengänge', 'Zu Nachbarhöfen, Hebamme, Mühle, Schmied'],
-            ['Kinder', 'Hüten und lernen, damit Eltern anpacken können'],
+            ['Kinder', 'Hüten und täglich Schule, damit Eltern anpacken können'],
             ['Gemeinwerk', 'Wege, Brunnen, Heuet, Holz: alle zusammen'],
           ],
         },
@@ -188,17 +200,18 @@ export default {
       },
       {
         titel: 'Die Dorfrunde',
-        text: 'Es gibt kein Amt mehr, das für euch entscheidet. Was alle betrifft (Wasser, Wege, Weide, Wald, gemeinsame Vorräte, Aufnahme von Neuen), bespricht die Runde aller Haushalte, zu fester Zeit am festen Ort. Jeder Haushalt darf reden und hat eine Stimme. Eine Person leitet, eine schreibt die Beschlüsse auf, und beide Aufgaben wechseln. Entschieden ist, wenn niemand mehr einen schweren Einwand hat. Geht das nicht, wird abgestimmt und nach einer abgemachten Zeit neu geschaut. Wie ihr Streit beilegt, steht im Kapitel «Psyche & Gruppe» unter «Konflikte lösen».',
+        text: 'Es gibt kein Amt mehr, das für euch entscheidet. Was alle betrifft (Wasser, Wege, Weide, Wald, gemeinsame Vorräte, Aufnahme von Neuen), bespricht die Runde aller Haushalte, zu fester Zeit am festen Ort. Jeder Haushalt darf reden und hat eine Stimme. Eine Person leitet, eine schreibt die Beschlüsse auf, und beide Aufgaben wechseln. Entschieden ist, wenn niemand mehr einen schweren Einwand hat. Geht das nicht, wird abgestimmt und nach einer abgemachten Zeit neu geschaut. Wie ihr Streit beilegt, steht in «Konflikte lösen».',
       },
     ],
     achtung: [
-      'Es gibt niemanden mehr, den ihr rufen könnt. Umso mehr gilt bei Brand, eingestürzten Bauteilen, Hochwasser und Rutschungen: Kein Leben für Sachen. Abstand halten, andere warnen, gemeinsam und mit Plan handeln. Für Verletzte gilt das Kapitel «Medizin».',
+      'Es gibt niemanden mehr, den ihr rufen könnt. Umso mehr gilt bei Brand, eingestürzten Bauteilen, Hochwasser und Rutschungen: Kein Leben für Sachen. Abstand halten, andere warnen, gemeinsam und mit Plan handeln. Für Verletzte gilt «Erste Hilfe ohne Werkzeug».',
       'Niemand geht allein in ein fremdes Haus oder auf einen weiten Botengang. Immer zu zweit, und jemand weiss, wohin.',
       'Wer krank ist, wer allein ist und wer was im Keller hat, gehört nicht ans Brett. Das weiss, wer die Türrunde macht, und behält es für sich.',
-      'Achtet bei der Türrunde auf seelische Not: Verwirrtheit, völliger Rückzug, tagelang kein Schlaf, Äusserungen wie «Es hat alles keinen Sinn mehr». Dableiben, ansprechen und dafür sorgen, dass die Person nicht allein bleibt. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Die Türrunde schaut auch nach der Seele: Wer verwirrt ist, sich ganz zurückzieht oder tagelang nicht schläft, bleibt nicht allein. Was zu tun ist, steht in «Vertrauen zu Nachbarn aufbauen» unter Achtung.',
       'Helfende brennen aus, wenn sie nie abgelöst werden. Wer drei Tage durchgearbeitet hat, wird nach Hause geschickt, auch wenn er sich wehrt.',
     ],
     tipp: 'Stell am Treffpunkt einen Topf Tee oder Suppe hin. Zu einer Sitzung kommt die Hälfte, zu etwas Warmem kommen alle, und die besten Abmachungen entstehen sowieso beim Anstehen.',
+    stichworte: ['helfen', 'Hilfe', 'zusammenarbeiten', 'Dorfversammlung', 'Treffen', 'Anschlagbrett', 'wer hilft', 'Gemeinwerk', 'alte Leute', 'allein lebend'],
   },
 
   'wissen-lokal-weitergeben': {
@@ -246,8 +259,18 @@ export default {
         punkte: [
           'Jedes seltene Handwerk bekommt einen Lehrling: Wer Hebamme, Schmied oder Müllerin ist, nimmt jemanden Jüngeren mit, zu jeder Geburt, an jedes Feuer, an jeden Mahltag.',
           'Kinder lernen Lesen, Schreiben und Rechnen, jeden Tag ein wenig, und den Rest durch Mitarbeiten. Ohne Lesen ist alles aufgeschriebene Wissen in einer Generation stumm.',
-          'Wer unterrichtet, wird dafür von anderer Arbeit entlastet. Das ist Vorsorge wie das Saatgut.',
           'Kinder gehen reihum auf die Höfe: eine Woche beim Vieh, eine in der Schmiede, eine im Garten. So sieht jedes, was es gibt und was ihm liegt.',
+        ],
+      },
+      {
+        titel: 'Die Dorfschule',
+        punkte: [
+          'Eine Stube, eine feste Zeit, jeden Tag ausser am Ruhetag: am besten am Morgen nach dem Melken, bevor die Arbeit ruft.',
+          '20 Minuten Lesen und Schreiben, 20 Minuten Rechnen, dazwischen hinaus. Mehr braucht es nicht, aber jeden Tag. Im Winter, wenn die Arbeit ruht, darf es länger sein.',
+          'Reihenfolge beim Lesen: eigener Name, Buchstaben mit ihrem Laut, zwei Laute zusammen, kurze Wörter, Sätze. Beim Rechnen: zählen mit Bohnen, dazulegen und wegnehmen, Zehnerhaufen, Einmaleins. Genauer in «Wissen weitergeben».',
+          'Geschrieben wird in eine Sandkiste, auf Schiefer mit einem hellen Stein oder auf ein Brett mit Holzkohle. Papier bleibt für das Quartierheft.',
+          'Lesebuch ist dieses Lexikon: Jeden Tag liest ein Kind einen Abschnitt laut vor, die grösseren schreiben ihn ab. So wächst die Abschrift, die das Dorf braucht, wenn das Gerät ausfällt.',
+          'Wer unterrichtet, wird dafür von anderer Arbeit entlastet. Das ist Vorsorge wie das Saatgut. Grössere Kinder helfen den kleinen, und Erwachsene, die es nie gut konnten, sind willkommen.',
         ],
       },
       {
@@ -278,11 +301,11 @@ export default {
     ],
     achtung: [
       'Gebt nur gesichertes Wissen weiter. Bei Pilzen, Wildpflanzen, Hausmitteln und Medikamenten gilt: Wer nicht ganz sicher ist, sagt das. Ein überzeugend vorgetragener Irrtum kann Menschen schaden.',
-      'Ein Nachmittag Übung macht niemanden zur Hebamme oder Wundpflegerin. Bei schweren Verletzungen, Brustschmerz, Atemnot, Bewusstlosigkeit und schwieriger Geburt wird sofort die erfahrenste Person geholt, die ihr habt, auch nachts und auch vom Nachbarhof. Bis sie da ist: Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
-      'Das gilt auch für die Seele: Zuhören kann jeder lernen. Bei Gedanken, nicht mehr leben zu wollen, tagelanger Schlaflosigkeit, Verwirrtheit oder wenn jemand Dinge sieht und hört, die nicht da sind, bleibt immer jemand bei der Person, im Wechsel. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Ein Nachmittag Übung macht niemanden zur Hebamme oder Wundpflegerin. Bei schweren Verletzungen, Brustschmerz, Atemnot, Bewusstlosigkeit und schwieriger Geburt wird sofort die erfahrenste Person geholt, die ihr habt, auch nachts und auch vom Nachbarhof. Bis sie da ist: «Erste Hilfe ohne Werkzeug» und «Geburt und Neugeborenes».',
       'In die Liste kommt, was jemand kann, nicht, was er im Keller hat. Über das eigene Lager redet jeder selbst.',
     ],
     tipp: 'Frag nie «Wer kennt sich mit Erster Hilfe aus?», da meldet sich keiner. Frag «Wer hat einmal einen Nothelferkurs gemacht?». Plötzlich sind es acht, und drei davon wissen sogar noch etwas.',
+    stichworte: ['Schule', 'Dorfschule', 'Unterricht', 'Kinder lernen', 'lesen lernen', 'Lehrling', 'Handwerk lernen', 'wer kann was', 'Hebamme', 'alte Leute fragen', 'Dorfheft'],
   },
 
   'netzwerk-ohne-digitale-spuren': {
@@ -328,7 +351,7 @@ export default {
       },
       {
         titel: 'Zu den Zeichen',
-        text: 'Welche Farben oder Zeichen ihr nehmt, ist egal, solange alle im Dorf dasselbe meinen. Hängt das Tuch dorthin, wo die Türrunde es vom Weg aus sieht. Macht ab, bis wann es täglich neu gehängt wird, zum Beispiel am Morgen nach dem Melken, damit ein Zeichen von gestern nicht falsche Sicherheit gibt. Das Pfeif- und Lichtzeichen ist das alpine Notsignal, mehr dazu im Kapitel «Signale».',
+        text: 'Welche Farben oder Zeichen ihr nehmt, ist egal, solange alle im Dorf dasselbe meinen. Hängt das Tuch dorthin, wo die Türrunde es vom Weg aus sieht. Macht ab, bis wann es täglich neu gehängt wird, zum Beispiel am Morgen nach dem Melken, damit ein Zeichen von gestern nicht falsche Sicherheit gibt. Das Pfeif- und Lichtzeichen ist das alpine Notsignal, mehr dazu in «Trillerpfeife und Reichweite».',
       },
       {
         titel: 'Informationen von aussen',
@@ -336,8 +359,8 @@ export default {
           'Boten und Reisende sind jetzt die Zeitung. Fragt jeden, der vorbeikommt: Woher, was gesehen, was gehört? Und gebt eure Nachrichten mit.',
           'Trennt, was jemand selbst gesehen hat, von dem, was er nur gehört hat. Ans Brett kommt beides nur mit diesem Vermerk und Datum.',
           'Macht mit den Nachbardörfern feste Botentage ab, am selben Ort auf halbem Weg. Dort wird auch getauscht.',
-          'Für Dringendes über Distanz: abgemachte Zeichen mit Glocke, Horn, Feuer oder Rauch. Siehe Kapitel «Signale».',
-          'Ein altes Radio oder Funkgerät läuft nur mit selbst erzeugtem Strom (Kapitel «Energie»). Ob noch jemand sendet, weiss niemand: ab und zu hineinhören, aber nicht darauf bauen.',
+          'Für Dringendes über Distanz: abgemachte Zeichen mit Glocke, Horn, Feuer oder Rauch. Siehe «Rauchzeichen-Muster» und «Signalfeuer».',
+          'Ein altes Radio oder Funkgerät läuft nur mit selbst erzeugtem Strom (siehe «Batterien laden und pflegen»). Ob noch jemand sendet, weiss niemand: ab und zu hineinhören, aber nicht darauf bauen.',
         ],
       },
       {
@@ -351,11 +374,12 @@ export default {
       },
     ],
     achtung: [
-      'Ein medizinischer Notfall wartet nicht auf die nächste Treffzeit. Jemand bleibt beim Betroffenen, zwei gehen los und holen die erfahrenste Person, die ihr habt. Bis sie da ist: Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
+      'Ein medizinischer Notfall wartet nicht auf die nächste Treffzeit. Jemand bleibt beim Betroffenen, zwei gehen los und holen die erfahrenste Person, die ihr habt. Bis sie da ist: «Erste Hilfe ohne Werkzeug».',
       'Schreibt nichts ans Brett, was andere gefährden kann: wer fort ist, wer allein und hilflos ist, wo Vorräte liegen.',
       'Zeichen ersetzen das Nachschauen nicht. Wer alt, krank oder allein ist, bekommt jeden Tag Besuch, auch wenn das helle Tuch hängt.',
-      'Ohne Nachrichten wachsen Gerüchte und Angst. Sagt an der Runde offen, was man weiss und was nicht. Wenn jemand in Panik gerät, tagelang nicht schläft, den Bezug zur Wirklichkeit verliert oder nicht mehr leben will: nicht allein lassen, im Wechsel dableiben. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Ohne Nachrichten wachsen Gerüchte und Angst. Sagt an der Runde offen, was man weiss und was nicht. Gerät jemand darüber in Panik: «Panikattacken beruhigen».',
     ],
     tipp: 'Zieh wieder einmal eine Uhr zum Aufziehen auf. «Wir treffen uns um fünf» ist eine schöne Abmachung, bis alle merken, dass die einzige Uhr im Haus das tote Handy war. Ohne Uhr gilt: «Wenn die Sonne hinter dem Grat verschwindet.»',
+    stichworte: ['Nachricht', 'Bote', 'kein Telefon', 'kein Netz', 'Treffpunkt', 'Zeichen abmachen', 'Familie wiederfinden', 'Alarm', 'Neuigkeiten', 'Brief'],
   },
 };

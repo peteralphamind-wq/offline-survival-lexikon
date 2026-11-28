@@ -2,8 +2,18 @@
 export default {
   'karte-ohne-elektronik': {
     kurz: 'Eine Papierkarte braucht keinen Akku. Wenn du sie nach dem Gelände ausrichtest und die Höhenlinien lesen kannst, weisst du, wo du bist und was hinter dem nächsten Hügel kommt.',
-    brauchst: ['Landeskarte 1:25 000 oder 1:50 000', 'Bleistift', 'Uhr'],
+    brauchst: ['Landeskarte 1:25 000 oder 1:50 000, oder jede andere Karte der Gegend', 'Bleistift', 'Wenn vorhanden: Uhr'],
     abschnitte: [
+      {
+        titel: 'Wo du eine Karte findest',
+        punkte: [
+          'In Häusern: im Büchergestell, in der Schublade beim Eingang, im Wanderrucksack. Wanderkarten und Landeskarten haben meist einen roten oder braunen Umschlag, auch ein Schulatlas oder ein Telefonbuch mit Ortsplan hilft.',
+          'In Autos: im Handschuhfach und in den Türfächern liegen Strassenkarten. Sie zeigen Dörfer, Strassen, Flüsse und Pässe, aber keine Fusswege und kaum Gelände.',
+          'An Bahnhöfen, Postautohaltestellen, Bergbahnstationen, Wanderparkplätzen und Dorfplätzen stehen Tafeln mit Karten der Umgebung. Auch in Berghütten, Tourismusbüros und Gemeindehäusern hängen welche.',
+          'Eine Tafel kannst du nicht mitnehmen: Zeichne sie ab. Zuerst die Bäche und Seen, dann Strassen und Wege, dann Dörfer, Hütten und Gipfel mit Namen und Höhenzahl. Norden ist oben, schreib es dazu, ebenso den Massstab-Balken.',
+          'Gelbe Wegweiser nennen Ziele und Gehzeiten. Schreib sie dir an jeder Kreuzung in die Skizze.',
+        ],
+      },
       {
         titel: 'Was die Karte zeigt',
         punkte: [
@@ -69,6 +79,7 @@ export default {
       'Wege auf alten Karten können verschwunden sein, neue Forststrassen fehlen. Bäche, Grate und Gipfel ändern sich nicht: Verlass dich auf die.',
     ],
     tipp: 'Falt die Karte so, dass nur das Stück sichtbar ist, in dem du unterwegs bist, und steck sie in einen durchsichtigen Plastiksack. Eine Karte im Rucksack ist ein Souvenir, eine Karte in der Hand ist ein Werkzeug.',
+    stichworte: ['Landkarte', 'Wanderkarte', 'Höhenlinien', 'Massstab', 'wo bin ich', 'Wegweiser', 'Gehzeit', 'Karte finden', 'Weg finden'],
   },
 
   'kompass-und-magnetnadel': {
@@ -138,6 +149,7 @@ export default {
       'Ein Kompass sagt dir die Richtung, nicht, ob der Weg dorthin begehbar ist. Felswände und Schluchten zeigt nur die Karte.',
     ],
     tipp: 'Vertrau der Nadel, nicht dem Bauch. Im Nebel läuft jeder Mensch Kreise und ist dabei felsenfest überzeugt, geradeaus zu gehen.',
+    stichworte: ['Norden finden', 'Himmelsrichtung', 'Marschrichtung', 'Richtung halten', 'Nebel', 'Nadel', 'Magnet', 'Kompass benutzen'],
   },
 
   'sterne-und-sonne': {
@@ -211,6 +223,7 @@ export default {
       'Zwei schwache Hinweise aus der Natur ergeben keinen starken. Wenn Sonne oder Sterne fehlen und du keinen Kompass hast: bleib, wo du bist, oder folg einer klaren Linie wie einem Weg oder Bach.',
     ],
     tipp: 'Such den Polarstern einmal in einer klaren Nacht vom Balkon aus, wenn nichts davon abhängt. Beim dritten Mal findest du ihn in zehn Sekunden, und er ist seit Jahrtausenden nie zu spät gekommen.',
+    stichworte: ['Norden finden', 'Süden', 'Himmelsrichtung ohne Kompass', 'Polarstern', 'Schatten', 'Uhr', 'Moos am Baum', 'Nacht'],
   },
 
   'spuren-lesen': {
@@ -277,6 +290,7 @@ export default {
       'Fremden Fussspuren im Schnee blind zu folgen ist riskant: Du weisst nicht, wohin und wie gut die Person unterwegs war.',
     ],
     tipp: 'Am schönsten lesen sich Spuren am Morgen nach Neuschnee oder Regen, wenn das Licht flach kommt. Geh in die Hocke und schau gegen das Licht: Plötzlich ist der Boden voller Geschichten.',
+    stichworte: ['Fährte', 'Fussabdruck', 'Tierspuren', 'Trittsiegel', 'Wildwechsel', 'Pfad', 'Rückweg finden', 'Weg markieren', 'Menschen finden'],
   },
 
   'gelaendeanalyse': {
@@ -285,7 +299,7 @@ export default {
       {
         titel: 'Zuerst den Überblick holen',
         schritte: [
-          'Bleib stehen, sobald du unsicher bist. Setz dich, trink etwas, schau auf die Uhr: Wie viele Stunden Tageslicht bleiben?',
+          'Bleib stehen, sobald du unsicher bist. Setz dich, trink etwas, schätz ab, wie viele Stunden Tageslicht bleiben. Weisst du nicht mehr, wo du bist: zuerst «Verirrt: was jetzt» lesen.',
           'Such einen Punkt mit Aussicht in der Nähe, aber steig nicht in schwieriges Gelände dafür.',
           'Bestimm die grossen Formen: Wo ist das Haupttal, wohin fliesst das Wasser, wo sind Grate, wo Wald, wo Siedlungen?',
           'Leg einen Weg fest, der Stück für Stück an klaren Linien entlangführt, und merk dir drei bis vier Zwischenpunkte.',
@@ -348,10 +362,11 @@ export default {
       'Bei Dämmerung nicht mehr in neues Gelände einsteigen. Lagerplatz suchen, solange du noch siehst.',
     ],
     tipp: 'Die beste Frage im Gelände ist nicht «Wo ist der kürzeste Weg?», sondern «Wo würde hier ein alter Hirt mit zwanzig Kühen durchgehen?». Dort ist der Weg, und oft ist er sogar noch da.',
+    stichworte: ['Gelände lesen', 'sicherer Weg', 'steil', 'Hang', 'Bach folgen', 'ins Tal', 'Distanz schätzen', 'Lagerplatz', 'Absturz'],
   },
 
   'notfall-signale': {
-    kurz: 'Sechs Zeichen pro Minute, eine Minute Pause, wiederholen: Das ist das alpine Notsignal. Es ruft keine Rettung von aussen mehr, sondern Menschen in Hör- und Sichtweite: deine Gruppe, Nachbarhöfe, Suchende aus dem Dorf.',
+    kurz: 'Alle Notzeichen an einem Ort. Das wichtigste: sechs Zeichen pro Minute, eine Minute Pause, wiederholen. Es ruft Menschen in Hör- und Sichtweite: deine Gruppe, Nachbarhöfe, Suchende aus dem Dorf.',
     brauchst: ['Pfeife', 'Lampe oder Feuer', 'Spiegel oder etwas Glänzendes', 'Rettungsdecke oder helle Kleidung'],
     schritte: [
       'Bring dich und Verletzte aus der Gefahr und schütz euch vor Kälte.',
@@ -396,7 +411,7 @@ export default {
           'Mach dich hörbar: Notsignal in regelmässigen Abständen und immer, wenn du etwas hörst. Dazwischen still sein und horchen.',
           'Hörst du drei Zeichen pro Minute, antworte sofort und gib weiter Signal. Suchende gehen dem Ton nach, und im Gelände täuscht die Richtung.',
           'Siehst du sie auf Distanz: Arme als Y heisst «Ja, hierher, ich brauche Hilfe». Bleib stehen und renn ihnen nicht durch steiles Gelände entgegen.',
-          'Wenn du selbst suchst: nie allein, mit abgemachter Umkehrzeit, und alle paar Minuten stehen bleiben, pfeifen oder rufen und eine Minute horchen. Antworte auf ein Notsignal mit drei Zeichen pro Minute.',
+          'Wenn du selbst jemanden suchst: Wie ihr das angeht, steht Schritt für Schritt unter «Verirrt: was jetzt», Abschnitt «Vermisste suchen». Antworte auf ein Notsignal mit drei Zeichen pro Minute.',
           'Winken ohne Not ist ein Hilferuf. Wenn alles gut ist: stehen bleiben, nicht winken, oder klar das N zeigen.',
         ],
       },
@@ -416,7 +431,16 @@ export default {
       },
       {
         titel: 'Zeichen richtig legen',
-        text: 'Mach die Zeichen so gross wie möglich: mindestens zweieinhalb Meter lang, so verlangte es die alte internationale Regel, besser sechs bis zehn, und die Striche so breit wie ein Mensch. Gerade Linien und rechte Winkel fallen von weitem auf, weil die Natur sie kaum macht. Entscheidend ist der Kontrast: dunkle Äste, Steine oder ausgehobene Erde auf Schnee und hellem Boden, helle Steine oder Kleider auf dunkler Wiese. Im Schnee die Buchstaben tief austreten, der Schatten in der Spur macht sie sichtbar. Leg die Zeichen auf eine offene Fläche, die man von Wegen, vom Tal oder vom Gegenhang sieht, am besten an einen Hang. Nicht unter Bäume.',
+        text: 'Mach die Zeichen so gross wie möglich: mindestens zweieinhalb Meter lang, so verlangte es die alte internationale Regel, besser sechs bis zehn, und die Striche so breit wie ein Mensch. Gerade Linien und rechte Winkel fallen von weitem auf, weil die Natur sie kaum macht. Entscheidend ist der Kontrast: dunkle Äste, Steine oder ausgehobene Erde auf Schnee und hellem Boden, helle Steine oder Kleider auf dunkler Wiese. Im Schnee die Buchstaben tief austreten, der Schatten in der Spur macht sie sichtbar. Leg die Zeichen auf eine offene Fläche, die man von Wegen, vom Tal oder vom Gegenhang sieht, am besten an einen Hang. Nicht unter Bäume. Welches Material auf welchem Untergrund auffällt, steht unter «Moos als Warnfarbe».',
+      },
+      {
+        titel: 'Die einzelnen Mittel',
+        punkte: [
+          'Feuer und Rauch: Aufbau, Platz und drei Feuer unter «Signalfeuer», Rauchfarbe unter «Rauchzeichen-Muster».',
+          'Spiegel bei Sonne: das Zielen mit zwei Fingern unter «Spiegel-Signale».',
+          'Pfeife und Ersatz dafür: unter «Trillerpfeife und Reichweite».',
+          'Handzeichen, Wegzeichen und Nachrichten für die Gruppe: unter «Verständigung ohne Sprache».',
+        ],
       },
     ],
     achtung: [
@@ -425,5 +449,6 @@ export default {
       'Hilfe kommt zu Fuss, braucht Stunden oder Tage, und nachts sucht niemand. Richte dich darauf ein, die Nacht zu überstehen: Kälteschutz zuerst.',
     ],
     tipp: 'Die meisten Rucksäcke haben am Brustgurt eine kleine Pfeife in der Schnalle. Schau jetzt nach, ob deiner auch eine hat. Erstaunlich viele Leute laufen seit zehn Jahren mit einer Pfeife vor dem Mund herum und wissen es nicht.',
+    stichworte: ['Hilfe rufen', 'Hilfe holen', 'SOS', 'Notruf', 'gefunden werden', 'winken', 'pfeifen', 'vermisst', 'Zeichen geben', 'Alarm'],
   },
 };

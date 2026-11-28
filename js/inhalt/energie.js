@@ -45,12 +45,13 @@ export default {
           'Speicherbar: Jede Auto- und Traktorbatterie hat 12 Volt.',
           'Material liegt herum: In jedem Auto, Wohnwagen, Lastwagen und Boot findest du Lampen, Schalter, Sicherungen, Kabel, Pumpen, Lüfter und Ladegeräte für 12 Volt.',
           'Einfach: Kein Wechselrichter, keine Regelung der Frequenz, nichts, was du nicht selbst flicken kannst.',
+          'Viele Funkgeräte, Autoradios und Lampen nehmen 12 Volt direkt, ohne Ladegerät. Aber Plus und Minus müssen stimmen: Verkehrt herum angeschlossen sind sie auf der Stelle kaputt. Siehe «Leitungen, Sicherungen und Sicherheit».',
           'Der Preis: Bei wenig Volt braucht dieselbe Leistung viel Ampere, und viel Ampere braucht dicke, kurze Kabel. Siehe «Leitungen, Sicherungen und Sicherheit».',
         ],
       },
       {
         titel: 'Was du erwarten darfst',
-        text: 'Ein kleines Wasserrad oder Windrad aus Selbstbau bringt 20 bis 200 Watt. Das reicht für Licht in allen Räumen, Funk, Radio, geladene Handys und Lampen, eine kleine Pumpe, mit Glück eine Kühlbox. Es reicht nicht für Kochplatte, Heizung, Boiler oder Waschmaschine: Die brauchen zehn- bis hundertmal mehr. Wärme machst du mit Holz, Kraft holst du direkt vom Rad (siehe «Kraft ohne Strom»). Strom ist für das, was nur Strom kann: Licht, Funk, Rechnen.',
+        text: 'Ein kleines Wasserrad oder Windrad aus Selbstbau bringt 20 bis 200 Watt. Das reicht für Licht in allen Räumen, Funk, Radio, geladene Handys und Lampen, eine kleine Pumpe, mit Glück eine Kühlbox. Es reicht nicht für Kochplatte, Heizung, Boiler oder Waschmaschine: Die brauchen zehn- bis hundertmal mehr. Wärme machst du mit Holz, Kraft holst du direkt vom Rad (siehe «Kraft ohne Strom: Mühle, Säge, Pumpe»). Strom ist für das, was nur Strom kann: Licht, Funk, Rechnen.',
       },
     ],
     achtung: [
@@ -58,22 +59,25 @@ export default {
       'Über etwa 50 Volt Wechselspannung und 120 Volt Gleichspannung wird Strom lebensgefährlich. Bleib bei 12 Volt, höchstens 24 Volt.',
     ],
     tipp: 'Schreib dir zu jedem Gerät die Watt auf einen Zettel und zähl zusammen, bevor du baust. Die meisten Anlagen scheitern nicht an der Technik, sondern daran, dass jemand eine Kaffeemaschine anschliessen wollte.',
+    stichworte: ['Elektrizität', 'Spannung', 'Stromverbrauch', 'Wattstunden', 'Gleichstrom', 'Wechselstrom', '12 Volt', 'wie viel Strom brauche ich'],
   },
 
   'wasserrad-bauen': {
-    kurz: 'Ein Bach mit etwas Gefälle liefert Tag und Nacht Kraft. Das oberschlächtige Rad aus Holz ist langsam, gutmütig und mit Zimmermannswerkzeug zu bauen. Zuerst messen, dann bauen.',
-    brauchst: ['Bach mit mindestens 2,5 m Gefälle auf kurzer Strecke und einigen Litern pro Sekunde', 'Welle: Stamm aus Eiche oder Lärche, 15 bis 20 cm dick, oder dickes Stahlrohr', 'Zwei Stahlzapfen, 3 bis 4 cm dick, und zwei Eisenringe für die Wellenenden', 'Zwei Lager: Hartholzklötze oder alte Steh- oder Radlager, dazu Talg oder Fett', 'Bretter, 3 cm dick, für Kränze, Radboden und Zellen; Kanthölzer für 12 bis 16 Speichen', 'Balken und Steine oder Beton für zwei Lagerböcke', 'Rinne oder Rohr für die Zuleitung, Brett für das Schütz, Stäbe für den Rechen', 'Nägel, Schrauben oder Holzdübel, Keile; Harz, Teer oder Lehm zum Abdichten', 'Riemen, Seil oder Velokette mit Rollen und Ritzeln für die Übersetzung', 'Werkzeug: Säge, Beil, Bohrer, Stemmeisen, Hammer, Meter, Schnur, Eimer, Wasserwaage oder durchsichtiger Schlauch'],
+    kurz: 'Ein Bach mit etwas Gefälle liefert Tag und Nacht Kraft. Das oberschlächtige Rad aus Holz ist langsam, gutmütig und mit Zimmermannswerkzeug zu bauen, schon ab etwa 1,5 m Gefälle. Zuerst messen, dann bauen.',
+    brauchst: ['Bach mit mindestens 1,5 m Gefälle auf kurzer Strecke (besser 2 bis 3 m) und einigen Litern pro Sekunde', 'Welle: Stamm aus Eiche oder Lärche, 15 bis 20 cm dick, oder dickes Stahlrohr', 'Zwei Stahlzapfen, 3 bis 4 cm dick, und zwei Eisenringe für die Wellenenden', 'Zwei Lager: Hartholzklötze oder alte Steh- oder Radlager, dazu Talg oder Fett', 'Bretter, 3 cm dick, für Kränze, Radboden und Zellen; Kanthölzer für 12 bis 16 Speichen', 'Balken und Steine oder Beton für zwei Lagerböcke', 'Rinne oder Rohr für die Zuleitung, Brett für das Schütz, Stäbe für den Rechen', 'Nägel, Schrauben oder Holzdübel, Keile; Harz, Teer oder Lehm zum Abdichten', 'Riemen, Seil oder Velokette mit Rollen und Ritzeln für die Übersetzung', 'Werkzeug: Säge, Beil, Bohrer, Stemmeisen, Hammer, Meter, Schnur, Eimer, Wasserwaage oder durchsichtiger Schlauch'],
     schritte: [
-      'Durchmesser festlegen: Fallhöhe minus etwa 40 cm. Oben braucht die Rinne Platz, unten muss das Rad eine Handbreit über dem abfliessenden Wasser hängen. Bei 3 m Gefälle also ein Rad von etwa 2,6 m. Breite 30 bis 50 cm, das schluckt gut 20 Liter pro Sekunde.',
-      'Welle: ein gerader Stamm aus Eiche oder Lärche, 15 bis 20 cm dick, oder ein dickes Stahlrohr. In beide Enden mittig einen Stahlzapfen von 3 bis 4 cm Dicke einlassen (alte Achse, Rundstahl) und das Holz darum mit einem Eisenring gegen das Spalten sichern.',
+      'Durchmesser festlegen: Fallhöhe minus etwa 40 cm (zwei Handspannen). Oben braucht die Rinne Platz, unten muss das Rad eine Handbreit über dem abfliessenden Wasser hängen. Bei 2 m Gefälle also ein Rad von 1,6 m, bei 3 m eines von 2,6 m. Breite 30 bis 50 cm, das schluckt gut 20 Liter pro Sekunde.',
+      'Welle: ein gerader Stamm aus Eiche oder Lärche, 15 bis 20 cm dick (gut eine Handspanne), oder ein dickes Stahlrohr. Wo die Arme des Rads sitzen, den Stamm vierkantig behauen.',
+      'Zapfen einsetzen: In beide Stirnseiten genau in der Mitte ein Loch bohren, 20 cm tief und eine Spur enger als der Stahlzapfen (3 bis 4 cm dick, alte Achse oder Rundstahl). Zuerst einen Eisenring stramm auf das Wellenende treiben, dann den Zapfen einschlagen, bis er noch eine Handbreit herausschaut. Zwei, drei schmale Keile neben dem Zapfen ins Stirnholz schlagen: Sie pressen das Holz gegen Ring und Zapfen.',
       'Lager: zwei feste Böcke auf Stein oder Beton, nicht auf Erde. Die Zapfen laufen in Halbschalen aus Hartholz (Weissbuche, Eiche, Obstbaum), dick mit Talg oder Fett geschmiert. Besser sind alte Stehlager oder Radlager von Landmaschinen. Die Welle muss genau waagrecht liegen.',
-      'Zwei Radkränze bauen: Für jede Seite 6 bis 8 Speichen sternförmig an der Welle befestigen und verkeilen. Aussen Bogenstücke aus 3 cm dicken Brettern in zwei Lagen mit versetzten Stössen aufnageln, sodass ein Ring von 20 bis 25 cm Tiefe entsteht.',
+      'Arme: Für jede Radseite vier Balken. Je zwei liegen parallel links und rechts an der vierkantigen Welle, die anderen zwei quer dazu oben und unten, wie ein Doppelkreuz (#). Wo sie sich kreuzen, beide Balken halb ausschneiden, ineinanderlegen und mit Holzdübel oder Schraube sichern. Mit Hartholzkeilen zwischen Welle und Armen wird das Kreuz festgezogen und genau ausgemittet. Die Welle bleibt dabei ganz, du musst kein Loch hineinstemmen.',
+      'Zwei Radkränze: Auf die acht Armenden jeder Seite Bogenstücke aus 3 cm dicken Brettern nageln, in zwei Lagen mit versetzten Stössen, sodass ein Ring von 20 bis 25 cm Tiefe entsteht (eine gute Handspanne). Den Kreis reisst du mit einer Schnur an, die an einem Nagel in der Wellenmitte hängt.',
       'Radboden: Die beiden Kränze innen ringsum mit Brettern dicht verbinden. Das ist der Boden aller Zellen, er muss dicht sein.',
-      'Zellen einsetzen: alle 25 bis 30 cm am Umfang eine Schaufel aus zwei Brettern. Das erste steht vom Radboden ab, etwa ein Drittel der Kranztiefe hoch. Das zweite setzt daran an und läuft schräg nach aussen. So entsteht ein Becher, dessen Öffnung auf der Seite, auf der das Wasser hinunterfährt, nach oben zeigt.',
+      'Zellen einsetzen: alle 25 bis 30 cm am Umfang (eine Unterarmlänge ohne Hand) eine Schaufel aus zwei Brettern. Das erste steht vom Radboden ab, etwa ein Drittel der Kranztiefe hoch. Das zweite setzt daran an und läuft schräg nach aussen. Die Bretter sitzen in 1 bis 2 cm tiefen Nuten, die du innen in beide Kränze sägst und ausstemmst, und werden von aussen durch den Kranz genagelt. Fugen mit Harz, Teer oder Hanf stopfen; nasses Holz quillt und dichtet den Rest. So entsteht ein Becher, dessen Öffnung auf der Seite, auf der das Wasser hinunterfährt, nach oben zeigt.',
       'Auswuchten: Das fertige Rad von Hand andrehen und auslaufen lassen. Bleibt es immer an derselben Stelle unten stehen, gegenüber ein Gewicht anschrauben, bis es in jeder Stellung stehen bleibt.',
       'Gerinne bauen: eine Holzrinne oder ein Rohr mit wenig Gefälle (1 cm pro Meter) bis über den Scheitel des Rads. Das Ende liegt eine Handbreit über dem Rad und ein bis zwei Zellen hinter dem höchsten Punkt, sodass das Wasser in die abwärts fahrenden Zellen fällt.',
       'Schütz und Leerschuss: Kurz vor dem Rad ein Schieberbrett in die Rinne einbauen (das Schütz) und davor eine seitliche Öffnung mit Klappe, durch die das Wasser am Rad vorbei abläuft. So stellst du das Rad ab, ohne am Bach etwas zu ändern.',
-      'Probelauf mit wenig Wasser. Die Zellen sollen nur zu einem Drittel bis zur Hälfte voll werden. Unter Last dreht das Rad gemächlich, etwa 8 bis 15 Umdrehungen pro Minute. Spritzt es das Wasser weg, läuft es zu schnell: mehr Last anhängen.',
+      'Probelauf mit wenig Wasser. Die Zellen sollen nur zu einem Drittel bis zur Hälfte voll werden. Unter Last dreht das Rad gemächlich: ein grosses Rad etwa 10-mal pro Minute, ein kleines von 1,6 m etwa 16-mal. Spritzt es das Wasser weg, läuft es zu schnell: mehr Last anhängen.',
     ],
     abschnitte: [
       {
@@ -83,7 +87,7 @@ export default {
           'Bei grösseren Bächen: Breite mal mittlere Tiefe (beides in Metern) mal Geschwindigkeit (ein Holzstück über 5 m treiben lassen, Meter pro Sekunde) mal 700 ergibt grob die Liter pro Sekunde.',
           'Fallhöhe: Eine gerade Latte waagrecht an den Hang halten (Wasserwaage drauf), am unteren Ende senkrecht zum Boden messen, dort die Latte neu ansetzen. Alle Höhen zusammenzählen.',
           'Ohne Wasserwaage: ein durchsichtiger, mit Wasser gefüllter Schlauch. Das Wasser steht an beiden Enden immer gleich hoch.',
-          'Leistung schätzen: Watt ≈ Fallhöhe in Metern × Liter pro Sekunde × 5 bis 6. Beispiel: 3 m × 10 l/s × 5 = 150 Watt an der Welle. Das ist eine Faustformel für ein gut gebautes Rad; nach Getriebe und Generator kommt etwa die Hälfte als Strom in der Batterie an.',
+          'Leistung schätzen: Watt ≈ Fallhöhe in Metern × Liter pro Sekunde × 5 bis 6. Beispiel: 3 m × 10 l/s × 5 = 150 Watt an der Welle. Mit nur 2 m: 2 × 10 × 5 = 100 Watt an der Welle, etwa 50 Watt in der Batterie; das reicht immer noch für Licht, Funk und Laden. Das ist eine Faustformel für ein gut gebautes Rad; nach Getriebe und Generator kommt etwa die Hälfte als Strom in der Batterie an.',
           'Im trockensten Monat messen (Spätsommer oder tiefer Winter). Was der Bach dann führt, darauf kannst du dich verlassen. Und nimm nie den ganzen Bach: Mindestens ein Drittel bleibt im Bett.',
         ],
       },
@@ -92,15 +96,24 @@ export default {
         tabelle: {
           kopf: ['Radtyp', 'Gefälle', 'Wasser', 'Ausbeute'],
           zeilen: [
-            ['Oberschlächtig: Wasser fällt von oben in Zellen', 'ab etwa 2,5 m', 'wenig genügt', 'am besten, im Selbstbau 50 bis 65 %, sehr gut gebaut bis 80 %'],
-            ['Mittel- und rückenschlächtig: Wasser tritt auf Achshöhe oder knapp darüber ein', '1,5 bis 3 m', 'mittel bis viel', 'gut, braucht aber eine eng anliegende Mulde unter dem Rad'],
-            ['Unterschlächtig: Strömung drückt unten gegen Schaufeln', 'unter 1,5 m', 'sehr viel', 'schwach, etwa 25 bis 35 %'],
+            ['Oberschlächtig: Wasser fällt von oben in Zellen. Dieses Rad baust du hier', 'ab etwa 1,5 m', 'wenig genügt', 'am besten, im Selbstbau 50 bis 65 %, sehr gut gebaut bis 80 %'],
+            ['Mittel- und rückenschlächtig: Wasser tritt auf Achshöhe oder knapp darüber ein', '1 bis 2,5 m', 'mittel bis viel', 'gut, braucht aber eine eng anliegende Mulde unter dem Rad. Schwierig zu bauen, hier nicht beschrieben'],
+            ['Unterschlächtig: Strömung drückt unten gegen Schaufeln', 'unter 1 m', 'sehr viel', 'schwach, etwa 25 bis 35 %'],
           ],
         },
       },
       {
         titel: 'Langsame Drehung übersetzen',
-        text: 'Das Rad macht etwa 10 Umdrehungen pro Minute, ein Generator will je nach Bauart 150 bis 2000. Du brauchst also eine Übersetzung ins Schnelle, meist in zwei Stufen. Erste Stufe: ein Riemen oder Seil, das aussen um den Radkranz läuft und eine Rolle von 10 cm antreibt. Bei 2 m Raddurchmesser ergibt das 20-mal mehr Drehzahl. Zweite Stufe: Velokette vom grossen Kettenblatt aufs kleine Ritzel (etwa dreimal schneller), ein Keilriemen aus einem Auto oder ein altes Getriebe, das du von der langsamen Seite her antreibst, etwa eine Hinterachse. An der Radwelle wirkt enorme Kraft bei wenig Tempo: Die erste Stufe muss kräftig gebaut sein, Riemen dürfen dort breit sein und müssen gespannt werden können. Jede Stufe frisst etwa ein Zehntel der Leistung. Wie du die Zahlen rechnest, steht in «Generator aus alten Motoren».',
+        punkte: [
+          'Drehzahl zählen: Kreidestrich an den Kranz und die Umdrehungen zählen, während du ruhig auf 60 zählst. Ein Rad von 2,6 m macht etwa 10, eines von 1,6 m etwa 16. Ein Generator will je nach Bauart 150 bis 2000. Du brauchst also eine Übersetzung ins Schnelle, meist in zwei Stufen.',
+          'Erste Stufe: eine grosse Riemenscheibe aus verleimten Brettern, 1 m gross, auf der verlängerten Radwelle, eine Armlänge neben dem Rad und unter einem Dach. Sie treibt eine Rolle von 10 cm auf einer Zwischenwelle: zehnmal schneller.',
+          'Zweite Stufe: auf der Zwischenwelle eine Scheibe von 40 cm, am Generator eine von 10 cm: nochmals viermal schneller. Zusammen 40-mal: Aus 16 Umdrehungen werden 640. Statt der zweiten Riemenstufe geht eine Velokette (grosses Kettenblatt auf kleines Ritzel, etwa dreimal schneller) oder ein altes Getriebe, das du von der langsamen Seite her antreibst.',
+          'Riemen trocken führen: Nimm nicht den nassen Radkranz als Riemenscheibe. Ein nasser Riemen rutscht, längt sich und fault. Spritzwasser mit einem Brett abschirmen.',
+          'Riemen: Für die erste Stufe ein Flachriemen, 5 bis 8 cm breit (drei bis vier Finger), aus Leder, Förderband oder Feuerwehrschlauch, denn an der Radwelle wirkt grosse Kraft bei wenig Tempo. Die Enden schräg überlappen und vernähen oder vernieten. Für die schnelle zweite Stufe reicht ein Keilriemen aus einem Auto.',
+          'Scheiben leicht bauchig machen, in der Mitte 2 bis 3 mm höher als am Rand: Dann bleibt ein Flachriemen von selbst in der Mitte.',
+          'Spannrolle: eine frei drehende Rolle an einem Hebel mit Gewicht (Stein) drückt von aussen auf die schlaffe Riemenseite, nahe bei der kleinen Scheibe. Schlaff ist die Seite, die von der grossen Scheibe wegläuft. Mit dem Hebel kannst du den Riemen auch ganz entlasten und so den Generator auskuppeln.',
+          'Jede Stufe frisst etwa ein Zehntel der Leistung. Wie du die Zahlen für deinen Generator rechnest, steht in «Generator aus alten Motoren».',
+        ],
       },
       {
         titel: 'Hochwasser, Eis und Laub',
@@ -112,6 +125,23 @@ export default {
           'Frost: Entweder das Rad Tag und Nacht laufen lassen oder das Wasser ganz wegnehmen. Ein stehendes, nasses Rad friert fest, und einseitiges Eis macht es unrund. Eis mit warmem Wasser lösen, nicht mit dem Hammer.',
           'Ein Holzrad muss gleichmässig nass bleiben. Steht es lange, trocknet die obere Hälfte aus und das Rad läuft unrund: alle paar Tage eine halbe Umdrehung weiterdrehen.',
         ],
+      },
+      {
+        titel: 'Stückliste für zwei Radgrössen',
+        tabelle: {
+          kopf: ['Teil', 'Rad 1,6 m (2 m Gefälle)', 'Rad 2,6 m (3 m Gefälle)'],
+          zeilen: [
+            ['Welle', '1,5 m lang, 15 cm dick', '1,5 m lang, 20 cm dick'],
+            ['Arme (2 × 4 Balken)', '8 Stück zu 1,4 m, 8 × 8 cm', '8 Stück zu 2,4 m, 10 × 10 cm'],
+            ['Kränze (Bretter 3 cm dick, 30 cm breit)', 'rund 18 m', 'rund 30 m'],
+            ['Radboden (Bretter 40 cm lang)', '30 Stück zu 12 cm Breite', '57 Stück zu 12 cm Breite'],
+            ['Zellen', '18 Stück', '28 Stück'],
+            ['Zellenbretter, 40 cm lang', '18 schmale (7 cm) und 18 breite (22 cm)', '28 schmale (7 cm) und 28 breite (22 cm)'],
+            ['Nägel 8 cm oder Holzdübel', 'rund 400', 'rund 700'],
+            ['Drehzahl unter Last', 'etwa 16 pro Minute', 'etwa 10 pro Minute'],
+            ['Leistung an der Welle bei 10 l/s', 'rund 100 Watt', 'rund 150 Watt'],
+          ],
+        },
       },
       {
         titel: 'Wo du das findest',
@@ -138,6 +168,7 @@ export default {
       'Bei Hochwasser nicht am Einlauf herumturnen. Nasse Steine und starke Strömung reissen dich mit; das Rad kann man neu bauen.',
     ],
     tipp: 'Bau zuerst ein Modell von 50 cm aus Kistenbrettern und häng es in den Bach. Du lernst an einem Nachmittag, wie Zellen stehen müssen, und die Kinder haben danach ein Spielzeug.',
+    stichworte: ['Bach', 'Wasserkraft', 'Mühlrad', 'Gefälle messen', 'Turbine', 'Strom aus Wasser', 'Schütz', 'Riemen', 'Übersetzung'],
   },
 
   'windrad-bauen': {
@@ -146,7 +177,7 @@ export default {
     schritte: [
       'Zuerst den Generator wählen und testen. Der Rotor richtet sich nach ihm: Ein Rotor von 2 m dreht bei mässigem Wind etwa 200 bis 300-mal pro Minute. Bringt der Generator dabei mehr als 13 Volt, passt er ohne Getriebe.',
       'Drei Flügel von je 1 m Länge schnitzen: Brett aus Fichte oder Lärche, an der Nabe 15 cm breit und 4 cm dick, an der Spitze 7 cm breit und 1,5 cm dick. Die Seite gegen den Wind bleibt flach, die Rückseite wird gewölbt wie ein Flugzeugflügel, vorne rund, hinten dünn auslaufend.',
-      'Verdrehung einarbeiten: An der Nabe steht der Flügel etwa 15 Grad schräg zur Drehebene, an der Spitze nur noch 3 bis 5 Grad. Einfacher, aber schwächer: ein Rohr längs in drei oder vier Streifen sägen und jeden Streifen zur Spitze hin schmaler schneiden. Die Wölbung des Rohrs ist dann das Profil.',
+      'Verdrehung einarbeiten: An der Nabe steht der Flügel etwa 15 Grad schräg zur Drehebene, in der Mitte etwa 8 Grad, an der Spitze nur noch 3 bis 5 Grad. Die runde Vorderkante zeigt dabei leicht gegen den Wind. Einfacher, aber schwächer: ein Rohr längs in drei oder vier Streifen sägen und jeden Streifen zur Spitze hin schmaler schneiden. Die Wölbung des Rohrs ist dann das Profil.',
       'Alle drei Flügel gleich machen: gleiche Länge, gleiche Form, gleiches Gewicht. Jeden über einer Kante auswägen und am schwereren nachschleifen. Holz mit Leinöl oder Farbe gegen Nässe schützen.',
       'Nabe: Flügel im Winkel von genau 120 Grad zwischen zwei Scheiben aus Stahlblech oder Sperrholz von 25 bis 30 cm klemmen und mit je drei durchgehenden Schrauben sichern. Abstand von Spitze zu Spitze nachmessen: alle drei Masse gleich.',
       'Rotor auf die Generatorwelle setzen und auswuchten: Er muss in jeder Stellung stehen bleiben. Dreht er immer mit demselben Flügel nach unten, an der Nabe gegenüber ein Gewicht anschrauben.',
@@ -220,6 +251,7 @@ export default {
       'Ein Mast ist der höchste Punkt weit herum. Bei Gewitter weg vom Mast und von den Abspannseilen.',
     ],
     tipp: 'Bevor du einen Mast aufstellst, häng einen Sommer lang einen Wimpel hin und mach jeden Abend einen Strich: Wind oder kein Wind. Diese Strichliste ist ehrlicher als jede Hoffnung.',
+    stichworte: ['Windkraft', 'Windmühle', 'Rotor', 'Flügel schnitzen', 'Savonius', 'Mast', 'Strom aus Wind', 'Sturm'],
   },
 
   'generator-aus-alten-motoren': {
@@ -254,12 +286,13 @@ export default {
       },
       {
         titel: 'Gleichrichter bauen',
-        text: 'Die meisten Generatoren liefern Wechselstrom, die Batterie braucht Gleichstrom. Eine Diode lässt Strom nur in eine Richtung durch, wie ein Rückschlagventil. Der Strich auf dem Diodenkörper zeigt die Seite, auf der der Strom herauskommt (Richtung Plus der Batterie). Vier Dioden in der Brückenschaltung machen aus zwei Wechselstrom-Kabeln Plus und Minus. Bei drei Kabeln (Drehstrom) brauchst du sechs Dioden: von jedem Kabel eine zum Plus und eine vom Minus her. Fertige Brückengleichrichter sind schwarze Klötzchen mit vier Anschlüssen, beschriftet mit zwei Wellenzeichen, Plus und Minus; du findest sie in Netzteilen, Schweissgeräten und Ladegeräten. In jeder Auto-Lichtmaschine steckt eine kräftige Sechser-Diodenplatte. Dioden werden warm: auf ein Stück Aluminium oder Blech schrauben. Der Gleichrichter verhindert zugleich, dass die Batterie sich nachts rückwärts durch den Generator entlädt. Er kostet etwa 1,5 Volt.',
+        text: 'Die meisten Generatoren liefern Wechselstrom, die Batterie braucht Gleichstrom. Eine Diode lässt Strom nur in eine Richtung durch, wie ein Rückschlagventil. Der Strich auf dem Diodenkörper zeigt die Seite, auf der der Strom herauskommt (Richtung Plus der Batterie). Vier Dioden in der Brückenschaltung machen aus zwei Wechselstrom-Kabeln Plus und Minus. Bei drei Kabeln (Drehstrom) brauchst du sechs Dioden: von jedem Kabel eine zum Plus und eine vom Minus her. Beim E-Bike-Nabenmotor sind das die drei dicken Kabel; die dünnen gehören zu Fühlern im Motor und bleiben frei. Fertige Brückengleichrichter sind schwarze Klötzchen mit vier Anschlüssen, beschriftet mit zwei Wellenzeichen, Plus und Minus; du findest sie in Netzteilen, Schweissgeräten und Ladegeräten. In jeder Auto-Lichtmaschine steckt eine kräftige Sechser-Diodenplatte. Dioden werden warm: auf ein Stück Aluminium oder Blech schrauben. Der Gleichrichter verhindert zugleich, dass die Batterie sich nachts rückwärts durch den Generator entlädt. Er kostet etwa 1,5 Volt. Jede Diode vor dem Einbau prüfen: Batterie, Prüflampe und Diode hintereinander zu einem Kreis verbinden. In einer Richtung leuchtet die Lampe, mit umgedrehter Diode bleibt sie dunkel. Leuchtet sie beide Male oder gar nie, ist die Diode kaputt.',
       },
       {
         titel: 'So hängt alles zusammen',
         punkte: [
-          'Reihenfolge: Generator, Gleichrichter, Sicherung, Batterie. Von der Batterie über eine zweite Sicherung zu den Verbrauchern.',
+          'Reihenfolge: Generator, Gleichrichter, Sicherung, Batterie. Von der Batterie über eine zweite Sicherung zu den Verbrauchern. Beide Sicherungen sitzen direkt am Pluspol der Batterie, höchstens eine Handspanne davon entfernt.',
+          'Brennt die Sicherung der Ladeleitung durch, läuft der Generator ohne Last. Zuerst das Rad stoppen, dann den Grund suchen, dann erst die Sicherung ersetzen.',
           'Die Batterie ist der Puffer: Sie hält die Spannung bei etwa 12 bis 14 Volt fest, auch wenn der Generator mal schneller, mal langsamer dreht.',
           'Den Generator nie bei laufendem Rad von der Batterie trennen. Ohne Last dreht er hoch und die Spannung schiesst nach oben. Zuerst das Rad abstellen oder bremsen.',
           'Ist die Batterie voll, muss der Strom anderswohin, sonst kocht sie. Siehe «Batterien laden und pflegen».',
@@ -277,6 +310,18 @@ export default {
           'Plus und Minus finden: Beide Drähte mit etwas Abstand in ein Glas Salzwasser halten. Am Minus-Draht steigen deutlich mehr Bläschen auf.',
           'Lädt es wirklich? Hängt der Generator an der Batterie und lässt sich das Rad spürbar schwerer drehen als ohne, fliesst Strom.',
           'Ein Messgerät ist Gold wert: Es zeigt dir Spannung, Strom, kaputte Dioden, Kabelbrüche und den Füllstand der Batterie. Such in Werkstätten, Garagen und Bastelkellern danach und hüte es wie ein gutes Messer. Auch alte Zeiger-Instrumente aus Ladegeräten und Armaturenbrettern helfen.',
+        ],
+      },
+      {
+        titel: 'Messen mit dem Multimeter',
+        punkte: [
+          'Kabel stecken: das schwarze in die Buchse «COM», das rote in die Buchse mit dem V.',
+          'Gleichspannung (Batterie, hinter dem Gleichrichter): Drehschalter auf das V mit dem geraden Strich, Bereich 20. Rote Spitze an Plus, schwarze an Minus. Steht ein Minus vor der Zahl, hältst du die Spitzen verkehrt: So findest du auch heraus, welcher Draht Plus ist.',
+          'Wechselspannung (direkt am Generator, vor dem Gleichrichter): Drehschalter auf das V mit der Wellenlinie. Mit dem höchsten Bereich anfangen.',
+          'Bereich wählen: immer beim grössten beginnen und herunterschalten, bis die Zahl gut lesbar ist. Zeigt die Anzeige nur eine 1 ganz links oder «OL», ist der Bereich zu klein.',
+          'Strom messen: rotes Kabel in die Buchse «10A» umstecken, Drehschalter auf 10 A. Das Messgerät kommt in die Leitung hinein: Kabel auftrennen, eine Spitze an jedes Ende. Danach das rote Kabel sofort wieder zurückstecken.',
+          'Durchgang prüfen (Zeichen Ω oder Tonsymbol), nur an Teilen ohne Strom: Spitzen an beide Enden eines Kabels, einer Sicherung oder eines Schalters. Eine Zahl nahe null oder ein Piepton heisst Durchgang, «1» oder «OL» heisst unterbrochen.',
+          'Ausschalten nach jedem Gebrauch und die kleine Batterie herausnehmen, wenn du es lange nicht brauchst. Ersatzbatterien dafür sammeln. Alte Zeigerinstrumente messen Volt ganz ohne Batterie.',
         ],
       },
       {
@@ -298,11 +343,13 @@ export default {
     ],
     achtung: [
       'Ein Generator ohne Last kann bei hoher Drehzahl weit über 100 Volt liefern, Waschmaschinen- und E-Bike-Motoren ganz besonders. Das ist lebensgefährlich. Offene Kabelenden eines drehenden Generators nie anfassen.',
-      'Eine Diode verkehrt herum schliesst die Batterie kurz: Kabel glühen in Sekunden. Vor dem ersten Anschliessen jede Diode prüfen und immer eine Sicherung an der Batterie haben.',
+      'Mit dem Messgerät in Stellung «A» nie direkt an beide Batteriepole gehen: Das ist ein Kurzschluss durch das Gerät. Im besten Fall brennt seine Sicherung durch, im schlechtesten die Messkabel.',
+      'Eine Diode verkehrt herum schliesst die Batterie kurz: Kabel glühen in Sekunden. Vor dem ersten Anschliessen jede Diode mit Batterie und Lampe prüfen (Abschnitt Gleichrichter bauen) und immer eine Sicherung an der Batterie haben.',
       'Kondensatoren in alten Netzteilen und Mikrowellen können noch nach Tagen einen gefährlichen Schlag geben. Mikrowellen und Röhrenfernseher nicht ausschlachten.',
       'Riemen und Ketten abdecken. Ein Finger zwischen Kette und Ritzel ist weg.',
     ],
     tipp: 'Schreib mit einem Nagel aufs Gehäuse, was du über einen Motor herausgefunden hast: «12 V bei 400 U/min». In einem Jahr weisst du es nicht mehr, und der Nächste, der ihn findet, dankt dir.',
+    stichworte: ['Lichtmaschine', 'Dioden', 'Gleichrichter', 'Nabenmotor', 'Multimeter', 'messen', 'Strom machen', 'Strom erzeugen', 'Schrottplatz'],
   },
 
   'dynamo-selbst-wickeln': {
@@ -412,6 +459,7 @@ export default {
       'Lackdraht-Enden sind spitz und federn. Beim Abwickeln und Wickeln die Augen schützen.',
     ],
     tipp: 'Wickle die erste Spule absichtlich nur als Probe und schreib Windungen, Drahtdicke und Ergebnis auf ein Brettchen an der Werkbank. Die zweite Maschine wird immer doppelt so gut wie die erste, aber nur, wenn du noch weisst, was du bei der ersten gemacht hast.',
+    stichworte: ['Spule', 'Magnet', 'Kupferdraht', 'Lackdraht', 'Generator bauen', 'Scheibengenerator', 'Schütteldynamo', 'LED'],
   },
 
   'batterien-laden-und-pflegen': {
@@ -454,7 +502,19 @@ export default {
           'Beim Wasserrad: Wasserzufuhr am Schütz drosseln, bis die Spannung bei vollem Akku unter 14 Volt bleibt.',
           'Den Generator nicht einfach abhängen, solange er dreht. Ohne Last dreht das Rad hoch und die Spannung wird gefährlich.',
           'Ohne Messgerät: Wenn es in den Zellen hörbar sprudelt und stechend riecht, ist die Batterie voll und du lädst zu stark. Ein wenig Perlen gegen Ende ist normal.',
-          'Hast du einen Solar-Laderegler oder den Regler einer Lichtmaschine gefunden: einbauen. Er macht genau das automatisch.',
+          'Einen Solar-Laderegler nie zwischen Generator und Batterie schalten: Er trennt bei voller Batterie die Quelle ab, und dein Generator dreht dann ohne Last hoch. Er passt nur zu einem Solarmodul. Der Regler einer Auto-Lichtmaschine gehört nur zu seiner eigenen Lichtmaschine und regelt an einem anderen Generator nichts.',
+        ],
+      },
+      {
+        titel: 'Regelung auf Dauer',
+        punkte: [
+          'Das Problem: Ein Wasserrad lädt Tag und Nacht. Ist die Batterie voll und niemand braucht Strom, wird sie jede Nacht überladen. Die Lösung ist kein Gerät, sondern eine Gewohnheit: Verbrauch und Erzeugung aufeinander abstimmen.',
+          'Feste Dauerlast: Eine Lampe, die immer brennt, hängt mit eigener Sicherung direkt an der Batterie, zum Beispiel im Stall oder am Weg. Wähl sie so gross, dass sie zusammen mit eurem üblichen Verbrauch ungefähr frisst, was das Rad liefert.',
+          'Schütz einmal einstellen: an einem Tag mit voller Batterie und brennender Dauerlast das Wasser so weit drosseln, bis es in den Zellen nicht mehr perlt (mit Messgerät: bis 13,5 bis 13,8 Volt stehen bleiben). Diese Stellung am Schütz mit einer Kerbe markieren. Das ist deine Grundstellung.',
+          'Probe ohne Messgerät, jeden Morgen: Stopfen auf, hineinhorchen und schauen. Stilles Wasser oder einzelne Bläschen heisst gut. Sprudeln und stechender Geruch heisst zu viel: Schütz etwas schliessen oder eine zweite Lampe als Dauerlast dazu.',
+          'Probe am Abend: Brennt das Licht deutlich trüber als sonst, war der Tag zu teuer. Schütz weiter auf oder morgen sparen.',
+          'Grosse Verbraucher (Pumpe, Laptop, Geräte laden) am Tag einschalten, wenn die Batterie voll ist. So brauchst du den Überschuss, statt ihn zu verheizen.',
+          'Lastabwurf, falls du das Gerät findest: Es gibt Regler für kleine Wind- und Wasseranlagen, die parallel zur Batterie hängen und ab etwa 14 Volt den Überschuss in eine Heizlast leiten. Nur so ein Regler darf an einen Generator. Ein gewöhnliches Autorelais kann das nicht allein: Es schaltet schon weit unter 12 Volt und kennt die Schwelle nicht.',
         ],
       },
       {
@@ -505,6 +565,7 @@ export default {
       'Blei und Säure sind giftig. Tote Batterien nicht aufbrechen, nicht verbrennen, nicht in Bachnähe lagern.',
     ],
     tipp: 'Häng einen Zettel neben die Batterie und schreib jeden Morgen die Spannung auf. Nach zwei Wochen siehst du auf einen Blick, ob du mehr brauchst, als dein Rad liefert. Batterien sterben selten plötzlich, sie verhungern langsam.',
+    stichworte: ['Akku', 'Autobatterie', 'aufladen', 'Akku leer', 'Laderegler', 'überladen', 'Säure', 'Knallgas', 'Lithium', 'USB'],
   },
 
   'leitungen-sicherungen-und-sicherheit': {
@@ -557,6 +618,19 @@ export default {
         ],
       },
       {
+        titel: 'Verbinden: verdrillen, klemmen, löten',
+        schritte: [
+          'Abisolieren: Den Mantel zwei Fingerbreit vor dem Ende rundum einritzen, ohne das Kupfer zu verletzen, und abziehen. Dunkles Kupfer blank schaben, bis es rosa glänzt.',
+          'Verdrillen: Die zwei blanken Enden kreuzen und mit der Zange fünf- bis sechsmal fest umeinanderdrehen, dann umlegen. Bei dicken Kabeln die Enden nebeneinanderlegen und mit dünnem, blankem Kupferdraht stramm umwickeln.',
+          'Klemmen: In der Lüsterklemme kommt von jeder Seite ein Ende, beide Schrauben fest anziehen. Unter einer Schraube den Draht im Uhrzeigersinn um das Gewinde legen, zwischen zwei Unterlagscheiben: So zieht er sich beim Anziehen zu statt hinaus.',
+          'Löten: Die verdrillte Stelle mit dem heissen Kolben erwärmen und das Lot an den Draht halten, nicht an den Kolben. Es muss von selbst in die Litze hineinlaufen. Eine gute Lötstelle glänzt und zeigt die Form der Drähte; eine matte Kugel hält nicht. Etwas Fichten- oder Föhrenharz auf der Stelle lässt das Lot besser fliessen.',
+          'Lötkolben ohne Strom: ein daumendicker Kupferbolzen an einem Eisenstab mit Holzgriff, im Feuer erhitzt, bis das Lot an seiner blank gefeilten Spitze schmilzt.',
+          'Zugprobe: An jeder Verbindung kräftig ziehen. Was sich bewegt, neu machen.',
+          'Isolieren: Jede blanke Stelle mit Band umwickeln, von der Isolation über das Kupfer bis zur Isolation, zwei Lagen.',
+          'An der Batterie und überall, wo mehr als 10 Ampere fliessen, nie nur verdrillen: schrauben oder klemmen, und nach einer Stunde Betrieb mit der Hand prüfen, ob die Stelle kalt bleibt.',
+        ],
+      },
+      {
         titel: 'Hände weg von hoher Spannung',
         punkte: [
           'Die Grenze: Über etwa 50 Volt Wechselspannung oder 120 Volt Gleichspannung kann Strom durch den Körper das Herz anhalten. Bei Nässe, für Kinder und für Tiere liegt die Grenze halb so hoch.',
@@ -602,20 +676,35 @@ export default {
       'Bei allem über 50 Volt gilt: Im Zweifel ist Strom drauf.',
     ],
     tipp: 'Verleg jede Leitung so, als würde sie dein ärgster Feind später kontrollieren: gerade, beschriftet, befestigt. Kabelsalat ist kein Zeichen von Fleiss, sondern die Vorstufe zum Schwelbrand.',
+    stichworte: ['Kabel', 'Draht', 'Kurzschluss', 'Stromschlag', 'Stromunfall', 'löten', 'verbinden', 'Kabel heiss', 'Plus Minus', 'Hochspannung'],
   },
 
   'kraft-ohne-strom-muehle-saege-pumpe': {
     kurz: 'Oft ist es klüger, die Drehung von Wasserrad, Tier oder Mensch direkt zu nutzen. Mahlen, stampfen, schleifen, sägen und Wasser heben ging jahrhundertelang ohne ein einziges Kabel.',
-    brauchst: ['Antrieb: Wasserrad, Zugtier oder Mensch', 'Wellen aus Hartholz oder Stahl, Lager, Talg oder Fett', 'Riemen und Riemenscheiben, Kurbeln, Holznocken, Keile', 'Mühle: zwei runde Mahlsteine und ein Winkelgetriebe. Stampfe: Stössel, Führung und Trog', 'Widder: Stahlrohr, T-Stücke, zwei Rückschlagventile, Druckbehälter, Schlauch, Hanf oder Dichtband für die Gewinde', 'Seilpumpe: Seil, Rohr, Scheiben aus Gummi oder Leder, alte Velofelge', 'Altes Velo; Hinterachse eines Autos als Winkelgetriebe', 'Werkzeug: Säge, Beil, Bohrer, Stemmeisen, Hammer, Rohrzange, Schraubenschlüssel'],
+    brauchst: ['Antrieb: Wasserrad, Zugtier oder Mensch', 'Wellen aus Hartholz oder Stahl, Lager, Talg oder Fett', 'Riemen und Riemenscheiben, Kurbeln, Holznocken, Keile', 'Handmühle: zwei runde Scheiben aus hartem Stein, Zapfen, Holzsteg, Griff. Stampfe: Stössel, Führung und Trog', 'Widder: Stahlrohr, T-Stücke, zwei Rückschlagventile, Druckbehälter, Schlauch, Hanf oder Dichtband für die Gewinde', 'Seilpumpe: Seil, Rohr, Scheiben aus Gummi oder Leder, alte Velofelge', 'Altes Velo; Hinterachse eines Autos als Winkelgetriebe', 'Werkzeug: Säge, Beil, Bohrer, Stemmeisen, Hammer, Rohrzange, Schraubenschlüssel'],
     abschnitte: [
       {
         titel: 'Erst drehen, dann erst Strom',
         text: 'Jede Umwandlung kostet. Vom Wasserrad über Getriebe, Generator, Batterie und Elektromotor bis zur Mühle kommt höchstens ein Drittel der Kraft an. Treibt das Rad die Mühle direkt über eine Welle oder einen Riemen, sind es neun Zehntel. Und es kann weniger kaputtgehen. Faustregel: Alles, was sich dreht, stampft oder pumpt und in der Nähe des Rads stehen kann, hängst du direkt an. Strom machst du für das, was weit weg ist oder nur mit Strom geht.',
       },
       {
+        titel: 'Handmühle zuerst',
+        schritte: [
+          'Für heute Abend: der Reibstein. Ein flacher, harter Stein als Unterlage, ein faustgrosser als Läufer. Eine Handvoll trockenes Korn darauf hin und her reiben. Mühsam, aber es gibt Brei.',
+          'Drehmühle bauen: zwei runde Scheiben aus hartem, körnigem Stein (Granit, Gneis, harter Sandstein; kein Kalk, kein Schiefer), 35 bis 45 cm gross (eine Unterarmlänge) und eine Handbreit dick.',
+          'Bodenstein: Die Oberseite eben oder ganz leicht gewölbt zurichten. In die Mitte ein Loch und darin einen daumendicken Zapfen aus Hartholz oder Eisen fest verkeilen, der zwei Fingerbreit herausragt.',
+          'Läufer: in die Mitte ein Loch, drei Finger weit, das «Auge». Unten quer über das Auge einen Steg aus Hartholz in zwei Kerben einlassen, mit einer kleinen Mulde in der Mitte. In dieser Mulde sitzt der Zapfen. So bleibt der Läufer in der Mitte, und das Korn fällt links und rechts am Steg vorbei zwischen die Steine.',
+          'Mahlflächen aufrauen: mit einem spitzen Hammer oder Meissel dicht an dicht kleine Grübchen schlagen, dazu ein paar flache Rillen von der Mitte zum Rand. Wiederholen, wenn die Flächen glatt geworden sind.',
+          'Griff: nahe am Rand ein Loch in die Oberseite des Läufers, einen Holzstab senkrecht einkeilen.',
+          'Spalt einstellen: Liegt der Läufer voll auf, mahlt er fein, geht aber schwer. Ein Lederplättchen in der Mulde des Stegs hebt ihn um Haaresbreite: Das gibt groben Schrot. Am besten zweimal mahlen, erst grob, dann fein.',
+          'Mahlen: Mühle auf ein Tuch stellen, Korn handvollweise ins Auge geben und gleichmässig drehen. Das Mehl rieselt am Rand heraus. Die ersten zwei, drei Handvoll wegwerfen, sie enthalten Steinstaub. Danach sieben.',
+          'Rechne mit etwa einem Kilo Mehl in der Stunde (Erfahrungswert). Nur trockenes Korn mahlen, feuchtes verschmiert die Steine. Weiter geht es in «Getreide» und «Brot und Brei».',
+        ],
+      },
+      {
         titel: 'Was ein Wasserrad direkt antreibt',
         punkte: [
-          'Getreidemühle: Zwei runde Steine, der obere dreht, das Korn fällt durchs Loch in der Mitte und wandert nach aussen. Braucht eine stehende Welle, also ein Winkelgetriebe (Zapfenrad aus Holz oder das Differential einer alten Autoachse). 100 bis 200 Watt mahlen langsam, aber stetig.',
+          'Getreidemühle am Rad: dieselben zwei Steine wie bei der Handmühle, nur grösser (60 bis 80 cm) und über eine stehende Welle angetrieben. Dazu brauchst du ein Winkelgetriebe (Zapfenrad aus Holz oder das Differential einer alten Autoachse), ein Lager, das den schweren Läufer trägt, und eine Vorrichtung, die ihn um Haaresbreite hebt und senkt. Das ist ein Bau für das zweite Jahr. Fang mit Handmühle und Stampfe an.',
           'Stampfe: Auf der verlängerten Radwelle sitzen Holznocken (Daumen). Jeder hebt einen senkrechten Stössel an und lässt ihn fallen. Kein Getriebe nötig. Damit quetschst du Hafer und Gerste, stampfst Ölsaat, Hanf, Flachs, Knochen und Gerberrinde und walkst Wollstoff.',
           'Schleifstein: ein runder Sandstein auf einer Welle, per Riemen etwas schneller übersetzt, unten ins Wasser tauchend. Schon mit 50 Watt schärfst du jedes Werkzeug.',
           'Blasebalg: Eine Kurbel oder ein Nocken an der Welle drückt den Balg der Schmiede. Spart einen Menschen.',
@@ -666,9 +755,10 @@ export default {
       'Offene Wellen, Riemen, Zahnräder und Nocken sind die klassischen Unfallstellen jeder alten Mühle. Kleider eng, Haare zusammengebunden, Kinder weg. Abstellen, bevor du etwas richtest.',
       'Mühlsteine und Schleifsteine mit Rissen können bei hoher Drehzahl zerspringen. Vor dem Aufziehen abklopfen: Ein gesunder Stein klingt hell, ein gerissener dumpf. Nicht schneller laufen lassen als nötig.',
       'Der Widder schlägt mit hohem Druck. Ein alter Feuerlöscher oder Rohr als Windkessel muss unversehrt und rostfrei sein, keine dünnwandigen Kunststoffflaschen.',
-      'Wasser aus Bach oder Fluss ist auch nach dem Pumpen kein Trinkwasser. Siehe Kapitel «Wasser».',
+      'Wasser aus Bach oder Fluss ist auch nach dem Pumpen kein Trinkwasser. Siehe «Filtern und Reinigen».',
     ],
     tipp: 'Wenn der Widder einmal läuft, hörst du ihn bis ins Haus: klack, klack, klack. Das ist das beruhigendste Geräusch, das eine Alp haben kann. Hört es auf, weisst du, dass du nachsehen musst, lange bevor der Trog leer ist.',
+    stichworte: ['mahlen', 'Mehl', 'Handmühle', 'Mühlstein', 'Stampfe', 'Widder', 'Wasser pumpen', 'Göpel', 'Velo', 'Muskelkraft'],
   },
 
   'licht-ohne-steckdose': {
@@ -737,5 +827,77 @@ export default {
       'Flammen verbrauchen Luft und machen Russ. In kleinen, dichten Räumen täglich lüften. Wird dir bei mehreren Flammen oder einem Ofen schwindlig oder bekommst du Kopfweh: sofort an die frische Luft, siehe «Heizen in Unterkünften».',
     ],
     tipp: 'Stell die Kerze oder Öllampe vor einen Spiegel oder ein blankes Blech, und stell sie in einen Teller mit Wasser. Das eine gibt dir doppelt Licht, das andere einen ruhigen Schlaf, falls du doch einmal einnickst.',
+    stichworte: ['Lampe', 'Kerze', 'Öllampe', 'dunkel', 'Nacht', 'LED', 'Talg', 'Docht', 'Kienspan', 'Beleuchtung'],
+  },
+
+  'dieses-handy-am-leben-halten': {
+    kurz: 'Dieses Lexikon lebt nur, solange der Akku lebt. Spar Strom ab der ersten Minute, such dir eine Lademöglichkeit, und schreib am ersten Tag das Wichtigste auf Papier ab.',
+    brauchst: ['USB-Ladekabel, das zu deinem Handy passt', 'USB-Lader für den Zigarettenanzünder, Powerbank oder Solarpanel mit USB-Ausgang', 'Dichter Plastikbeutel gegen Nässe', 'Papier und Bleistift'],
+    schritte: [
+      'Flugmodus einschalten. Ohne Netz sucht das Handy sonst pausenlos nach Empfang, und das frisst den Akku in einem Tag leer. WLAN, Bluetooth und Ortung ebenfalls aus.',
+      'Helligkeit ganz hinunter, automatische Helligkeit aus. Der Bildschirm ist der grösste Verbraucher.',
+      'Dunkle Darstellung in den Einstellungen des Handys einschalten. Dieses Lexikon wird dann von selbst dunkel, und viele Bildschirme brauchen so weniger Strom.',
+      'Stromsparmodus einschalten und die Bildschirmsperre auf die kürzeste Zeit stellen.',
+      'Alle anderen Apps schliessen. Keine Fotos, keine Musik, keine Spiele, keine Taschenlampe: Für Licht gibt es Feuer und Kerze.',
+      'Nur gezielt einschalten: Überleg zuerst, was du wissen willst, dann nachschlagen, lesen, Bildschirm aus. Brauchst du das Lexikon nur ein- bis zweimal am Tag, schalte das Handy dazwischen ganz aus.',
+      'So gebraucht hält eine volle Ladung statt ein bis zwei Tagen eine Woche und länger.',
+    ],
+    abschnitte: [
+      {
+        titel: 'Laden ohne Steckdose',
+        punkte: [
+          'Auto: Der USB-Stecker für den Zigarettenanzünder macht aus 12 Volt die 5 Volt, die das Handy braucht. Er funktioniert auch an einer ausgebauten Autobatterie: Mittelstift an Plus, seitliche Feder an Minus. Eine Autobatterie lädt ein Handy gut zwanzigmal, ohne dass sie Schaden nimmt. Mehr in «Batterien laden und pflegen».',
+          'Im stehenden Auto geht es auch direkt an der Buchse. Den Motor dafür nicht laufen lassen, das Benzin ist zu schade.',
+          'Powerbank: Jede, die du findest, mitnehmen, auch halb leere. Eine mittlere lädt ein Handy zwei- bis dreimal. Sie verliert über Monate von selbst Ladung.',
+          'Solarpanel mit USB-Ausgang (Camping, Wohnmobil, Wanderrucksack): in die pralle Sonne legen und zur Sonne drehen. Am besten lädst du damit eine Powerbank und erst daraus das Handy. Das Handy selbst gehört in den Schatten.',
+          'Solarlampen und Gartenleuchten haben zu kleine Zellen für ein Handy.',
+          'Velodynamo: nur über ein Velo-USB-Ladegerät, wie es manche Tourenvelos am Lenker haben. Den Dynamo nie direkt ans Handy hängen, das zerstört es.',
+          'Laptop, Autoradio, Fernseher mit USB-Buchse: Alles, was noch irgendwo Strom hat, kann ein Handy laden.',
+          'Auf Dauer: eine 12-Volt-Batterie, die von Wasserrad, Windrad oder Solarmodul geladen wird. Siehe «Strom verstehen: Volt, Ampere, Watt».',
+          'Ladekabel sind das schwächste Glied. Sammle jedes passende Kabel, das du findest, und knick sie nicht.',
+        ],
+      },
+      {
+        titel: 'Akku schonen',
+        punkte: [
+          'Nicht ganz leer fahren und nicht tagelang bei 100 Prozent am Kabel lassen. Zwischen etwa 20 und 80 Prozent lebt der Akku am längsten.',
+          'Wenn Strom knapp ist, zählt aber nur eines: laden, wann immer es geht.',
+          'Ein Akku, der sich aufbläht, heiss wird oder den Deckel hebt, ist gefährlich: nicht mehr laden, aus dem Haus.',
+        ],
+      },
+      {
+        titel: 'Kälte, Nässe und Sturz',
+        punkte: [
+          'Kälte: Unter null bricht der Akku ein und das Handy schaltet ab, obwohl noch Ladung da ist. Trag es am Körper, in der Innentasche, nachts im Schlafsack. Ein kaltes Handy zuerst am Körper aufwärmen, dann einschalten.',
+          'Ein Handy, das kälter ist als null Grad, nicht laden. Das schädigt den Akku für immer.',
+          'Hitze: nie in der Sonne, auf dem Armaturenbrett oder neben dem Feuer liegen lassen.',
+          'Nässe: in einem dicht verschlossenen Plastikbeutel tragen, am besten in zweien. Durch den Beutel lässt es sich bedienen.',
+          'Nass geworden: sofort ausschalten, abtrocknen, nicht laden. Zwei bis drei Tage an einem warmen, luftigen Ort trocknen lassen (Körperwärme, nicht Ofen), erst dann wieder einschalten.',
+          'Sturz: Eine Hülle aus Leder oder Stoff nähen und das Handy an eine Schnur um den Hals hängen. Ein gesprungenes Glas mit klarem Klebeband sichern.',
+        ],
+      },
+      {
+        titel: 'Tag 1: das Wichtigste auf Papier',
+        punkte: [
+          'Jedes Handy stirbt einmal: Akku, Wasser, Sturz. Was auf Papier steht, bleibt. Fang heute an, solange der Akku voll ist.',
+          'Schreib mit Bleistift. Er verläuft nicht, wenn das Papier nass wird, und braucht keine Tinte. Papier findest du in jedem Haus: Hefte, Kalender, Rückseiten, Buchränder.',
+          'Zeichne die Bilder ab, so gut es geht, mit allen Beschriftungen. Eine krumme Skizze ist besser als keine.',
+          'Schreib zuerst nur Schritte, Zahlen und Warnungen ab, nicht jeden Satz.',
+          'Zuerst, was Leben rettet: «Erste Hilfe ohne Werkzeug», «Wunden und Blutungen», «Kälte, Hitze und Bisse».',
+          'Dann, was du in den ersten Tagen brauchst: «Die ersten 24 Stunden», «Filtern und Reinigen», «Notunterschlupf», «Zunder und Anzündhilfen», «Heizen in Unterkünften», «Notfall-Signale».',
+          'Dann, was dich vor Fehlern beim Essen schützt: «Giftpflanzen erkennen», «Essbare Wildpflanzen erkennen», «Das erste Jahr: Essen vor der ersten Ernte».',
+          'Und den Abschnitt «Laden ohne Steckdose» von dieser Seite.',
+          'Danach jeden Tag eine Seite mehr, das Nächstliegende zuerst: was ihr diese Woche bauen, pflanzen oder schlachten wollt.',
+          'Die Blätter trocken und an zwei verschiedenen Orten aufbewahren. Verteil das Abschreiben in der Gruppe: Wer abschreibt, hat es danach auch im Kopf.',
+        ],
+      },
+    ],
+    achtung: [
+      'Ein Handy nie direkt an eine 12-Volt-Batterie, einen Dynamo oder einen Generator hängen. Immer über einen USB-Lader, der 5 Volt daraus macht.',
+      'Aufgeblähte oder heisse Akkus können brennen, und das Feuer lässt sich kaum löschen. Nicht im Schlafraum laden, nicht unter dem Kissen, nicht unbeaufsichtigt neben Brennbarem.',
+      'Verlass dich nie nur auf das Handy. Der Weg zurück, die Wasserstelle, die giftige Pflanze: Was dein Leben trägt, muss im Kopf und auf Papier sein.',
+    ],
+    tipp: 'Mach das Nachschlagen zum Ritual: einmal am Abend, alle zusammen, mit einer Liste der Fragen vom Tag. Das spart Akku, und was die ganze Runde gehört hat, weiss am Morgen noch jemand.',
+    stichworte: ['Akku sparen', 'Flugmodus', 'Telefon', 'Natel', 'Smartphone', 'Handy laden', 'abschreiben', 'Papier', 'Akku leer', 'Powerbank'],
   },
 };

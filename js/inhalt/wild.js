@@ -1,5 +1,6 @@
 // Weitere Artikel für das Kapitel «jagd»: Grosswild, Kleinwild, Aufbrechen. Schlüssel = Slug des Themas.
-const RECHT = 'Im normalen Alltag ist das Jagen in der Schweiz nur mit Jagdberechtigung erlaubt, siehe Kapitel «Recht». Dieser Text ist für die echte Notlage.';
+// Rechtssatz: steht in jedem Artikel als letzter Punkt von `achtung`.
+const RECHT = 'Früher war das Jagen nur mit Jagdberechtigung erlaubt (siehe «Früheres Recht»); dieser Text ist für die Zeit, in der du dich selbst versorgen musst.';
 
 export default {
   'reh-hirsch-und-gaemse': {
@@ -65,7 +66,7 @@ export default {
         punkte: [
           'Nicht essen: Tiere, die auffällig abgemagert und struppig sind, torkeln, im Kreis laufen (bei Gämsen oft mit trüben, verklebten Augen), keine Scheu zeigen oder die du tot findest.',
           'Beim Hirsch können eitrige oder käsig-bröckelige Knoten in Lunge und Lymphknoten Tuberkulose sein. Dieses Tier nicht essen und nicht mit blossen Händen weiterverarbeiten.',
-          'Auch gesundes Wild trägt Parasiten und Durchfallkeime. Gar es durch (70 Grad im Kern, nirgends mehr rosa) und prüf die Organe nach «Wild aufbrechen und verwerten».',
+          'Auch gesundes Wild trägt Parasiten und Durchfallkeime. Gar es durch (an der dicksten Stelle nirgends mehr rosa, der Saft klar) und prüf die Organe nach «Wild aufbrechen und verwerten».',
           'Such dich nach jedem Kontakt mit Wild nach Zecken ab.',
         ],
       },
@@ -86,13 +87,14 @@ export default {
       },
     ],
     achtung: [
-      RECHT,
       'Bei der Gämsjagd ist der Absturz die grösste Gefahr. Schiess nie auf ein Tier, das in eine Wand flüchten oder stürzen kann, aus der du es nicht holen kannst. Geh nicht allein, und birg nichts in der Dämmerung oder bei Nässe.',
       'Ein Hirschstier in der Brunft (September, Oktober) hat kaum Scheu und kann angreifen. Halt 100 Meter Abstand und stell dich nie zwischen ihn und die Kühe.',
       'Fallgruben, Schlingen und Schlagfallen für grosses Wild baust du nie. Sie gefährden Menschen, und das Tier verendet qualvoll.',
-      'Ohne Kühlung unter 7 Grad muss das Fleisch in ein bis zwei Tagen verarbeitet sein, im Sommer am selben Tag. Erleg einen Hirsch nur, wenn Leute, Salz und Holz für 30 bis 70 Kilo Fleisch bereitstehen. Im Winter leben die Tiere von ihren Reserven: Jag sie dann nicht herum, wenn du keine echte Aussicht hast.',
+      'Ohne Kühlung unter 7 Grad (kühler Keller, in dem du deinen Atem gerade siehst; siehe «Temperatur schätzen ohne Thermometer») muss das Fleisch in ein bis zwei Tagen verarbeitet sein, im Sommer am selben Tag. Erleg einen Hirsch nur, wenn Leute, Salz und Holz für 30 bis 70 Kilo Fleisch bereitstehen. Im Winter leben die Tiere von ihren Reserven: Jag sie dann nicht herum, wenn du keine echte Aussicht hast.',
+      RECHT,
     ],
     tipp: 'Geh zuerst eine Woche lang ohne Bogen an den Waldrand. Wenn du weisst, um welche Zeit die Geiss mit dem krummen Ohr aus welcher Lücke tritt, ist die halbe Jagd gemacht.',
+    stichworte: ['Rehbock', 'Grosswild', 'Rotwild', 'Gams', 'Bogen', 'Pfeil', 'Armbrust', 'Hufabdruck', 'Fährte', 'viel Fleisch'],
   },
 
   'wildschwein': {
@@ -151,14 +153,14 @@ export default {
           'Bleib stehen, sprich ruhig, mach dich gross und geh langsam rückwärts weg. Nicht rennen, nicht zwischen Bache und Frischlinge geraten, dem Tier den Weg freilassen.',
           'Frischlinge nie anfassen oder aufheben, auch wenn sie allein scheinen. Die Bache ist nah.',
           'Greift es an: auf einen Baum, einen Holzstapel oder einen Felsblock. Anderthalb Meter Höhe reichen. Ist nichts da, stell dich hinter einen dicken Stamm und weich um ihn herum aus.',
-          'Der Keiler schlägt mit den Eckzähnen von unten nach oben, meist in Oberschenkel und Leiste, wo grosse Adern liegen. Die Bache beisst. Eine solche Wunde blutet stark: fest draufdrücken, Druckverband, Hilfe holen.',
+          'Der Keiler schlägt mit den Eckzähnen von unten nach oben, meist in Oberschenkel und Leiste, wo grosse Adern liegen. Die Bache beisst. Eine solche Wunde blutet stark: sofort mit der Faust oder dem Handballen fest hineindrücken und nicht loslassen, dann Druckverband (siehe «Wunden und Blutungen»). Darum gehst du nie allein.',
         ],
       },
       {
         titel: 'Trichinen und Krankheiten',
         punkte: [
           'Trichinen sind winzige Würmer im Muskelfleisch. Du siehst sie nicht, das Tier wirkt gesund. Beim Menschen machen sie nach ein bis vier Wochen Fieber, Muskelschmerzen und geschwollene Augenlider und können töten.',
-          'Darum jedes Stück Wildschwein durchgaren: mindestens 70 Grad im Kern während zwei Minuten. Ohne Thermometer: lange schmoren oder sieden, bis das Fleisch an der dicksten Stelle grau ist und der Saft klar. Am Spiess aussen schwarz und innen rosa reicht nicht.',
+          'Darum jedes Stück Wildschwein durchgaren: mindestens 70 Grad im Kern während zwei Minuten. Du hast kein Thermometer, also: lange schmoren oder sieden, bis das Fleisch an der dicksten Stelle grau ist und der Saft klar. Am Spiess aussen schwarz und innen rosa reicht nicht.',
           'Salz, Rauch und Trocknen töten Trichinen nicht, und auch auf den Frost ist kein Verlass. Speck, Schinken und Trockenfleisch vom Wildschwein werden vor dem Essen immer gekocht oder durchgebraten.',
           'Leber und andere Innereien ebenfalls ganz durchgaren, sie können Hepatitis E übertragen.',
           'Nicht essen: tot gefundene, torkelnde, stark abgemagerte Tiere, Tiere mit Eiterherden oder käsigen Knoten in Organen und Lymphknoten oder mit stark geschwollenen Hoden.',
@@ -183,13 +185,14 @@ export default {
       },
     ],
     achtung: [
-      RECHT,
       'Unterschätz das Tier nicht: 80 Kilo Muskeln, schneller als du und mit messerscharfen Eckzähnen. Geh nie allein, nie nachts zu Fuss und nie ohne einen Baum im Blick auf Wildschweine.',
       'Nie rosa, nie roh, nie nur geräuchert oder getrocknet essen. Das gilt auch für Würste und Speck.',
       'Ein Wildschwein verhitzt schneller als jedes andere Wild, weil Schwarte und Fett die Wärme halten. Brich es sofort auf, spreiz es weit auf und häng es in den Schatten (siehe «Wild aufbrechen und verwerten»).',
       'Erleg keine Bache, hinter der Frischlinge laufen. Die Jungen verhungern, die Rotte verliert ihre Führung, und du hast nächstes Jahr weniger zu essen.',
+      RECHT,
     ],
     tipp: 'Das Beste am Wildschwein ist im Notfall nicht der Braten, sondern das Fett. Ein Topf Schmalz liefert mehr Kalorien als die doppelte Menge Fleisch, hält bis zum Frühling und macht aus jedem mageren Hasen eine richtige Mahlzeit.',
+    stichworte: ['Sau', 'Wildsau', 'Keiler', 'Bache', 'Frischlinge', 'Angriff', 'Trichinen', 'Schmalz', 'Fett', 'umgewühlte Wiese'],
   },
 
   'hase-murmeltier-und-kleinwild': {
@@ -219,7 +222,7 @@ export default {
           'Kot: runde, trockene, faserige Kugeln, erbsen- bis haselnussgross. Verbiss: Triebe schräg und glatt abgeschnitten wie mit dem Messer, im Winter benagte Rinde an jungen Bäumen.',
           'Tagsüber liegt der Hase in einer flachen Mulde im Gras, im Acker oder unter einem Busch. Er verlässt sich auf seine Tarnung und springt oft erst auf, wenn du zwei, drei Schritte neben ihm stehst. Dann rennt er Haken und ist weg. Unterwegs ist er in der Dämmerung und nachts, immer auf denselben schmalen Wechseln.',
           'Junge gibt es von Februar bis September. Sie liegen allein und reglos im Gras, die Mutter kommt nur zum Säugen. Lass sie liegen.',
-          'Hasenpest (Tularämie): Nimm keinen Hasen, der zahm wirkt, torkelt oder sich greifen lässt, und keinen tot gefundenen. Aufbrechen mit Handschuhen oder die Hände danach gründlich mit Seife waschen. Ist die Milz dick geschwollen oder sind Milz und Leber mit vielen weissen Pünktchen übersät: Tier nicht essen, vergraben.',
+          'Hasenpest (Tularämie): Nimm keinen Hasen, der zahm wirkt, torkelt oder sich greifen lässt, und keinen tot gefundenen. Aufbrechen mit Handschuhen oder mit Säcken über den Händen, danach die Hände gründlich mit Seife oder Aschenlauge waschen (siehe «Seife und Lauge»). Ist die Milz dick geschwollen oder sind Milz und Leber mit vielen weissen Pünktchen übersät: Tier nicht essen, vergraben.',
         ],
       },
       {
@@ -239,8 +242,8 @@ export default {
           'Fuchs: überall vom Dorf bis über die Waldgrenze. Abdruck etwa 5 cm, oval, die Tritte stehen wie an einer Schnur in einer Linie. Kot: fingerdicke Wurst mit gedrehter Spitze, voller Haare und Kerne, oft gut sichtbar auf einem Stein oder Stock abgelegt.',
           'Dachs: Laubwald und Hecken bis in den Bergwald, nur nachts unterwegs. Abdruck breit wie eine kleine Bärentatze, fünf Zehen nebeneinander mit langen Krallen. Der Bau hat grosse Erdhaufen mit einer Rinne davor, in der Nähe liegen kleine Gruben mit Kot.',
           'Beide sind essbar. Fuchs schmeckt streng, Dachs erinnert an fettes Schweinefleisch. Fett wegschneiden, wässern, lange schmoren.',
-          'Trichinen: Fuchs und Dachs fressen Aas und Mäuse und können den Wurm tragen, der Fuchs häufiger als das Wildschwein. Immer ganz durchgaren, mindestens 70 Grad im Kern während zwei Minuten. Salz, Rauch und Trocknen töten Trichinen nicht.',
-          'Fuchsbandwurm: Seine Eier kleben am Fell, vor allem um After und Schnauze, und machen beim Menschen Jahre später eine schwere Leberkrankheit. Fuchs nur mit Handschuhen oder einem Plastiksack über den Händen anfassen, das Fell vorher nass machen, damit nichts staubt, Hände und Messer waschen. Darm nicht öffnen.',
+          'Trichinen: Fuchs und Dachs fressen Aas und Mäuse und können den Wurm tragen, der Fuchs häufiger als das Wildschwein. Immer ganz durchgaren: lange schmoren oder sieden, bis das Fleisch an der dicksten Stelle grau ist und der Saft klar. Salz, Rauch und Trocknen töten Trichinen nicht.',
+          'Fuchsbandwurm: Seine Eier kleben am Fell, vor allem um After und Schnauze, und machen beim Menschen Jahre später eine schwere Leberkrankheit. Fuchs nur mit Handschuhen oder einem Sack über den Händen anfassen, das Fell vorher nass machen, damit nichts staubt, Hände und Messer waschen. Darm nicht öffnen.',
           'Lohnt es sich? Selten. Beide sind schlau, wehrhaft und beissen durch Handschuhe. Sie kommen höchstens als Beifang aus der Kastenfalle in den Topf. Tiere mit kahlen, krustigen Stellen (Räude) oder ohne Scheu lässt du liegen.',
         ],
       },
@@ -252,7 +255,7 @@ export default {
           'Von April bis Juli brüten alle drei. Dann lässt du sie in Ruhe: Am Nest hängen Junge, und ein Altvogel bringt wenig Fleisch.',
           'Fangen: mit Körnern angefüttert unter dem Stülpkorb oder in der Kastenfalle (siehe «Fallenarten nach Tier»), mit viel Übung mit der Schleuder (siehe «Jagd ohne Gewehr»).',
           'Tot gefundene oder kranke Wasservögel nicht anfassen. Alle Vögel ganz durchgaren, bis sich das Fleisch vom Knochen löst.',
-          'Kein Jagdziel, weil selten und geschützt: fast alle anderen Vögel, dazu Eichhörnchen, Igel, Biber, Luchs, Wolf, Bär und Wildkatze. Den Steinbock gibt es im Alltag nur mit Sonderbewilligung.',
+          'Kein Jagdziel, weil selten oder nützlich: fast alle anderen Vögel, dazu Eichhörnchen, Igel, Biber, Luchs, Wolf, Bär und Wildkatze (siehe «Fallenarten nach Tier»). Der Steinbock steht in Wänden, aus denen du ihn nicht bergen kannst: Lass ihn.',
         ],
       },
       {
@@ -268,10 +271,11 @@ export default {
       },
       {
         titel: 'Lagern ohne Strom',
+        text: 'Kleinwild verdirbt schneller als ein Reh. Frisch hält es höchstens 1 bis 2 Tage, und nur wirklich kalt. Wie du die Gradzahlen ohne Thermometer erkennst, steht in «Temperatur schätzen ohne Thermometer».',
         tabelle: {
           kopf: ['Methode', 'So geht es', 'Hält etwa'],
           zeilen: [
-            ['Hängen, kühl', 'ausgenommen, in Fell oder Federn, Schatten oder Keller, höchstens 4 Grad', '2 bis 3 Tage'],
+            ['Hängen, kühl', 'ausgenommen, in Fell oder Federn, Schatten oder Keller, höchstens 4 Grad (dein Atem ist deutlich sichtbar)', '1 bis 2 Tage'],
             ['Hängen, 4 bis 10 Grad', 'Fell ab, luftig, Fliegennetz', 'bis zum nächsten Tag, im Sommer nur bis zum Abend'],
             ['Kalter Bach', 'im dichten Sack oder Gefäss, beschwert, im Schatten', '1 Tag'],
             ['Kochen, täglich aufkochen', 'als Eintopf, morgens und abends einige Minuten sprudelnd kochen', '2 bis 3 Tage'],
@@ -283,13 +287,14 @@ export default {
       },
     ],
     achtung: [
-      RECHT,
-      'Hasenpest geht durch kleinste Hautrisse und über Spritzer in Auge und Mund auf dich über. Bekommst du Tage nach dem Aufbrechen Fieber, eine eiternde Wunde oder geschwollene Lymphknoten: Du brauchst Antibiotika, such medizinische Hilfe.',
+      'Hasenpest geht durch kleinste Hautrisse und über Spritzer in Auge und Mund auf dich über. Bekommst du drei bis fünf Tage nach dem Aufbrechen Fieber, eine Wunde, die nicht heilt und eitert, oder dicke, schmerzende Knoten in Achsel oder Leiste: Das kann die Hasenpest sein. Sicher heilt sie nur ein Antibiotikum. Schau in «Hausapotheke aus alten Beständen», ob ihr ein passendes habt, und pfleg die kranke Person nach «Fieber und Entzündung»: Ruhe, viel trinken, Wunde sauber halten. Viele überstehen sie auch so, aber es dauert Wochen.',
       'Fuchs, Dachs und jedes Tier, das Fleisch frisst, immer ganz durchgaren und nie roh trocknen oder nur räuchern.',
       'Von Hase allein kannst du nicht leben. Das Fleisch hat fast kein Fett, und wer tagelang nur davon isst, bekommt Durchfall und wird schwach. Iss Leber, Herz und Hirn mit und gib Fett, Nüsse oder Getreide dazu.',
       'Der Feldhase ist selten geworden und der Schneehase noch mehr. Nimm nur, was du wirklich brauchst.',
+      RECHT,
     ],
     tipp: 'Wer Murmeltiere beobachten will, legt sich einfach hin. Ein liegender Mensch ist für sie halb so schlimm wie ein stehender, und nach einer Viertelstunde bist du für die ganze Kolonie nur noch ein komischer Stein.',
+    stichworte: ['Kaninchen', 'Mungg', 'Vögel essen', 'Ente', 'Hasenpest', 'Fuchsbandwurm', 'kleine Tiere', 'Hasenspur', 'Fleisch'],
   },
 
   'wild-aufbrechen-und-verwerten': {
@@ -298,14 +303,14 @@ export default {
     schritte: [
       'Tot? Geh von der Rückenseite heran und berühr mit einem Stock das offene Auge. Blinzelt es nicht und ist der Blick starr und glasig, ist das Tier tot. Sonst sofort töten (siehe «Reh, Hirsch und Gämse»).',
       'Dreh das Tier auf den Rücken, den Kopf hangaufwärts, und stütz es links und rechts mit Steinen oder Ästen. Deck Wunden an deinen Händen ab oder zieh Handschuhe an.',
-      'Hals: Schneid die Haut vom Kinn bis zur Brust längs auf. Du findest zwei Röhren: die harte, geriffelte Luftröhre und dahinter die weiche Speiseröhre. Trenn beide unter dem Kehlkopf ab, lös die Speiseröhre von der Luftröhre und mach einen Knoten hinein, damit kein Mageninhalt ausläuft.',
+      'Hals: Schneid die Haut vom Kinn bis zur Brust längs auf. Du findest zwei Röhren: vorne die harte, geriffelte Luftröhre (fühlt sich an wie ein Staubsaugerschlauch), dahinter, zur Wirbelsäule hin, die weiche, rötliche Speiseröhre, schlaff wie ein leerer Veloschlauch. Trenn beide dicht unter dem Kehlkopf quer durch, lös die Speiseröhre eine Handbreit von der Luftröhre und mach einen einfachen Knoten hinein, damit kein Mageninhalt ausläuft (Zeichnung weiter unten).',
       'Bauch: Heb die Bauchdecke vor dem Becken mit zwei Fingern an und mach einen kleinen Schnitt. Schieb Zeige- und Mittelfinger hinein, führ die Klinge mit der Schneide nach oben dazwischen und öffne bis zum Brustbein. So verletzt du Magen und Darm nicht. Beim männlichen Tier vorher Penis und Hoden bis zum Becken ablösen, beim weiblichen das Euter wegschneiden.',
-      'Becken: Schneid zwischen den Keulen bis auf den Knochen. Genau in der Mitte liegt die Naht, an der die Beckenhälften zusammengewachsen sind. Bei jungen Tieren trennst du sie mit dem Messer, bei alten mit Säge oder Beil. Drück die Keulen auseinander, dann liegen Enddarm und Harnblase frei.',
-      'Schneid rund um den After, zieh den Enddarm nach innen und heb die Blase zugedrückt heraus. Die dicken Adern, die innen im Becken zu den Keulen laufen, schneidest du auf, damit das Blut aus den Keulen abfliesst.',
+      'Becken: Schneid zwischen den Keulen bis auf den Knochen. Genau in der Mitte liegt die Naht, an der die Beckenhälften zusammengewachsen sind. Bei jungen Tieren trennst du sie mit dem Messer, bei alten mit Säge oder Beil. Drück die Keulen auseinander, dann liegen Enddarm und Harnblase frei (Zeichnung weiter unten). Die Blase ist ein dünner, heller Sack voll Urin, so gross wie ein Ei bis eine Faust, gleich über dem Enddarm.',
+      'Schneid mit der Messerspitze rund um den After, etwa einen Finger tief, bis der Enddarm frei ist, und zieh ihn nach innen. Fass die Blase am Hals, dort wo sie am Becken festhängt, drück ihn mit zwei Fingern zu, schneid dahinter ab und heb sie heraus. Die dicken Adern, die innen im Becken zu den Keulen laufen, schneidest du auf, damit das Blut aus den Keulen abfliesst.',
       'Schneid das Zwerchfell, die dünne Muskelwand zwischen Bauch und Brust, rundum an den Rippen ab. Greif in die Brust, fass Luftröhre und Speiseröhre und zieh alles in einem Zug nach hinten heraus: Lunge, Herz, Leber, Magen, Darm. Was festhängt, mit der Messerspitze an der Wirbelsäule lösen.',
       'Heb das Tier an den Vorderläufen an oder dreh es kurz auf den Bauch, damit das Blut ausläuft. Blutklumpen herausnehmen. Sauberes Fleisch nicht waschen. Schmutz mit wenig Trinkwasser abspülen und trocken tupfen, kein Bachwasser.',
       'Prüf die Organe (Tabelle unten) und leg Herz, Leber und Nieren getrennt in den Sack. Schneid die Gallenblase unverletzt von der Leber. Reh und Hirsch haben keine, Gämse, Wildschwein und Hase schon.',
-      'Häng das Tier in den Schatten, am besten an den Hinterläufen, spreiz die Bauchhöhle mit dem Stock weit auf und halt Fliegen mit einem Tuch, Netz oder etwas Rauch fern. Es muss so schnell wie möglich auf höchstens 7 Grad kommen.',
+      'Häng das Tier in den Schatten, am besten an den Hinterläufen, spreiz die Bauchhöhle mit dem Stock weit auf und halt Fliegen mit einem Tuch, Netz oder etwas Rauch fern. Es muss so schnell wie möglich auf höchstens 7 Grad kommen: so kühl wie ein Keller, in dem du deinen Atem gerade siehst (siehe «Temperatur schätzen ohne Thermometer»).',
     ],
     abschnitte: [
       {
@@ -316,6 +321,10 @@ export default {
           'Findest du ein Tier erst Stunden nach dem Schuss: Ist der Bauch aufgebläht, die Bauchhaut grünlich oder riecht es beim Öffnen faulig, ist es verloren.',
           'Magen oder Darm verletzt, durch den Treffer oder dein Messer: sofort aufbrechen, den Inhalt herausschaufeln, nicht verreiben. Verschmutztes Fleisch grosszügig wegschneiden, die Bauchhöhle mit Trinkwasser ausspülen und trocken tupfen. Die Filets innen am Rücken und die Bauchlappen sind meist verloren. Dieses Fleisch hängst und trocknest du nicht: Es wird am selben oder nächsten Tag ganz durchgekocht gegessen.',
         ],
+      },
+      {
+        titel: 'Hals und Becken im Bild',
+        text: 'Die zwei Stellen, an denen beim ersten Mal am meisten schiefgeht. Am Hals verwechselst du die Röhren nicht, wenn du sie zwischen zwei Fingern rollst: Die Luftröhre bleibt offen und hart, die Speiseröhre fällt zusammen. Am Becken schneidest du immer vom Knochen weg nach aussen und nie mit der Spitze in die Tiefe, dann bleiben Blase und Darm heil.',
       },
       {
         titel: 'Organe prüfen',
@@ -377,14 +386,15 @@ export default {
       },
     ],
     achtung: [
-      RECHT,
       'Komm nie von vorn oder von der Bauchseite an ein liegendes Tier, bevor du am Auge geprüft hast, dass es tot ist. Ein Schlag mit dem Lauf oder ein Stich mit dem Geweih verletzt schwer.',
       'Magen- und Darminhalt, Galle oder Urin auf dem Fleisch: sofort grosszügig wegschneiden, nicht verreiben.',
       'Über 7 Grad verdirbt Fleisch schnell. Ohne Kühlung muss es in ein bis zwei Tagen gegessen, gesalzen, getrocknet oder eingekocht sein, im Sommer am selben Tag. Schmierige Oberfläche, grünliche Farbe oder süsslich-fauler Geruch: nicht mehr essen.',
-      'Wildschwein, Fuchs und Dachs wegen Trichinen immer durchgaren: mindestens 70 Grad im Kern während zwei Minuten. Salz, Rauch und Trocknen töten Trichinen nicht.',
+      'Wildschwein, Fuchs und Dachs wegen Trichinen immer durchgaren: schmoren oder sieden, bis das Fleisch an der dicksten Stelle grau ist und der Saft klar. Salz, Rauch und Trocknen töten Trichinen nicht.',
       'Fleisch unter Fett ist luftdicht und säurearm. Stell es wirklich kalt, nimm mit sauberem Löffel heraus und koch es vor dem Essen zehn Minuten sprudelnd durch. Wird der Keller wärmer, iss es auf.',
-      'Schnitt in die eigene Hand beim Aufbrechen: gründlich auswaschen und verbinden. Rötung, Schwellung, Fieber oder ein roter Strich am Arm in den Tagen danach brauchen medizinische Hilfe.',
+      'Schnitt in die eigene Hand beim Aufbrechen: gründlich auswaschen und verbinden. Wird die Stelle in den Tagen danach rot, heiss und dick, bekommst du Fieber oder läuft ein roter Strich den Arm hinauf, ist das eine ernste Entzündung: Was du dann tust, steht in «Fieber und Entzündung» und «Hausapotheke aus alten Beständen».',
+      RECHT,
     ],
     tipp: 'Schärf das Messer, bevor du losgehst, und nimm eine Schnur mehr mit, als du zu brauchen glaubst. Am Berg fehlt dir nie das dritte Messer, aber immer die Hand, die einen Lauf zur Seite hält. Die Schnur am nächsten Ast ist diese Hand.',
+    stichworte: ['ausnehmen', 'ausweiden', 'Eingeweide', 'Gedärme', 'Fell abziehen', 'häuten', 'Fleisch verdorben', 'kranke Leber', 'Wild zerlegen', 'totes Tier'],
   },
 };

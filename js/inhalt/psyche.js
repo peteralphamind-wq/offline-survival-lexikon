@@ -40,19 +40,20 @@ export default {
       },
       {
         titel: 'Allein unterwegs',
-        text: 'Wer allein ist, hat niemanden, der Fehler bemerkt. Geh deshalb vorsichtiger als in der Gruppe: lieber einen Umweg, lieber früher das Lager aufschlagen, Messer und Beil nur ausgeruht benutzen. Hinterlass, wenn möglich, eine Nachricht, wohin du gehst und wann du zurück sein willst.',
+        text: 'Wer allein ist, hat niemanden, der Fehler bemerkt. Geh deshalb vorsichtiger als in der Gruppe: lieber einen Umweg, lieber früher das Lager aufschlagen, Messer und Beil nur ausgeruht benutzen (siehe «Axt, Beil und Säge»). Hinterlass, wenn möglich, eine Nachricht, wohin du gehst und wann du zurück sein willst.',
       },
     ],
     achtung: [
-      'Such Menschen, sobald es möglich ist, wenn du mehrere Nächte kaum schläfst, nicht mehr isst, Stimmen hörst oder Dinge siehst, bei denen du unsicher bist, ob sie da sind, oder wenn dir alles sinnlos vorkommt. Das ist kein Versagen, sondern das Zeichen, dass es allein nicht mehr geht. Mehr im Kapitel «Seelische Erste Hilfe».',
-      'Bei Gedanken, nicht mehr leben zu wollen: Geh zu Menschen, egal zu wem, und sag es laut. Bleib damit nicht allein, auch nicht über Nacht. Wer so etwas hört: dableiben, zuhören, nicht allein lassen.',
+      'Such Menschen, sobald es möglich ist, wenn du mehrere Nächte kaum schläfst, nicht mehr isst, Stimmen hörst oder Dinge siehst, bei denen du unsicher bist, ob sie da sind, oder wenn dir alles sinnlos vorkommt. Das ist kein Versagen, sondern das Zeichen, dass es allein nicht mehr geht.',
+      'Bei Gedanken, nicht mehr leben zu wollen: Geh zu Menschen, egal zu wem, und sag es laut. Bleib damit nicht allein, auch nicht über Nacht. Mehr in «Trauma nach Unfällen».',
       'Ältere und alleinstehende Nachbarn trifft Isolation am härtesten. Wenn du kannst, schau täglich kurz vorbei.',
     ],
     tipp: 'Gib deinem Kochtopf, dem Rucksack oder dem Rotkehlchen vor der Tür ruhig einen Namen und red mit ihnen. Solange sie nicht antworten, ist alles in bester Ordnung.',
+    stichworte: ['einsam', 'Einsamkeit', 'allein', 'Angst in der Nacht', 'niemand da', 'grübeln', 'kann nicht schlafen', 'Heimweh', 'Selbstgespräch'],
   },
 
   'gruppenbildung': {
-    kurz: 'Eine Gruppe ist stärker als jeder Einzelne, wenn drei Dinge klar sind: wer was macht, wie entschieden wird und wann man miteinander redet. Das lässt sich in einer halben Stunde regeln.',
+    kurz: 'Eine Gruppe ist stärker als jeder Einzelne, wenn drei Dinge klar sind: wer was macht, wie entschieden wird und wann man miteinander redet. Dazu: Nachtwache, Kranke absondern, und was ihr tut, wenn jemand droht.',
     schritte: [
       'Setzt euch zusammen, alle, auch Kinder und Ältere.',
       'Jede Person sagt reihum: Name, was sie kann, was sie braucht (Medikamente, Einschränkungen), was sie dabei hat.',
@@ -74,7 +75,7 @@ export default {
             ['Lager', 'Schlafplätze, Ordnung, Reparaturen'],
             ['Tiere und Garten', 'Füttern, melken, säen, ernten'],
             ['Kontakt', 'Nachbarhöfe, Nachrichten, Botengänge, Tausch'],
-            ['Nachtwache', 'Feuer, Tiere und Kranke im Blick, im festen Wechsel'],
+            ['Nachtwache', 'Feuer, Tiere, Kranke und Hof im Blick, im festen Wechsel'],
             ['Kinder, Kranke, Alte', 'Betreuen, pflegen, lehren, niemand geht vergessen'],
           ],
         },
@@ -95,7 +96,7 @@ export default {
           'Was allen gehört, liegt an einem Ort, und alle wissen, wie viel da ist. Zwei Personen führen das Vorratsheft, nie eine allein.',
           'Ausgegeben wird offen und zur festen Zeit. Heimliche Extraportionen zerstören mehr Vertrauen, als sie satt machen.',
           'Die Portion richtet sich nach dem Bedarf: Wer schwer arbeitet, schwanger ist, stillt oder wächst, bekommt mehr. Das wird einmal besprochen und gilt dann.',
-          'Rechnet gemeinsam, wie weit es reicht, und kürzt früh und für alle statt spät und für die Schwächsten. Siehe «Vorrat für den Winter stapeln» im Kapitel «Haltbar machen».',
+          'Rechnet gemeinsam, wie weit es reicht, und kürzt früh und für alle statt spät und für die Schwächsten. Siehe «Vorrat für den Winter stapeln».',
           'Saatgut und Zuchttiere sind kein Vorrat, sondern das nächste Jahr. Sie werden nicht gegessen.',
         ],
       },
@@ -135,13 +136,54 @@ export default {
           'Wer nicht mehr kann, sagt es. Das ist Pflicht, keine Schwäche.',
         ],
       },
+      {
+        titel: 'Wenn es ansteckend ist',
+        punkte: [
+          'Durchfall, Erbrechen, Fieber mit Husten oder ein Ausschlag bei mehr als einer Person heisst: Es geht um. Dann wird sofort abgesondert, nicht erst, wenn die halbe Stube liegt.',
+          'Ein eigener Platz: eine Kammer, eine abgehängte Ecke oder ein Bett am anderen Ende des Raums, mindestens zwei grosse Schritte von den anderen Schlafplätzen, warm und mit Luft.',
+          'Eine einzige Person pflegt, am besten eine, die die Krankheit schon hatte. Sie kocht in dieser Zeit nicht für die anderen und wäscht sich nach jedem Kontakt die Hände mit Seife oder Asche und Wasser.',
+          'Eigenes Geschirr, eigener Becher, eigenes Tuch, eigener Eimer. Geschirr und Wäsche der Kranken werden ausgekocht, der Eimer weit weg von Wasser und Küche geleert und vergraben.',
+          'Kranke bleiben abgesondert, bis sie zwei Tage ohne Durchfall und Fieber sind. Sie bekommen trotzdem jeden Tag Besuch an der Tür, eine Aufgabe für die Hände und ihren Platz in der Abendrunde, und sei es durch die offene Tür.',
+          'Wie ihr Latrine, Wasser und Küche sauber haltet, steht in «Hygiene im Lager». Was gegen Durchfall und Fieber hilft, in «Verdauung und Magen» und «Fieber und Entzündung».',
+        ],
+      },
+      {
+        titel: 'Nachtwache',
+        punkte: [
+          'Wer: immer im festen Wechsel, niemand zwei Nächte hintereinander die schlimmste Schicht in der Mitte der Nacht. Eine Schicht dauert zwei bis drei Stunden. Ohne Uhr: eine Kerze mit Kerben, ein Stück Holz, das abbrennen darf, oder der Stand eines hellen Sterns über einem Baum oder Giebel, den ihr am Abend abmacht.',
+          'Feuer und Ofen: Glut hüten, Funken, Rauch im Raum. Klagt jemand im Schlaf, atmen mehrere schwer oder hat die Wache selbst Kopfweh und Schwindel: sofort alle wecken und an die Luft, siehe «Heizen in Unterkünften».',
+          'Kranke und Kleine: Atmen sie ruhig? Fieber, Durst, Unruhe? Die Wache gibt zu trinken und deckt zu.',
+          'Tiere: Unruhe im Stall, ein Tier, das gebiert oder sich losgerissen hat, der Hund, der anschlägt.',
+          'Wetter und Haus: Sturm, viel Neuschnee auf dem Dach, steigendes Wasser, ein Geräusch im Gebälk.',
+          'Draussen: Licht, Stimmen, Schritte, Feuerschein in der Ferne. Die Wache schaut und horcht, geht aber nie allein hinaus nachsehen.',
+          'Wen wecken: bei Feuer, Rauch und Wasser sofort alle, mit lautem Ruf. Bei Kranken die Person, die für Gesundheit zuständig ist. Bei allem Unklaren draussen zuerst die abgemachte zweite Person, leise.',
+          'Zwei Zeichen, die alle kennen: leises Wecken (Schulter fassen, Name sagen) und der Alarm (Glocke, Topfdeckel oder Pfeife, anhaltend). Beim Alarm stehen alle auf, ziehen Schuhe an und kommen an den abgemachten Platz. Einmal am Tag üben.',
+          'Übergabe: Die Wache weckt die nächste persönlich, wartet, bis sie steht und angezogen ist, und sagt, was war. Wer merkt, dass er einschläft, steht auf und bewegt sich oder weckt die Ablösung früher. Das ist keine Schande.',
+        ],
+      },
+      {
+        titel: 'Wenn jemand nimmt oder droht',
+        punkte: [
+          'Vorbeugen: Der Vorrat liegt nicht an einem einzigen Ort. Verteilt ihn auf zwei, drei Lager, eines davon ausserhalb des Hauses, und lagert Saatgut getrennt. Geht eines verloren, verhungert niemand.',
+          'Vieh steht nachts im Stall beim Haus, nicht auf der fernen Weide. Ein Hund oder ein paar Gänse melden jeden Besuch. Rauch, Licht und ein aufgeräumter Hof zeigen: Hier ist jemand wach.',
+          'Der beste Schutz sind Nachbarn. Macht mit den nächsten Höfen ein Alarmzeichen ab (Glocke oder Horn, lang und anhaltend), bei dem alle kommen, die es hören. Wo viele in Rufweite sind, wird selten genommen.',
+          'Nie allein: Zu Fremden geht ihr zu zweit hinaus. Eine dritte Person bleibt im Hintergrund, sieht zu und gibt wenn nötig Alarm. Kinder, Alte und Kranke gehen an den abgemachten Platz im Haus.',
+          'Ruhig reden, zwei, drei Schritte Abstand, offene Hände, kein Spott und keine Drohung. Frag, was sie brauchen. Wasser, eine Mahlzeit und der Weg zum nächsten Dorf kosten wenig und nehmen den meisten den Grund, zu nehmen.',
+          'Ausweichen vor kämpfen: Sind es mehr, sind sie entschlossen oder drohen sie mit Gewalt, dann gebt, was sie verlangen, und geht aus dem Weg. Kein Sack Korn ist ein Leben wert. Darum liegt der Vorrat verteilt.',
+          'Macht vorher ab: einen Weg hinten hinaus, einen Sammelplatz, wer die Kinder nimmt. Wer flieht, läuft zum nächsten Hof und schlägt dort Alarm.',
+          'Danach, noch am selben Tag, die Dorfrunde: Was ist passiert, wer hat was gesehen, ist jemand verletzt? Die Nachbardörfer mit einem Boten warnen. Den Verlust tragen alle gemeinsam, nicht der Hof, den es getroffen hat. Dann erst: Was ändern wir an Wache, Lager und Zeichen?',
+          'Kommt der Dieb aus dem eigenen Dorf, ist es meistens Hunger oder Scham. Das gehört vor die Schlichtung, siehe «Konflikte lösen», nicht in eine Schlägerei.',
+        ],
+      },
     ],
     achtung: [
-      'Achte auf die Stillen. Wer sich zurückzieht, kaum noch isst oder schläft, verwirrt wirkt oder von Sinnlosigkeit redet, braucht jemanden, der hinschaut, sich dazusetzt und dableibt. Bestimmt eine Person, die das übernimmt. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Geht nie allein und nie im Zorn auf jemanden los, der nimmt oder droht, und jagt niemandem in die Nacht nach. Wer verletzt wird, fehlt der Gruppe monatelang, und eine Wunde kann ohne Arzt tödlich enden. Geben, ausweichen, Alarm schlagen, zusammen entscheiden.',
+      'Achte auf die Stillen. Wer sich zurückzieht, kaum noch isst oder schläft oder verwirrt wirkt, braucht jemanden, der hinschaut, sich dazusetzt und dableibt. Bestimmt eine Person, die das übernimmt. Mehr in «Langeweile und Isolation vorbeugen».',
       'Eine Leitung, die niemanden mehr anhört, wird gefährlich. Wer führt, fragt nach, erklärt Entscheide und lässt sich ablösen.',
       'Schliesst niemanden aus, weil er wenig beitragen kann. Wer krank oder alt ist, wird mitgetragen und hütet dafür das Feuer, die Kinder oder das Wissen. Jede Gruppe ist nur so sicher, wie sie mit ihren Schwächsten umgeht.',
     ],
     tipp: 'Die wichtigste Rolle steht in keiner Tabelle: jemand, der merkt, wenn die Stimmung kippt, und dann Tee kocht. Wenn ihr so jemanden habt, behandelt ihn gut.',
+    stichworte: ['Gruppe', 'Familie', 'zusammenleben', 'Aufgaben verteilen', 'wer entscheidet', 'Nachtwache', 'Diebstahl', 'Dieb', 'Überfall', 'Fremde drohen', 'ansteckend', 'Kranke absondern', 'Sicherheit'],
   },
 
   'konflikte-loesen': {
@@ -202,11 +244,12 @@ export default {
       },
     ],
     achtung: [
-      'Bei Drohungen, Schlägen oder wenn jemand eine Waffe oder ein Werkzeug in die Hand nimmt: nicht vermitteln, sondern Abstand schaffen, andere dazuholen und Schwächere in Sicherheit bringen. Geredet wird erst, wenn alle ruhig und getrennt sind, und dann vor der ganzen Runde. Verletzte versorgen: Kapitel «Medizin».',
+      'Bei Drohungen, Schlägen oder wenn jemand eine Waffe oder ein Werkzeug in die Hand nimmt: nicht vermitteln, sondern Abstand schaffen, andere dazuholen und Schwächere in Sicherheit bringen. Geredet wird erst, wenn alle ruhig und getrennt sind, und dann vor der ganzen Runde. Verletzte versorgen: «Wunden und Blutungen». Kommt die Drohung von aussen: «Gruppenbildung», Abschnitt «Wenn jemand nimmt oder droht».',
       'Gewalt gegen Kinder, Partner oder Wehrlose ist kein Konflikt, sondern ein Notfall. Die betroffene Person braucht Schutz, nicht ein klärendes Gespräch mit dem Täter. Für diesen Schutz sorgt die Gruppe: anderer Schlafplatz, nie mehr allein mit der Person, und alle wissen es.',
-      'Wirkt jemand im Streit völlig ausser sich, verwirrt, redet er wirr oder spricht davon, sich oder anderen etwas anzutun, steckt vielleicht eine seelische Krise dahinter. Ruhig bleiben, nicht allein lassen, Gefährliches wegräumen und jemanden dazuholen, dem die Person traut. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Wirkt jemand im Streit völlig ausser sich, verwirrt oder redet er wirr, steckt vielleicht eine seelische Krise dahinter. Ruhig bleiben, Gefährliches wegräumen und jemanden dazuholen, dem die Person traut. Mehr in «Schock erkennen und behandeln».',
     ],
     tipp: 'Faustregel: Nach zehn Uhr abends wird kein Problem mehr gelöst, nur noch vergrössert. «Darüber reden wir morgen nach dem Frühstück» ist kein Ausweichen, sondern Taktik.',
+    stichworte: ['Streit', 'streiten', 'Krach', 'Zoff', 'wütend', 'Wut', 'Schlägerei', 'schlichten', 'Gewalt', 'gestohlen', 'vermitteln'],
   },
 
   'wissen-weitergeben': {
@@ -228,6 +271,7 @@ export default {
           'Alles, was nur eine Person weiss: wo das Wasser ist, wie der Ofen funktioniert, wer welche Medikamente braucht.',
           'Wege, Treffpunkte und Abmachungen der Gruppe.',
           'Seltenes Handwerk: Wer bei Geburten hilft, schmiedet, mahlt, schlachtet oder Tiere pflegt, nimmt ab jetzt jemanden als Lehrling mit.',
+          'Lesen, Schreiben und Rechnen für jedes Kind, siehe unten «Kinder unterrichten».',
           'Danach das Nützliche: Knoten, Flicken, Kochen, Anbauen, Werkzeug schärfen.',
         ],
       },
@@ -243,7 +287,20 @@ export default {
       },
       {
         titel: 'Kinder und Ältere',
-        text: 'Kinder lernen durch Mitmachen und Spielen. Gib ihnen echte kleine Aufgaben mit echtem Werkzeug in passender Grösse und bleib daneben. Ältere Menschen wissen oft, wie es ohne Strom ging: einmachen, flicken, heizen, schlachten, gärtnern. Frag sie aus, solange du kannst, und lass sie zeigen statt nur erzählen. Das tut beiden Seiten gut. Und bring den Kindern Lesen, Schreiben und Rechnen bei, jeden Tag ein wenig: Sonst ist dieses Heft in einer Generation stumm.',
+        text: 'Kinder lernen durch Mitmachen und Spielen. Gib ihnen echte kleine Aufgaben mit echtem Werkzeug in passender Grösse und bleib daneben. Ältere Menschen wissen oft, wie es ohne Strom ging: einmachen, flicken, heizen, schlachten, gärtnern. Frag sie aus, solange du kannst, und lass sie zeigen statt nur erzählen. Das tut beiden Seiten gut.',
+      },
+      {
+        titel: 'Kinder unterrichten',
+        punkte: [
+          'Jeden Tag 20 Minuten, zur gleichen Zeit am gleichen Platz, am besten am Morgen nach dem Essen. Das ist so lange, wie ein Kind still sitzen mag, und es reicht: Täglich wenig schlägt wöchentlich viel. Ohne Lesen ist alles Aufgeschriebene in einer Generation stumm.',
+          'Lesen, Reihenfolge: zuerst der eigene Name. Dann jeden Tag ein, zwei neue Buchstaben mit ihrem Laut («mmm», nicht «em»), dazu ein Ding, das so anfängt. Dann zwei Laute zusammenziehen (ma, mi, so), dann kurze Wörter, dann Sätze. Lass das Kind mit dem Finger unter der Zeile mitfahren und laut lesen.',
+          'Schreiben geht mit: Jeden neuen Buchstaben gleich gross in den Sand malen, dann klein. Erst Grossbuchstaben, sie sind einfacher.',
+          'Rechnen, Reihenfolge: Dinge zählen bis 20 (Bohnen, Steine, Eier). Dazulegen und wegnehmen. Dann bis 100 in Zehnerhaufen. Dann die Reihen des Einmaleins, eine pro Woche, im Chor aufgesagt. Teilen übt ihr am Brot, Messen mit Schritt und Handspanne, und beim Tauschen wird gerechnet.',
+          'Schreibzeug ohne Papier: eine flache Kiste mit feuchtem Sand oder Asche und ein Stöckchen. Eine dunkle Schieferplatte oder ein glatter dunkler Stein, darauf mit einem weichen hellen Stein, Kreide oder Kalkbrocken schreiben, abwischen mit feuchtem Lappen. Ein gehobeltes Brett und ein Stück Holzkohle aus dem Feuer.',
+          'Papier und Bleistift sparst du für das, was bleiben soll: das Dorfheft und Abschriften.',
+          'Dieses Lexikon ist euer Lesebuch. Wer lesen kann, liest jeden Tag einen Abschnitt laut vor und schreibt ihn ab. So üben die Kinder, lernen den Inhalt und stellen nebenbei die Abschrift her, die ihr braucht, wenn das Gerät ausfällt.',
+          'Grössere Kinder bringen es den kleineren bei. Erwachsene, die nie gut lesen konnten, setzen sich dazu. Niemand wird ausgelacht.',
+        ],
       },
       {
         titel: 'Aufschreiben',
@@ -259,9 +316,10 @@ export default {
     achtung: [
       'Gib nur weiter, was du sicher weisst, und sag dazu, wo dein Wissen aufhört. Bei Pilzen, Wildpflanzen, Arzneien und Dosierungen ist Halbwissen gefährlicher als kein Wissen.',
       'Messer, Beil, Säge und Feuer: erst zuschauen, dann unter Aufsicht, dann allein. Kinder nie allein mit Feuer oder scharfem Werkzeug lassen.',
-      'Überfordere niemanden, der gerade Schlimmes erlebt hat. Wer starr, verwirrt oder völlig erschöpft wirkt, braucht zuerst Ruhe und jemanden bei sich. Hält das an oder spricht jemand davon, nicht mehr leben zu wollen: dableiben, zuhören, nicht allein lassen. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Überfordere niemanden, der gerade Schlimmes erlebt hat. Wer starr, verwirrt oder völlig erschöpft wirkt, braucht zuerst Ruhe und jemanden bei sich, siehe «Trauma nach Unfällen». Gelernt wird später.',
     ],
     tipp: 'Die Hände auf den Rücken nehmen ist das Schwierigste am Lehren. Wer dem anderen das Seil aus der Hand nimmt, hat nachher ein schönes Seil und einen Schüler, der immer noch keinen Knoten kann.',
+    stichworte: ['lehren', 'beibringen', 'lernen', 'Schule', 'Unterricht', 'Kinder lesen lernen', 'schreiben', 'rechnen', 'Lehrling', 'aufschreiben', 'Lesebuch'],
   },
 
   'rituale-und-hoffnung': {
@@ -277,10 +335,21 @@ export default {
           'Gemeinsam essen, mindestens einmal am Tag, alle am selben Ort, und gemeinsam anfangen.',
           'Morgens: waschen, anziehen, kurz sagen, was heute ansteht.',
           'Abends reihum: drei Dinge, die heute gut waren oder geklappt haben. Auch kleine zählen.',
-          'Kalender führen: jeden Tag abstreichen, Wochentag laut sagen.',
+          'Kalender führen: jeden Tag abstreichen, Wochentag laut sagen. Mehr dazu unten.',
           'Sonntag bleibt Sonntag: ein Tag mit weniger Arbeit und etwas Besonderem, und sei es nur ein Löffel Honig.',
           'Geburtstage, Feiertage und Jahreszeiten begehen, so einfach es geht, am besten zusammen mit den Nachbarhöfen. Ein Erntefest hält ein Dorf zusammen.',
           'Für Kinder: jeden Abend dieselbe Geschichte, dasselbe Lied, derselbe Gutenachtsatz.',
+        ],
+      },
+      {
+        titel: 'Kalender führen und wiederfinden',
+        punkte: [
+          'Ein Jahreskalender an der Wand, von Hand gezeichnet: zwölf Monate, jeder Tag ein Kästchen. Eine Person streicht jeden Morgen ab, eine zweite schaut, dass es geschehen ist. Jedes vierte Jahr hat der Februar 29 statt 28 Tage (2028, 2032, 2036).',
+          'Ins Jahresbuch kommt zu jedem Datum, was war: erster und letzter Frost, wann gesät, gepflanzt und geerntet wurde, wann die Kirschen blühten, Geburten, Todesfälle. Nach zwei Jahren ist das euer wertvollster Ratgeber für Saat und Ernte.',
+          'Datum verloren? Die Sonne gibt es zurück. Stell dich jeden klaren Morgen an denselben Platz und merk dir, wo am Horizont sie aufgeht (ein Gipfel, eine Scharte, ein Baum). Der Punkt wandert im Sommer nach links (Norden), im Winter nach rechts (Süden). Wo er umkehrt, ist Sonnenwende: am weitesten links um den 21. Juni, am weitesten rechts um den 21. Dezember.',
+          'An der Wende steht der Punkt etwa eine Woche fast still. Nimm die Mitte dieser Tage, dann liegst du auf wenige Tage genau. Schärfer geht es auf halbem Weg zwischen den beiden Wendepunkten: Dort geht die Sonne um den 20. März und um den 23. September auf, sie wandert dann jeden Tag sichtbar weiter, und Tag und Nacht sind gleich lang.',
+          'Markiert die beiden Wendepunkte und die Mitte mit Steinen oder Pfählen, die über euren Standplatz zum Horizont zeigen. Dann findet das Dorf sein Datum jedes Jahr wieder.',
+          'Den Wochentag könnt ihr nicht nachmessen. Geht er verloren, legt die Dorfrunde ihn fest, und er gilt.',
         ],
       },
       {
@@ -296,7 +365,7 @@ export default {
       },
       {
         titel: 'Wenn etwas Schlimmes passiert ist',
-        text: 'Abschied braucht eine Form, sonst bleibt er offen. Wenn jemand gestorben ist oder vermisst wird, kommt zusammen: eine Kerze oder ein Feuer, der Name laut gesagt, jeder darf etwas sagen oder schweigen, ein Lied, ein Gebet oder ein stiller Moment, je nachdem, was zu den Menschen passt. Kinder dürfen dabei sein und Fragen stellen. Ein Stein, ein Kreuz oder ein gepflanzter Baum gibt der Trauer einen Ort. Danach gemeinsam essen. Das ist seit jeher so und hat seinen Grund.',
+        text: 'Abschied braucht eine Form, sonst bleibt er offen. Wenn jemand gestorben ist oder vermisst wird, kommt zusammen: eine Kerze oder ein Feuer, der Name laut gesagt, jeder darf etwas sagen oder schweigen, ein Lied, ein Gebet oder ein stiller Moment, je nachdem, was zu den Menschen passt. Kinder dürfen dabei sein und Fragen stellen. Ein Stein, ein Kreuz oder ein gepflanzter Baum gibt der Trauer einen Ort. Danach gemeinsam essen. Das ist seit jeher so und hat seinen Grund. Das Praktische (den Tod feststellen, den Leichnam versorgen, wo und wie tief das Grab liegt) steht in «Abschied und Bestattung».',
       },
       {
         titel: 'Glaube und Überzeugungen',
@@ -304,10 +373,11 @@ export default {
       },
     ],
     achtung: [
-      'Hoffnungslosigkeit, die bleibt, ist ein Warnzeichen. Wenn jemand tagelang sagt, es habe alles keinen Sinn, Dinge verschenkt, sich verabschiedet oder vom Sterben spricht: Frag direkt, ob er daran denkt, sich das Leben zu nehmen. Das Fragen schadet nicht, es entlastet. Lass die Person nicht allein, auch nachts nicht, räum weg, womit sie sich etwas antun könnte, und teilt euch das Dableiben in der Gruppe auf. Mehr im Kapitel «Seelische Erste Hilfe».',
+      'Hoffnungslosigkeit, die bleibt, ist ein Warnzeichen. Wenn jemand tagelang sagt, es habe alles keinen Sinn, Dinge verschenkt, sich verabschiedet oder vom Sterben spricht: Frag direkt, ob er daran denkt, sich das Leben zu nehmen. Das Fragen schadet nicht, es entlastet. Lass die Person nicht allein, auch nachts nicht, räum weg, womit sie sich etwas antun könnte, und teilt euch das Dableiben in der Gruppe auf. Mehr in «Trauma nach Unfällen».',
       'Mach keine Versprechen, die du nicht halten kannst («Bald ist alles wieder wie früher»). Sag lieber: «Ich weiss es nicht. Aber ich bleibe da, und wir machen den nächsten Schritt zusammen.»',
       'Rituale sind ein Angebot, kein Zwang. Wer nicht mitsingen mag, darf zuhören.',
     ],
     tipp: 'Die Abendrunde mit den drei guten Dingen wirkt am ersten Tag gekünstelt und ab dem vierten fehlt sie allen, wenn sie ausfällt. Am besten macht man sie, solange die Suppe noch warm ist.',
+    stichworte: ['Hoffnung', 'Mut', 'Sinn', 'Trauer', 'gestorben', 'Kalender', 'Datum', 'welcher Tag ist heute', 'Sonnenwende', 'Feste', 'beten', 'verzweifelt'],
   },
 };

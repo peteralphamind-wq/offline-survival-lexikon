@@ -10,7 +10,7 @@ export default {
       'Dreh dich, bis das Ziel (Hütte, Hof, Menschen am Gegenhang) genau im V zwischen den Fingern steht.',
       'Kipp den Spiegel, bis der helle Lichtfleck auf deine zwei Finger fällt. Jetzt geht der Strahl durch das V zum Ziel.',
       'Wackle ganz leicht mit dem Spiegel, sodass der Fleck über die Finger hin und her wandert. Beim Ziel blitzt es dann.',
-      'Gib das alpine Notsignal: sechs Blitze in einer Minute, eine Minute Pause, wiederholen.',
+      'Gib das alpine Notsignal: sechs Blitze in einer Minute, eine Minute Pause, wiederholen. Alles dazu steht unter «Notfall-Signale».',
       'Siehst du niemanden: Fahr mit dem Strahl langsam die Gegenhänge, Wege, Höfe und Alpen ab, immer wieder.',
     ],
     abschnitte: [
@@ -39,10 +39,11 @@ export default {
       'Blink nur im Notfall oder zur abgemachten Zeit in Richtung Hütten und Siedlungen. Es wird als Hilferuf verstanden.',
     ],
     tipp: 'Üb das Zielen einmal an einer Hauswand im Schatten: V machen, Fleck auf die Finger holen, loslassen. Wer das einmal gesehen hat, vergisst es nie mehr, und Kinder lieben es sowieso.',
+    stichworte: ['blinken', 'Lichtzeichen', 'Sonne', 'Hilfe rufen', 'weit weg', 'Zeichen geben', 'Taschenlampe', 'gesehen werden'],
   },
 
   'trillerpfeife-und-reichweite': {
-    kurz: 'Eine Pfeife trägt um ein Mehrfaches weiter als deine Stimme und kostet fast keine Kraft. Sechs Pfiffe pro Minute, eine Minute Pause: Das kennen in den Bergen viele, und was ihr im Dorf abmacht, kennen alle.',
+    kurz: 'Eine Pfeife trägt um ein Mehrfaches weiter als deine Stimme und kostet fast keine Kraft. Sechs Pfiffe pro Minute, eine Minute Pause ist das Notsignal. Alle anderen Notzeichen stehen unter «Notfall-Signale».',
     brauchst: ['Pfeife, am besten ohne Kugel', 'Schnur zum Umhängen'],
     abschnitte: [
       {
@@ -99,10 +100,11 @@ export default {
       'Bleib an Ort, wenn du Antwort bekommst. Zwei, die sich im Nebel gegenseitig suchen, laufen aneinander vorbei.',
     ],
     tipp: 'Eine Pfeife wiegt zehn Gramm. Es gibt wenig Ausrüstung, bei der das Verhältnis von Gewicht zu «hat mich gerettet» so gut ist. Häng jedem in der Gruppe eine um, auch den Kindern.',
+    stichworte: ['pfeifen', 'rufen', 'schreien', 'Hilfe rufen', 'gehört werden', 'Kind verloren', 'Lärm machen', 'Pfiff'],
   },
 
   'moos-als-warnfarbe': {
-    kurz: 'Grünes Moos im grünen Wald sieht niemand. Sichtbar wird ein Zeichen durch Kontrast, Grösse, gerade Linien und Bewegung. Moos taugt nur dort, wo der Untergrund hell ist: auf Schnee oder Fels.',
+    kurz: 'Hier geht es um Zeichen am Boden und was man davon aus der Ferne wirklich sieht. Moos ist keine Warnfarbe: Sichtbar macht Kontrast, Grösse und gerade Linien. Moos taugt nur auf hellem Grund wie Schnee oder Fels.',
     abschnitte: [
       {
         titel: 'Ehrlich gesagt',
@@ -133,7 +135,7 @@ export default {
         schritte: [
           'Such eine offene Fläche, die von Wegen, vom Tal und vom Gegenhang einsehbar ist: Lichtung, Schneefeld, Kiesbank, Alpweide.',
           'Schau, ob der Untergrund hell oder dunkel ist, und nimm das Gegenteil: auf Schnee dunkle Äste, Moos, Erde. Auf dunkler Wiese helle Steine, entrindete Äste, helles Holz, Kleider.',
-          'Leg ein V (Hilfe nötig), ein X (jemand ist verletzt oder krank) oder SOS. Mindestens zweieinhalb Meter lang, besser sechs bis zehn.',
+          'Leg ein V, ein X, einen Pfeil oder SOS. Was welches Zeichen bedeutet, steht unter «Notfall-Signale». Mindestens zweieinhalb Meter lang, also drei grosse Schritte, besser sechs bis zehn.',
           'Mach die Striche breit, etwa einen halben bis ganzen Meter, mit geraden Kanten.',
           'Bau die Striche in die Höhe: aufgeschichtete Äste oder Steine werfen Schatten, und Schatten ist Kontrast, vor allem bei tiefer Sonne.',
           'Leg alles Bunte und Glänzende dazu: Rettungsdecke, Regenjacke, Rucksackhülle. Mit Steinen beschweren.',
@@ -163,22 +165,16 @@ export default {
       'Leg Kleider nur aus, wenn du sie nicht zum Warmhalten brauchst.',
     ],
     tipp: 'Eine Rettungsdecke hat eine goldene und eine silberne Seite und wiegt so viel wie eine Tafel Schokolade. Sie ist das beste «Moos», das du mitnehmen kannst. Die Schokolade nimmst du trotzdem mit.',
+    stichworte: ['Zeichen am Boden', 'Bodenzeichen', 'sichtbar machen', 'gesehen werden', 'SOS legen', 'Kontrast', 'auffallen', 'Rettungsdecke', 'Hilfe rufen'],
   },
 
   'rauchzeichen-muster': {
     kurz: 'Rauch am Tag und Flammen in der Nacht sieht man kilometerweit. Geheime Muster brauchst du nicht: Drei Feuer in einer Reihe oder im Dreieck werden als Notzeichen gelesen, und eine dicke Rauchsäule fällt immer auf.',
-    brauchst: ['Feuerzeug oder Zündhölzer', 'Trockenes Holz und Zunder', 'Grüne Äste, feuchtes Laub oder Gras', 'Wasser oder Erde zum Löschen'],
+    brauchst: ['Ein Feuer, das schon gut brennt', 'Grüne Äste, feuchtes Laub oder Gras', 'Wasser oder Erde zum Löschen'],
     abschnitte: [
       {
         titel: 'Signalfeuer vorbereiten',
-        schritte: [
-          'Wähl eine offene Stelle, die weit einsehbar ist: Lichtung, Kuppe, Kiesbank. Unter Bäumen bleibt der Rauch im Geäst hängen.',
-          'Räum den Boden im Umkreis von zwei Schritten bis auf Erde oder Stein frei.',
-          'Schicht ein Feuer fertig auf, ohne es anzuzünden: Zunder, darüber dünnes, trockenes Holz, darüber dickeres.',
-          'Deck den Zunder mit Rinde oder einer Jacke gegen Regen ab.',
-          'Leg daneben einen grossen Haufen Rauchmaterial bereit: grüne Tannäste, feuchtes Laub, Gras, Moos.',
-          'Siehst oder hörst du Menschen, oder ist die abgemachte Zeit da: anzünden, gut brennen lassen, dann das Rauchmaterial auflegen.',
-        ],
+        text: 'Kurz: offene, weit einsehbare Stelle, Boden zwei Schritte im Umkreis freigeräumt, das Feuer fertig aufgeschichtet und gegen Regen abgedeckt, daneben ein grosser Haufen Rauchmaterial. Angezündet wird erst, wenn Menschen in Sicht- oder Hörweite sind oder die abgemachte Zeit da ist. Die ganze Anleitung Schritt für Schritt steht unter «Signalfeuer». Hier geht es um den Rauch selbst.',
       },
       {
         titel: 'Die richtige Rauchfarbe',
@@ -196,7 +192,7 @@ export default {
       },
       {
         titel: 'Drei Feuer',
-        text: 'Drei Feuer in einer geraden Reihe oder als Dreieck gelten vielerorts als Notzeichen. Ein so festes Signal wie das alpine Notsignal ist das nicht, aber drei gleiche Zeichen fallen als Menschenwerk auf. Leg sie 20 bis 30 Schritte auseinander, damit man sie aus der Ferne als drei einzelne Feuer erkennt. Drei Feuer zu unterhalten braucht viel Holz und Kraft. Wenn du allein bist, bereite drei vor und halte eines am Brennen. Auch ein einzelnes Feuer an einem Ort, wo keines hingehört, wird bemerkt. Zwischen Nachbarhöfen könnt ihr eigene Zeichen abmachen, zum Beispiel: Rauch am abgemachten Platz zu ungewohnter Zeit heisst «kommt».',
+        text: 'Drei Feuer in einer geraden Reihe oder als Dreieck, je etwa 25 grosse Schritte auseinander, gelten vielerorts als Notzeichen. Wie du sie anlegst, steht unter «Signalfeuer». Drei Feuer zu unterhalten braucht viel Holz und Kraft: Wenn du allein bist, bereite drei vor und halte eines am Brennen. Auch ein einzelnes Feuer an einem Ort, wo keines hingehört, wird bemerkt. Zwischen Nachbarhöfen könnt ihr eigene Zeichen abmachen, zum Beispiel: Rauch am abgemachten Platz zu ungewohnter Zeit heisst «kommt».',
       },
       {
         titel: 'Rauchstösse mit der Decke',
@@ -219,6 +215,7 @@ export default {
       'Wer den Rauch sieht, kommt zu Fuss und braucht vielleicht Stunden. Teil das Holz ein und bleib beim Feuer.',
     ],
     tipp: 'Das Rauchmaterial am Abend sammeln, nicht erst, wenn drüben am Hang schon jemand vorbeigeht. Die Leute kommen nämlich immer genau dann vorbei, wenn man gerade Holz holen ist.',
+    stichworte: ['Rauch machen', 'Rauchsignal', 'Signalfeuer', 'Hilfe rufen', 'gesehen werden', 'weisser Rauch', 'schwarzer Rauch', 'Zeichen geben'],
   },
 
   'verstaendigung-ohne-sprache': {
@@ -289,5 +286,6 @@ export default {
       'Ein unklares Zeichen an einer gefährlichen Stelle ist schlimmer als keines. Wenn du nicht sicher bist, ob der andere verstanden hat: warten, hingehen, klären.',
     ],
     tipp: 'Das wichtigste Zeichen ist das Zurückschauen. Wer vorne geht und sich alle paar Minuten umdreht, braucht den Rest der Tabelle selten.',
+    stichworte: ['Handzeichen', 'Zeichensprache', 'Fremdsprache', 'Nachricht hinterlassen', 'Zettel', 'Wegzeichen', 'Steinmann', 'Klopfzeichen', 'verständigen'],
   },
 };

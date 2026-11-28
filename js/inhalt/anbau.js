@@ -2,16 +2,16 @@
 export default {
   "kartoffeln": {
     kurz: "Die Kartoffel bringt auf kleiner Fläche am meisten Kalorien und wächst bis weit in die Berge hinauf. Setzen, anhäufeln, trocken ernten, dunkel lagern: mehr braucht es nicht.",
-    brauchst: ["Saatkartoffeln, etwa hühnereigross", "Hacke oder Spaten", "reifer Kompost oder alter Mist", "Kisten oder Harassen fürs Lager"],
+    brauchst: ["Saatkartoffeln, etwa hühnereigross: 4 bis 5 Stück pro Quadratmeter", "Hacke oder Spaten", "reifer Kompost oder alter Mist", "Kisten oder Harassen fürs Lager"],
     schritte: [
-      "Leg die Saatkartoffeln 4 bis 6 Wochen vor dem Setzen hell und kühl aus (10 bis 15 Grad), bis sie kurze, kräftige Keime haben, so lang wie ein Fingernagel.",
+      "Leg die Saatkartoffeln 4 bis 6 Wochen vor dem Setzen hell und kühl aus, bis sie kurze, kräftige Keime haben, so lang wie ein Fingernagel. Richtig ist ein ungeheizter, heller Raum ohne Frost, in dem du eine Jacke anbehältst (10 bis 15 Grad). Im Dunkeln und Warmen werden die Keime lang, weiss und brechen ab.",
       "Setz sie, wenn der Boden nicht mehr kalt und nass ist: im Mittelland ab Mitte April, in Berglagen ab Mitte Mai bis Anfang Juni. Gutes Zeichen: der Löwenzahn blüht.",
       "Zieh Furchen mit 60 bis 75 cm Abstand. Leg alle 30 bis 35 cm eine Knolle hinein, Keime nach oben, und deck sie eine Handbreit (8 bis 10 cm) mit Erde zu.",
       "Kommt Frost, nachdem das Kraut schon schaut: Erde darüberziehen oder mit Stroh, Laub oder Tuch zudecken.",
       "Ist das Kraut eine Handspanne hoch (15 bis 20 cm), zieh von beiden Seiten Erde an die Stängel, bis nur noch die Spitzen schauen. Nach 2 bis 3 Wochen wiederholen.",
       "Hack das Unkraut weg, solange das Kraut die Reihen noch nicht schliesst.",
       "Frühkartoffeln holst du ab der Blüte nach Bedarf. Lagerkartoffeln erntest du erst 2 bis 3 Wochen nachdem das Kraut gelb und dürr geworden ist. Die Schale darf sich mit dem Daumen nicht mehr abreiben lassen.",
-      "Grab an einem trockenen Tag, lass die Knollen ein paar Stunden abtrocknen, sortier verletzte fürs baldige Essen aus und lagere den Rest dunkel bei 4 bis 8 Grad.",
+      "Grab an einem trockenen Tag, lass die Knollen ein paar Stunden abtrocknen, sortier verletzte fürs baldige Essen aus und lagere den Rest dunkel und kellerkühl (4 bis 8 Grad: dein Atem ist knapp noch nicht sichtbar, die Hände werden beim Sortieren kalt).",
     ],
     abschnitte: [
       { titel: "Gutes Gelände", punkte: [
@@ -19,7 +19,7 @@ export default {
         "Lockerer, eher sandiger Boden, in dem kein Wasser stehen bleibt. Probe: Loch von einem Spatenstich graben, mit Wasser füllen. Ist es nach einem halben Tag noch voll, ist der Platz zu nass.",
         "Ein leichter Hang nach Süden oder Südwesten ist ideal, er wird früh warm und das Wasser läuft ab. Reihen quer zum Hang anlegen, damit der Regen die Erde nicht wegspült.",
         "Mulden meiden: dort sammelt sich nachts die Kaltluft, und der Spätfrost schlägt zuerst zu.",
-        "Frisch umgebrochene Wiese geht gut, rechne aber im ersten Jahr mit Drahtwürmern (dünne, harte, gelbe Larven, die Löcher fressen).",
+        "Frisch umgebrochene Wiese geht gut, Kartoffeln sind dafür die beste erste Kultur. Wie du die Grasnarbe ohne Maschine wegbekommst, steht in «Neues Beet und Setzlinge». Rechne im ersten Jahr mit Drahtwürmern (dünne, harte, gelbe Larven, die Löcher fressen).",
       ] },
       { titel: "Boden und pH-Wert", text: "Kartoffeln mögen es leicht sauer: pH 5,5 bis 6,5. Sie wachsen auch bei pH 5 noch ordentlich. Über pH 7 und nach frischem Kalk oder viel Holzasche bekommen sie Schorf (raue, korkige Flecken auf der Schale, hässlich, aber essbar). Darum vor Kartoffeln nie kalken. Sie sind hungrig: gib im Herbst oder zeitig im Frühling 3 bis 5 Liter reifen Kompost oder abgelagerten Mist pro Quadratmeter." },
       { titel: "Giessen je nach Wetter", punkte: [
@@ -35,8 +35,16 @@ export default {
         "Grüne Knollen: Sie lagen am Licht. Gut anhäufeln verhindert das.",
         "Müder Boden: Frühestens nach 4 Jahren wieder Kartoffeln am gleichen Ort, auch nicht nach Tomaten.",
       ] },
-      { titel: "Ertrag und Pflanzgut", text: "Aus einem Kilo Saatkartoffeln werden in einem guten Jahr 8 bis 12 Kilo, pro Quadratmeter 2 bis 4 Kilo. Leg von der Ernte die schönsten, gesunden, hühnereigrossen Knollen der kräftigsten Stauden als Pflanzgut fürs nächste Jahr auf die Seite. Nach einigen Jahren Nachbau lässt der Ertrag nach, weil sich Viren ansammeln. Dann, wenn möglich, Pflanzgut mit jemandem aus einer höheren Lage tauschen: dort gibt es weniger Blattläuse, die die Viren übertragen." },
-      { titel: "Lagern ohne Strom", text: "Dunkel, 4 bis 8 Grad, eher feucht und nie Frost. Wärmer keimen sie früh, kälter werden sie süss. Nie neben Äpfeln lagern: Deren Reifegas lässt Kartoffeln keimen. Verdorben ist, was weich und nass ist oder faulig riecht. Wie Keller und Erdmiete gebaut werden, steht im Kapitel «Haltbar machen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
+      { titel: "Ertrag und Pflanzgut", punkte: [
+        "So viel Pflanzgut brauchst du: 4 bis 5 hühnereigrosse Knollen pro Quadratmeter, das sind 250 bis 300 Gramm. Ohne Waage: Ein 10-Liter-Eimer voll Kartoffeln wiegt rund 7 Kilo und reicht für etwa 25 Quadratmeter. Für 100 Quadratmeter brauchst du 4 Eimer.",
+        "So viel kommt zurück: aus einem Kilo Pflanzgut in einem guten Jahr 8 bis 12 Kilo, pro Quadratmeter 2 bis 4 Kilo. Rechne für deinen Plan vorsichtig mit 2,5 Kilo.",
+        "So viel nährt es: Ein Kilo Kartoffeln hat rund 750 Kilokalorien. Ein Erwachsener, der fast nur davon lebt, isst 3 bis 4 Kilo am Tag. Die ganze Rechnung steht in «Wie viel Land für wie viele Leute».",
+        "Zu wenig Pflanzgut? Grosse Knollen teilen: der Länge nach so schneiden, dass jedes Stück mindestens 2 kräftige Augen (Keimstellen) hat und noch so gross ist wie ein kleines Hühnerei. Die Schnittfläche 1 bis 2 Tage an der Luft abtrocknen lassen, bis sie sich ledrig anfühlt, oder in Holzasche tupfen. Dann setzen wie ganze Knollen. In nassem, kaltem Boden faulen geteilte Stücke eher: etwas später setzen.",
+        "Fürs nächste Jahr: Leg von der Ernte zuerst das Pflanzgut auf die Seite, bevor du ans Essen denkst, und zwar die gesunden, hühnereigrossen Knollen der kräftigsten Stauden. Für die gleiche Fläche ist das etwa jede zehnte Knolle.",
+        "Nach einigen Jahren Nachbau lässt der Ertrag nach, weil sich Viren ansammeln. Dann, wenn möglich, Pflanzgut mit jemandem aus einer höheren Lage tauschen: Dort gibt es weniger Blattläuse, die die Viren übertragen.",
+        "Woher die ersten Knollen kommen, wenn du keine hast, steht in «Saatgut aufbewahren».",
+      ] },
+      { titel: "Lagern ohne Strom", text: "Dunkel, 4 bis 8 Grad, eher feucht und nie Frost. Wärmer keimen sie früh, kälter werden sie süss. Nie neben Äpfeln lagern: Deren Reifegas lässt Kartoffeln keimen. Verdorben ist, was weich und nass ist oder faulig riecht. Wie Keller und Erdmiete gebaut werden, steht in «Wurzelkeller und Lehmgruben».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
         ["Keller, in Kisten", "ungewaschen, trocken, höchstens kniehoch, mit Sack oder Stroh abgedunkelt", "5 bis 8 Monate, späte Lagersorten am längsten"],
         ["Erdmiete", "ohne Keller: Grube mit Stroh, Mäusegitter und Erddecke", "bis zum Frühling, solange weder Frost noch Wasser eindringt"],
         ["Frühkartoffeln", "dünne Schale, nicht lagerfähig; kühl und dunkel", "2 bis 4 Wochen"],
@@ -50,11 +58,12 @@ export default {
       "Faule Knollen stecken im Lager die Nachbarn an. Alle paar Wochen durchsehen und aussortieren.",
     ],
     tipp: "Wenn du nur einen einzigen Platz und wenig Kraft hast: Kartoffeln. Die verzeihen fast alles ausser nassen Füssen.",
+    stichworte: ["Härdöpfel", "Erdäpfel", "Hunger", "satt werden", "Saatkartoffeln", "Knollen setzen", "Krautfäule", "Kartoffelkäfer", "grüne Kartoffel giftig", "Solanin"],
   },
 
   "wurzelgemuese": {
     kurz: "Rüebli, Randen, Pastinaken und Rüben sind das Lagergemüse für den Winter. Sie brauchen tiefen, lockeren Boden ohne frischen Mist und gleichmässige Feuchte beim Keimen.",
-    brauchst: ["Saatgut aus eigener Ernte oder Tausch", "Grabgabel und Rechen", "Schnur für gerade Reihen", "Kiste mit feuchtem Sand fürs Lager"],
+    brauchst: ["Saatgut aus eigener Ernte, Tausch oder Fund", "Grabgabel und Rechen", "Schnur für gerade Reihen", "Kiste mit feuchtem Sand fürs Lager"],
     abschnitte: [
       { titel: "Gutes Gelände", punkte: [
         "Sonne, mindestens 5 bis 6 Stunden. Randen und Radiesli kommen auch mit leichtem Halbschatten zurecht.",
@@ -80,6 +89,14 @@ export default {
         "Wenn die Pflänzchen fingerlang sind: auf den Abstand aus der Tabelle auszupfen. Das tut weh, muss aber sein, sonst bleibt alles dünn.",
         "In Berglagen 3 bis 5 Wochen später beginnen und frühe, schnelle Sorten nehmen. Letzte Rüebli-Saat dort Ende Mai bis Anfang Juni.",
       ] },
+      { titel: "Ertrag und Nährwert", text: "Vorsichtige Zahlen für Handarbeit ohne Kunstdünger, bei gutem Boden und genug Wasser. Im ersten Jahr auf neuem Land rechne mit der unteren Zahl. Wurzelgemüse füllt den Bauch und bringt Vitamine über den Winter, satt macht davon am ehesten die Pastinake. Ein Erwachsener braucht am Tag rund 2500 Kilokalorien: Das wären 7 Kilo Rüebli. Wie du daraus einen Anbauplan machst, steht in «Wie viel Land für wie viele Leute».", tabelle: { kopf: ["Art", "Ernte pro m²", "kcal pro Kilo"], zeilen: [
+        ["Rüebli", "3 bis 5 Kilo", "rund 350"],
+        ["Randen", "3 bis 4 Kilo", "rund 400"],
+        ["Pastinake", "2 bis 4 Kilo", "rund 650"],
+        ["Bodenkohlrabi", "3 bis 5 Kilo", "rund 350"],
+        ["Herbstrübe", "2 bis 4 Kilo", "rund 250"],
+        ["Radiesli", "etwa 1 Kilo", "rund 150"],
+      ] } },
       { titel: "Giessen je nach Wetter", punkte: [
         "Keimzeit: Boden immer feucht halten, bei Sonne und Wind täglich leicht überbrausen.",
         "Danach lieber selten und tief: Bei Trockenheit einmal pro Woche 15 bis 20 Liter pro Quadratmeter. So wachsen die Wurzeln dem Wasser nach in die Tiefe.",
@@ -93,7 +110,7 @@ export default {
         "Wühlmäuse: fressen Wurzeln von unten. Im Herbst rechtzeitig ernten.",
         "Ins Lager kommen nur gesunde, unverletzte Wurzeln. Angefressene und angehackte isst du zuerst.",
       ] },
-      { titel: "Lagern ohne Strom", text: "Kalt (0 bis 5 Grad), feucht, dunkel und frostfrei. Kraut abdrehen, nicht waschen. Nie neben Äpfeln: Deren Reifegas macht Rüebli bitter. Alle zwei Wochen durchsehen; Weiches, Schmieriges und Schimmliges kommt weg. Ohne Essig im Wasserbad eingekocht ist Wurzelgemüse nicht sicher (Botulismus). Das Wie steht im Kapitel «Haltbar machen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
+      { titel: "Lagern ohne Strom", text: "Kalt, feucht, dunkel und frostfrei: so kalt, wie dein Keller wird, ohne dass Wasser gefriert (0 bis 5 Grad). Kraut abdrehen, nicht waschen. Nie neben Äpfeln: Deren Reifegas macht Rüebli bitter. Alle zwei Wochen durchsehen; Weiches, Schmieriges und Schimmliges kommt weg. Ohne Essig im Wasserbad eingekocht ist Wurzelgemüse nicht sicher (Botulismus). Das Wie steht in «Wurzelkeller und Lehmgruben», «Fermentieren» und «Trocknen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
         ["Rüebli, Randen: Sandkiste im Keller", "lagenweise in feuchten Sand, ohne dass sie sich berühren; Randen nicht anschneiden, sonst bluten sie aus", "4 bis 6 Monate"],
         ["Bodenkohlrabi, Herbstrübe: Sandkiste", "wie Rüebli; Herbstrüben zuerst essen", "Bodenkohlrabi 4 bis 6 Monate, Herbstrübe 2 bis 4"],
         ["Pastinake: im Beet lassen", "frosthart; nach Bedarf graben, Laub darüber hält den Boden offen", "bis März; in Sand 4 bis 6 Monate"],
@@ -109,11 +126,12 @@ export default {
       "Der Saft von Pastinakenkraut kann auf der Haut bei Sonne Rötungen und Blasen machen. Beim Ernten an sonnigen Tagen lange Ärmel tragen.",
     ],
     tipp: "Säe zwischen die Rüebli alle Handbreit ein Radiesli-Korn. Die sind nach fünf Tagen da und zeigen dir, wo die Reihe ist, lange bevor das Rüebli sich bequemt.",
+    stichworte: ["Karotten", "Möhren", "Rote Bete", "Räbe", "Steckrübe", "Wintergemüse", "Lagergemüse", "säen", "Möhrenfliege", "Sandkiste"],
   },
 
   "blattgemuese": {
     kurz: "Salat, Spinat, Krautstiel und Kohl liefern schnell Vitamine, manche schon nach 6 Wochen. Sie wurzeln flach: lieber oft und wenig giessen, im Sommer hilft Halbschatten.",
-    brauchst: ["Eigenes Saatgut oder selbst gezogene Setzlinge", "Giesskanne mit Brause", "Netz oder alter Vorhang gegen Raupen, Reisig gegen Frost", "Brettchen als Schneckenfalle"],
+    brauchst: ["Saatgut oder selbst gezogene Setzlinge", "Giesskanne mit Brause", "Netz oder alter Vorhang gegen Raupen, Reisig gegen Frost", "Brettchen als Schneckenfalle"],
     abschnitte: [
       { titel: "Gutes Gelände", punkte: [
         "Im Frühling und Herbst volle Sonne. Im Hochsommer ist ein Platz ideal, der am Mittag im Schatten eines Baums, einer Bohnenwand oder eines Gebäudes liegt: Salat und Spinat schiessen dort weniger schnell.",
@@ -133,13 +151,22 @@ export default {
         ["Weisskabis", "säen März-Mai, setzen Mai-Juni", "50 cm", "Sept. bis Nov."],
       ] } },
       { titel: "Worauf es ankommt", punkte: [
-        "Salatsamen nur hauchdünn bedecken, er braucht Licht zum Keimen. Bei Hitze über etwa 20 Grad keimt er schlecht: am Abend säen und mit kaltem Wasser angiessen.",
+        "Kabis, Federkohl und frühen Salat ziehst du als Setzlinge vor und pflanzt sie nach 4 bis 6 Wochen aus. Wie das von der Saatkiste bis ins Beet geht, steht in «Neues Beet und Setzlinge». Alles andere säst du direkt.",
+        "Salatsamen nur hauchdünn bedecken, er braucht Licht zum Keimen. An heissen Tagen (du schwitzt im Schatten) keimt er schlecht: am Abend säen und mit kaltem Wasser angiessen.",
         "Salatsetzlinge hoch setzen, das Herz muss über der Erde bleiben («Salat will im Wind flattern»), sonst fault er.",
         "Alle 2 bis 3 Wochen eine kurze Reihe nachsäen statt alles auf einmal. So hast du immer etwas und nie zu viel.",
         "Bei Pflücksalat, Krautstiel und Federkohl nur die äusseren Blätter nehmen, das Herz wächst weiter.",
         "Spinat im Hochsommer lohnt sich nicht, er blüht sofort. Krautstiel füllt die Lücke.",
         "Berglagen: Ab etwa 1000 m ist Blattgemüse im Vorteil, es mag die kühlen Sommer. Beginn 3 bis 5 Wochen später, Nüsslisalat schon bis Mitte August säen.",
       ] },
+      { titel: "Ertrag und Nährwert", text: "Blattgemüse hält dich gesund, aber es macht nicht satt: Ein Kilo Salat hat so viele Kalorien wie eine einzige mittlere Kartoffel. Plan pro Person 20 bis 30 Quadratmeter dafür ein, mehr lohnt sich nur beim Kabis. Er ist das einzige Blattgemüse, das als Sauerkraut in Mengen durch den Winter trägt. Die Zahlen sind vorsichtig, für Handarbeit ohne Kunstdünger.", tabelle: { kopf: ["Art", "Ernte pro m²", "kcal pro Kilo"], zeilen: [
+        ["Weisskabis", "3 bis 6 Kilo (4 Köpfe)", "rund 250"],
+        ["Federkohl", "1,5 bis 2,5 Kilo", "rund 400"],
+        ["Krautstiel", "3 bis 5 Kilo, laufend", "rund 200"],
+        ["Kopfsalat", "9 bis 12 Köpfe", "rund 130"],
+        ["Spinat", "1 bis 1,5 Kilo", "rund 200"],
+        ["Nüsslisalat", "0,5 bis 1 Kilo", "rund 200"],
+      ] } },
       { titel: "Giessen je nach Wetter", punkte: [
         "Frühling und Herbst bei normalem Wetter: 1- bis 2-mal pro Woche, je etwa 10 Liter pro Quadratmeter.",
         "Sommerhitze ohne Regen: alle 1 bis 2 Tage, am frühen Morgen. Abends giessen lockt Schnecken an.",
@@ -155,7 +182,7 @@ export default {
         "Schiessen: Die Pflanze treibt in die Höhe und wird bitter. Ursache ist Hitze, Trockenheit und lange Tage. Rechtzeitig ernten.",
         "Mehltau und Fäulnis: zu eng gepflanzt. Abstände einhalten.",
       ] },
-      { titel: "Lagern ohne Strom", text: "Zartes Blattgemüse lässt sich nicht lagern. Dein Vorrat ist das Beet: gestaffelt säen, und für den Winter Kabis, Federkohl und Nüsslisalat. Im Wasserbad eingekocht ist Blattgemüse nicht sicher (säurearm, Botulismus). Schleimiges und faulig Riechendes wegwerfen. Das Wie steht im Kapitel «Haltbar machen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
+      { titel: "Lagern ohne Strom", text: "Zartes Blattgemüse lässt sich nicht lagern. Dein Vorrat ist das Beet: gestaffelt säen, und für den Winter Kabis, Federkohl und Nüsslisalat. Im Wasserbad eingekocht ist Blattgemüse nicht sicher (säurearm, Botulismus). Schleimiges und faulig Riechendes wegwerfen. Das Wie steht in «Fermentieren», «Trocknen» und «Wurzelkeller und Lehmgruben».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
         ["Salat, Spinat, Krautstiel: frisch", "am Morgen schneiden, in feuchtem Tuch kühl und dunkel legen", "1 bis 3 Tage"],
         ["Nüsslisalat, Federkohl: im Beet", "frosthart, nach Bedarf holen; in Berglagen mit Reisig abdecken", "Oktober bis Februar oder März"],
         ["Weisskabis: Keller", "feste Köpfe mit Strunk und Deckblättern kühl und feucht aufhängen", "3 bis 5 Monate"],
@@ -168,11 +195,12 @@ export default {
       "Kein frischer Mist, keine Jauche und kein ungeklärtes Abwasser auf Gemüse, das du roh isst.",
     ],
     tipp: "Lass im Herbst ein paar Federkohl-Strünke einfach stehen. Wenn im Februar gar nichts mehr grün ist, treiben sie als Erste wieder aus, und das fühlt sich an wie ein Geschenk.",
+    stichworte: ["Salat", "Mangold", "Kohl", "Kabis", "Grünkohl", "Sauerkraut", "Vitamine", "Schnecken im Beet", "Raupen am Kohl", "Wintergemüse"],
   },
 
   "huelsenfruechte": {
     kurz: "Bohnen und Erbsen sind dein Eiweiss aus dem Garten und lassen sich getrocknet jahrelang lagern. Sie holen sich den Stickstoff selber aus der Luft. Bohnen immer gut durchkochen.",
-    brauchst: ["Saatgut aus eigener Ernte oder Tausch", "Stangen von 2,5 m für Stangenbohnen", "Reisig oder Schnüre für Erbsen", "Hacke"],
+    brauchst: ["Saatgut aus eigener Ernte, Tausch oder Küchenvorrat", "Stangen von 2,5 m für Stangenbohnen", "Reisig oder Schnüre für Erbsen", "Hacke"],
     abschnitte: [
       { titel: "Gutes Gelände", punkte: [
         "Bohnen wollen Wärme: volle Sonne, windgeschützt, am liebsten vor einer Südwand oder an einem Südhang. Kalte Mulden und Schattenlagen meiden.",
@@ -198,6 +226,14 @@ export default {
         "Grüne Bohnen alle 2 bis 3 Tage pflücken, dann setzen sie immer neu an.",
         "Für Trockenbohnen und Trockenerbsen: Hülsen an der Pflanze hängen lassen, bis sie strohig sind und rascheln. Bei nassem Herbst die ganze Pflanze ausreissen und unter Dach kopfüber aufhängen. Kerne auslösen und nachtrocknen, bis der Fingernagel keine Delle mehr macht.",
       ] },
+      { titel: "Ertrag und Nährwert", text: "Trockene Kerne sind nach Getreide und Kartoffeln dein dritter Kalorienträger und der wichtigste Eiweisslieferant, wenn Fleisch und Milch fehlen. Pro Fläche bringen sie weniger als Kartoffeln, dafür halten sie Jahre. Plan pro Person 80 bis 100 Quadratmeter für Trockenbohnen und Trockenerbsen ein: Das gibt rund 20 Kilo, eine gute Handvoll trockene Kerne pro Tag. Als Saatgut brauchst du davon für die gleiche Fläche etwa 1 bis 1,5 Kilo, von den grossen Acker- und Feuerbohnen das Doppelte. Die Zahlen sind vorsichtig, für Handarbeit ohne Kunstdünger.", tabelle: { kopf: ["Art", "Ernte pro m²", "kcal pro Kilo"], zeilen: [
+        ["Buschbohne, trockene Kerne", "100 bis 200 g", "rund 3300"],
+        ["Stangen-, Feuerbohne, trocken", "200 bis 350 g", "rund 3300"],
+        ["Erbse, trockene Kerne", "150 bis 300 g", "rund 3400"],
+        ["Ackerbohne, trockene Kerne", "200 bis 400 g", "rund 3300"],
+        ["Grüne Bohnen (Hülsen)", "1 bis 2 Kilo, Stangen bis 3", "rund 300"],
+        ["Grüne Erbsen (ausgelöst)", "300 bis 500 g", "rund 800"],
+      ] } },
       { titel: "Giessen je nach Wetter", punkte: [
         "Nach der Saat einmal angiessen, dann bis zum Aufgehen eher trocken halten. Dauernd nasse Bohnenkerne faulen.",
         "Bis zur Blüte nur bei echter Trockenheit giessen, etwa alle 7 bis 10 Tage.",
@@ -212,7 +248,7 @@ export default {
         "Rostbraune, eingesunkene Flecken auf Hülsen (Brennflecken): kein Saatgut von diesen Pflanzen nehmen, 3 bis 4 Jahre Pause am gleichen Ort.",
         "Kleine runde Löcher in gelagerten Kernen: Bohnen- oder Erbsenkäfer. Lagerware gut trocknen und in dichten Gefässen aufbewahren; durchlöcherte Kerne nicht als Saatgut nehmen.",
       ] },
-      { titel: "Lagern ohne Strom", text: "Trockene Kerne sind der einfachste Eiweissvorrat: trocken, kühl, dunkel, mäusesicher. Im Wasserbad eingekocht sind Bohnen und Erbsen nicht sicher (Botulismus), das geht nur im Druck-Einkochtopf. Muffiger Geruch oder Schimmel: alles weg. Wie auch immer gelagert, Bohnen vor dem Essen mindestens 15 Minuten sprudelnd kochen. Das Wie steht im Kapitel «Haltbar machen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
+      { titel: "Lagern ohne Strom", text: "Trockene Kerne sind der einfachste Eiweissvorrat: trocken, kühl, dunkel, mäusesicher. Im Wasserbad eingekocht sind Bohnen und Erbsen nicht sicher (Botulismus), das ginge nur im Druck-Einkochtopf, falls du noch einen hast, siehe «Einkochen». Muffiger Geruch oder Schimmel: alles weg. Wie auch immer gelagert, Bohnen vor dem Essen mindestens 15 Minuten sprudelnd kochen. Das Wie steht in «Trocknen», «Fermentieren» und «Salzen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
         ["Trockene Kerne", "Bohnen, Erbsen, Ackerbohnen: ausreifen lassen, steinhart nachtrocknen, in Gläser oder Blechdosen", "mehrere Jahre; alte kochen länger"],
         ["Grüne Bohnen gedörrt", "2 bis 4 Minuten überbrühen, auffädeln oder aufs Gitter, hart trocknen", "etwa 1 Jahr"],
         ["Grüne Bohnen milchsauer", "10 Minuten vorkochen, in Lake mit 30 g Salz pro Liter, unter der Lake halten", "etwa 6 Monate, kühl"],
@@ -224,9 +260,10 @@ export default {
       "Rohe Bohnen sind giftig (Phasin). Schon wenige rohe Kerne oder Hülsen machen Erbrechen und Durchfall, für Kinder kann es gefährlich werden. Grüne Bohnen mindestens 15 Minuten sprudelnd kochen. Dämpfen oder kurz anbraten genügt nicht.",
       "Trockenbohnen über Nacht einweichen, Einweichwasser wegschütten, dann in frischem Wasser weich kochen. Nur warm ziehen lassen, etwa am Ofenrand, genügt nicht: Das Gift wird erst durch richtiges Kochen zerstört.",
       "Feuerbohnen enthalten besonders viel davon. Die Regel gilt dort erst recht.",
-      "Nach rohen Bohnen mit starkem Erbrechen oder Blut im Stuhl: in kleinen Schlucken viel trinken, siehe Kapitel «Medizin». Bei kleinen Kindern ist der Wasserverlust die grösste Gefahr.",
+      "Nach rohen Bohnen mit starkem Erbrechen oder Blut im Stuhl: in kleinen Schlucken viel trinken, siehe «Verdauung und Magen». Bei kleinen Kindern ist der Wasserverlust die grösste Gefahr.",
     ],
     tipp: "Drei Kerne mehr pro Stange stecken als nötig: einen für die Schnecke, einen für die Taube, einen für dich. Was übrig bleibt, zupfst du aus.",
+    stichworte: ["Bohnen", "Erbsen", "Eiweiss", "Protein", "Saubohne", "Böhnli", "Trockenbohnen", "rohe Bohnen giftig", "Bohnenstangen", "satt werden"],
   },
 
   "kraeuter-und-gewuerze": {
@@ -287,7 +324,7 @@ export default {
         "Senfkörner, Koriander und Dillsamen kannst du selber ziehen: blühen lassen, Samenstände braun schneiden.",
         "Minze und Meerrettich überwuchern alles. In einen eingegrabenen Kübel ohne Boden setzen.",
         "Salbei und Thymian verkahlen von unten: jedes Frühjahr um ein Drittel zurückschneiden.",
-        "Pfeffer, Zimt und Salz wachsen hier nicht. Salz musst du bergen, aus Salzquellen gewinnen oder eintauschen, und du brauchst mehr, als du denkst.",
+        "Pfeffer, Zimt und Salz wachsen hier nicht. Salz brauchst du mehr, als du denkst; woher es kommt und wofür es zuerst reichen muss, steht in «Salz: Bedarf und Herkunft».",
       ] },
     ],
     achtung: [
@@ -296,6 +333,7 @@ export default {
       "Salbei, Thymian und andere starke Kräuter sind Würze, keine Hauptmahlzeit. In grossen Mengen über Wochen (literweise Tee) tun sie nicht gut, besonders in der Schwangerschaft.",
     ],
     tipp: "Liebstöckel heisst nicht umsonst Maggikraut. Ein einziges Blatt in der dünnen Suppe, und sie schmeckt, als hätte jemand an dich gedacht.",
+    stichworte: ["würzen", "Tee", "Knoblauch", "Schnittlauch", "Peterli", "Maggikraut", "Küchenkräuter", "trocknen", "Geschmack", "fade Suppe"],
   },
 
   "pilze-zuechten": {
@@ -312,7 +350,7 @@ export default {
         "Nimm gesundes Laubholz, im Winter oder zeitigen Frühling geschlagen, höchstens 3 Monate alt, mit unverletzter Rinde. Kein Nadelholz, kein dürres oder morsches Holz. Dicke 15 bis 30 cm, Länge 30 bis 100 cm.",
         "Ist das Holz angetrocknet, leg es 1 bis 2 Tage ins Wasser.",
         "Impf im Frühling oder Frühherbst, bei Temperaturen über 10 Grad. Mit sauberen Händen und sauberem Werkzeug arbeiten.",
-        "Dübelbrut: alle 10 bis 15 cm rundum ein Loch bohren, Dübel einschlagen, wenn möglich mit Wachs verschliessen. Körnerbrut: mit der Säge Schnitte bis zur Stammmitte machen, Brut hineinstopfen, mit Klebeband oder nassem Tuch verschliessen.",
+        "Dübelbrut: alle 10 bis 15 cm rundum ein Loch bohren, Dübel einschlagen, wenn möglich mit Wachs verschliessen. Körnerbrut: mit der Säge Schnitte bis zur Stammmitte machen, Brut hineinstopfen, mit Wachs, einem Lehmpflaster oder einem festgebundenen nassen Tuch verschliessen.",
         "Stell die Stämme schattig, windgeschützt und feucht auf: unter Sträucher, an die Nordseite, zugedeckt mit Laub oder einem Sack. Sie dürfen nie ganz austrocknen.",
         "Nach einem halben bis ganzen Jahr siehst du an den Schnittflächen weisse Flecken: Der Pilz ist durch. Austernseitling-Stämme jetzt zu einem Drittel aufrecht in die Erde eingraben, sie ziehen so Feuchte.",
         "Ein Stamm trägt 3 bis 5 Jahre, dickes Hartholz länger.",
@@ -339,9 +377,9 @@ export default {
         "Nichts passiert: Meist war das Holz zu alt, zu trocken oder schon von anderen Pilzen besetzt. Schneid eine Scheibe ab und schau, ob das Holz innen weiss marmoriert ist.",
         "Schnecken lieben Pilze. Stämme auf Steine stellen und abends absammeln.",
       ] },
-      { titel: "Lagern ohne Strom", text: "Für den Vorrat taugt vor allem das Dörren. Im Wasserbad eingekocht oder in Öl eingelegt sind Pilze ein Botulismus-Risiko, und bei selbst gemachtem Essig weisst du nie, ob er sauer genug ist. Gedörrte Pilze einweichen und wie frische mindestens 15 Minuten garen. Werden sie im Glas weich, riechen sie muffig oder zeigen Schimmel: alles weg. Das Wie steht im Kapitel «Haltbar machen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
+      { titel: "Lagern ohne Strom", text: "Für den Vorrat taugt vor allem das Dörren. Im Wasserbad eingekocht oder in Öl eingelegt sind Pilze ein Botulismus-Risiko, und selbst gemachter Essig ist dafür selten sauer genug (siehe «Essig und Most»). Gedörrte Pilze einweichen und wie frische mindestens 15 Minuten garen. Werden sie im Glas weich, riechen sie muffig oder zeigen Schimmel: alles weg. Das Wie steht in «Trocknen».", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
         ["Frisch", "luftig im Korb oder Tuch, kühl; nie im dichten Gefäss", "2 bis 4 Tage"],
-        ["Gedörrt", "in Scheiben von einem halben Zentimeter, auffädeln oder aufs Gitter, bei 40 bis 50 Grad, bis sie knackend brechen; dichtes Glas", "etwa 1 Jahr"],
+        ["Gedörrt", "in Scheiben von einem halben Zentimeter, auffädeln oder aufs Gitter, in warmer, bewegter Luft (über dem Ofen, wo du die Hand noch dauernd hinhalten kannst), bis sie knackend brechen; dichtes Glas", "etwa 1 Jahr"],
         ["Als Pulver", "Gedörrtes im Mörser zerstossen, als Suppenwürze", "einige Monate, dann fad"],
       ] } },
     ],
@@ -350,13 +388,14 @@ export default {
       "Zuchtpilze nie roh essen. Mindestens 15 Minuten durchgaren. Ungarer Shiitake kann Tage später einen stark juckenden, striemenartigen Hautausschlag auslösen.",
       "Austernseitlinge werfen sehr viele Sporen ab. Im Wohn- oder Schlafraum gezüchtet, können sie Husten, Fieber und eine dauerhafte Allergie der Lunge auslösen. Nur draussen oder im gut gelüfteten Schopf, und jung ernten.",
       "Pilze, die schmierig sind, muffig riechen oder Schimmel zeigen, wegwerfen. Verdorbene Speisepilze machen eine echte Lebensmittelvergiftung.",
-      "Nach einer Pilzmahlzeit mit Erbrechen, Durchfall oder Bauchkrämpfen, besonders wenn es erst nach 6 Stunden oder später beginnt: Das ist ein Notfall, siehe Kapitel «Medizin». Pilzreste aufbewahren, damit die erfahrenste Person, die ihr habt, sie ansehen kann.",
+      "Nach einer Pilzmahlzeit mit Erbrechen, Durchfall oder Bauchkrämpfen, besonders wenn es erst nach 6 Stunden oder später beginnt: Das ist ein Notfall, siehe «Giftpflanzen erkennen» und «Verdauung und Magen». Pilzreste aufbewahren, damit die erfahrenste Person, die ihr habt, sie ansehen kann.",
     ],
     tipp: "Schreib mit dem Messer das Impfjahr und den Pilz in die Rinde. In zwei Jahren weisst du es sonst garantiert nicht mehr, und Raten ist bei Pilzen keine gute Idee.",
+    stichworte: ["Champignons", "Austernpilz", "Schwämme", "Pilzbrut", "Pilze auf Holz", "Pilze auf Stroh", "Eiweiss", "Pilzvergiftung"],
   },
 
   "saatgut-aufbewahren": {
-    kurz: "Ohne eigenes Saatgut gibt es kein zweites Gartenjahr. Samen von den besten Pflanzen nehmen, knochentrocken machen, dann trocken, kühl, dunkel und mäusesicher lagern.",
+    kurz: "Saatgut findest du im ersten Jahr in Küchen, Kellern, Schuppen und verlassenen Gärten. Danach ziehst du es selber: von den besten Pflanzen nehmen, knochentrocken machen, kühl, dunkel und mäusesicher lagern.",
     brauchst: ["Papiertüten oder Stoffsäcklein", "dicht schliessende Gläser oder Blechdosen", "Stift zum Beschriften", "feines Sieb"],
     schritte: [
       "Wähl die gesündesten, kräftigsten Pflanzen aus und markier sie früh mit einem Band. Von ihnen isst du nicht. Nimm Samen von mehreren Pflanzen, nicht nur von einer.",
@@ -369,6 +408,17 @@ export default {
       "Lagere kühl, trocken und dunkel bei möglichst gleichmässiger Temperatur: ein trockener Keller, ein ungeheiztes Nordzimmer. Nicht in der Küche und nicht im feuchten Gewölbekeller.",
     ],
     abschnitte: [
+      { titel: "Woher Saatgut im ersten Jahr", text: "Du hast keine Samentüte und niemand tauscht? Dann such dort, wo früher gegessen und gegärtnert wurde. Fast alles, was als ganzes, rohes Korn in einer Küche liegt, ist auch Saatgut. Mach von jedem Fund zuerst die Keimprobe weiter unten, bevor du ein Beet dafür umgräbst.", punkte: [
+        "Kartoffeln: Jede Knolle aus einem Keller taugt, auch schrumpelig und mit langen Keimen. Lange weisse Keime, die ohnehin abbrechen, darfst du abstreifen, die Knolle treibt neu. Faule und matschige nicht. Hast du wenig, teil grosse Knollen, siehe «Kartoffeln».",
+        "Aus dem Küchenschrank keimen: ganze trockene Erbsen, Bohnen, Linsen und Kichererbsen. Ganze Körner von Weizen, Roggen, Dinkel und Gerste. Popcorn-Mais. Ungeschälte, ungeröstete Sonnenblumen- und Kürbiskerne. Leinsamen, Mohn, Senfkörner, Koriander, Kümmel, Fenchel, Dill.",
+        "Nicht keimen: alles Halbe, Geschälte, Polierte, Geröstete und Gemahlene. Also Spalterbsen, rote Linsen, Rollgerste, Flocken, Griess, weisser Reis, Polenta, geröstete Nüsse und Kerne.",
+        "Knoblauchzehen einzeln stecken, jede gibt eine neue Knolle. Schalotten und Steckzwiebeln geben neue Zwiebeln. Eine ausgetriebene Küchenzwiebel und ein Rüebli, eine Rande oder ein Sellerie mit grünem Schopf geben keine neue Wurzel, aber im Sommer Samen: einpflanzen und blühen lassen.",
+        "Frisches Gemüse: Kerne aus reifen Tomaten, Kürbissen und Peperoni herausnehmen, waschen, trocknen. Aus unreif geernteten Früchten wie Zucchetti und Gurken keimt nichts.",
+        "Verlassene Gärten: Dort stehen oft dürre Samenstände vom Vorjahr, etwa Salat, Krautstiel, Lauch, Zwiebeln, Federkohl, Bohnenhülsen an den Stangen. Abschneiden und ausreiben. Im Frühling keimt dort vieles von selbst: Nüsslisalat, Krautstiel, Tomaten und Kürbis auf dem Kompost, vergessene Kartoffeln. Mit einem Erdballen ausstechen und versetzen.",
+        "Dauerkulturen ausgraben und mitnehmen: Rhabarber, Topinambur, Schnittlauch, Liebstöckel, Meerrettich, Erdbeeren, Himbeeren. Sie wachsen aus jedem Stück Wurzel mit einer Knospe wieder an. Von Beerensträuchern schneidest du Steckhölzer, siehe «Obstbäume und Beeren».",
+        "Gartenschuppen, Keller, Estrich, Küchenschubladen, Gärtnereien, Bauernhöfe: Samentüten, Steckzwiebeln, Saatkartoffeln, Säcke mit Saatgetreide. Auch zehn Jahre alte Tüten probieren. Hühner- und Vogelfutter enthält ganze Körner von Weizen, Mais, Hirse und Sonnenblumen.",
+        "Im ersten Jahr geht es nicht um die grosse Ernte, sondern ums Vermehren: Aus 10 Bohnen werden 300, aus einer Handvoll Roggen ein Kilo. Iss von einem knappen Fund nichts, bevor du Samen fürs zweite Jahr hast. Wie viel du pro Fläche brauchst, steht in «Wie viel Land für wie viele Leute».",
+      ] },
       { titel: "Wie lange Samen keimen", tabelle: { kopf: ["Dauer", "Arten"], zeilen: [
         ["1-2 Jahre", "Pastinake, Zwiebel, Lauch, Schnittlauch"],
         ["2-3 Jahre", "Rüebli, Petersilie, Mais, Salat"],
@@ -388,7 +438,7 @@ export default {
         "Salat: blühen lassen. Sobald die weissen Flaumschöpfe erscheinen, den Stängel täglich in einen Sack ausschütteln.",
         "Zweijährig sind Rüebli, Randen, Kohl, Zwiebeln, Lauch, Petersilie, Krautstiel: Sie blühen erst im zweiten Jahr. Die schönsten Wurzeln und Köpfe im Keller überwintern und im Frühling wieder setzen.",
         "Kürbis, Zucchetti, Kohl, Randen, Mais und Rüebli kreuzen sich mit verwandten Sorten in der Nähe, Rüebli auch mit der wilden Möhre auf der Wiese. Pro Art nur eine Sorte blühen lassen.",
-        "Kartoffeln vermehrst du über Knollen, nicht über Samen: siehe Artikel «Kartoffeln».",
+        "Kartoffeln vermehrst du über Knollen, nicht über Samen: siehe «Kartoffeln». Getreide und Ölsaaten: Einfach einen Teil der Ernte trocken zurücklegen, siehe «Getreide» und «Öl und Fett aus Pflanzen».",
         "Stand auf der alten Packung «F1» oder «Hybrid», fallen die Nachkommen ganz verschieden aus. Hast du nichts anderes, säe sie trotzdem und nimm über die Jahre immer von den besten Pflanzen Samen. Samenfeste Sorten bekommst du durch Tausch.",
       ] },
       { titel: "Was Saatgut verdirbt", punkte: [
@@ -401,10 +451,11 @@ export default {
     ],
     achtung: [
       "Schmeckt ein selber nachgezogener Kürbis, eine Zucchetti oder Gurke bitter: sofort ausspucken und die ganze Frucht wegwerfen. Durch Einkreuzung von Zierkürbissen können Bitterstoffe (Cucurbitacine) entstehen, die schwere Vergiftungen machen und durch Kochen nicht verschwinden.",
-      "Farbig gebeiztes Saatgut aus alten Packungen nie essen und nicht an Tiere verfüttern.",
+      "Saatgut aus Tüten und Säcken, das rot, blau, grün oder rosa gefärbt ist, wurde mit Gift gegen Pilze und Frass behandelt (gebeizt). Säen ja, aber nie essen, nie mahlen, nie an Tiere verfüttern, und nach dem Säen Hände waschen.",
       "Iss nie das letzte Saatgut auf. Behalt von jeder Art eine Reserve für ein zweites Jahr zurück, falls eine Saat misslingt.",
     ],
     tipp: "Teil dein Saatgut auf zwei Orte auf, am besten gibst du einem Nachbarn die Hälfte und nimmst seine. Eine Maus, ein Wasserschaden oder ein schlechtes Jahr, und du bist froh darum.",
+    stichworte: ["Samen", "Samen finden", "Saatgut finden", "Setzgut", "keimen", "Keimprobe", "erstes Jahr", "Samen aus der Küche", "Samen trocknen", "nachziehen"],
   },
 
   "fruchtbarkeit-des-bodens": {
@@ -428,7 +479,7 @@ export default {
         "Binsen, Kriechender Hahnenfuss, Ackerschachtelhalm: nass oder verdichtet.",
         "Ein einzelnes Pflänzchen sagt nichts. Erst wenn eine Art in Mengen steht, kannst du ihr glauben.",
       ] },
-      { titel: "pH-Wert ohne Messgerät", text: "Der pH-Wert sagt, wie sauer oder kalkig ein Boden ist. Unter 7 ist sauer, über 7 kalkig. Die meisten Gemüse wollen 6 bis 7. Kalkprobe: Gib einen Schluck Essig auf eine Handvoll trockene Erde. Schäumt oder zischt es, ist Kalk drin und der pH liegt über 7. Passiert nichts, ist der Boden neutral bis sauer. Dann helfen die Zeigerpflanzen weiter. Zu saurer Boden: im Herbst wenig Holzasche geben oder kalken, falls du Kalk hast. Zu kalkiger Boden lässt sich kaum ändern; viel Kompost puffert, und du baust an, was Kalk mag (Kohl, Randen, Bohnen, Kräuter). Für Kartoffeln nie kalken." },
+      { titel: "pH-Wert ohne Messgerät", text: "Der pH-Wert sagt, wie sauer oder kalkig ein Boden ist. Unter 7 ist sauer, über 7 kalkig. Die meisten Gemüse wollen 6 bis 7. Kalkprobe: Gib einen Schluck Essig auf eine Handvoll trockene Erde. (Wie du Essig machst, steht in «Essig und Most».) Schäumt oder zischt es, ist Kalk drin und der pH liegt über 7. Passiert nichts, ist der Boden neutral bis sauer. Dann helfen die Zeigerpflanzen weiter. Zu saurer Boden: im Herbst wenig Holzasche geben oder kalken, falls du Kalk hast. Zu kalkiger Boden lässt sich kaum ändern; viel Kompost puffert, und du baust an, was Kalk mag (Kohl, Randen, Bohnen, Kräuter). Für Kartoffeln nie kalken." },
       { titel: "Zurückgeben, was du nimmst", punkte: [
         "Kompost: Grünes (Küchenabfall, Gras, Unkraut ohne Samen) und Braunes (Laub, Stroh, gehäckselte Äste) etwa halb und halb mischen. Feucht wie ein ausgedrückter Schwamm, luftig aufgeschichtet, mindestens 1 Meter breit und hoch. Nach 6 bis 12 Monaten ist er dunkel, krümelig und riecht nach Walderde. 2 bis 5 Liter pro Quadratmeter und Jahr.",
         "Mist: von Rind, Pferd, Schaf, Ziege, Kaninchen, Huhn. Ein halbes Jahr gelagert auf das Beet, oder frisch im Herbst einarbeiten. Hühnermist ist scharf, sparsam verwenden.",
@@ -447,7 +498,7 @@ export default {
         "Pflanzen der gleichen Familie erst nach 3 bis 4 Jahren wieder an die gleiche Stelle. Familien: Kohl mit Radiesli, Rettich und Senf; Kartoffeln mit Tomaten; Rüebli mit Sellerie, Pastinake und Petersilie; Bohnen mit Erbsen.",
         "Kein Beet bleibt nackt. Was im August leer wird, säst du mit Gründüngung ein: Phacelia, Senf (nicht vor Kohl), Klee, Wicken oder Winterroggen. Vor der Samenreife abhacken und liegen lassen. Eine Ecke lässt du ausreifen, das ist dein Saatgut fürs nächste Jahr.",
         "Nassen Boden nicht betreten und nicht bearbeiten. Probe: Eine Handvoll zusammendrücken und fallen lassen. Zerfällt sie, kannst du arbeiten. Bleibt sie ein Klumpen: warten.",
-        "Lockern mit der Grabgabel genügt meist. Tiefes Umgraben jedes Jahr bringt die Bodenschichten durcheinander. Nur schweren Lehm im Spätherbst grob umstechen und den Frost arbeiten lassen. Für einen Acker, der grösser ist als ein paar Beete, ersetzt ein Rind oder ein Pferd vor dem Pflug den Traktor, sonst zieht ihr ihn zu zweit.",
+        "Ein bestehendes Beet lockerst du mit der Grabgabel, das genügt meist. Wie du aus einer Wiese zum ersten Mal ein Beet machst, steht in «Neues Beet und Setzlinge». Tiefes Umgraben jedes Jahr bringt die Bodenschichten durcheinander. Nur schweren Lehm im Spätherbst grob umstechen und den Frost arbeiten lassen. Für einen Acker, der grösser ist als ein paar Beete, ersetzt ein Rind oder ein Pferd vor dem Pflug den Traktor, sonst zieht ihr ihn zu zweit.",
         "Giessen für den Boden: lieber selten und durchdringend als täglich ein wenig. Nach dem Giessen mit dem Finger prüfen, ob es eine Handbreit tief feucht ist. Hacken nach dem Regen bricht die Kruste und spart den nächsten Guss.",
       ] },
     ],
@@ -459,10 +510,11 @@ export default {
       "Nicht gärtnern auf Böden direkt an stark befahrenen Strassen, auf alten Deponien, Schiessplätzen oder Industriegelände. Schwermetalle siehst und schmeckst du nicht.",
     ],
     tipp: "Zähl die Regenwürmer in einem Spatenstich. Unter fünf: Der Boden hat Hunger. Über zehn: Du machst etwas richtig, auch wenn es sonst gerade nicht danach aussieht.",
+    stichworte: ["Dünger", "düngen", "Kompost", "Mist", "Humus", "Erde", "saurer Boden", "Fruchtfolge", "Acker", "Garten anlegen"],
   },
 
   "insekten-essen": {
-    kurz: "Heuschrecken, Grillen und Mehlwürmer sind fast pures Eiweiss und Fett. Sicher sind sie nur von sauberen Flächen und immer durchgegart. Wer auf Krebstiere allergisch ist, lässt sie ganz.",
+    kurz: "Heuschrecken, Grillen, Mehlwürmer und auch Weinbergschnecken sind Eiweiss, das überall herumkriecht. Sicher sind sie nur von sauberen Flächen und immer durchgegart. Wer auf Krebstiere allergisch ist, lässt sie ganz.",
     brauchst: ["Kescher, Tuch oder Glas mit Deckel", "Topf oder Pfanne", "Blech oder Gitter zum Trocknen", "Mörser oder zwei Steine", "dichtes Glas"],
     abschnitte: [
       { titel: "Erkennen und sicheres Sammeln", punkte: [
@@ -486,11 +538,20 @@ export default {
       { titel: "Haltbar: trocknen und Mehl mahlen", schritte: [
         "Koch die Insekten zuerst wie oben. Roh getrocknet verderben sie und bleiben unsicher.",
         "Breit sie in einer Lage auf einem Blech, Gitter oder Tuch aus.",
-        "Trockne sie bei milder Hitze: im Ofen bei 60 bis 90 Grad mit leicht offener Tür 2 bis 4 Stunden, auf dem Kachelofen, über der Glut mit Abstand oder an heissen Tagen in der prallen Sonne unter einem Fliegennetz, dann 1 bis 2 Tage.",
+        "Trockne sie bei milder Hitze: im Ofen mit leicht offener Tür 2 bis 4 Stunden (so warm, dass du die Hand nur kurz hineinhalten magst, aber nichts bräunt), auf dem Kachelofen, über der Glut mit Abstand oder an heissen Tagen in der prallen Sonne unter einem Fliegennetz, dann 1 bis 2 Tage.",
         "Fertig sind sie, wenn sie beim Drücken knacken und zerbröseln. Sind sie noch zäh oder biegsam: weiter trocknen.",
         "Ganz auskühlen lassen und in ein dichtes Glas füllen.",
         "Für Mehl: im Mörser oder zwischen zwei Steinen fein zerstossen. Grobe Teile absieben und nochmals mahlen.",
         "Misch das Mehl zu einem Zehntel bis einem Fünftel unter Brotteig, Suppe, Brei oder Fladen. So merkt man es kaum und das Essen bekommt Eiweiss.",
+      ] },
+      { titel: "Schnecken essen", text: "Schnecken sind keine Insekten, aber sie sind leichter zu fangen als alles andere: nach einem warmen Regen am Abend sammelst du in einer halben Stunde eine Mahlzeit. Am besten ist die Weinbergschnecke: ein kugeliges, hellbraunes Haus so gross wie ein kleiner Apfel oder eine Baumnuss mit Hülle, an Hecken, Waldrändern und in alten Gärten auf kalkigem Boden. Die kleineren Bänderschnecken (gelb oder rosa mit dunklen Bändern) gehen genauso, geben aber wenig her. Nacktschnecken lass liegen: Sie sind schleimig, bitter und schwer sauber zu bekommen. Fleisch aus dem Haus einer Weinbergschnecke ist etwa so gross wie ein Daumenglied; für eine Mahlzeit brauchst du pro Person 15 bis 20 Stück.", schritte: [
+        "Sammle nur Tiere mit unbeschädigtem Haus, die sich bei Berührung kräftig zurückziehen. Nichts von gespritzten Flächen, Strassenrändern oder aus Gärten, in denen blaue Schneckenkörner liegen.",
+        "Aushungern: Setz sie in eine Kiste oder einen Korb mit Luftlöchern und einem beschwerten Deckel (sie heben erstaunlich viel) und gib ihnen 5 bis 7 Tage nichts zu fressen, nur alle zwei Tage etwas Wasser zum Befeuchten. Schnecken fressen auch Giftpflanzen und Giftpilze; so leert sich der Darm. Kot täglich ausspülen.",
+        "Waschen: mehrmals in kaltem Wasser, bis es klar bleibt. Tote Tiere (hängen schlaff heraus, ziehen sich nicht zurück, riechen) wegwerfen.",
+        "In sprudelnd kochendes Wasser geben und 5 Minuten kochen. Abgiessen.",
+        "Mit einem spitzen Hölzchen oder einer Gabel aus dem Haus drehen. Das dunkle, weiche, gewundene Ende (die Eingeweide, zuhinterst im Haus) abschneiden und wegwerfen. Du isst den festen, hellen Fuss.",
+        "Schleim weg: die Stücke mit einer Handvoll Salz oder Holzasche oder einem Schuss Essig kräftig durchkneten und spülen, zwei- bis dreimal, bis nichts mehr schmiert.",
+        "Dann nochmals in frischem Wasser oder Suppe mindestens 1 Stunde leise kochen, bis sie weich sind, bei grossen Tieren bis 2 Stunden. Erst jetzt sind sie sicher und zart. Mit Kräutern, Knoblauch und Fett schmecken sie am besten.",
       ] },
       { titel: "Lagern ohne Strom", text: "Nur gekochte und danach knackend trockene Tiere lagern. Insekten sind fettreich, und das Fett wird mit Wärme, Licht und Feuchte ranzig. Riecht es kratzig, nach altem Öl oder muffig, oder siehst du Schimmel oder Gespinste: nicht mehr essen.", tabelle: { kopf: ["Methode", "So geht es", "Hält etwa"], zeilen: [
         ["Getrocknet, ganz", "dichtes Glas, kühl, dunkel, trocken", "mehrere Monate"],
@@ -498,16 +559,17 @@ export default {
         ["Geröstet in Fett", "Essen für heute, kein Vorrat", "1 bis 2 Tage, kühl"],
         ["Lebend (Mehlwürmer)", "in der Kleiekiste weiterfüttern und nach Bedarf ernten", "solange die Zucht läuft"],
       ] } },
-      { titel: "Nährwert und eigene Zucht", text: "Getrocknete Heuschrecken, Grillen und Mehlwürmer bestehen grob zur Hälfte aus Eiweiss, dazu kommt reichlich Fett. Eine Handvoll ersetzt ein Stück Fleisch. Wild gesammelt ist es mühsam: Für eine Mahlzeit bist du eine bis zwei Stunden auf der Wiese. Verlässlicher ist eine Mehlwurmzucht: eine glatte Kiste mit handhoch Kleie oder Haferflocken, ab und zu ein Stück Rüebli oder Apfel für die Feuchte, Zimmerwärme, Luftlöcher. Aus ein paar hundert Würmern werden Käfer, die Eier legen; nach 3 bis 4 Monaten erntest du die nächste Generation. Schimmlige Futterreste sofort entfernen." },
+      { titel: "Nährwert und eigene Zucht", text: "Getrocknete Heuschrecken, Grillen und Mehlwürmer bestehen grob zur Hälfte aus Eiweiss, dazu kommt reichlich Fett. Eine Handvoll ersetzt ein Stück Fleisch. Wild gesammelt ist es mühsam: Für eine Mahlzeit bist du eine bis zwei Stunden auf der Wiese. Verlässlicher ist eine Mehlwurmzucht: eine glatte Kiste mit handhoch Kleie, Getreideschrot oder alten Haferflocken, ab und zu ein Stück Rüebli oder Apfel für die Feuchte, Zimmerwärme, Luftlöcher. Aus ein paar hundert Würmern werden Käfer, die Eier legen; nach 3 bis 4 Monaten erntest du die nächste Generation. Schimmlige Futterreste sofort entfernen." },
     ],
     achtung: [
-      "Wer auf Krebstiere (Crevetten, Krebse), Weichtiere oder Hausstaubmilben allergisch ist, kann auf Insekten genauso reagieren, bis zum allergischen Schock. Dann nicht essen. Zeichen: Kribbeln im Mund, Schwellung von Lippen und Hals, Ausschlag, Atemnot. Atemnot ist ein Notfall, siehe Kapitel «Medizin».",
+      "Wer auf Krebstiere (Crevetten, Krebse), Weichtiere oder Hausstaubmilben allergisch ist, kann auf Insekten genauso reagieren, bis zum allergischen Schock. Dann nicht essen. Zeichen: Kribbeln im Mund, Schwellung von Lippen und Hals, Ausschlag, Atemnot. Atemnot ist ein Notfall, siehe «Atemwege».",
       "Nie roh essen, auch keine einzelnen. Wilde Insekten können Wurmlarven und Durchfallkeime tragen.",
       "Keine Tiere von gespritzten Flächen und keine, die du tot gefunden hast.",
       "Behaarte Raupen nie anfassen. Die Haare des Eichen- und des Pinien-Prozessionsspinners lösen schwere Hautausschläge und Atemnot aus, auch wenn sie nur durch die Luft fliegen.",
-      "Schnecken sind keine Insekten und brauchen eine eigene, gründlichere Behandlung. Nie roh.",
+      "Schnecken nie roh und nie nur kurz angebraten essen: Sie können Wurmlarven und Durchfallkeime tragen, und im Darm steckt, was sie gefressen haben. Immer aushungern, ausnehmen und lange kochen wie oben. Nach dem Anfassen lebender Schnecken Hände waschen. In normalen Zeiten war die Weinbergschnecke vielerorts geschützt.",
       "Lass die hügelbauenden Roten Waldameisen (Haufen nie aufgraben) und den Hirschkäfer in Ruhe. Sie sind selten, und die Ameisen halten den Wald gesund.",
     ],
     tipp: "Der Kopf isst mit. Röste sie richtig knusprig, salz sie gut und denk an Chips statt an Käfer. Nach dem dritten Stück ist es nur noch Znüni.",
+    stichworte: ["Heuschrecken", "Würmer", "Mehlwürmer", "Maden", "Käfer", "Schnecken", "Weinbergschnecke", "Eiweiss", "Hunger", "Notnahrung"],
   },
 };

@@ -49,25 +49,39 @@ export default {
       'Liegt der Platz auf Land, das jemand nutzt (Weide, Holzschlag, Alp): frag, bevor du baust. Gute Nachbarschaft ist mehr wert als der beste Platz.',
     ],
     tipp: 'Setz dich fünf Minuten an den Platz, bevor du baust. Wo es zieht, tropft oder krabbelt, merkst du im Sitzen. Tiere machen das auch so, und die schlafen jede Nacht draussen.',
+    stichworte: ['Lagerplatz', 'wo schlafen', 'Platz suchen', 'zelten', 'biwakieren', 'Steinschlag', 'Hochwasser', 'windgeschützt', 'übernachten'],
   },
 
   'notunterschlupf': {
     kurz: 'Ein Notunterschlupf muss drei Dinge tun: dich vom kalten Boden trennen, Wind abhalten und Nässe fernhalten. Er soll klein sein wie ein Schlafsack, nicht gross wie ein Zelt.',
     brauchst: ['Eine Stange, gut anderthalbmal so lang wie du', 'Viele Äste als Rippen', 'Riesige Mengen trockenes Laub, Reisig, Farn oder Gras', 'Wenn vorhanden: Plane, Rettungsdecke, Schnur'],
     schritte: [
+      'Zuerst schauen, ob schon etwas steht: Haus, Stall, Heuschober, Hütte, Unterstand, Auto. Ist so etwas in etwa einer halben Stunde sicher zu erreichen, geh dorthin. Jedes Dach ist besser als die beste Laubhütte.',
+      'Zeit prüfen: Eine Laubhütte braucht ungeübt 2 bis 4 Stunden. Streck den Arm aus und halt die Hand quer zwischen Sonne und Horizont: Jede Fingerbreite ist etwa eine Viertelstunde, eine Hand eine Stunde. Passen weniger als zwei Hände dazwischen, bau keine Hütte mehr, sondern mach, was unter «Wenn es schnell gehen muss» steht.',
       'Platz wählen: trocken, windgeschützt, nichts Totes über dir. Siehe «Standortwahl».',
       'Zuerst das Bett: eine Schicht Laub, Reisig oder Tannenäste, zusammengedrückt noch so dick wie deine Hand lang ist, etwas länger und breiter als du.',
       'Firststange auflegen: ein Ende auf eine Astgabel, einen Baumstrunk oder zwei gekreuzte Stöcke in Hüfthöhe, das andere Ende auf den Boden, mit der Seite zum Wind oder dem Fussende in den Wind.',
       'Probe liegen: Zwischen dir und der Stange soll gerade eine Handbreit Platz sein. Füsse am tiefen Ende.',
       'Äste als Rippen dicht an dicht beidseitig schräg an die Stange lehnen, wie ein Fischgerippe. Darüber dünnes Reisig, damit das Laub nicht durchfällt.',
-      'Laub, Farn, Gras, Moos darüberhäufen, bis die Schicht überall mindestens so dick ist wie dein Arm lang. Mehr ist besser.',
+      'Laub, Farn, Gras, Moos darüberhäufen, bis die Schicht überall mindestens so dick ist wie dein Arm lang. Mehr ist besser. Für aussen darf das Laub nass sein, es hält den Wind trotzdem ab.',
       'Ein paar Äste obendrauf legen, damit der Wind das Laub nicht wegträgt.',
-      'Innen mit trockenem Laub ausstopfen, hineinkriechen und den Eingang mit Rucksack oder einem Laubhaufen verschliessen.',
+      'Innen mit trockenem Material ausstopfen, hineinkriechen und den Eingang mit Rucksack oder einem Laubhaufen verschliessen.',
     ],
     abschnitte: [
       {
+        titel: 'Wenn alles Laub nass ist',
+        punkte: [
+          'Im Herbst und nach Regen ist das die Regel. Aussen aufs Dach kommt das nasse Laub trotzdem, nur dicker.',
+          'Innen und fürs Bett brauchst du Trockenes. Such es dort, wo der Regen nicht hinkommt: die untersten, dürren Äste und die Nadelstreu direkt am Stamm dichter Fichten, dürres Gras und Farn unter Felsvorsprüngen, Heu aus einem Schober.',
+          'Findest du nichts Trockenes: Nimm frische Tannen- oder Fichtenäste fürs Bett, viele Lagen, bis sie zusammengedrückt handlang dick sind. Sie sind aussen feucht, saugen sich aber nicht voll und halten dich vom Boden weg.',
+          'Leg zwischen dich und feuchtes Material alles, was dicht ist: Plane, Rettungsdecke, Abfallsack, Regenjacke.',
+          'Nasses Laub direkt am Körper kühlt dich aus. Lieber eine enge Hütte mit Tannästen innen als eine weiche mit nassem Laub.',
+        ],
+      },
+      {
         titel: 'Wenn es schnell gehen muss',
         punkte: [
+          'Im Auto: Es hält Wind und Regen ab, wärmt aber nicht. Stopf Kleider, Zeitungen, Fussmatten und Sitzbezüge um dich, setz dich auf den Rücksitz, lass ein Fenster einen Fingerbreit offen. Den Motor zum Heizen laufen zu lassen, ist gefährlich: Abgas kann in den Wagen ziehen.',
           'Anziehen, was du hast: Mütze, Kapuze, trockene Schicht direkt auf die Haut, Nasses darüber oder aus.',
           'Rettungsdecke eng um den Körper wickeln, unter der Jacke oder darüber, auch über den Kopf. Sie hält Wind und Nässe ab.',
           'Auf den Rucksack, ein Seil, Äste oder einen Laubhaufen sitzen, nie auf nackten Boden oder Schnee.',
@@ -78,7 +92,27 @@ export default {
       },
       {
         titel: 'Mit Plane oder Rettungsdecke',
-        text: 'Spann eine Schnur hüfthoch zwischen zwei Bäume, leg die Plane darüber und beschwer beide Seiten am Boden mit Steinen oder Ästen: Das gibt ein niedriges Dach wie ein umgedrehtes V. Oder befestige nur eine Kante an der Schnur und zieh die andere zum Boden, mit dem Rücken zum Wind. Je flacher und tiefer, desto wärmer. In die Ecken der Plane einen kleinen Stein einschlagen und die Schnur darum knoten, dann reisst nichts aus. Die Unterlage aus Laub oder Reisig brauchst du trotzdem.',
+        punkte: [
+          'Giebeldach (umgedrehtes V): Spann eine Schnur hüfthoch zwischen zwei Bäume, leg die Plane mit der Mitte darüber und zieh beide Seiten schräg zum Boden. Ränder mit Steinen oder Ästen beschweren oder abspannen. Hält Regen von beiden Seiten ab, ist eng und warm. Kein Feuer davor: zu nah an der Plane.',
+          'Pultdach (eine schräge Fläche): Nur eine Kante der Plane an der Schnur festmachen, die andere zum Boden ziehen und beschweren, mit dem Rücken zum Wind. Vorne offen. Das ist der Aufbau, vor dem ein Feuer brennen kann, siehe nächster Abschnitt.',
+          'Je flacher und tiefer, desto wärmer. Du musst nur liegen und dich umdrehen können.',
+          'Stein-Knoten für Planen ohne Ösen: Leg einen Kiesel, so gross wie eine Baumnuss, von innen in die Ecke der Plane, wickle die Plane darum wie um ein Bonbon und knote die Schnur hinter dem Stein fest um den Hals. So reisst nichts aus. Das geht auch mitten in der Fläche und mit einem Tannzapfen oder einem Knäuel Gras.',
+          'Rettungsdecken reissen leicht ein, wenn sie flattern. Nur mit Stein-Knoten befestigen, straff spannen, nie Löcher stechen.',
+          'Die Unterlage aus Laub oder Reisig brauchst du trotzdem.',
+        ],
+      },
+      {
+        titel: 'Schrägdach mit Feuer davor',
+        schritte: [
+          'Das ist der Bau für kalte Nächte, wenn du Feuer machen kannst. Mit Plane steht er in einer Stunde, aus Ästen und Laub in drei bis vier. Zuerst das Brennholz für die Nacht sammeln, dann bauen.',
+          'Zwei Bäume suchen, die gut eine Körperlänge auseinanderstehen, so dass die Rückseite des Dachs zum Wind zeigt. Dazwischen auf Hüft- bis Brusthöhe eine armdicke Querstange binden oder in Astgabeln legen.',
+          'Dach: Plane an die Querstange binden und hinten am Boden beschweren. Ohne Plane: alle Handbreit eine Stange schräg an die Querstange lehnen, etwa so schräg wie eine steile Treppe, darauf quer dünne Äste, dann Tannäste von unten nach oben wie Schuppen und zuletzt armdick Laub.',
+          'Die beiden Seiten mit Ästen und Laub schliessen, sonst zieht es durch.',
+          'Bett unter dem Dach bauen, längs zur offenen Seite, handlang dick. Vorne einen armdicken Stamm als Bettkante hinlegen: Er hält Laub und Schlafsack vom Feuer fern.',
+          'Feuerstelle anlegen: zwei grosse Schritte vor der Dachkante, Boden bis auf die Erde freigekratzt. Mach das Feuer lang statt rund, so lang wie dein Körper, dann wärmt es dich von Kopf bis Fuss.',
+          'Reflektorwand: einen Schritt hinter dem Feuer vier Pfähle einschlagen, je zwei mit einer Handbreit Abstand, und dazwischen grüne, armdicke Stämme knie- bis hüfthoch aufstapeln. Sie wirft die Wärme unter dein Dach.',
+          'Für die Nacht gilt die Regel aus «Feuerstellen bauen»: Flammen nur, solange jemand wacht. Sonst herunterbrennen lassen und die Glut mit Asche decken, nur bei Windstille und nie bei Trockenheit.',
+        ],
       },
       {
         titel: 'Im Schnee',
@@ -94,11 +128,13 @@ export default {
     ],
     achtung: [
       'Zeichen der Unterkühlung: starkes Zittern, lallende Sprache, Stolpern, Gleichgültigkeit. Wer noch zittert und klar ist: vor Wind schützen, trocken einpacken, warm und süss trinken lassen. Wer aufhört zu zittern, schläfrig oder verwirrt wird, ist in Lebensgefahr: flach lagern, so wenig wie möglich bewegen, nicht reiben, dick einpacken, trinken nur, wenn er wach ist und sicher schluckt. Jemand bleibt bei ihm und achtet auf die Atmung. Mehr im Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
-      'Kein offenes Feuer in oder direkt vor einer Laubhütte. Sie brennt wie Zunder.',
+      'Kein Feuer in oder vor einer Laubhütte: Sie brennt wie Zunder. Abstand zum Feuer mindestens 3 grosse Schritte, auch für Zelt, Schlafsack und alles aus Kunstfaser. Nur vor dem offenen Schrägdach aus Stangen oder Plane sind es 2 grosse Schritte bis zur Dachkante, das Bett liegt dahinter.',
+      'Eine Plane über einem Feuer schmilzt oder brennt in Sekunden. Funkenwerfer wie Fichte und Lärche brennen Löcher hinein: vor der Plane Laubholz verbrennen.',
       'In Schneehöhle und Schneegraben nie einen Kocher zum Heizen laufen lassen und das Lüftungsloch offen halten: Gefahr durch Kohlenmonoxid und Sauerstoffmangel. Siehe Kapitel «Feuer» unter «Heizen in Unterkünften».',
       'Schneehöhlen nicht in Lawinenhänge und nicht unter Wächten (überhängende Schneekanten am Grat) graben.',
     ],
     tipp: 'Wenn du denkst, die Laubschicht sei dick genug, hol noch einmal so viel. Eine Laubhütte ist ein Schlafsack aus Wald, und niemand hat sich je über einen zu dicken Schlafsack beklagt.',
+    stichworte: ['Nacht draussen', 'Biwak', 'Laubhütte', 'Plane', 'Blache', 'Rettungsdecke', 'frieren', 'kalt', 'im Auto schlafen', 'Schneehöhle'],
   },
 
   'langzeitunterkunft': {
@@ -113,7 +149,7 @@ export default {
         tabelle: {
           kopf: ['Bau', 'Aufwand', 'Stärke', 'Schwäche'],
           zeilen: [
-            ['Schrägdach mit Feuer davor', '1 bis 2 Tage', 'schnell, einfach', 'vorne offen, viel Holz'],
+            ['Schrägdach mit Feuer davor', '1 Stunde bis 1 Tag', 'schnell, einfach', 'vorne offen, viel Holz'],
             ['Stangenzelt mit Plane', '1 bis 2 Tage', 'Feuer innen möglich', 'braucht grosse Plane'],
             ['Erdhütte am Hang', '1 bis 2 Wochen', 'sehr warm', 'Feuchte, Hangwasser'],
             ['Blockhütte', 'viele Wochen', 'dauerhaft, dicht', 'Axt, Säge, viel Holz'],
@@ -136,12 +172,12 @@ export default {
         titel: 'Reihenfolge beim Bauen',
         schritte: [
           'Platz wählen und einen Tag lang beobachten: Sonne, Wind, Wasser. Siehe «Standortwahl».',
-          'Ein einfaches Notdach aufstellen, damit du und dein Material trocken bleiben.',
+          'Ein einfaches Notdach aufstellen, damit du und dein Material trocken bleiben. Die Anleitung für das Schrägdach mit Feuer davor steht unter «Notunterschlupf».',
           'Boden ebnen, Graben ziehen, Steine für das Fundament legen.',
           'Tragwerk bauen: Eckpfosten, Firststange, Sparren. Alles Tragende mindestens armdick.',
           'Dach decken, bevor du die Wände fertig machst. Unter einem Dach arbeitet es sich bei jedem Wetter.',
           'Wände schliessen, Fugen stopfen, Tür einsetzen.',
-          'Ofen oder Feuerstelle mit Abzug einrichten, dann Schlafplätze, Gestelle, Holzlager.',
+          'Ofen oder Feuerstelle mit Abzug einrichten, dann Schlafplätze, Gestelle, Holzlager. Steht schon ein Ofen da: zuerst prüfen, wie es unter «Heizen in Unterkünften» steht.',
         ],
       },
       {
@@ -163,6 +199,7 @@ export default {
       'Eine leere Hütte gehört trotzdem jemandem, oder jemand zählt auf sie. Such Schutz, wenn du ihn brauchst, aber frag im nächsten Hof oder Dorf nach, hinterlass sie ordentlich und ersetz, was du verbraucht hast.',
     ],
     tipp: 'Bau klein und verbessere jeden Tag eine Sache: heute eine Fuge, morgen ein Haken, übermorgen ein Tablar. Eine Hütte wird nie fertig, aber jede Woche gemütlicher.',
+    stichworte: ['Hütte bauen', 'Haus', 'Alphütte', 'Stall', 'Blockhaus', 'wohnen', 'überwintern', 'Winterquartier', 'verlassenes Haus'],
   },
 
   'dach-und-isolierung': {
@@ -225,6 +262,7 @@ export default {
       'Altes Heu und Laub aus Ställen kann schimmlig sein und Mäusekot enthalten. Beim Einbringen nicht einatmen, Tuch vor Mund und Nase.',
     ],
     tipp: 'Giess einen Becher Wasser oben aufs fertige Dach und schau innen zu, wo es herauskommt. Besser jetzt ein nasser Finger als um drei Uhr nachts ein nasser Nacken.',
+    stichworte: ['Dach undicht', 'es tropft', 'dämmen', 'isolieren', 'kalte Hütte', 'Rinde', 'Stroh', 'Schnee auf dem Dach', 'feucht'],
   },
 
   'tueren-und-fenster': {
@@ -288,6 +326,7 @@ export default {
       'Scherben von altem Glas: Ränder mit Klebeband oder Stoff einfassen, bevor du es anfasst.',
     ],
     tipp: 'Zünd drinnen ein Räucherstäbchen, einen glimmenden Span oder eine Kerze an und geh damit langsam der Wand entlang. Wo der Rauch tanzt, zieht es. Dort stopfst du Moos hinein, und der Abend wird zwei Grad wärmer.',
+    stichworte: ['Eingang', 'es zieht', 'Zugluft', 'Durchzug', 'lüften', 'Scharnier', 'Fensterglas', 'abdichten', 'Kondenswasser'],
   },
 
   'schlafplaetze': {
@@ -334,11 +373,12 @@ export default {
     ],
     achtung: [
       'Wer nachts stark zittert und nicht mehr warm wird, bleibt nicht liegen: aufstehen, bewegen, essen, warm trinken, Unterlage und Hülle verbessern. Warnzeichen der Unterkühlung stehen unter «Notunterschlupf».',
-      'Schlafplatz mindestens zwei grosse Schritte vom offenen Feuer. Funken brennen Löcher in Kunstfasern, und Schlafsäcke schmelzen in Sekunden.',
+      'Abstand zum Feuer: Schlafsack, Zelt und Laubbett mindestens drei grosse Schritte. Nur im offenen Unterstand aus Stangen oder Plane darf das Feuer zwei grosse Schritte vor der Dachkante brennen, das Bett liegt dahinter. Funken brennen Löcher in Kunstfasern, und Schlafsäcke schmelzen in Sekunden. Flammen brennen nur, solange jemand wacht, siehe «Feuerstellen bauen».',
       'Heisse Steine nur in ein Tuch gewickelt und so warm, dass du sie in der Hand halten kannst. Kunstfaser schmilzt, und im Schlaf merkst du Verbrennungen zu spät.',
       'Zecken können Borreliose und Hirnhautentzündung (FSME) übertragen. Zecke so bald wie möglich hautnah fassen und gerade herausziehen, Stelle einige Wochen beobachten: Wächst dort ein roter Ring oder kommt Fieber, hat die Zecke etwas übertragen. Ohne Antibiotikum kannst du nur schonen, viel trinken und das Fieber begleiten, siehe Kapitel «Medizin» unter «Fieber und Entzündung». Darum zählt das tägliche Absuchen.',
     ],
     tipp: 'Faustregel der alten Hasen: doppelt so viel unter dir wie über dir. Wenn du frierst, greif zuerst nach mehr Laub fürs Bett, nicht nach der zweiten Decke.',
+    stichworte: ['Bett', 'Matratze', 'schlafen', 'frieren in der Nacht', 'kalte Füsse', 'Schlafsack', 'Unterlage', 'Zecken', 'Bettflasche'],
   },
 
   'hygiene-im-lager': {
@@ -363,19 +403,28 @@ export default {
           'Nach jedem Geschäft eine Handvoll Erde oder Holzasche darüberstreuen. Das hält Fliegen und Geruch ab.',
           'Eine Stange quer über zwei Astgabeln als Sitzbalken und ein Sichtschutz machen es bequemer.',
           'Ist der Graben bis eine Handbreit unter den Rand voll: zuschütten, festtreten, markieren, einen neuen graben.',
-          'Daneben eine Handwaschstelle einrichten: aufgehängte Flasche mit kleinem Loch im Deckel, Seife an einer Schnur.',
+          'Daneben eine Handwaschstelle einrichten: aufgehängte Flasche mit kleinem Loch im Deckel, Seife an einer Schnur. Keine Seife mehr? Ein Becher Holzasche tut es auch, und wie du Seife selbst machst, steht unter «Seife und Lauge».',
         ],
       },
       {
         titel: 'Hände und Körper',
         punkte: [
           'Hände waschen nach der Latrine, vor dem Kochen und Essen, nach dem Ausnehmen von Tieren und vor dem Versorgen von Wunden.',
-          'Mit Seife und fliessendem Wasser, etwa 20 Sekunden reiben, auch zwischen den Fingern und unter den Nägeln. Nägel kurz halten.',
+          'Mit Seife und Wasser, das läuft: aus der Handwaschflasche, oder jemand giesst es dir aus einem Becher über die Hände. Nicht alle in derselben Schüssel. So lange reiben, bis du langsam auf 20 gezählt hast, auch zwischen den Fingern und unter den Nägeln. Nägel kurz halten.',
           'Ohne Seife: Hände nass machen, mit kalter Holzasche gründlich reiben, gut abspülen. Asche trocknet die Haut aus, darum nur als Notlösung.',
           'Täglich waschen, auch nur mit einem Lappen und einem Becher warmem Wasser: Achseln, Schritt, Gesäss, Füsse.',
           'Füsse jeden Abend trocknen, lüften und auf Blasen und Risse ansehen. Socken wechseln und am Körper oder am Feuer trocknen.',
           'Zähne täglich putzen. Ohne Bürste: ein frisches Hasel- oder Weidenzweiglein am Ende weichkauen und damit bürsten, mit sauberem Wasser spülen.',
           'Kleine Wunden sofort mit sauberem Wasser ausspülen und abdecken. Im Lager entzündet sich alles schneller.',
+        ],
+      },
+      {
+        titel: 'Monatsblutung und Windeln',
+        punkte: [
+          'Binden: mehrere Lagen Baumwollstoff (altes Frotteetuch, Flanell), handlang zugeschnitten. Nach Gebrauch kalt einweichen, waschen, 10 Minuten kochen und an der Sonne ganz trocknen.',
+          'Windeln: Baumwolltücher, zum Dreieck gefaltet. Stuhl in die Latrine, Tuch kalt ausspülen, 10 Minuten kochen und sonnen. Den Po bei jedem Wechseln mit lauwarmem Wasser waschen und trocknen.',
+          'Einweich- und Spülwasser kommt in die Latrine oder weit weg vom Bach, nie an die Wasserstelle. Danach Hände waschen.',
+          'Wie du Binden und Windeln nähst und wie du ohne gekaufte Seife wäschst, steht unter «Seife und Lauge».',
         ],
       },
       {
@@ -406,5 +455,6 @@ export default {
       'Eine Latrine oberhalb der Wasserstelle vergiftet früher oder später das Trinkwasser, auch durch den Boden hindurch.',
     ],
     tipp: 'Häng die Seife an eine Schnur direkt neben den Weg von der Latrine zurück. Was man mit der Nase fast berührt, vergisst man nicht, und der ganze Trupp bleibt gesund.',
+    stichworte: ['WC', 'Toilette', 'Klo', 'Plumpsklo', 'Händewaschen', 'Zähne putzen', 'Periode', 'Menstruation', 'Windeln', 'Abfall'],
   },
 };

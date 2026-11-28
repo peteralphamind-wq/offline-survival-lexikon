@@ -60,6 +60,7 @@ export default {
       'Im Gebirge kann es auch ohne Vorwarnung gewittern, weil der Berg dir die Sicht auf die Wolken dahinter nimmt.',
     ],
     tipp: 'Schau beim Frühstück an den Himmel und dann wieder beim Znüni. Nicht die Wolke ist die Nachricht, sondern der Unterschied zwischen den zwei Blicken.',
+    stichworte: ['Regen kommt', 'Gewitter', 'Blitz', 'Donner', 'Himmel', 'Wetter vorhersagen', 'Sturm', 'schlechtes Wetter', 'Unwetter'],
   },
 
   'windrichtung-und-luftdruck': {
@@ -124,6 +125,7 @@ export default {
       'Föhn lässt im Frühling den Schnee schnell nass werden. Die Lawinengefahr steigt dann im Lauf des Tages stark.',
     ],
     tipp: 'Finger nass machen und in die Luft halten funktioniert tatsächlich: Die kalte Seite ist die, von der der Wind kommt. Sieht nach Pfadfinder aus, ist aber Physik.',
+    stichworte: ['Föhn', 'Bise', 'Sturm', 'Westwind', 'Wetterumschlag', 'Wetter vorhersagen', 'Windchill', 'kalter Wind'],
   },
 
   'barometer-aus-einer-flasche': {
@@ -177,6 +179,7 @@ export default {
       'Bei Frost gefriert das Wasser und sprengt Glas und Flasche. Im Winter frostfrei aufstellen.',
     ],
     tipp: 'Führ eine Woche lang eine kleine Strichliste: Stand am Morgen, Wetter am Nachmittag. Danach weisst du, was deine Flasche kann und wo sie flunkert. Die meisten flunkern vor allem, wenn jemand den Ofen einheizt.',
+    stichworte: ['Wetterglas', 'Luftdruck messen', 'Wetter vorhersagen', 'selber bauen', 'Regen kommt', 'Wetterstation'],
   },
 
   'tierverhalten-als-wetterindikator': {
@@ -227,6 +230,7 @@ export default {
       'Dass Tiere ruhig sind, ist kein Beweis für sicheres Wetter. Gewitter in den Bergen kommen auch, wenn die Kühe friedlich grasen.',
     ],
     tipp: 'Das zuverlässigste Wettertier ist der alte Älpler, der vor der Hütte in den Himmel schaut und «hm» sagt. Frag ihn. Er hat vierzig Sommer Messreihe im Kopf.',
+    stichworte: ['Schwalben', 'Wetterfrosch', 'Tannzapfen', 'Wetterzeichen', 'Regen kommt', 'Wetter vorhersagen', 'Bauernregel', 'Tiere'],
   },
 
   'saisonale-vorhersagen': {
@@ -292,5 +296,6 @@ export default {
       'Die Jahreszeiten sind in den letzten Jahrzehnten wärmer geworden und Extreme häufiger. Alte Erfahrungswerte für Schneegrenze, Frostdaten und Gletscherwege stimmen nicht mehr überall.',
     ],
     tipp: 'Die einzige Bauernregel, die immer stimmt: «Kräht der Hahn auf dem Mist, ändert sich das Wetter oder es bleibt, wie es ist.» Alle anderen behandelst du mit freundlichem Misstrauen.',
+    stichworte: ['Bauernregeln', 'Eisheilige', 'Jahreszeiten', 'Frost', 'erster Schnee', 'Winter', 'Wetter planen', 'Hundertjähriger Kalender', 'Schafskälte'],
   },
 };

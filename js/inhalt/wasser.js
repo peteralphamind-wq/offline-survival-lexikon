@@ -6,7 +6,9 @@ export default {
       {
         titel: 'Wo du zuerst suchst',
         punkte: [
-          'Dorf- und Wanderwegbrunnen: Laufbrunnen, die aus einer Quelle am Hang gespeist werden, fliessen auch ohne Strom weiter. Ob das Wasser gut ist, prüft aber niemand mehr: Behandle es zur Sicherheit.',
+          'Sofortreserve im Haus: Steht ein Haus in der Nähe, ist dort an Tag 1 das schnellste Wasser. Der Boiler (der grosse Warmwassertank in Keller, Bad oder Küche) fasst oft 100 bis 300 Liter, der Spülkasten der Toilette gut 6 Liter. Wie du es herausholst, steht unten.',
+          'Dorf- und Wanderwegbrunnen: Laufbrunnen, die aus einer Quelle am Hang gespeist werden, fliessen auch ohne Strom weiter. Ob das Wasser gut ist, prüft aber niemand mehr: Behandle es zur Sicherheit. Ein Schild «Kein Trinkwasser» heisst: Dieses Wasser wurde schon früher nicht kontrolliert. Trinken kannst du es trotzdem, aber nur abgekocht.',
+          'Zisternen und Regenfässer bei Alphütten, Ställen und Gärten: gesammeltes Dachwasser. Gut zum Waschen, zum Trinken abkochen.',
           'Quellen: Dort, wo das Wasser direkt aus dem Hang oder Fels kommt, ist es am saubersten. Je näher am Austritt, desto besser.',
           'Bäche: Geh so weit hinauf wie möglich, über Alpweiden, Hütten und Wege. Nimm das Wasser dort, wo es schnell fliesst, nicht aus stillen Becken.',
           'Regen: Mit Plane, Jacke oder Dach auffangen. Vom Dach die ersten Minuten ablaufen lassen, die spülen Staub und Vogelkot weg.',
@@ -32,6 +34,16 @@ export default {
         ],
       },
       {
+        titel: 'Wasser aus einem verlassenen Haus',
+        punkte: [
+          'Boiler: Zuerst den Hahn am Kaltwasser-Zulauf zudrehen (das Rohr, das unten in den Tank führt), damit kein Schmutz nachläuft. Dann den kleinen Ablasshahn ganz unten am Tank öffnen und ein Gefäss darunterhalten. Läuft nichts, irgendwo im Haus einen Warmwasserhahn aufdrehen: Der Tank braucht Luft von oben.',
+          'Die ersten Liter sind oft trüb vom Kalk am Tankboden. Stehen lassen, das Klare abgiessen.',
+          'Spülkasten: Deckel abheben und mit einer Tasse schöpfen. Nur aus dem Kasten, nie aus der Schüssel. Ist das Wasser blau oder grün gefärbt oder hängt ein Reinigerstein im Kasten: nur zum Waschen brauchen.',
+          'Leitungen: Den tiefsten Hahn im Haus öffnen (Keller, Waschküche) und oben einen zweiten, dann läuft aus, was noch in den Rohren steht.',
+          'Alles Wasser, das tage- oder wochenlang gestanden hat, abkochen, siehe «Kochen».',
+        ],
+      },
+      {
         titel: 'Was du stehen lässt',
         punkte: [
           'Wasser unterhalb von Siedlungen, Strassen, Feldern, Fabriken und Deponien.',
@@ -48,6 +60,7 @@ export default {
       'Wer Durst hat und nur fragliches Wasser findet: Behandeln, so gut es geht, und trinken. Verdursten ist schneller gefährlich als ein Durchfall.',
     ],
     tipp: 'Trink dich an jeder guten Wasserstelle satt, bevor du die Flaschen füllst. Der beste Wassertank ist der eigene Bauch, und der drückt nicht auf die Schultern.',
+    stichworte: ['Durst', 'trinken', 'Wasser suchen', 'Quelle', 'Bach', 'Brunnen', 'Boiler', 'Spülkasten', 'Schnee schmelzen', 'kein Trinkwasser'],
   },
 
   'filtern-und-reinigen': {
@@ -113,11 +126,12 @@ export default {
       'Durchfall: sofort viel trinken, in kleinen Schlucken, mit etwas Salz und Zucker. Ernst wird es, wenn er nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag), bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung. Säuglinge, Kleinkinder, Schwangere und alte Menschen trocknen am schnellsten aus. Was du dann tun kannst, steht im Kapitel «Medizin» unter «Verdauung und Magen».',
     ],
     tipp: 'Wenn du kannst, mach zwei Dinge hintereinander: erst filtern, dann kochen oder chloren. Hosenträger und Gürtel. Dein Darm dankt es dir.',
+    stichworte: ['Wasser sauber machen', 'trinkbar', 'Javel', 'Chlor', 'Tabletten', 'Keime', 'trübes Wasser', 'dreckiges Wasser', 'Durchfall vom Wasser', 'entkeimen'],
   },
 
   'kochen': {
     kurz: 'Sprudelnd kochen macht Wasser sicher: Bakterien, Viren und Parasiten überleben das nicht. Es ist die verlässlichste Methode, wenn du Feuer hast.',
-    brauchst: ['Feuer oder Kocher', 'Hitzefester Topf', 'Tuch zum Vorfiltern', 'Sauberes Gefäss mit Deckel'],
+    brauchst: ['Feuer oder Kocher', 'Topf, Pfanne oder zur Not eine ausgebrannte Konservendose', 'Tuch zum Vorfiltern', 'Sauberes Gefäss mit Deckel'],
     schritte: [
       'Trübes Wasser zuerst durch ein Tuch giessen oder stehen lassen, bis sich der Schmutz gesetzt hat.',
       'Wasser aufkochen, bis grosse Blasen aufsteigen, die auch beim Umrühren nicht aufhören.',
@@ -127,13 +141,28 @@ export default {
     ],
     abschnitte: [
       {
+        titel: 'Kein Topf? Hier findest du einen',
+        punkte: [
+          'In jedem Haus, jeder Alphütte und jedem Wohnwagen: Kochtopf, Bratpfanne, Wasserkessel, Guss- oder Emailgeschirr in der Küche. Nimm den grössten Topf mit Deckel, den du tragen kannst, er ist ab jetzt eines deiner wichtigsten Dinge.',
+          'Griffe und Deckelknöpfe aus Plastik schmelzen über dem Feuer. Abschrauben oder den Topf so stellen, dass sie neben der Hitze sind.',
+          'Am ersten Tag reicht eine leere Konservendose: Die dünne Lackschicht innen und die Farbe aussen brennst du zuerst weg. Dose leer und offen in die Glut stellen, bis sie innen nicht mehr raucht und stinkt. Auskühlen lassen, mit Sand oder Asche ausscheuern, ausspülen. Danach kannst du darin Wasser abkochen.',
+          'Als Henkel ein Stück Draht durch zwei Löcher am Rand ziehen, oder die Dose mit zwei grünen Stöcken oder einem nassen Lappen fassen.',
+          'Auf Dauer holst du dir einen richtigen Topf aus Stahl, Guss oder Email. Was nicht taugt, steht unter «Kochen auf dem Feuer».',
+        ],
+      },
+      {
         titel: 'Wenn Brennstoff knapp ist',
         punkte: [
           'Deckel drauf: Das spart viel Holz oder Gas und Zeit.',
           'Topf vor Wind schützen, mit Steinen oder im Windschatten.',
           'Schon das Aufkochen bis zum Sprudeln tötet die allermeisten Erreger. Die Minute obendrauf ist die Sicherheitsreserve. Wenn es nur für kurzes Aufwallen reicht, ist das viel besser als nichts.',
           'Gleich den ganzen Tagesbedarf auf einmal kochen, solange das Feuer brennt.',
+          'Ohne Uhr: Sprudelt es, zähl langsam bis 60 (über 2000 m dreimal hintereinander).',
         ],
+      },
+      {
+        titel: 'Wie viel Holz das Abkochen kostet',
+        text: 'Als Erfahrungswert: Um 10 Liter am Tag abzukochen (Trinkwasser für drei bis vier Personen), brauchst du am offenen Feuer etwa einen Armvoll trockene, armdicke Scheite, also 3 bis 5 Kilo. Mit Deckel, Windschutz und einer engen Feuerstelle aus Steinen oder auf einem Ofen reicht rund die Hälfte. Übers Jahr ist das ein Holzstapel von etwa 2 bis 3 Ster (ein Ster ist ein Stapel von einem grossen Schritt Länge, Breite und Höhe). Plane dieses Holz zum Heizholz dazu, und koch das Wasser dann ab, wenn sowieso ein Feuer brennt: beim Kochen und am Abend.',
       },
       {
         titel: 'Ohne Metalltopf',
@@ -146,6 +175,7 @@ export default {
       'Abgekochtes Wasser bleibt nur sauber, wenn Gefäss, Deckel und Hände sauber sind. Am besten innert ein bis zwei Tagen trinken.',
     ],
     tipp: 'Schmeckt das Wasser fad? Giess es ein paarmal zwischen zwei sauberen Gefässen hin und her, dann kommt wieder Luft hinein.',
+    stichworte: ['abkochen', 'Wasser sauber machen', 'trinkbar', 'kein Topf', 'Konservendose', 'Büchse', 'Pfanne', 'wie lange kochen', 'Durst'],
   },
 
   'solar-destillation': {
@@ -184,6 +214,7 @@ export default {
       'Verlass dich nicht auf die Destille als einzige Quelle. Plane sie als Zustupf und such weiter nach Wasser.',
     ],
     tipp: 'Die Sonne arbeitet gratis, aber gemächlich. Bau die Destille am Abend, lass sie den ganzen nächsten Tag stehen und kümmere dich in der Zwischenzeit um Besseres.',
+    stichworte: ['Salzwasser', 'Urin trinken', 'destillieren', 'Plastikfolie', 'Wasser aus Pflanzen', 'kein Wasser', 'Schmutzwasser'],
   },
 
   'lagern-und-transportieren': {
@@ -235,6 +266,41 @@ export default {
           'Bei Frost: Flasche nur zu etwa vier Fünfteln füllen, mit dem Deckel nach unten tragen (Eis bildet sich oben zuerst) und nachts in den Schlafsack nehmen.',
         ],
       },
+      {
+        titel: 'Wasser auf Dauer: Regen vom Dach',
+        schritte: [
+          'Dach wählen: Ziegel, Blech oder Schiefer sind gut. Kein Wasser von Dächern mit Teerpappe, alten grauen Wellplatten (Eternit) oder frischer Farbe zum Trinken nehmen.',
+          'Dachrinne und Fallrohr von Laub und Moos befreien. Fehlt die Rinne: ein halbiertes Rohr, ein gefalztes Blech oder ein Brett mit zwei Leisten schräg unter die Traufe hängen.',
+          'Unter das Fallrohr ein Fass, einen Bottich oder mehrere Kanister stellen, erhöht auf Steinen, damit du unten schöpfen oder einen Hahn anbringen kannst.',
+          'Über die Öffnung ein Tuch oder feines Gitter spannen: Es hält Laub, Insekten und Mäuse draussen. Deckel drauf, sonst wachsen Algen und Mückenlarven.',
+          'Bei jedem Regen die ersten Minuten am Fass vorbeilaufen lassen (Fallrohr wegdrehen oder ein Brett davorhalten). Sie spülen Staub und Vogelkot vom Dach.',
+          'Zum Trinken abkochen. Zum Waschen und Giessen brauchst du es roh.',
+          'Fass zweimal im Jahr leeren und ausschrubben. Vor dem Frost höchstens zu vier Fünfteln füllen, sonst sprengt es das Eis.',
+        ],
+      },
+      {
+        titel: 'Wasser auf Dauer: Quelle fassen',
+        schritte: [
+          'Geh der nassen Stelle am Hang nach, bis dorthin, wo das Wasser wirklich aus dem Boden kommt. Grab dort bergwärts, bis es aus festem Grund (Lehm, Kies, Fels) klar herausläuft.',
+          'Leg ein Rohr in den Austritt: einen Schlauch, ein Stück Wasserleitung aus einem Haus oder eine Rinne aus zwei zusammengenagelten Brettern. Leicht fallend, eine Armlänge herausragend.',
+          'Pack rund um den Rohranfang faustgrosse saubere Steine, darüber Kies. Das Wasser läuft dann durch die Steine ins Rohr.',
+          'Deck die Packung mit einer flachen Steinplatte oder Brettern ab, darüber eine handbreite Schicht fetter Lehm, darüber Erde und Grassoden. So kommt von oben kein Schmutz hinein.',
+          'Zieh oberhalb im Bogen einen handtiefen Graben, der Regenwasser um die Fassung herumleitet.',
+          'Halt Vieh und Latrine fern: Zaun oder Astverhau mindestens 20 Schritte hangaufwärts, Latrine nie oberhalb.',
+          'Unter das Rohr einen Trog oder flache Steine legen, damit kein Schlammloch entsteht. Läuft es nach starkem Regen trüb: abkochen.',
+        ],
+      },
+      {
+        titel: 'Wasser auf Dauer: Brunnen im Winter',
+        punkte: [
+          'Fliessendes Wasser gefriert viel später als stehendes. Einen laufenden Brunnen oder ein Quellrohr nie abstellen oder zustopfen, auch nicht über Nacht.',
+          'Den Trog mit Brettern abdecken und darauf Tannäste, Laub oder Stroh legen. Nur das Schöpfloch bleibt offen.',
+          'Eis jeden Morgen aufschlagen, bevor es dick wird. Eine dünne Schicht bricht der Stiel einer Schaufel, eine dicke nur noch die Axt.',
+          'Leitungen, die offen am Boden liegen, knietief eingraben oder dick mit Laub, Mist oder Erde überdecken.',
+          'Schöpfst du aus Bach oder See: immer am gleichen Loch, nach dem Schöpfen mit einem Brett und Schnee zudecken. Am Ufer auf dem Bauch liegend schöpfen, wenn das Eis nicht sicher trägt, siehe «Lawinen, Eis und Wasser».',
+          'Im Haus eine Reserve für drei Tage halten, frostfrei: im bewohnten Raum, nicht im Vorraum.',
+        ],
+      },
     ],
     achtung: [
       'Wasser, das im Kanister in der Sonne stand und grünlich wird, hat Algen. Nicht mehr roh trinken, Gefäss reinigen.',
@@ -242,5 +308,6 @@ export default {
       'Rohes und behandeltes Wasser nie im gleichen Gefäss mischen und die Deckel nicht vertauschen.',
     ],
     tipp: 'Kleb einen Streifen Klebeband oder knote eine Schnur um die Flasche mit rohem Wasser. Das spürst du auch im Dunkeln und mit Handschuhen, und niemand nimmt einen Schluck aus der falschen.',
+    stichworte: ['Kanister', 'Flaschen', 'Regenwasser', 'Regenfass', 'Dachwasser', 'Zisterne', 'Quelle fassen', 'Brunnen friert zu', 'Wasservorrat', 'wie viel trinken'],
   },
 };
