@@ -1,7 +1,7 @@
 // Artikel für das Kapitel «werkzeug». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
 export default {
   'messer-und-klingen': {
-    kurz: 'Ein scharfes Messer ist sicherer als ein stumpfes, weil du weniger Kraft brauchst und nicht abrutschst. Sicher schneiden, schärfen und pflegen ist wichtiger als das teuerste Modell.',
+    kurz: 'Ein scharfes Messer ist sicherer als ein stumpfes, weil du weniger Kraft brauchst und nicht abrutschst. Sicher schneiden, schärfen und pflegen ist wichtiger als die beste Klinge.',
     brauchst: ['Messer, am besten mit feststehender Klinge', 'Schleifstein oder feiner, flacher Flussstein', 'Wasser', 'Ledergürtel zum Abziehen', 'Etwas Öl oder Fett'],
     abschnitte: [
       {
@@ -52,9 +52,9 @@ export default {
       },
     ],
     achtung: [
-      'Tiefer Schnitt: sofort fest draufdrücken und die Stelle hochhalten. Wie es weitergeht, steht im Kapitel «Medizin» unter Wunden und Blutungen.',
+      'Tiefer Schnitt: sofort fest draufdrücken und die Stelle hochhalten. Wie es weitergeht, steht im Kapitel «Medizin» unter «Wunden und Blutungen».',
       'Klappmesser ohne Verriegelung können beim Stechen oder Hebeln zuklappen. Nur ziehend schneiden.',
-      'In der Schweiz verboten sind Messer, die sich mit einer Hand automatisch öffnen (Springmesser), Schmetterlingsmesser, Wurfmesser und Dolche mit symmetrischer Klinge. Ein gewöhnliches Taschen- oder Arbeitsmesser ist erlaubt, kann in der Stadt ohne ersichtlichen Grund aber trotzdem Ärger geben. Siehe Kapitel «Recht».',
+      'Ein gutes Messer lässt sich nicht mehr ersetzen. Trag es am Körper, leg es nie ins Gras (dort bleiben die meisten liegen) und brauch es nicht für Arbeiten, an denen die Klinge bricht.',
     ],
     tipp: 'Lieber alle paar Tage zwei Minuten abziehen als einmal im Jahr eine Stunde schleifen. Ein Messer, das Tomaten zerdrückt statt schneidet, hat schon lange um Hilfe gerufen.',
   },
@@ -161,7 +161,7 @@ export default {
           'Konservendosen und Getränkedosen: die besten Kochtöpfe für den Notfall. Deckel nicht ganz abtrennen, dann hast du einen Griff, oder zwei Löcher am Rand für einen Drahtbügel bohren.',
           'Plastiksäcke: in eine Socke, einen Ärmel oder eine Mütze gestellt tragen sie mehrere Liter, ohne zu reissen.',
           'Rettungsdecke oder Regenjacke: in eine Mulde im Boden gelegt geben sie ein Becken zum Sammeln von Regenwasser.',
-          'Gläser mit Schraubdeckel: schwer, aber ideal für Vorräte, weil keine Maus hineinkommt.',
+          'Gläser mit Schraubdeckel: schwer, aber ideal für Vorräte, weil keine Maus hineinkommt. Jedes aufheben, mit Deckel.',
         ],
       },
       {
@@ -197,14 +197,14 @@ export default {
       },
       {
         titel: 'Was sich nicht lohnt',
-        text: 'Töpfe aus Lehm zu brennen dauert Tage, braucht den richtigen Ton und viel Erfahrung, und die ersten Versuche zerspringen meistens. Für eine Notlage ist das der falsche Weg. Eine gefundene Dose ist mehr wert als der schönste Plan für einen Tontopf.',
+        text: 'Töpfe aus Lehm zu brennen dauert Tage, braucht den richtigen Ton und viel Erfahrung, und die ersten Versuche zerspringen meistens. Für die ersten Wochen ist das der falsche Weg: Eine gefundene Dose ist mehr wert als der schönste Plan für einen Tontopf. Auf Jahre hinaus sieht es anders aus. Töpfern ist ein Handwerk, das ein Dorf wieder braucht: Wer es kann oder lernen will, fängt an, solange noch Dosen da sind.',
       },
     ],
     achtung: [
       'Steine aus Bächen, vom nassen Boden und geschichtete, blättrige Steine können im Feuer mit Wucht zerspringen. Nimm nur dichte Steine von trockenen Stellen und halt beim Aufheizen Abstand.',
       'Verzinkte Eimer, Wannen und Giesskannen taugen zum Wasserholen, aber nicht zum Kochen und nicht für Saures: Dabei löst sich Zink.',
       'Keine Behälter verwenden, in denen Treibstoff, Öl, Farbe, Putzmittel oder Pflanzenschutzmittel waren. Das bekommst du nicht mehr heraus.',
-      'Rinde von lebenden Bäumen zu schälen, schadet dem Baum schwer und ist auf fremdem Boden nicht erlaubt. Siehe Kapitel «Recht».',
+      'Rinde von lebenden Bäumen zu schälen, schadet dem Baum schwer. Nimm sie von gefällten oder umgestürzten Stämmen, den stehenden Wald braucht ihr noch.',
     ],
     tipp: 'Die erste Dose, die du findest, behältst du. Die zweite auch. Mit zwei Gefässen kannst du gleichzeitig Wasser abkochen und daraus trinken, das ändert den ganzen Tag.',
   },
@@ -267,7 +267,7 @@ export default {
     achtung: [
       'Steinsplitter fliegen weit und sind so scharf wie Glas. Augen schützen, Abstand halten, Splitter danach einsammeln, wenn du dort barfuss oder mit Kindern unterwegs bist.',
       'Eibe ist in allen Teilen ausser dem roten Fruchtfleisch giftig. Kein Besteck, keine Schalen und keine Spiesse aus Eibenholz.',
-      'Äste und Stämmchen im Wald zu schneiden, ist auf fremdem Boden nicht einfach erlaubt. Siehe Kapitel «Recht».',
+      'Schneide im Wald nur, was du brauchst, und nicht alles am selben Ort. Wo andere denselben Wald nutzen, sprecht euch ab.',
     ],
     tipp: 'Fang mit dem Schlegel an. Er ist in zehn Minuten fertig, sieht nach nichts aus, und du wirst ihn für jedes weitere Werkzeug brauchen.',
   },
@@ -336,18 +336,19 @@ export default {
           'Faden: Zahnseide ist sehr reissfest. Auch die dünnen Innenfäden einer Reepschnur oder aufgedrehte Fäden aus einem Saum gehen.',
           'Nadel: Löcher mit einem Dorn, einem spitzen Draht oder der Messerspitze vorstechen und den Faden mit einem Hölzchen durchschieben.',
           'Sicherheitsnadeln, Draht, Kabelbinder und Klebeband halten einen Riss, bis du Zeit zum Nähen hast.',
+          'Klebeband und gekaufter Faden gehen aus. Spar Klebeband für Dichtes wie Regenjacke und Blache auf und zieh Fäden aus Kleidern, die nicht mehr zu retten sind. Die geben auch Flicken und Zunderstoff: Weggeworfen wird nichts.',
         ],
       },
     ],
     achtung: [
       'Nasse und kaputte Kleidung kühlt dich aus, vor allem Baumwolle. Flick Löcher an Handschuhen, Socken und Jacke, bevor es kalt wird, nicht erst am Abend.',
     ],
-    tipp: 'Wickle dir zwei Meter Zahnseide um eine Nadel, steck beides in ein Stück Klebeband und kleb das in den Rucksackdeckel. Wiegt nichts und hat mir schon zweimal die Hose und einmal die Würde gerettet.',
+    tipp: 'Wickle dir zwei Meter Zahnseide um eine Nadel, steck beides in ein Stück Klebeband und kleb das in den Rucksackdeckel. Wiegt nichts und rettet dir irgendwann die Hose und mit ihr die Würde.',
   },
 
   'schuhe-aus-leder': {
     kurz: 'Deine Schuhe sind dein Fahrzeug. Richtig getrocknet und gefettet halten Lederschuhe Jahre, und eine lose Sohle lässt sich unterwegs so flicken, dass du heimkommst.',
-    brauchst: ['Zeitungspapier oder trockenes Gras', 'Bürste oder Lappen', 'Schuhwachs oder Lederfett', 'Klebeband, Schnur oder Kabelbinder', 'Ersatzschnürsenkel'],
+    brauchst: ['Zeitungspapier oder trockenes Gras', 'Bürste oder Lappen', 'Lederfett, Bienenwachs oder Talg', 'Klebeband, Schnur oder Kabelbinder', 'Ersatzschnürsenkel'],
     abschnitte: [
       {
         titel: 'Nasse Schuhe trocknen',
@@ -361,7 +362,7 @@ export default {
       },
       {
         titel: 'Fetten und wachsen',
-        text: 'Leder, das austrocknet, wird hart und bricht in den Gehfalten. Trag Wachs oder Fett dünn auf das saubere, noch leicht feuchte Leder auf und reib es mit den Fingern ein, vor allem in die Nähte und in die Falte über den Zehen. Über Nacht einziehen lassen, den Rest abwischen. Wachs macht dicht und lässt das Leder fest. Viel Fett oder Öl macht es weich: gut für hartes Leder, schlecht für den Halt im Schaft. Im Notfall gehen Bienenwachs, Talg oder ungesalzenes Fett. Lieber oft und wenig als selten und dick.',
+        text: 'Leder, das austrocknet, wird hart und bricht in den Gehfalten. Trag Wachs oder Fett dünn auf das saubere, noch leicht feuchte Leder auf und reib es mit den Fingern ein, vor allem in die Nähte und in die Falte über den Zehen. Über Nacht einziehen lassen, den Rest abwischen. Wachs macht dicht und lässt das Leder fest. Viel Fett oder Öl macht es weich: gut für hartes Leder, schlecht für den Halt im Schaft. Ist das alte Schuhwachs aufgebraucht, nimmst du Bienenwachs, Talg oder ungesalzenes Fett. Lieber oft und wenig als selten und dick.',
       },
       {
         titel: 'Sohle löst sich',
@@ -370,7 +371,7 @@ export default {
           'Klebeband mehrmals straff um Schuh und Sohle wickeln: einmal vorne über die Zehen, einmal über den Rist. Trocken und sauber hält es am besten.',
           'Ohne Klebeband: Schnur, Kabelbinder, Draht oder einen Riemen um Sohle und Schuh binden. Den Knoten oben auf den Schuh legen.',
           'Eine über den Schuh gezogene Socke hält eine Sohle erstaunlich lange, vor allem auf Schnee.',
-          'Mit Kleber: beide Flächen trocknen, aufrauen, beidseitig dünn bestreichen, antrocknen lassen, bis es nicht mehr an den Finger klebt, dann kräftig zusammenpressen und über Nacht festbinden. Halt dich an die Angaben auf der Tube, falls welche draufstehen.',
+          'Mit Kleber, falls du noch eine Tube findest, die nicht eingetrocknet ist: beide Flächen trocknen, aufrauen, beidseitig dünn bestreichen, antrocknen lassen, bis es nicht mehr an den Finger klebt, dann kräftig zusammenpressen und über Nacht festbinden. Halt dich an die Angaben auf der Tube, falls welche draufstehen.',
         ],
       },
       {

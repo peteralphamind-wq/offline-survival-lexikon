@@ -39,14 +39,14 @@ export default {
           'Genug Brennholz in tragbarer Nähe. Im Winter brauchst du täglich viel davon.',
           'Sonne auch im Winter: Viele Talböden und Nordhänge liegen dann wochenlang im Schatten.',
           'Platz für Latrine, Kochstelle und Vorräte, je mit Abstand. Siehe «Hygiene im Lager».',
-          'Überleg, ob du gesehen werden willst (Rettung) oder lieber nicht, und wähl danach offen oder versteckt.',
+          'Überleg, ob andere dich finden sollen (eigene Leute, Nachbarn, Suchende), und wähl danach offen oder zurückgezogen.',
         ],
       },
     ],
     achtung: [
       'Hängende dürre Äste und tote Bäume fallen ohne Vorwarnung, oft bei Windstille oder Schneelast. Darunter schläfst du nicht, egal wie schön der Platz ist.',
       'Höhlen und Felsüberhänge sind verlockend, aber prüf die Decke auf lose Brocken und mach nie ein grosses Feuer direkt unter dem Fels: Hitze kann Stücke absprengen.',
-      'Wild campieren und Bauen im Wald ist in der Schweiz je nach Kanton und Gemeinde eingeschränkt, in Naturschutzgebieten, Wildruhezonen, Jagdbanngebieten und im Nationalpark verboten. Mehr im Kapitel «Recht».',
+      'Liegt der Platz auf Land, das jemand nutzt (Weide, Holzschlag, Alp): frag, bevor du baust. Gute Nachbarschaft ist mehr wert als der beste Platz.',
     ],
     tipp: 'Setz dich fünf Minuten an den Platz, bevor du baust. Wo es zieht, tropft oder krabbelt, merkst du im Sitzen. Tiere machen das auch so, und die schlafen jede Nacht draussen.',
   },
@@ -93,7 +93,7 @@ export default {
       },
     ],
     achtung: [
-      'Zeichen der Unterkühlung: starkes Zittern, lallende Sprache, Stolpern, Gleichgültigkeit. Wer noch zittert und klar ist: vor Wind schützen, trocken einpacken, warm und süss trinken lassen. Wer aufhört zu zittern, schläfrig oder verwirrt wird, ist in Lebensgefahr: flach lagern, so wenig wie möglich bewegen, nicht reiben, dick einpacken, trinken nur, wenn er wach ist und sicher schluckt. Notruf 144, 112 oder Rega 1414. Mehr im Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
+      'Zeichen der Unterkühlung: starkes Zittern, lallende Sprache, Stolpern, Gleichgültigkeit. Wer noch zittert und klar ist: vor Wind schützen, trocken einpacken, warm und süss trinken lassen. Wer aufhört zu zittern, schläfrig oder verwirrt wird, ist in Lebensgefahr: flach lagern, so wenig wie möglich bewegen, nicht reiben, dick einpacken, trinken nur, wenn er wach ist und sicher schluckt. Jemand bleibt bei ihm und achtet auf die Atmung. Mehr im Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
       'Kein offenes Feuer in oder direkt vor einer Laubhütte. Sie brennt wie Zunder.',
       'In Schneehöhle und Schneegraben nie einen Kocher zum Heizen laufen lassen und das Lüftungsloch offen halten: Gefahr durch Kohlenmonoxid und Sauerstoffmangel. Siehe Kapitel «Feuer» unter «Heizen in Unterkünften».',
       'Schneehöhlen nicht in Lawinenhänge und nicht unter Wächten (überhängende Schneekanten am Grat) graben.',
@@ -106,7 +106,7 @@ export default {
     abschnitte: [
       {
         titel: 'Zuerst: Was steht schon?',
-        text: 'Eine Alphütte, ein Stall, ein Heuschober, eine Jagdhütte oder ein Geräteschuppen hat schon Dach, Wände und oft einen Ofen. Sie zu flicken kostet Tage, ein Neubau aus Rundholz kostet Wochen und viel Kraft, die du fürs Essen und Holzen brauchst. Bau nur neu, wenn wirklich nichts da ist, und dann so klein wie möglich: Ein Raum, in dem du gerade stehen und alle liegen können, lässt sich warm halten.',
+        text: 'Eine Alphütte, ein Stall, ein Heuschober, eine Jagdhütte oder ein Geräteschuppen hat schon Dach, Wände und oft einen Ofen. Sie zu flicken kostet Tage, ein Neubau aus Rundholz kostet Wochen und viel Kraft, die du fürs Essen und Holzen brauchst. Bau nur neu, wenn wirklich nichts da ist, und dann so klein wie möglich: Ein Raum, in dem du gerade stehen und alle liegen können, lässt sich warm halten. Was niemand mehr herstellt, birgst du aus eingestürzten und aufgegebenen Bauten: Nägel, Draht, Blech, Fensterglas, Ofenrohr, Blachen.',
       },
       {
         titel: 'Bauweisen im Vergleich',
@@ -141,7 +141,7 @@ export default {
           'Tragwerk bauen: Eckpfosten, Firststange, Sparren. Alles Tragende mindestens armdick.',
           'Dach decken, bevor du die Wände fertig machst. Unter einem Dach arbeitet es sich bei jedem Wetter.',
           'Wände schliessen, Fugen stopfen, Tür einsetzen.',
-          'Ofen oder Feuerstelle mit Abzug einrichten, dann Schlafplätze, Regale, Holzlager.',
+          'Ofen oder Feuerstelle mit Abzug einrichten, dann Schlafplätze, Gestelle, Holzlager.',
         ],
       },
       {
@@ -152,6 +152,7 @@ export default {
           'Trockenleine oder Stange unter dem Dach für nasse Kleider, mit Abstand zum Ofen.',
           'Ein fester Platz für jedes Werkzeug, Lampe und Feuerzeug. Im Dunkeln und im Notfall findest du sie blind.',
           'Wasserkanister, Latrine und Abfallgrube einplanen. Siehe «Hygiene im Lager».',
+          'Licht für die langen Abende: siehe «Licht ohne Steckdose» im Kapitel «Energie».',
         ],
       },
     ],
@@ -159,9 +160,9 @@ export default {
       'Heizen ist die grösste Gefahr im festen Bau: Brand und Kohlenmonoxid. Lies «Heizen in Unterkünften» im Kapitel «Feuer», bevor du einen Ofen einbaust.',
       'Erdhütten und Gruben können einstürzen. Wände abstützen, Decke kräftig bauen, nie in losen Sand oder Kies graben.',
       'Frisch geschlagenes Holz schwindet beim Trocknen. Fugen öffnen sich, Verbindungen lockern sich: nach den ersten Monaten alles nachprüfen.',
-      'Fremde Hütten sind Eigentum. Im echten Notfall darfst du Schutz suchen, aber hinterlass sie ordentlich und melde dich beim Besitzer. Bauen und Roden im Wald ist ohne Bewilligung verboten. Mehr im Kapitel «Recht».',
+      'Eine leere Hütte gehört trotzdem jemandem, oder jemand zählt auf sie. Such Schutz, wenn du ihn brauchst, aber frag im nächsten Hof oder Dorf nach, hinterlass sie ordentlich und ersetz, was du verbraucht hast.',
     ],
-    tipp: 'Bau klein und verbessere jeden Tag eine Sache: heute eine Fuge, morgen ein Haken, übermorgen ein Regal. Eine Hütte wird nie fertig, aber jede Woche gemütlicher.',
+    tipp: 'Bau klein und verbessere jeden Tag eine Sache: heute eine Fuge, morgen ein Haken, übermorgen ein Tablar. Eine Hütte wird nie fertig, aber jede Woche gemütlicher.',
   },
 
   'dach-und-isolierung': {
@@ -335,7 +336,7 @@ export default {
       'Wer nachts stark zittert und nicht mehr warm wird, bleibt nicht liegen: aufstehen, bewegen, essen, warm trinken, Unterlage und Hülle verbessern. Warnzeichen der Unterkühlung stehen unter «Notunterschlupf».',
       'Schlafplatz mindestens zwei grosse Schritte vom offenen Feuer. Funken brennen Löcher in Kunstfasern, und Schlafsäcke schmelzen in Sekunden.',
       'Heisse Steine nur in ein Tuch gewickelt und so warm, dass du sie in der Hand halten kannst. Kunstfaser schmilzt, und im Schlaf merkst du Verbrennungen zu spät.',
-      'Zecken können Borreliose und Hirnhautentzündung (FSME) übertragen. Zecke so bald wie möglich hautnah fassen und gerade herausziehen, Stelle einige Wochen beobachten: Wächst dort ein roter Ring oder kommt Fieber, zum Arzt.',
+      'Zecken können Borreliose und Hirnhautentzündung (FSME) übertragen. Zecke so bald wie möglich hautnah fassen und gerade herausziehen, Stelle einige Wochen beobachten: Wächst dort ein roter Ring oder kommt Fieber, hat die Zecke etwas übertragen. Ohne Antibiotikum kannst du nur schonen, viel trinken und das Fieber begleiten, siehe Kapitel «Medizin» unter «Fieber und Entzündung». Darum zählt das tägliche Absuchen.',
     ],
     tipp: 'Faustregel der alten Hasen: doppelt so viel unter dir wie über dir. Wenn du frierst, greif zuerst nach mehr Laub fürs Bett, nicht nach der zweiten Decke.',
   },
@@ -399,7 +400,7 @@ export default {
       },
     ],
     achtung: [
-      'Zum Arzt mit Durchfall, der nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag). Sofort Hilfe holen bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung (kaum Urin, trockener Mund, Schwindel, Verwirrtheit). Säuglinge, Kleinkinder, Schwangere und alte Menschen trocknen in Stunden aus und gehören früher zum Arzt. Im Notfall Sanität 144. Siehe Kapitel «Medizin».',
+      'Ernst ist Durchfall, der nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag), und sofort bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung (kaum Urin, trockener Mund, Schwindel, Verwirrtheit). Säuglinge, Kleinkinder, Schwangere und alte Menschen trocknen in Stunden aus. Dann die Trinklösung löffelweise weitergeben, auch wenn erbrochen wird, und die erfahrenste Person holen, die ihr habt. Weiter im Kapitel «Medizin» unter «Verdauung und Magen».',
       'Seife, Zahnpasta und Abwaschmittel gehören nie direkt in Bach oder See, auch wenn «biologisch abbaubar» draufsteht.',
       'Mäusekot und Staub in alten Hütten nicht trocken aufwischen und einatmen. Zuerst lüften, anfeuchten, dann mit Tuch vor Mund und Nase wegputzen und Hände waschen.',
       'Eine Latrine oberhalb der Wasserstelle vergiftet früher oder später das Trinkwasser, auch durch den Boden hindurch.',

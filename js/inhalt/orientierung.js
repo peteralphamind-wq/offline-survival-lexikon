@@ -231,8 +231,8 @@ export default {
           'Zäune, Weidedrähte, Viehtränken, Holzstapel, Baumstümpfe mit Sägeschnitt.',
           'Strom- und Telefonleitungen: Folg ihnen talwärts, sie enden bei einem Haus.',
           'Fahrspuren und Forststrassen: führen fast immer irgendwann auf eine grössere Strasse.',
-          'Glockengeläut, Motoren, Hundegebell, Rauchgeruch. Bleib stehen, halt den Atem an und hör eine Minute lang zu.',
-          'Nachts: Lichter im Tal. Merk dir die Richtung an einem Geländepunkt und geh bei Tag.',
+          'Glockengeläut, Axtschläge, Hundegebell, Rauchgeruch. Bleib stehen, halt den Atem an und hör eine Minute lang zu.',
+          'Nachts: Feuerschein oder Licht im Tal. Merk dir die Richtung an einem Geländepunkt und geh bei Tag.',
         ],
       },
       {
@@ -260,7 +260,7 @@ export default {
       },
       {
         titel: 'Was Tierspuren dir sagen',
-        text: 'Viele Fährten, die zusammenlaufen, führen oft zu Wasser oder zu einer Äsungsfläche, aber nicht zu Menschen. Eine Hundespur neben Schuhabdrücken heisst: Hier geht jemand spazieren, der Weg ist nah. Kuhfladen und Schafkot zeigen eine genutzte Alp, und im Sommer ist dort meist ein Hirt oder eine Hütte in der Nähe.',
+        text: 'Viele Fährten, die zusammenlaufen, führen oft zu Wasser oder zu einer Äsungsfläche, aber nicht zu Menschen. Eine Hundespur neben Schuhabdrücken heisst: Hier war jemand mit seinem Hund unterwegs, Menschen und ein Weg sind nah. Kuhfladen und Schafkot zeigen eine genutzte Alp, und im Sommer ist dort meist ein Hirt oder eine Hütte in der Nähe.',
       },
       {
         titel: 'Wie alt ist eine Spur?',
@@ -351,36 +351,34 @@ export default {
   },
 
   'notfall-signale': {
-    kurz: 'Sechs Zeichen pro Minute, eine Minute Pause, wiederholen: Das ist das alpine Notsignal. Es geht mit Pfeife, Lampe, Rufen oder Winken. Vorher immer das Handy probieren: 112, 144 oder Rega 1414.',
-    brauchst: ['Handy', 'Pfeife', 'Lampe', 'Spiegel oder etwas Glänzendes', 'Rettungsdecke oder helle Kleidung'],
+    kurz: 'Sechs Zeichen pro Minute, eine Minute Pause, wiederholen: Das ist das alpine Notsignal. Es ruft keine Rettung von aussen mehr, sondern Menschen in Hör- und Sichtweite: deine Gruppe, Nachbarhöfe, Suchende aus dem Dorf.',
+    brauchst: ['Pfeife', 'Lampe oder Feuer', 'Spiegel oder etwas Glänzendes', 'Rettungsdecke oder helle Kleidung'],
     schritte: [
       'Bring dich und Verletzte aus der Gefahr und schütz euch vor Kälte.',
-      'Probier das Handy: 112 geht über jedes erreichbare Netz, auch wenn dein eigener Anbieter keinen Empfang hat. Rega 1414, Sanität 144. Im Wallis läuft die Bergrettung über 144.',
-      'Kein Empfang? Ein paar Meter weiter, auf einer Kuppe oder einem Rücken, klappt es oft. Nur gehen, wenn es sicher ist. Zwischendurch Flugmodus einschalten, das spart Akku.',
-      'Ohne Verbindung: alpines Notsignal geben. Sechs Zeichen in einer Minute, also alle zehn Sekunden eines. Dann eine Minute Pause. Dann wieder sechs Zeichen.',
-      'Nimm, was am weitesten reicht: am Tag Pfeife, Rufen, Winken mit hellem Tuch, Spiegel. In der Nacht Lampe und Pfeife.',
+      'Bleib, wo du bist, wenn jemand weiss, wohin du wolltest. Wer bleibt, wird gefunden. Geh nur weiter, wenn dich niemand vermissen wird und du den Weg sicher kennst.',
+      'Gib das alpine Notsignal: sechs Zeichen in einer Minute, also alle zehn Sekunden eines. Dann eine Minute Pause. Dann wieder sechs Zeichen.',
+      'Nimm, was am weitesten reicht: am Tag Pfeife, Rufen, Winken mit hellem Tuch, Spiegel. In der Nacht Lampe, Feuer und Pfeife.',
       'Wiederhol das Signal, auch wenn lange nichts kommt. Teil dir die Kraft ein: zehn Minuten signalisieren, dann zuhören und ausruhen.',
-      'Antwort der Retter: drei Zeichen pro Minute, also alle zwanzig Sekunden eines, dann eine Minute Pause. Hörst oder siehst du das, hat man dich bemerkt. Gib weiter Signal, damit man dich findet.',
+      'Die Antwort: drei Zeichen pro Minute, also alle zwanzig Sekunden eines, dann eine Minute Pause. Hörst oder siehst du das, hat man dich bemerkt. Gib weiter Signal, damit man dich findet.',
       'Bleib an Ort und Stelle und mach dich sichtbar: helle Kleidung, Rettungsdecke, freie Fläche.',
     ],
     abschnitte: [
       {
-        titel: 'Was du am Telefon sagst',
+        titel: 'Vorher abmachen',
         punkte: [
-          'Wo: Ort, Koordinaten, Höhe, nächster Wegweiser oder Hüttenname. Was siehst du um dich?',
-          'Was: Was ist passiert, wie viele Verletzte, wie schwer?',
-          'Wer: dein Name und deine Nummer für Rückfragen.',
-          'Wetter am Ort: Sicht, Wind, Nebel. Gibt es Kabel, Seilbahnen oder Leitungen in der Nähe?',
-          'Leg erst auf, wenn die Zentrale es sagt. Danach Leitung frei halten.',
-          'Aus dem Ausland oder mit ausländischer SIM-Karte erreichst du die Rega unter +41 333 333 333.',
+          'Sag jemandem, wohin du gehst, auf welchem Weg und bis wann du zurück bist. Das ersetzt jedes Telefon: Ohne diese Abmachung sucht dich niemand.',
+          'Macht ab, was geschieht, wenn jemand nicht zurückkommt: Wer geht wann los, auf welchem Weg? Nie allein und nicht in der Nacht.',
+          'Macht mit den Nachbarhöfen und im Dorf dieselben Zeichen ab: Sechs pro Minute heisst Not, drei pro Minute heisst «gehört, wir kommen».',
+          'Legt feste Horchzeiten fest, zum Beispiel bei Tagesanbruch und beim Eindunkeln. Dann steht jemand draussen, horcht und schaut zu den Hängen.',
+          'Weichst du vom abgemachten Weg ab, hinterlass ein Zeichen: Pfeil aus Steinen, Zettel, geknickter Zweig.',
         ],
       },
       {
         titel: 'SOS',
-        text: 'Drei kurz, drei lang, drei kurz, dann eine Pause und von vorn. Das geht mit Licht, Pfeife, Klopfen oder Hupe und wird weltweit verstanden. Als Schriftzug am Boden: grosse Buchstaben SOS. Im Gebirge kennen Retter beide Signale, das alpine Notsignal und SOS. Nimm das, was du unter Stress sicher hinbekommst.',
+        text: 'Drei kurz, drei lang, drei kurz, dann eine Pause und von vorn. Das geht mit Licht, Pfeife oder Klopfen und war weltweit bekannt, viele kennen es noch. Als Schriftzug am Boden: grosse Buchstaben SOS. Nimm das Signal, das ihr abgemacht habt und das du unter Stress sicher hinbekommst.',
       },
       {
-        titel: 'Zeichen für den Helikopter',
+        titel: 'Armzeichen auf Distanz',
         tabelle: {
           kopf: ['Zeichen', 'Bedeutung'],
           zeilen: [
@@ -390,23 +388,25 @@ export default {
         },
       },
       {
-        titel: 'Wenn der Helikopter kommt',
+        titel: 'Wenn Menschen dich suchen',
         punkte: [
-          'Stell dich an den Rand des Landeplatzes, Rücken zum Wind, Arme als Y nach oben. Bleib an deinem Platz, auch wenn es stürmt. Du bist der Fixpunkt für den Piloten.',
-          'Landeplatz: möglichst eben und fest, etwa 25 mal 25 Meter ohne Hindernisse, keine Kabel und Leitungen in der Nähe. Sag der Zentrale, wenn es welche gibt.',
-          'Alles Lose festmachen oder beschweren: Jacken, Rettungsdecke, Rucksäcke, Mützen. Der Rotorwind reisst alles weg.',
-          'Dreht der Helikopter zuerst eine Runde, ist das normal: Der Pilot schaut sich den Platz an. Kurz bevor er aufsetzt: an deinem Platz in die Knie gehen, Blick zum Piloten, Augen schützen. Alle anderen warten abseits.',
-          'Nähere dich erst, wenn der Rotor steht oder die Besatzung dich holt, und nur von vorn, im Blickfeld des Piloten. Nie von hinten und am Hang nie von der Bergseite her.',
+          'Bleib, wo du bist. Suchende gehen die Wege ab, die du genommen haben könntest. Wer weiterirrt, läuft ihnen davon.',
+          'Geh höchstens bis zur nächsten offenen Stelle, die man von Weg, Tal oder Gegenhang einsieht, und richte dich dort ein: Windschutz, Unterlage, Feuer.',
+          'Mach dich sichtbar: helle Kleider, Rettungsdecke, Zeichen am Boden, am Tag Rauch, in der Nacht Flamme oder Lampe.',
+          'Mach dich hörbar: Notsignal in regelmässigen Abständen und immer, wenn du etwas hörst. Dazwischen still sein und horchen.',
+          'Hörst du drei Zeichen pro Minute, antworte sofort und gib weiter Signal. Suchende gehen dem Ton nach, und im Gelände täuscht die Richtung.',
+          'Siehst du sie auf Distanz: Arme als Y heisst «Ja, hierher, ich brauche Hilfe». Bleib stehen und renn ihnen nicht durch steiles Gelände entgegen.',
+          'Wenn du selbst suchst: nie allein, mit abgemachter Umkehrzeit, und alle paar Minuten stehen bleiben, pfeifen oder rufen und eine Minute horchen. Antworte auf ein Notsignal mit drei Zeichen pro Minute.',
           'Winken ohne Not ist ein Hilferuf. Wenn alles gut ist: stehen bleiben, nicht winken, oder klar das N zeigen.',
         ],
       },
       {
-        titel: 'Boden-Luft-Zeichen',
+        titel: 'Zeichen am Boden',
         tabelle: {
           kopf: ['Zeichen', 'Bedeutung'],
           zeilen: [
             ['V', 'Wir brauchen Hilfe'],
-            ['X', 'Wir brauchen einen Arzt'],
+            ['X', 'Jemand ist verletzt oder krank'],
             ['Pfeil', 'Wir sind in diese Richtung gegangen'],
             ['Y', 'Ja'],
             ['N', 'Nein'],
@@ -416,13 +416,13 @@ export default {
       },
       {
         titel: 'Zeichen richtig legen',
-        text: 'Mach die Zeichen so gross wie möglich: mindestens zweieinhalb Meter lang, so verlangt es die internationale Regel, besser sechs bis zehn, und die Striche so breit wie ein Mensch. Gerade Linien und rechte Winkel fallen aus der Luft auf, weil die Natur sie kaum macht. Entscheidend ist der Kontrast: dunkle Äste, Steine oder ausgehobene Erde auf Schnee und hellem Boden, helle Steine oder Kleider auf dunkler Wiese. Im Schnee die Buchstaben tief austreten, der Schatten in der Spur macht sie sichtbar. Leg die Zeichen auf eine offene Fläche, nicht unter Bäume.',
+        text: 'Mach die Zeichen so gross wie möglich: mindestens zweieinhalb Meter lang, so verlangte es die alte internationale Regel, besser sechs bis zehn, und die Striche so breit wie ein Mensch. Gerade Linien und rechte Winkel fallen von weitem auf, weil die Natur sie kaum macht. Entscheidend ist der Kontrast: dunkle Äste, Steine oder ausgehobene Erde auf Schnee und hellem Boden, helle Steine oder Kleider auf dunkler Wiese. Im Schnee die Buchstaben tief austreten, der Schatten in der Spur macht sie sichtbar. Leg die Zeichen auf eine offene Fläche, die man von Wegen, vom Tal oder vom Gegenhang sieht, am besten an einen Hang. Nicht unter Bäume.',
       },
     ],
     achtung: [
       'Verlass einen Verletzten nur, wenn es keinen anderen Weg gibt, Hilfe zu holen. Lass ihn dann warm eingepackt, geschützt und gut sichtbar zurück und merk dir den Ort genau.',
-      'Notsignale ohne Not binden Retter, die anderswo fehlen, und Missbrauch kann bestraft werden. Hast du versehentlich Alarm ausgelöst oder hat sich die Lage erledigt: sofort melden.',
-      'Ein Helikopter fliegt nicht bei jedem Wetter und nicht immer bei Nacht. Richte dich darauf ein, die Nacht zu überstehen: Kälteschutz zuerst.',
+      'Notsignale ohne Not holen Menschen von ihrer Arbeit und auf gefährliche Wege, und beim nächsten Mal kommt vielleicht niemand. Hast du versehentlich Alarm ausgelöst oder hat sich die Lage erledigt: sofort klar das N zeigen oder jemanden hinschicken.',
+      'Hilfe kommt zu Fuss, braucht Stunden oder Tage, und nachts sucht niemand. Richte dich darauf ein, die Nacht zu überstehen: Kälteschutz zuerst.',
     ],
     tipp: 'Die meisten Rucksäcke haben am Brustgurt eine kleine Pfeife in der Schnalle. Schau jetzt nach, ob deiner auch eine hat. Erstaunlich viele Leute laufen seit zehn Jahren mit einer Pfeife vor dem Mund herum und wissen es nicht.',
   },

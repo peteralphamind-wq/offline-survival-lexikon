@@ -32,11 +32,12 @@ export default {
         'Darum gehört zum Notbehelf zwingend: den Inhalt vor dem Essen 10 Minuten sprudelnd kochen, nicht nur aufwärmen. Hitze zerstört das Gift. Nie kalt aus dem Glas probieren, auch nicht einen Löffel.',
         'Einfacher und sicherer ist es oft, Gemüse sauer einzulegen, zu fermentieren oder zu trocknen statt es einzukochen.',
       ] },
+      { titel: 'Gläser und Deckel wiederverwenden', text: 'Neue Gläser, Deckel und Gummiringe gibt es nicht mehr: Heb jedes Glas auf. Schraubdeckel lassen sich einige Male wiederverwenden, solange der Rand nicht verbogen, die Innenseite nicht rostig und die Dichtmasse weich und ohne Kerben ist. Öffne sie ohne Hebeln, sonst verziehen sie sich. Gummiringe taugen, solange sie elastisch sind und beim Dehnen keine Risse zeigen. Gläser mit Glasdeckel, Ring und Klammer halten am längsten. Ob es gehalten hat, zeigt die Prüfung am nächsten Tag. Was nicht mehr dicht wird, nimmst du für Trockenes. Gehen die Deckel aus, bleiben Trocknen, Fermentieren, Salzen und der Keller.' },
       { titel: 'In der Höhe', text: 'Je höher du wohnst, desto früher siedet das Wasser: auf 1500 m schon bei etwa 95 Grad. Verlängere bei Obst und Saurem die Zeiten ab 1000 m um ein Viertel und ab 2000 m um die Hälfte. Für Gemüse und Fleisch taugt das Wasserbad in der Höhe noch weniger als im Tal, weil es die 100 Grad gar nicht mehr erreicht: dort besser trocknen, einsalzen oder fermentieren. Das Aufkochen vor dem Essen dauert oben länger: 10 Minuten und pro 300 Höhenmeter eine Minute dazu, auf 1500 m also 15 Minuten.' },
     ],
     achtung: [
-      'Botulismus ist lebensgefährlich. Anzeichen einige Stunden bis Tage nach dem Essen: Doppeltsehen, hängende Augenlider, trockener Mund, Schluck- und Sprechstörungen, dann Lähmungen, die von oben nach unten wandern. Das ist ein Notfall: sofort Hilfe holen (144).',
-      'Glas wegwerfen, ohne zu probieren, wenn der Deckel gewölbt oder lose ist, es beim Öffnen zischt oder spritzt, der Inhalt schäumt, Bläschen aufsteigen, er trüb, schleimig oder schimmlig ist oder unangenehm riecht.',
+      'Botulismus ist lebensgefährlich. Anzeichen einige Stunden bis Tage nach dem Essen: Doppeltsehen, hängende Augenlider, trockener Mund, Schluck- und Sprechstörungen, dann Lähmungen, die von oben nach unten wandern. Ein Gegengift habt ihr nicht. Sofort die erfahrenste Person holen, die ihr habt, den Kranken aufrecht lagern, nicht allein lassen und bei Schluckstörungen nichts mehr einflössen. Alle beobachten, die vom selben Glas gegessen haben. Darum vorher: nie kalt probieren, immer kochen.',
+      'Inhalt wegwerfen, ohne zu probieren (vergraben, nicht verfüttern), wenn der Deckel gewölbt oder lose ist, es beim Öffnen zischt oder spritzt, der Inhalt schäumt, Bläschen aufsteigen, er trüb, schleimig oder schimmlig ist oder unangenehm riecht.',
       'Ein dichtes Glas mit normalem Geruch ist bei Gemüse und Fleisch kein Beweis für Sicherheit. Was nicht im Druck-Einkochtopf war, wird vor dem Essen 10 Minuten sprudelnd gekocht.',
       'Knoblauch, Kräuter oder Gemüse in Öl einlegen birgt dieselbe Gefahr. Nur getrocknete oder vorher in Essig gesäuerte Ware in Öl legen, kühl lagern und bald aufbrauchen.',
       'Kleinkinder unter einem Jahr bekommen keinen Honig, auch das wegen Botulismus.',
@@ -53,7 +54,7 @@ export default {
       'Gleichmässig dünn schneiden, etwa einen halben Zentimeter. Gleich dicke Stücke sind gleichzeitig fertig.',
       'Gemüse wie Bohnen, Rüebli oder Kohl vorher 2 bis 4 Minuten in kochendes Wasser geben und abtropfen lassen. So behält es Farbe und Geschmack und hält länger.',
       'In einer Lage auf Gitter legen oder auf Schnüre fädeln. Die Stücke dürfen sich nicht überlappen.',
-      'An einen warmen, luftigen Ort bringen: im Schatten bei Wind, unter dem Dach, über dem Ofen oder im Backofen bei 50 bis 60 Grad mit einen Spalt offener Tür.',
+      'An einen warmen, luftigen Ort bringen: im Schatten bei Wind, unter dem Dach, über dem Ofen oder in der Restwärme des Backofens bei 50 bis 60 Grad mit einen Spalt offener Tür.',
       'Ein- bis zweimal täglich wenden. Über Nacht hereinnehmen, sonst zieht der Tau wieder ein.',
       'Prüfen (siehe Tabelle). Im Zweifel länger trocknen.',
       'Ganz auskühlen lassen, erst dann abfüllen. Die ersten Tage täglich ins Gefäss schauen: Beschlägt das Glas von innen, muss alles nochmals nachtrocknen.',
@@ -207,7 +208,7 @@ export default {
         ['Butter', '10 bis 20 g pro kg einkneten', '1 bis 2 Monate'],
         ['Käse', 'Salzlake oder einreiben', 'Wochen bis Monate'],
       ] } },
-      { titel: 'Salz als Vorrat', text: 'Salz verdirbt nie, es muss nur trocken bleiben. Klumpiges Salz ist feucht geworden und nach dem Trocknen wieder brauchbar. Wer Fleisch, Fisch und Gemüse für einen Winter haltbar machen will, braucht davon viele Kilo. Lege früh einen grosszügigen Vorrat an: Im Binnenland lässt sich Salz nicht einfach selber gewinnen. Jodiertes Salz geht zum Konservieren genauso, die Lake kann damit etwas trüber werden.' },
+      { titel: 'Salz als Vorrat', text: 'Salz verdirbt nie, es muss nur trocken bleiben. Klumpiges Salz ist feucht geworden und nach dem Trocknen wieder brauchbar. Wer Fleisch, Fisch und Gemüse für einen Winter haltbar machen will, braucht davon viele Kilo. Aus dem Laden kommt keines mehr, und im Binnenland lässt sich Salz nicht einfach selber gewinnen: Berg jedes Kilo Speisesalz aus alten Beständen und geh sparsam damit um. Wird es knapp, sind Trocknen, Fermentieren und der Keller die Wege, die wenig oder kein Salz brauchen. Jodiertes Salz geht zum Konservieren genauso, die Lake kann damit etwas trüber werden.' },
     ],
     achtung: [
       'Die gefährliche Zone ist die Mitte: Mit etwas Salz nach Gefühl, zu viel für die Gärung und zu wenig zum Konservieren, können Keime wachsen. Halte dich an die Mengen in der Tabelle.',
@@ -222,7 +223,7 @@ export default {
 
   'wurzelkeller-und-lehmgruben': {
     kurz: 'Kühl, dunkel, feucht und frostfrei: So überstehen Kartoffeln, Rüben und Äpfel den Winter. Hast du keinen Keller, baust du eine Erdmiete.',
-    brauchst: ['Schaufel und Pickel', 'Stroh, Laub oder Tannenreisig', 'Sand', 'Engmaschiges Drahtgitter gegen Mäuse', 'Bretter oder Kisten', 'Rohr oder Strohbündel zur Lüftung'],
+    brauchst: ['Schaufel und Pickel', 'Stroh, Laub oder Tannenreisig', 'Sand', 'Engmaschiges Drahtgitter gegen Mäuse, aus alten Zäunen oder Ställen geborgen', 'Bretter oder Kisten', 'Rohr oder Strohbündel zur Lüftung'],
     abschnitte: [
       { titel: 'Der gute Keller', punkte: [
         'Temperatur zwischen 2 und 8 Grad, möglichst gleichmässig, nie Frost.',
@@ -271,9 +272,9 @@ export default {
 
   'vorrat-fuer-den-winter-stapeln': {
     kurz: 'Ein Wintervorrat ist Rechnen und Ordnung: genug Kalorien pro Kopf, das Richtige am richtigen Ort, Altes vorne, und jede Woche ein Kontrollgang.',
-    brauchst: ['Regale oder Latten, vom Boden abgehoben', 'Dichte Gefässe aus Glas, Metall oder dickem Kunststoff', 'Stift und Etiketten oder Kreide', 'Heft für die Vorratsliste', 'Mausefallen'],
+    brauchst: ['Gestelle oder Latten, vom Boden abgehoben', 'Dichte Gefässe aus Glas, Metall oder dickem Kunststoff', 'Stift und Etiketten oder Kreide', 'Heft für die Vorratsliste', 'Mausefallen'],
     abschnitte: [
-      { titel: 'Wie viel brauchst du?', text: 'Ein Erwachsener braucht pro Tag etwa 2000 bis 2500 Kilokalorien, bei schwerer Arbeit in der Kälte deutlich mehr. Rechne so: Tage mal Personen mal 2500, und vergleiche das mit dem, was im Lager liegt. Für einen Winter von sechs Monaten sind das pro Person rund 450 000 Kilokalorien. Getreide, Hülsenfrüchte, Kartoffeln und Fett tragen die Hauptlast. Gemüse, Obst und Fermentiertes liefern Vitamine. Für kurze Notlagen empfiehlt der Bund Lebensmittel für rund eine Woche und 9 Liter Wasser pro Person. Das Wasser ist für drei Tage zum Trinken und Kochen gerechnet, 3 Liter pro Tag.' },
+      { titel: 'Wie viel brauchst du?', text: 'Ein Erwachsener braucht pro Tag etwa 2000 bis 2500 Kilokalorien, bei schwerer Arbeit in der Kälte deutlich mehr. Rechne so: Tage mal Personen mal 2500, und vergleiche das mit dem, was im Lager liegt. Für einen Winter von sechs Monaten sind das pro Person rund 450 000 Kilokalorien. Getreide, Hülsenfrüchte, Kartoffeln und Fett tragen die Hauptlast. Gemüse, Obst und Fermentiertes liefern Vitamine. Halt dazu eine eiserne Reserve getrennt: Lebensmittel für rund eine Woche und 9 Liter Wasser pro Person. Das Wasser ist für drei Tage zum Trinken und Kochen gerechnet, 3 Liter pro Tag. Saatgut und Saatkartoffeln zählen nicht zum Vorrat: Sie sind die Ernte vom nächsten Jahr.' },
       { titel: 'Was wie viel Energie gibt', tabelle: { kopf: ['Lebensmittel', 'kcal pro kg', 'Hält etwa'], zeilen: [
         ['Öl, Schmalz, eingesottene Butter', 'rund 9000', '6 bis 12 Monate'],
         ['Nüsse in der Schale', 'rund 6000 (Kerne)', 'etwa 1 Jahr'],
@@ -292,6 +293,7 @@ export default {
         'Alles anschreiben: Inhalt und Datum. In drei Monaten weisst du es nicht mehr.',
         'Kartoffeln in Kisten höchstens kniehoch schichten, Äpfel und Kürbisse einlagig, Zwiebeln hängend.',
         'Säcke mit Getreide und Hülsenfrüchten in dichte Fässer, Blechdosen oder Gläser umfüllen. Mäuse beissen sich durch jeden Sack, Motten durch jede Tüte.',
+        'Getreide als ganzes Korn lagern und nur mahlen, was du in den nächsten Wochen brauchst: Korn hält Jahre, Mehl Monate. Zum Mahlen siehe «Kraft ohne Strom: Mühle, Säge, Pumpe» im Kapitel «Energie».',
         'Den Vorrat auf zwei Orte verteilen, wenn es geht. Dann nimmt dir ein Wasserschaden, ein Brand oder ein Mäusevolk nicht alles.',
       ] },
       { titel: 'Der wöchentliche Kontrollgang', schritte: [
@@ -316,7 +318,7 @@ export default {
 
   'temperatur-konstant-halten': {
     kurz: 'Erde, Wasser und dicke Mauern halten die Temperatur ruhig. Wer sie nutzt und zur richtigen Zeit lüftet, lagert ohne Strom kühl und frostfrei.',
-    brauchst: ['Thermometer, am besten eines mit Höchst- und Tiefstwert', 'Stroh, Laub, Decken oder Säcke zum Dämmen', 'Eimer oder Fässer mit Wasser', 'Zwei Tontöpfe und Sand für den Topfkühler'],
+    brauchst: ['Thermometer, falls du noch eines hast, am besten mit Höchst- und Tiefstwert', 'Stroh, Laub, Decken oder Säcke zum Dämmen', 'Eimer oder Fässer mit Wasser', 'Zwei Tontöpfe und Sand für den Topfkühler'],
     abschnitte: [
       { titel: 'Welche Temperatur wofür?', tabelle: { kopf: ['Lebensmittel', 'Ideal', 'Wichtig'], zeilen: [
         ['Frisches Fleisch, Fisch, Milch', '0 bis 5 Grad', 'über 7 Grad nur Stunden haltbar'],
@@ -344,7 +346,7 @@ export default {
         'Im Winter Schnee und Eis nutzen: fest gestampfter Schnee oder Eisblöcke in einer schattigen Grube, dick mit Stroh, Sägemehl oder Tannästen zugedeckt, halten bis weit in den Frühling.',
         'Draussen gefrieren lassen geht nur bei Dauerfrost. Lebensmittel in einer festen Kiste auf der Nordseite lagern, sicher vor Fuchs, Marder und Vögeln.',
       ] },
-      { titel: 'Wenn der Tiefkühler ausfällt', text: 'Tür zulassen. Eine volle, geschlossene Truhe hält rund zwei Tage kalt, eine halb volle etwa einen Tag, in Decken eingepackt etwas länger. Was noch Eiskristalle hat oder höchstens kühlschrankkalt ist (bis etwa 4 Grad), kannst du durchgaren und essen, wieder einfrieren oder sofort trocknen oder einsalzen. Im Winter trägst du den Inhalt einfach in einer dichten Kiste nach draussen in den Frost.' },
+      { titel: 'Wenn der Tiefkühler ausfällt', text: 'Eine Tiefkühltruhe läuft nur noch mit selbst erzeugtem Strom (Kapitel «Energie») und braucht ihn Tag und Nacht. Frier nur ein, was du notfalls sofort anders haltbar machen kannst. Fällt der Strom aus: Tür zulassen. Eine volle, geschlossene Truhe hält rund zwei Tage kalt, eine halb volle etwa einen Tag, in Decken eingepackt etwas länger. Was noch Eiskristalle hat oder höchstens kühlschrankkalt ist (bis etwa 4 Grad), kannst du durchgaren und essen, wieder einfrieren oder sofort trocknen oder einsalzen. Im Winter trägst du den Inhalt einfach in einer dichten Kiste nach draussen in den Frost.' },
     ],
     achtung: [
       'Zwischen etwa 5 und 60 Grad vermehren sich Keime schnell. Fleisch, Fisch, Milch und gekochte Speisen, die länger als zwei Stunden in dieser Wärme gestanden haben, sind verdächtig, an heissen Tagen schon nach einer Stunde.',

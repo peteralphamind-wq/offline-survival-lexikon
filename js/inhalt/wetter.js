@@ -29,7 +29,6 @@ export default {
         titel: 'Weitere Zeichen am Himmel',
         punkte: [
           'Wolken ziehen in der Höhe in eine andere Richtung als der Wind am Boden: Das Wetter ändert sich.',
-          'Kondensstreifen bleiben lange stehen und werden breit: Die Luft in der Höhe ist feucht, eine Front kann unterwegs sein. Lösen sie sich sofort auf, ist die Luft trocken.',
           'Abendrot im Westen bei klarem Himmel: gutes Zeichen, denn das Wetter kommt meist von Westen. Morgenrot mit aufziehenden Wolken: eher schlecht. Beides ist ein Hinweis, keine Garantie.',
           'Sehr gute Fernsicht, die Berge wirken zum Greifen nah: oft Föhn oder feuchte Luft vor einem Umschwung.',
           'Gipfel bekommen eine Haube oder Fahne: starker Wind und zunehmende Feuchte in der Höhe.',
@@ -57,7 +56,7 @@ export default {
     achtung: [
       'Sicher bist du bei Gewitter in einem Gebäude oder einem geschlossenen Auto. Offene Unterstände, Zelte und kleine Höhlen schützen nicht vor dem Blitz.',
       'Auf Klettersteigen und an Drahtseilen: so schnell wie möglich weg vom Stahl, aber im Absturzgelände gesichert bleiben. Ein Sturz ist dort die grössere Gefahr.',
-      'Wer vom Blitz getroffen wurde, steht nicht unter Strom. Du kannst und musst sofort helfen: Atmung prüfen, wenn nötig beatmen und Herzdruckmassage. Siehe Kapitel «Medizin».',
+      'Wer vom Blitz getroffen wurde, steht nicht unter Strom. Du kannst und musst sofort helfen: Atmung prüfen, wenn nötig beatmen und Herzdruckmassage. Siehe Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
       'Im Gebirge kann es auch ohne Vorwarnung gewittern, weil der Berg dir die Sicht auf die Wolken dahinter nimmt.',
     ],
     tipp: 'Schau beim Frühstück an den Himmel und dann wieder beim Znüni. Nicht die Wolke ist die Nachricht, sondern der Unterschied zwischen den zwei Blicken.',
@@ -94,7 +93,7 @@ export default {
         titel: 'Luftdruck ohne Barometer',
         punkte: [
           'Stell dich mit dem Rücken zum Wind: Das Tiefdruckgebiet liegt links vor dir. Das gilt für den freien Wind, nicht für den Wind im engen Tal.',
-          'Hast du eine Uhr mit Höhenmesser: Zeigt sie am selben Ort mehr Höhe an als vorher, ist der Druck gefallen. Zeigt sie weniger, ist er gestiegen.',
+          'Hast du noch eine Uhr mit Höhenmesser, die läuft: Zeigt sie am selben Ort mehr Höhe an als vorher, ist der Druck gefallen. Zeigt sie weniger, ist er gestiegen.',
           '8 bis 10 Meter mehr auf der Anzeige entsprechen etwa 1 Hektopascal weniger Druck.',
           '10 bis 20 Meter Schwankung über einen Tag sind normal. 40 bis 50 Meter mehr innert weniger Stunden heissen: Es kommt etwas, und zwar bald.',
           'Fällt der Druck langsam über einen Tag, kommt meist längeres Schlechtwetter. Steigt er langsam und stetig, wird es länger schön. Schnelle Änderungen bringen kurze, heftige Wechsel.',
@@ -177,7 +176,7 @@ export default {
       'Verlass dich bei einer Tourenentscheidung nie allein auf die Flasche. Sie ist ein grober Anzeiger und kein Messgerät.',
       'Bei Frost gefriert das Wasser und sprengt Glas und Flasche. Im Winter frostfrei aufstellen.',
     ],
-    tipp: 'Führ eine Woche lang eine kleine Strichliste: Stand am Morgen, Wetter am Nachmittag. Danach weisst du, was deine Flasche kann und wo sie flunkert. Meine flunkert vor allem, wenn jemand den Ofen einheizt.',
+    tipp: 'Führ eine Woche lang eine kleine Strichliste: Stand am Morgen, Wetter am Nachmittag. Danach weisst du, was deine Flasche kann und wo sie flunkert. Die meisten flunkern vor allem, wenn jemand den Ofen einheizt.',
   },
 
   'tierverhalten-als-wetterindikator': {
@@ -224,7 +223,7 @@ export default {
       },
     ],
     achtung: [
-      'Plan keine Bergtour, Überquerung oder Seefahrt nach Tierzeichen. Für Entscheide mit Risiko zählen Wolken, Wind, Druck und, wenn du sie hast, eine richtige Wetterprognose.',
+      'Plan keine Bergtour, Überquerung oder Seefahrt nach Tierzeichen. Für Entscheide mit Risiko zählen Wolken, Wind und Druck.',
       'Dass Tiere ruhig sind, ist kein Beweis für sicheres Wetter. Gewitter in den Bergen kommen auch, wenn die Kühe friedlich grasen.',
     ],
     tipp: 'Das zuverlässigste Wettertier ist der alte Älpler, der vor der Hütte in den Himmel schaut und «hm» sagt. Frag ihn. Er hat vierzig Sommer Messreihe im Kopf.',

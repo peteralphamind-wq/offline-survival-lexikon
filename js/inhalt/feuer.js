@@ -39,17 +39,16 @@ export default {
       },
     ],
     achtung: [
-      'Bei Trockenheit und Wind springt ein Feuer in Sekunden in den Wald. Die Kantone erlassen dann Feuerverbote. Im Zweifel kein Feuer oder nur in einer festen, gemauerten Feuerstelle. Siehe «Brandschutz» und Kapitel «Recht».',
+      'Bei Trockenheit und Wind springt ein Feuer in Sekunden in den Wald, und niemand kommt löschen. Im Zweifel kein Feuer oder nur in einer festen, gemauerten Feuerstelle. Woran du die Gefahr erkennst, steht unter «Brandschutz».',
       'Steine aus dem Bach oder nasse Steine können in der Hitze platzen. Nur trockene nehmen.',
       'Nie auf Torf, Waldboden mit dicker Nadelschicht oder über Wurzeln feuern: Die Glut frisst sich unterirdisch weiter und kommt Tage später anderswo heraus.',
-      'In Naturschutzgebieten und im Nationalpark ist Feuer verboten.',
     ],
     tipp: 'Sammle das Holz, bevor es dunkel wird, und dann nochmals so viel. Kein Mensch hat je am Morgen gesagt: «Schade, wir haben zu viel Holz gehabt.»',
   },
 
   'zunder-und-anzuendhilfen': {
     kurz: 'Feuer wächst in Stufen: Funke oder Flamme, Zunder, dünnes Reisig, dann erst richtiges Holz. Fast jedes misslungene Feuer hatte zu wenig oder zu feuchten Zunder.',
-    brauchst: ['Feuerzeug, Zündhölzer oder Feuerstahl', 'Zwei Handvoll Zunder', 'Ein armdickes Bündel dünnes, trockenes Reisig', 'Fingerdickes und armdickes Holz'],
+    brauchst: ['Feuerzeug, Zündhölzer, Feuerstahl oder Glut vom letzten Feuer', 'Zwei Handvoll Zunder', 'Ein armdickes Bündel dünnes, trockenes Reisig', 'Fingerdickes und armdickes Holz'],
     schritte: [
       'Alles Holz bereitlegen, bevor du zündest: Zunder, zündholzdünnes Reisig, bleistiftdickes, daumendickes, armdickes Holz.',
       'Eine trockene Unterlage machen: ein Stück Rinde oder ein paar Äste nebeneinander. Zunder nie direkt auf nassen Boden legen.',
@@ -83,12 +82,13 @@ export default {
       {
         titel: 'Anzündhilfen zum Mitnehmen',
         punkte: [
+          'Feuerzeuge und Zündhölzer sind ein Vorrat, der zu Ende geht. Brauch sie nur, wenn keine Glut da ist, und halt das Feuer am Leben, siehe «Kohle und Glut erhalten».',
           'Zwei Feuerzeuge an verschiedenen Orten, eines davon am Körper. Ein kaltes Gasfeuerzeug zuerst in der Hand oder Hosentasche aufwärmen.',
           'Zündhölzer in einer dichten Dose, zusammen mit der Reibfläche.',
           'Feuerstahl: funktioniert auch nass und nach Jahren. Braucht feinen, flauschigen Zunder und etwas Übung.',
-          'Wattebausch mit Vaseline eingerieben: fängt jeden Funken und brennt mehrere Minuten.',
+          'Wattebausch mit Vaseline eingerieben, falls du beides noch hast: fängt jeden Funken und brennt mehrere Minuten. Ersatz ist Zunderstoff, siehe «Kohle und Glut erhalten».',
           'Kerzenstummel: Die Flamme hält lange genug, um feuchtes Reisig zu trocknen.',
-          'Im Notfall auch: Velo-Schlauchstücke, Chips, Wachspapier, Handdesinfektionsmittel, Fusseln aus dem Tumblersieb.',
+          'Aus alten Beständen auch: Velo-Schlauchstücke, Wachspapier, Handdesinfektionsmittel, Fusseln aus Taschen und Wollsachen.',
         ],
       },
     ],
@@ -181,11 +181,11 @@ export default {
       },
       {
         titel: 'Handdrill und andere Wege',
-        text: 'Beim Handdrill quirlst du einen langen, dünnen Stängel zwischen den Handflächen. In unserem feuchten Klima gelingt das nur Geübten mit perfektem Material und kostet Blasen. Einfacher sind andere Notlösungen: Eine Lupe, Brille mit starken Plusgläsern oder ein Fernglas-Objektiv bündelt bei voller Sonne Licht auf dunklen Zunder. Eine Batterie und feine Stahlwolle oder ein Streifen Kaugummipapier (Alu auf Papier) geben sofort Glut, wenn du beide Pole verbindest.',
+        text: 'Beim Handdrill quirlst du einen langen, dünnen Stängel zwischen den Handflächen. In unserem feuchten Klima gelingt das nur Geübten mit perfektem Material und kostet Blasen. Einfacher sind andere Notlösungen: Eine Lupe, Brille mit starken Plusgläsern oder ein Fernglas-Objektiv bündelt bei voller Sonne Licht auf dunklen Zunder. Eine Batterie, die noch Strom hat, und feine Stahlwolle oder ein Streifen Kaugummipapier (Alu auf Papier) geben sofort Glut, wenn du beide Pole verbindest.',
       },
     ],
     achtung: [
-      'Verlass dich im Ernstfall nicht auf Reibungsfeuer. Trag immer zwei Feuerzeuge und einen Feuerstahl mit dir. Der Bogen ist für den Tag, an dem alles andere weg ist.',
+      'Verlass dich nicht allein auf Reibungsfeuer. Hüte die Glut, spar Feuerzeuge und Zündhölzer und trag einen Feuerstahl mit dir, solange du einen hast. Der Bogen ist für den Tag, an dem alles andere weg ist. Dieser Tag kommt: Üb vorher.',
       'Wenn du nass und ausgekühlt bist, verbrauchst du mit dem Bogen Kraft, die du brauchst. Dann zuerst Windschutz, trockene Kleider und Bewegung, siehe «Notunterschlupf».',
       'Die Schnur leidet stark. Nimm dafür nicht die einzige Schnur, an der dein Unterschlupf hängt.',
     ],
@@ -231,7 +231,7 @@ export default {
     achtung: [
       'Glimmende Glut und Holzkohle geben viel Kohlenmonoxid ab, ein Gas ohne Geruch. Nie eine Glutschale, einen Grill oder zugedeckte Glut in einen geschlossenen Raum, ein Zelt oder eine Schneehöhle nehmen. Siehe «Heizen in Unterkünften».',
       'Asche kann zwei bis drei Tage lang Glut verstecken. Nie in Plastik, Karton oder auf Waldboden kippen. In einen Metallkübel oder auf nackte Erde, und wässern.',
-      'Ein Glutbett über Nacht im Freien lässt du nur bei Windstille, auf freigeräumtem Boden und nie bei Trockenheit oder Feuerverbot zurück.',
+      'Ein Glutbett über Nacht im Freien lässt du nur bei Windstille, auf freigeräumtem Boden und nie bei Trockenheit zurück.',
       'Glutdose beim Tragen weg vom Körper und nicht in den Rucksack.',
     ],
     tipp: 'Leg am Abend schon Zunder und Reisig für den Morgen trocken neben den Schlafplatz. Mit klammen Fingern und halb offenen Augen willst du nur noch auflegen und pusten.',
@@ -331,7 +331,7 @@ export default {
           'Feuer, Kocher oder Glut ins Freie bringen oder löschen, wenn das ohne langen Aufenthalt im Raum geht.',
           'Betroffene hinlegen, warm halten, ruhig atmen lassen. Nicht mehr anstrengen.',
           'Bewusstlose in die Seitenlage bringen und die Atmung überwachen. Atmet jemand nicht normal: Herzdruckmassage.',
-          'Hilfe rufen: Sanität 144 oder Rega 1414. Auch wer sich schnell erholt, soll sich schonen und, wenn möglich, untersuchen lassen.',
+          'Frische Luft ist die einzige Behandlung, die du hast: Betroffene bleiben stundenlang draussen oder in einem gut gelüfteten Raum, warm eingepackt. Auch wer sich schnell erholt, schont sich ein bis zwei Tage. Mehr im Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
         ],
       },
     ],
@@ -340,22 +340,22 @@ export default {
       'Kohlenmonoxid riecht nicht. Kein Rauch heisst nicht keine Gefahr: Saubere Glut ist am gefährlichsten. Eine brennende Kerze ist kein Warngerät.',
       'Kochen im Zelt oder in der Schneehöhle nur im Eingang bei offener Lüftung, kurz und wach.',
       'Kerzen wärmen eine Schneehöhle ein wenig, brauchen aber eine offene Lüftung und einen sicheren Stand. Vor dem Schlafen löschen.',
-      'Knistert und röhrt es im Ofenrohr und glüht es rot: Kaminbrand. Luftzufuhr am Ofen schliessen, alles Brennbare vom Rohr wegnehmen, hinaus. Nie Wasser in Ofen oder Kamin giessen, der Dampf sprengt ihn. Feuerwehr 118.',
+      'Knistert und röhrt es im Ofenrohr und glüht es rot: Kaminbrand. Luftzufuhr am Ofen schliessen, alles Brennbare vom Rohr wegnehmen, hinaus. Nie Wasser in Ofen oder Kamin giessen, der Dampf sprengt ihn. Draussen Wasser und nasse Tücher bereitstellen und Dach und Balken rund ums Rohr beobachten, bis alles kalt ist. Vor dem nächsten Heizen das Rohr vom Russ reinigen.',
       'Schwangere, Kinder, Herzkranke und Schlafende trifft das Gas zuerst und am schwersten.',
     ],
     tipp: 'Mit kalten Füssen einschlafen ist unangenehm. Mit warmen Füssen neben einem Holzkohlegrill einschlafen ist das Letzte, was man tut. Im Zweifel: Bettflasche.',
   },
 
   'signalfeuer': {
-    kurz: 'Ein Signalfeuer macht dich sichtbar: am Tag mit dichtem Rauch, in der Nacht mit heller Flamme. Drei Feuer nebeneinander oder im Dreieck gelten international als Notzeichen.',
+    kurz: 'Ein Signalfeuer macht dich sichtbar: am Tag mit dichtem Rauch, in der Nacht mit heller Flamme. Drei Feuer nebeneinander oder im Dreieck sind das alte Notzeichen. Sehen sollen es die eigene Gruppe, Nachbarhöfe und Suchende.',
     brauchst: ['Trockenes Holz und viel Zunder', 'Grüne Äste, feuchtes Laub oder Gras für Rauch', 'Feuerzeug, griffbereit und trocken', 'Abdeckung gegen Regen'],
     schritte: [
-      'Platz wählen, den man von weit und aus der Luft sieht: Lichtung, Kuppe, Alpweide, Seeufer, Kiesbank. Nicht unter Bäumen.',
+      'Platz wählen, den man von weit sieht, vom Tal und vom Gegenhang: Lichtung, Kuppe, Alpweide, Seeufer, Kiesbank. Nicht unter Bäumen.',
       'Boden im Umkreis von zwei Schritten bis auf die Erde freiräumen.',
       'Feuer fertig aufschichten, aber noch nicht anzünden: unten viel Zunder und Reisig, darüber trockenes Holz als luftige Pyramide.',
       'Daneben einen grossen Haufen Rauchmaterial legen: grüne Tannenäste, feuchtes Laub, Gras, Moos.',
       'Den Stoss mit Rinde, Plane oder Ästen gegen Regen abdecken, Feuerzeug in der Hosentasche behalten.',
-      'Sobald du Helikopter, Flugzeug oder Leute hörst oder siehst: anzünden. Wenn es gut brennt, am Tag das Grünzeug auflegen.',
+      'Sobald du Leute hörst oder siehst, oder zur Zeit, die ihr für Zeichen abgemacht habt: anzünden. Wenn es gut brennt, am Tag das Grünzeug auflegen.',
       'Wenn du genug Holz und Platz hast: drei Feuer bauen, je etwa 25 grosse Schritte auseinander, in einer Linie oder als Dreieck.',
     ],
     abschnitte: [
@@ -373,8 +373,8 @@ export default {
         titel: 'Zusätzlich auffallen',
         punkte: [
           'Alpines Notsignal: sechs Zeichen pro Minute (Pfiff, Ruf, Lichtblitz), dann eine Minute Pause, wiederholen. Die Antwort sind drei Zeichen pro Minute.',
-          'Für den Helikopter: Beide Arme schräg nach oben wie ein Y heisst «Ja, wir brauchen Hilfe». Ein Arm oben, einer unten heisst «Nein».',
-          'Spiegel, Handybildschirm oder Rettungsdecke werfen Sonnenlicht kilometerweit.',
+          'Auf Sichtdistanz zu Menschen: Beide Arme schräg nach oben wie ein Y heisst «Ja, wir brauchen Hilfe». Ein Arm oben, einer unten heisst «Nein».',
+          'Spiegel, blankes Blech oder Rettungsdecke werfen Sonnenlicht kilometerweit.',
           'Bunte Kleider, Rettungsdecke oder Zeichen aus Ästen und Steinen auf offenem Boden auslegen, möglichst gross und kantig.',
           'Mehr dazu im Kapitel «Orientierung» unter «Notfall-Signale».',
         ],
@@ -382,11 +382,11 @@ export default {
     ],
     achtung: [
       'Ein Signalfeuer, das den Wald anzündet, macht aus einem Notfall eine Katastrophe, und du stehst mittendrin. Bei Trockenheit und Wind nur auf Fels, Kies oder Schnee und klein halten.',
-      'Wenn der Helikopter anfliegt: Feuer nicht weiter anfachen, lose Dinge festhalten, am Boden bleiben und dem Rotorwind den Rücken zudrehen. Landet er, wirbelt er Glut weit herum.',
+      'Wer dein Feuer sieht, kommt zu Fuss und braucht vielleicht Stunden oder einen Tag. Teil dein Holz ein: lieber ein kleines Feuer lange als ein grosses kurz.',
       'Rauch von Plastik und Gummi ist giftig. Windabgewandt stehen.',
-      'Ein Notsignal ohne Not löst eine Rettung aus, die anderswo fehlt. Nur im Ernstfall.',
+      'Ein Notzeichen ohne Not holt Menschen von ihrer Arbeit und auf gefährliche Wege, und beim nächsten Mal kommt vielleicht niemand mehr. Nur im Ernstfall.',
     ],
-    tipp: 'Bau das Signalfeuer, solange du noch Kraft und Tageslicht hast, auch wenn du hoffst, es nie zu brauchen. Wenn der Heli brummt, bleiben dir etwa zwei Minuten und kein einziger trockener Gedanke.',
+    tipp: 'Bau das Signalfeuer, solange du noch Kraft und Tageslicht hast, auch wenn du hoffst, es nie zu brauchen. Wenn drüben am Hang endlich jemand auftaucht, willst du nur noch anzünden und nicht erst trockenes Holz suchen.',
   },
 
   'brandschutz': {
@@ -395,7 +395,7 @@ export default {
       {
         titel: 'Grundregeln im Freien',
         punkte: [
-          'Feuerverbot und Waldbrandgefahr beachten. Die Schweiz kennt fünf Gefahrenstufen. Ab Stufe 3 (erheblich) nur noch in festen Feuerstellen feuern, bei absolutem Feuerverbot gar nicht.',
+          'Die Waldbrandgefahr schätzt du jetzt selbst ein, die Zeichen stehen unten. Ist es trocken: nur noch in festen, gemauerten Feuerstellen feuern, bei grosser Dürre im Freien gar nicht.',
           'Kein Feuer bei starkem oder böigem Wind, auch nicht bei Föhn.',
           'Boden freiräumen, Abstand zu Bäumen, Gras und Unterschlupf halten. Siehe «Feuerstellen bauen».',
           'Feuer klein halten. Du brauchst Wärme, keinen Scheiterhaufen.',
@@ -419,7 +419,7 @@ export default {
           'Sofort handeln, solange die Fläche kleiner ist als ein Tisch: Wasser, Erde oder Sand darauf, Ränder mit grünen Ästen oder nasser Jacke ausschlagen, von aussen nach innen.',
           'Laut warnen. Alle anderen weg vom Feuer.',
           'Ist es nach einer Minute nicht kleiner geworden: aufhören und fliehen.',
-          'Feuerwehr 118 oder Notruf 112 alarmieren, sobald du Netz hast. Ort so genau wie möglich nennen.',
+          'Alle in der Nähe warnen: rufen, pfeifen, Glocke läuten, Boten zu den Nachbarhöfen. Eine Feuerwehr kommt nicht. Gemeinsam schützt ihr, was dem Feuer im Weg steht: Brennbares um Haus und Stall wegräumen, Dächer nässen, Tiere hinauslassen.',
           'Flucht: quer zum Wind und hangabwärts, auf Fels, Geröll, Strasse, Wasser oder bereits abgebrannte Fläche. Nie hangaufwärts und nicht in enge Gräben.',
         ],
       },
@@ -439,16 +439,16 @@ export default {
         punkte: [
           'Brennende Kleider: nicht rennen. Hinlegen und am Boden rollen, oder jemand erstickt die Flammen mit Decke oder Jacke, vom Kopf weg nach unten.',
           'Brennendes Fett oder Öl: Deckel drauf, vom Feuer nehmen. Nie Wasser, das gibt eine Feuerwolke.',
-          'Verbrennung: sofort 10 bis 15 Minuten mit handwarmem, sauberem Wasser kühlen (15 bis 20 Grad, nicht eiskalt, kein Eis), bei Kindern 5 bis 10 Minuten. Nur die verbrannte Stelle kühlen, den Rest warm halten. Grosse Flächen (mehr als ein ganzer Arm) und Säuglinge nicht kühlen, sie kühlen sonst aus: zudecken und 144.',
-          'Festgeklebte Kleider nicht abreissen, Blasen nicht aufstechen, sauber und locker abdecken. Weiter im Kapitel «Medizin».',
+          'Verbrennung: sofort 10 bis 15 Minuten mit handwarmem, sauberem Wasser kühlen (15 bis 20 Grad, nicht eiskalt, kein Eis), bei Kindern 5 bis 10 Minuten. Nur die verbrannte Stelle kühlen, den Rest warm halten. Grosse Flächen (mehr als ein ganzer Arm) und Säuglinge nicht kühlen, sie kühlen sonst aus: sauber zudecken und warm halten.',
+          'Festgeklebte Kleider nicht abreissen, Blasen nicht aufstechen, sauber und locker abdecken. Weiter im Kapitel «Medizin» unter «Salben und Umschläge».',
         ],
       },
     ],
     achtung: [
       'Feuer läuft bergauf viel schneller, als ein Mensch rennen kann. Darum nie oberhalb eines Brandes bleiben.',
       'Rauch ist gefährlicher als Flammen. In verrauchten Räumen tief am Boden bleiben, nasses Tuch vor Mund und Nase, hinaus.',
-      'Verbrennungen grösser als die Handfläche des Betroffenen mit Blasen, im Gesicht, an Händen, Füssen, Gelenken oder im Schritt, und alle Verbrennungen mit weisser, lederartiger oder verkohlter Haut brauchen ärztliche Hilfe: 144. Bei Kindern schon bei kleineren Flächen.',
-      'Wer in der Schweiz fahrlässig einen Brand verursacht, haftet für den Schaden und kann bestraft werden. Mehr im Kapitel «Recht».',
+      'Verbrennungen grösser als die Handfläche des Betroffenen mit Blasen, im Gesicht, an Händen, Füssen, Gelenken oder im Schritt, und alle Verbrennungen mit weisser, lederartiger oder verkohlter Haut sind schwer, bei Kindern schon bei kleineren Flächen. Sauber abdecken, warm halten, in kleinen Schlucken viel trinken lassen und die erfahrenste Person holen, die ihr habt. Wie du weiterpflegst und wo die Grenze ist, steht im Kapitel «Medizin» unter «Salben und Umschläge».',
+      'Ein Waldbrand nimmt nicht nur dir etwas, sondern allen: Holz, Wild, Weide und vielleicht das Dach der Nachbarn. Löschen kann ihn niemand mehr.',
     ],
     tipp: 'Bevor du anzündest, stell dir eine einzige Frage: «Womit lösche ich das, und zwar jetzt gleich?» Wenn dir nichts einfällt, ist die Antwort: noch nicht anzünden.',
   },

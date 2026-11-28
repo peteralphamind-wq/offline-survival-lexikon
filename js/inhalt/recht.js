@@ -6,6 +6,10 @@ export default {
     kurz: 'Jagen darf in der Schweiz nur, wer ausgebildet ist und eine kantonale Berechtigung hat. Schlingen und fast alle Fallen sind für alle verboten.',
     abschnitte: [
       {
+        titel: 'Vorweg: aus der Zeit mit Behörden',
+        text: 'Was hier steht, ist der Stand aus der Zeit, als es Ämter, Wildhüter und Gerichte gab. Die Regeln haben einen Sinn, der auch ohne sie gilt: Wer in der Schonzeit jagt, Muttertiere nimmt oder mehr holt, als nachwächst, hat nächstes Jahr nichts mehr. Und ein Tier in der Schlinge leidet lange. Macht mit den Nachbarn ab, wer wo wie viel jagt.',
+      },
+      {
         titel: 'Wer jagen darf',
         punkte: [
           'Der Bund gibt den Rahmen vor (Jagdgesetz): welche Tiere geschützt sind, welche gejagt werden dürfen, Schonzeiten, verbotene Mittel. Alles Weitere regeln die Kantone.',
@@ -58,6 +62,10 @@ export default {
   'feuer-im-wald-verbote-und-ausnahmen': {
     kurz: 'Ein Feuer im Wald ist an den meisten Orten erlaubt, solange kein Feuerverbot gilt. Bei Trockenheit verhängen Kantone und Gemeinden Verbote, und für Schäden haftest du.',
     abschnitte: [
+      {
+        titel: 'Vorweg: aus der Zeit mit Behörden',
+        text: 'Was hier steht, ist der Stand aus der Zeit, als es Ämter, Warnstufen und eine Feuerwehr gab. Der Sinn dahinter gilt weiter, und strenger als je: Feuer im trockenen Wald ist tödlich, und es kommt niemand mehr löschen. Die Gefahr schätzt du jetzt selbst ein, siehe «Brandschutz» im Kapitel «Feuer».',
+      },
       {
         titel: 'Grundregel',
         text: 'Ein schweizweites Verbot, im Wald Feuer zu machen, gibt es nicht. Ob und wo du darfst, regeln Kantone und Gemeinden, und einige sind deutlich strenger als andere, vor allem auf der Alpensüdseite. Im Nationalpark ist Feuer ganz verboten, in Naturschutzgebieten fast immer. Wo es erlaubt ist, gilt: am besten eine bestehende, befestigte Feuerstelle benutzen, das Feuer nie allein lassen und ganz löschen.',
@@ -121,6 +129,10 @@ export default {
     kurz: 'Wald und Weide darfst du betreten und Beeren, Pilze und Kräuter für den eigenen Bedarf sammeln. Grenzen setzen geschützte Arten, Schutzgebiete und kantonale Pilzregeln.',
     abschnitte: [
       {
+        titel: 'Vorweg: aus der Zeit mit Behörden',
+        text: 'Was hier steht, ist der Stand aus der Zeit, als es Ämter und Kontrollen gab. Der Sinn dahinter gilt auch ohne sie: Nimm nur so viel, dass Pflanzen und Pilze nächstes Jahr wieder da sind, lass Seltenes stehen und teil die Sammelplätze mit den anderen, die davon leben.',
+      },
+      {
         titel: 'Das Jedermannsrecht',
         text: 'Das Zivilgesetzbuch erlaubt allen, Wald und Weide zu betreten und wildwachsende Beeren, Pilze und Ähnliches im ortsüblichen Umfang mitzunehmen, auch wenn der Boden jemand anderem gehört. Ortsüblich heisst: so viel, wie man für sich und die Familie braucht. Ein Körbchen, nicht der Kofferraum. Wer zum Verkaufen sammelt, braucht eine Bewilligung des Kantons.',
       },
@@ -177,6 +189,10 @@ export default {
   'tierschutzgesetze-bei-schlachtung': {
     kurz: 'Ein Tier darf in der Schweiz nur töten, wer es kann, und nur nach vorheriger Betäubung. Hausschlachtung für den eigenen Tisch ist eng begrenzt.',
     abschnitte: [
+      {
+        titel: 'Vorweg: aus der Zeit mit Behörden',
+        text: 'Was hier steht, ist der Stand aus der Zeit, als es Ämter, Tierärzte und Schlachthöfe gab. Der Sinn dahinter gilt auch ohne sie: Ein Tier soll nicht leiden. Es tötet, wer es kann, schnell und mit Betäubung, und sauberes Arbeiten schützt alle, die das Fleisch essen.',
+      },
       {
         titel: 'Die drei Grundsätze',
         punkte: [

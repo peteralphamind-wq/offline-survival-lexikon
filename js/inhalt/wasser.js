@@ -6,7 +6,7 @@ export default {
       {
         titel: 'Wo du zuerst suchst',
         punkte: [
-          'Dorf- und Wanderwegbrunnen: In der Schweiz führen die meisten Trinkwasser, solange kein Schild «Kein Trinkwasser» dran ist. Fliesst er nach einem Stromausfall oder Unwetter noch, behandle das Wasser zur Sicherheit.',
+          'Dorf- und Wanderwegbrunnen: Laufbrunnen, die aus einer Quelle am Hang gespeist werden, fliessen auch ohne Strom weiter. Ob das Wasser gut ist, prüft aber niemand mehr: Behandle es zur Sicherheit.',
           'Quellen: Dort, wo das Wasser direkt aus dem Hang oder Fels kommt, ist es am saubersten. Je näher am Austritt, desto besser.',
           'Bäche: Geh so weit hinauf wie möglich, über Alpweiden, Hütten und Wege. Nimm das Wasser dort, wo es schnell fliesst, nicht aus stillen Becken.',
           'Regen: Mit Plane, Jacke oder Dach auffangen. Vom Dach die ersten Minuten ablaufen lassen, die spülen Staub und Vogelkot weg.',
@@ -51,8 +51,8 @@ export default {
   },
 
   'filtern-und-reinigen': {
-    kurz: 'Filtern macht Wasser klar, aber nicht automatisch sicher. Sicher wird es erst durch Kochen, einen guten Filter, Chlor oder Sonnenlicht. Wichtig ist zu wissen, was jede Methode nicht kann.',
-    brauchst: ['Sauberes Tuch', 'Zwei Gefässe', 'Je nach Methode: Wasserfilter, Chlortabletten, PET-Flaschen'],
+    kurz: 'Filtern macht Wasser klar, aber nicht automatisch sicher. Sicher wird es durch Kochen: Das geht immer. Filter und Chlor helfen, solange du noch welche hast, Sonnenlicht nur mit klaren Flaschen.',
+    brauchst: ['Sauberes Tuch', 'Zwei Gefässe', 'Falls noch vorhanden: Wasserfilter, Chlortabletten, klare PET- oder Glasflaschen'],
     abschnitte: [
       {
         titel: 'Immer zuerst: klären',
@@ -77,14 +77,15 @@ export default {
       },
       {
         titel: 'Tragbare Wasserfilter',
-        text: 'Hohlfaser- und Keramikfilter halten Bakterien und Parasiten zurück, Viren sind für die meisten zu klein. Im Gebirge reicht das meist, weil Viren fast nur über menschliche Fäkalien ins Wasser kommen. Unterhalb von Siedlungen oder nach einer Überschwemmung zusätzlich kochen oder chloren. Ein Aktivkohle-Teil verbessert Geschmack und Geruch, macht verseuchtes Wasser aber nicht trinkbar. Filter nach Frost nicht mehr vertrauen: Gefrorenes Wasser kann die Fasern unsichtbar sprengen. Im Winter trägst du ihn am Körper.',
+        text: 'Hohlfaser- und Keramikfilter halten Bakterien und Parasiten zurück, Viren sind für die meisten zu klein. Im Gebirge reicht das meist, weil Viren fast nur über menschliche Fäkalien ins Wasser kommen. Unterhalb von Siedlungen oder nach einer Überschwemmung zusätzlich kochen oder chloren. Ein Aktivkohle-Teil verbessert Geschmack und Geruch, macht verseuchtes Wasser aber nicht trinkbar. Filter nach Frost nicht mehr vertrauen: Gefrorenes Wasser kann die Fasern unsichtbar sprengen. Im Winter trägst du ihn am Körper. Ersatz gibt es keinen mehr: Schon den Filter mit vorgeklärtem Wasser, spül ihn rück, wie es für dein Modell vorgesehen ist, und plane auf Dauer mit Kochen.',
       },
       {
         titel: 'Chlor',
         punkte: [
+          'Chlor ist ein Vorrat, der zu Ende geht. Brauch es dort, wo Kochen nicht geht (unterwegs, kein Brennholz), und koch sonst.',
           'Tabletten zur Wasserdesinfektion genau nach Packung dosieren. Üblich sind 30 Minuten Wartezeit, bei kaltem Wasser und gegen Giardien (Darmparasiten) bis 2 Stunden.',
           'Deckel nach ein paar Minuten kurz lösen und die Flasche kippen, damit auch das Gewinde benetzt wird.',
-          'Notlösung Javelwasser: nur reines, dünnflüssiges, ohne Duft, Farbe und Zusätze. Kein Gel, kein «Javel-Reiniger», kein WC-Mittel. Auf der Etikette muss stehen, wie viel Prozent Natriumhypochlorit oder Aktivchlor drin sind. Steht nichts drauf, lass es.',
+          'Javelwasser, falls du noch welches findest: nur reines, dünnflüssiges, ohne Duft, Farbe und Zusätze. Kein Gel, kein «Javel-Reiniger», kein WC-Mittel. Auf der Etikette muss stehen, wie viel Prozent Natriumhypochlorit oder Aktivchlor drin sind. Steht nichts drauf, lass es.',
           'Dosierung pro Liter klares Wasser: bei 5 bis 9 % 2 Tropfen, bei 2 bis 3 % (in der Schweiz häufig) 4 Tropfen. Konzentrat mit 13 bis 14 % (Stall, Schwimmbad) ist stark ätzend: höchstens 1 Tropfen. Bei trübem oder sehr kaltem Wasser die doppelte Menge.',
           'Mischen, 30 Minuten warten, bei sehr kaltem Wasser eine Stunde. Es soll danach schwach nach Schwimmbad riechen. Wenn nicht: nochmals gleich viel dazugeben und 15 Minuten warten.',
           'Chlor schafft Kryptosporidien nicht zuverlässig (Parasiten aus Tierkot, häufig unter Viehweiden). Dort lieber kochen oder filtern.',
@@ -107,9 +108,9 @@ export default {
     ],
     achtung: [
       'Keine dieser Methoden entfernt Chemikalien, Treibstoff, Dünger, Schwermetalle oder Blaualgengift zuverlässig. Riecht oder schillert das Wasser, such anderes.',
-      'Javelwasser ist ätzend und verliert mit den Monaten an Kraft, in einer alten, angebrochenen Flasche ist oft viel weniger drin als draufsteht. Nie pur schlucken, nicht in die Augen bringen, nie mit Säure oder anderen Reinigern mischen.',
+      'Javelwasser ist ätzend und verliert mit den Monaten an Kraft, in einer alten, angebrochenen Flasche ist oft viel weniger drin als draufsteht, nach Jahren fast nichts mehr. Riecht das behandelte Wasser nach der Wartezeit nicht schwach nach Schwimmbad, koch es. Nie pur schlucken, nicht in die Augen bringen, nie mit Säure oder anderen Reinigern mischen.',
       'Sauberes Wasser wird schnell wieder schmutzig: Nie dieselbe Flasche oder Tasse für rohes und behandeltes Wasser brauchen, ohne sie mitzubehandeln.',
-      'Durchfall: viel trinken, mit etwas Salz und Zucker. Zum Arzt, wenn er nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag). Sofort Hilfe holen bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung. Säuglinge, Kleinkinder, Schwangere und alte Menschen gehören früher zum Arzt. Siehe Kapitel «Medizin».',
+      'Durchfall: sofort viel trinken, in kleinen Schlucken, mit etwas Salz und Zucker. Ernst wird es, wenn er nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag), bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung. Säuglinge, Kleinkinder, Schwangere und alte Menschen trocknen am schnellsten aus. Was du dann tun kannst, steht im Kapitel «Medizin» unter «Verdauung und Magen».',
     ],
     tipp: 'Wenn du kannst, mach zwei Dinge hintereinander: erst filtern, dann kochen oder chloren. Hosenträger und Gürtel. Dein Darm dankt es dir.',
   },
@@ -193,14 +194,14 @@ export default {
         punkte: [
           'Trinken: 2 bis 3 Liter pro Person und Tag, bei Hitze, Höhe und schwerer Arbeit deutlich mehr.',
           'Mit Kochen und knapper Hygiene: etwa 4 bis 5 Liter pro Person und Tag.',
-          'Notvorrat zu Hause: Der Bund empfiehlt 9 Liter pro Person, das reicht für drei Tage.',
+          'Reserve im Haus: mindestens 9 Liter pro Person, das reicht für drei Tage. So überbrückst du, wenn die Quelle trüb läuft oder der Brunnen zufriert.',
           'Dein Urin zeigt, ob es reicht: hellgelb ist gut, dunkel und wenig heisst mehr trinken.',
         ],
       },
       {
         titel: 'Geeignete Gefässe',
         punkte: [
-          'Gut: PET-Getränkeflaschen, Trinkwasserkanister, Glasflaschen, Edelstahlflaschen, Einmachgläser.',
+          'Gut: PET-Getränkeflaschen, Trinkwasserkanister, Glasflaschen, Edelstahlflaschen, Einmachgläser. Heb jedes dichte Gefäss auf, neue kommen keine nach.',
           'Nicht: Kanister, in denen Treibstoff, Öl, Putzmittel oder Spritzmittel waren. Das bringst du nie mehr sauber heraus.',
           'Milch- und Saftflaschen nur im Notfall. Reste davon lassen Keime schnell wachsen.',
           'Lieber viele kleine als ein grosses Gefäss: Geht eines kaputt oder wird schmutzig, ist nicht alles verloren.',
@@ -209,7 +210,7 @@ export default {
       {
         titel: 'Abfüllen und lagern',
         schritte: [
-          'Gefäss und Deckel mit heissem Wasser und etwas Abwaschmittel waschen, gut ausspülen. Wenn möglich mit kochendem Wasser nachspülen (Vorsicht bei PET, das verformt sich).',
+          'Gefäss und Deckel mit heissem Wasser und etwas Seife oder Holzasche waschen, gut ausspülen. Wenn möglich mit kochendem Wasser nachspülen (Vorsicht bei PET, das verformt sich).',
           'Bis knapp unter den Rand füllen und sofort verschliessen.',
           'Mit Datum und «roh» oder «behandelt» anschreiben.',
           'Kühl und dunkel lagern, weg von Benzin, Farben und Putzmitteln. Plastik lässt Gerüche durch.',
@@ -219,8 +220,8 @@ export default {
       {
         titel: 'Wie lange es hält',
         punkte: [
-          'Gekauftes Wasser in der ungeöffneten Flasche: mindestens bis zum aufgedruckten Datum, kühl und dunkel meist lange darüber hinaus.',
-          'Selbst abgefülltes Leitungswasser: etwa alle 6 Monate ersetzen.',
+          'Altes Flaschenwasser, noch ungeöffnet: kühl und dunkel gelagert meist lange über das aufgedruckte Datum hinaus gut.',
+          'Reserve aus sauberem Quell- oder Brunnenwasser: etwa alle 6 Monate ersetzen und vor dem Trinken abkochen.',
           'Abgekochtes oder gefiltertes Wasser aus der Natur: innert ein bis zwei Tagen trinken, es hat keinen Schutz gegen neue Keime.',
           'Riecht es muffig, ist es trüb oder schleimig am Rand: nochmals kochen oder ersetzen und das Gefäss gründlich reinigen.',
         ],
@@ -240,6 +241,6 @@ export default {
       'Volle Glasflaschen und ganz volle Kanister platzen beim Gefrieren.',
       'Rohes und behandeltes Wasser nie im gleichen Gefäss mischen und die Deckel nicht vertauschen.',
     ],
-    tipp: 'Kleb einen Streifen Klebeband um die Flasche mit rohem Wasser. Das spürst du auch im Dunkeln und mit Handschuhen, und niemand nimmt einen Schluck aus der falschen.',
+    tipp: 'Kleb einen Streifen Klebeband oder knote eine Schnur um die Flasche mit rohem Wasser. Das spürst du auch im Dunkeln und mit Handschuhen, und niemand nimmt einen Schluck aus der falschen.',
   },
 };
