@@ -1,4 +1,4 @@
-import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL, NOTRUF } from './data.js';
+import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL } from './data.js';
 import { icon } from './icons.js';
 
 const view = document.getElementById('view');
@@ -295,12 +295,7 @@ function notfall() {
         ${icon('weiter', 'pfeil')}
       </a></li>`;
     }).join('')}
-  </ul>
-  <h2 class="label">Falls es noch einen Rettungsdienst gibt</h2>
-  <div class="notrufe">
-    ${NOTRUF.map((n) => `<a href="tel:${n.nr}" aria-label="${n.name} anrufen, ${n.nr}">${icon('telefon')}<b>${n.nr}</b><small>${n.name}</small></a>`).join('')}
-  </div>
-    <p class="notrufhinweis">Nur mit SIM-Karte und Empfang. In der Zeit, für die dieses Lexikon gedacht ist, antwortet dort niemand mehr: Dann zählt, was du und deine Leute selbst können.</p>`;
+  </ul>`;
 }
 
 function wahl(name, optionen) {

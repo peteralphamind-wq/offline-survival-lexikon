@@ -205,9 +205,3 @@ export const NOTFALL = [
   ['orientierung', 'Notfall-Signale', 'Hilfe rufen ohne Netz'],
   ['seele', 'Panikattacken beruhigen', 'Panik beruhigen'],
 ].map(([kat, thema, label]) => ({ kat, slug: slug(thema), label }));
-
-export const NOTRUF = [
-  { nr: '112', name: 'Notruf' },
-  { nr: '144', name: 'Sanität' },
-  { nr: '1414', name: 'Rega' },
-];
