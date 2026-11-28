@@ -38,7 +38,7 @@ export default {
       },
       {
         titel: 'Gewitter: wie weit weg?',
-        text: 'Zähl die Sekunden zwischen Blitz und Donner und teil durch drei. Das Ergebnis ist die Distanz in Kilometern. Neun Sekunden sind also drei Kilometer. Unter zehn Sekunden bist du in Gefahr, und ein Gewitter kann schneller ziehen, als du gehst. Nach dem letzten Donner eine halbe Stunde abwarten, bevor du wieder auf den Grat oder ins freie Gelände gehst.',
+        text: 'Zähl die Sekunden zwischen Blitz und Donner und teil durch drei. Das Ergebnis ist grob die Distanz in Kilometern. Neun Sekunden sind also drei Kilometer. Merk dir zweimal dreissig: Unter 30 Sekunden (rund 10 km) suchst du Schutz, denn Blitze schlagen auch weit vor dem Regen ein und ein Gewitter kann schneller ziehen, als du gehst. Unter 10 Sekunden bist du in akuter Gefahr. Nach dem letzten Donner 30 Minuten abwarten, bevor du wieder auf den Grat oder ins freie Gelände gehst.',
       },
       {
         titel: 'Gewitter in den Bergen',
@@ -50,7 +50,7 @@ export default {
           'Leg Stöcke, Pickel und andere lange Metallteile einige Meter von dir weg.',
           'Kauer dich klein zusammen, die Füsse dicht nebeneinander, am besten auf dem Rucksack oder dem aufgerollten Seil. Nicht hinlegen, nicht anlehnen.',
           'In der Gruppe: einige Meter Abstand voneinander, damit nicht alle gleichzeitig getroffen werden.',
-          'Halt Abstand zu Felswänden und stell dich nicht in kleine Nischen oder unter Überhänge. Der Strom fliesst dem nassen Fels entlang und springt über.',
+          'Halt mindestens anderthalb Meter Abstand zu Felswänden und stell dich nicht in kleine Nischen oder unter Überhänge. Der Strom fliesst dem nassen Fels entlang und springt über.',
         ],
       },
     ],
@@ -116,7 +116,7 @@ export default {
       },
       {
         titel: 'Wind macht kalt',
-        text: 'Wind bläst die warme Luftschicht an deiner Haut weg. Bei null Grad und kräftigem Wind kühlt die Haut etwa so schnell aus wie bei minus acht bis minus zehn Grad ohne Wind. Nasse Kleider verstärken das noch einmal deutlich. Eine winddichte Schicht zuäusserst und ein Platz im Windschatten bringen mehr als ein zusätzlicher Pullover.',
+        text: 'Wind bläst die warme Luftschicht an deiner Haut weg. Bei null Grad und kräftigem Wind von 30 bis 50 km/h kühlt die Haut etwa so schnell aus wie bei minus sechs bis minus acht Grad ohne Wind. Nasse Kleider verstärken das noch einmal deutlich. Eine winddichte Schicht zuäusserst und ein Platz im Windschatten bringen mehr als ein zusätzlicher Pullover.',
       },
     ],
     achtung: [
@@ -261,7 +261,7 @@ export default {
         punkte: [
           'Eisheilige (11. bis 15. Mai): Bis Mitte Mai gibt es im Flachland immer wieder Frostnächte. Die Regel «empfindliche Pflanzen erst danach hinaus» ist vernünftig. An die genauen Tage hält sich der Frost nicht, und in höheren Lagen friert es noch später.',
           'Schafskälte (um Mitte Juni): Ein Kälteeinbruch im Juni kommt in vielen Jahren vor, mit Schnee bis gegen 2000 Meter. Nicht jedes Jahr und nicht auf den Tag.',
-          'Siebenschläfer (27. Juni): Der einzelne Tag sagt nichts. Aber die Wetterlage, die sich Ende Juni und Anfang Juli einstellt, hält sich öfter als zufällig über mehrere Wochen. Eine Tendenz, keine Garantie.',
+          'Siebenschläfer (27. Juni): Der einzelne Tag sagt nichts. Aber die Wetterlage, die sich Ende Juni und Anfang Juli einstellt, hält sich in etwa sechs bis sieben von zehn Jahren über mehrere Wochen. Eine Tendenz, keine Garantie.',
           'Hundstage (Ende Juli bis Ende August): im Schnitt die wärmste Zeit des Jahres. Das stimmt.',
           'Altweibersommer (Ende September, Oktober): Stabile, sonnige Wochen mit kühlen Nächten und Nebel am Morgen sind im Herbst häufig.',
           'Weihnachtstauwetter: Milde, nasse Tage um Weihnachten kommen im Flachland in vielen Jahren vor.',

@@ -133,7 +133,7 @@ export default {
         schritte: [
           'Such eine offene Fläche, die von oben und vom Gegenhang einsehbar ist: Lichtung, Schneefeld, Kiesbank, Alpweide.',
           'Schau, ob der Untergrund hell oder dunkel ist, und nimm das Gegenteil: auf Schnee dunkle Äste, Moos, Erde. Auf dunkler Wiese helle Steine, entrindete Äste, helles Holz, Kleider.',
-          'Leg ein V (Hilfe nötig), ein X (Arzt nötig) oder SOS. Mindestens drei Meter hoch, besser sechs bis zehn.',
+          'Leg ein V (Hilfe nötig), ein X (Arzt nötig) oder SOS. Mindestens zweieinhalb Meter lang, besser sechs bis zehn.',
           'Mach die Striche breit, etwa einen halben bis ganzen Meter, mit geraden Kanten.',
           'Bau die Striche in die Höhe: aufgeschichtete Äste oder Steine werfen Schatten, und Schatten ist Kontrast, vor allem bei tiefer Sonne.',
           'Leg alles Bunte und Glänzende dazu: Rettungsdecke, Regenjacke, Rucksackhülle. Mit Steinen beschweren.',
@@ -166,7 +166,7 @@ export default {
   },
 
   'rauchzeichen-muster': {
-    kurz: 'Rauch am Tag und Flammen in der Nacht sieht man kilometerweit. Geheime Muster brauchst du nicht: Drei Feuer in einer Reihe oder im Dreieck gelten als Notzeichen, und eine dicke Rauchsäule fällt immer auf.',
+    kurz: 'Rauch am Tag und Flammen in der Nacht sieht man kilometerweit. Geheime Muster brauchst du nicht: Drei Feuer in einer Reihe oder im Dreieck werden als Notzeichen gelesen, und eine dicke Rauchsäule fällt immer auf.',
     brauchst: ['Feuerzeug oder Zündhölzer', 'Trockenes Holz und Zunder', 'Grüne Äste, feuchtes Laub oder Gras', 'Wasser oder Erde zum Löschen'],
     abschnitte: [
       {
@@ -196,7 +196,7 @@ export default {
       },
       {
         titel: 'Drei Feuer',
-        text: 'Drei Feuer in einer geraden Reihe oder als Dreieck gelten international als Notzeichen. Leg sie 20 bis 30 Schritte auseinander, damit man sie aus der Ferne als drei einzelne Feuer erkennt. Drei Feuer zu unterhalten braucht viel Holz und Kraft. Wenn du allein bist, bereite drei vor und halte eines am Brennen. Auch ein einzelnes Feuer an einem Ort, wo keines hingehört, wird bemerkt.',
+        text: 'Drei Feuer in einer geraden Reihe oder als Dreieck gelten vielerorts als Notzeichen. Ein amtliches Signal wie das alpine Notsignal ist das nicht, aber drei gleiche Zeichen fallen als Menschenwerk auf. Leg sie 20 bis 30 Schritte auseinander, damit man sie aus der Ferne als drei einzelne Feuer erkennt. Drei Feuer zu unterhalten braucht viel Holz und Kraft. Wenn du allein bist, bereite drei vor und halte eines am Brennen. Auch ein einzelnes Feuer an einem Ort, wo keines hingehört, wird bemerkt.',
       },
       {
         titel: 'Rauchstösse mit der Decke',

@@ -17,7 +17,6 @@ export default {
             ['Mäuse, Ratten', 'Drückfalle, Eimerfalle', 'Vorräte, Mauern, Scheunen', 'gut'],
             ['Fische', 'Reuse, Legeleine', 'Bach, Seeufer', 'gut'],
             ['Krebse', 'Reuse mit Köder', 'Bach, Weiher, nachts', 'gut, wo es sie hat'],
-            ['Eichhörnchen', 'Drückfalle, Kastenfalle', 'Nussbäume, Waldrand', 'mittel'],
             ['Hase', 'Schlinge am Wechsel', 'Hecken, Waldrand, Feld', 'mittel bis schwach'],
             ['Tauben, Krähen', 'Kastenfalle, Stülpkorb', 'Felder, Höfe, Plätze', 'mittel'],
             ['Marder, Fuchs', 'Kastenfalle', 'Scheunen, Bachläufe', 'schwach, sehr schlau'],
@@ -27,14 +26,16 @@ export default {
       },
       {
         titel: 'Die Kastenfalle zuerst',
-        text: 'Eine Kastenfalle ist eine Kiste oder ein Drahtkäfig mit Falltür: Das Tier geht zum Köder, tritt auf ein Brettchen oder zieht an einer Schnur, die Tür fällt zu. Sie fängt lebend und unverletzt. Das ist ihr grosser Vorteil: Eine Katze, einen Igel oder ein geschütztes Tier lässt du einfach wieder laufen. Wenn du Bretter, Draht oder eine alte Kiste hast, bau immer zuerst diese.',
+        text: 'Eine Kastenfalle ist eine Kiste oder ein Drahtkäfig mit Falltür: Das Tier geht zum Köder, tritt auf ein Brettchen oder zieht an einer Schnur, die Tür fällt zu. Sie fängt lebend und unverletzt. Das ist ihr grosser Vorteil: Eine Katze, einen Igel, ein Eichhörnchen oder ein anderes geschütztes Tier lässt du einfach wieder laufen. Wenn du Bretter, Draht oder eine alte Kiste hast, bau immer zuerst diese.',
       },
       {
         titel: 'Finger weg von diesen',
         punkte: [
           'Reh, Hirsch, Gämse, Wildschwein: Ohne Gewehr verletzt du sie nur. Sie leiden tagelang, und ein verletztes Wildschwein ist für dich gefährlich.',
-          'Geschützte Tiere: Igel, Biber, Luchs, Wolf, alle Greifvögel und Eulen, alle Frösche, Kröten, Molche, Schlangen und Eidechsen.',
-          'Singvögel: Ein paar Gramm Fleisch, das lohnt weder die Mühe noch das Tier.',
+          'Geschützte Säugetiere: Eichhörnchen, Igel, Siebenschläfer und Haselmaus, Fledermäuse, Biber, Fischotter, Luchs, Wolf, Bär, Wildkatze.',
+          'Geschützte Vögel: alle Greifvögel und Eulen, Reiher, Störche, Schwäne und fast alle Singvögel. Jagdbar sind nur wenige Arten wie Krähen, Elster, Eichelhäher, Ringeltaube und Stockente. Ein Singvogel bringt ohnehin nur ein paar Gramm Fleisch.',
+          'Alle Frösche, Kröten, Molche, Salamander, Schlangen und Eidechsen. Froschschenkel sind keine Notnahrung.',
+          'Die einheimischen Krebse: Edelkrebs, Dohlenkrebs und Steinkrebs sind bedroht und vielerorts ganz geschützt (siehe «Jagd ohne Gewehr»).',
           'Haustiere und Nutztiere anderer Leute. Die gehören jemandem, der sie auch braucht.',
         ],
       },
@@ -102,7 +103,6 @@ export default {
           kopf: ['Tier', 'Köder'],
           zeilen: [
             ['Mäuse, Ratten', 'Nüsse, Getreide, Speck, Nussmus, Schokolade'],
-            ['Eichhörnchen', 'Haselnüsse, Baumnüsse, Sonnenblumenkerne'],
             ['Hase', 'meist keiner, Schlinge am Wechsel; im Winter Apfel, Rüebli, Kohl'],
             ['Tauben, Krähen', 'Getreide, Mais, Brot; Krähen auch Fleischreste'],
             ['Marder', 'Ei, Dörrobst, Honig, Fleischreste'],
@@ -140,7 +140,7 @@ export default {
     achtung: [
       NOT,
       'Fleisch- und Fischköder locken auch Katzen, Hunde und Füchse an. In der Nähe von Häusern nur Körner oder Nüsse nehmen, und nur in einer Kastenfalle.',
-      'Verbrauch keinen Köder, den du selbst dringender brauchst. Eine Handvoll Nüsse im Magen ist sicher, das Eichhörnchen nicht.',
+      'Verbrauch keinen Köder, den du selbst dringender brauchst. Eine Handvoll Nüsse im Magen ist sicher, die Beute nicht.',
       'Nie Gift als Köder. Du vergiftest das Fleisch, andere Tiere und am Ende vielleicht dich.',
     ],
     tipp: 'Innereien von deinem ersten Fisch sind der Köder für die Krebsreuse, und die Krebsschalen der Köder für die nächste. Wer nichts wegwirft, muss weniger suchen.',
@@ -201,7 +201,7 @@ export default {
     schritte: [
       'Geh die Runde früh am Morgen und noch einmal vor dem Eindunkeln. Bei Hitze, Frost und Regen eher öfter.',
       'Nähere dich ruhig und schau aus ein paar Schritten, was in der Falle ist.',
-      'Ist es ein Haustier, ein geschütztes oder ein zu kleines Tier in der Kastenfalle: Tür auf, zurücktreten, laufen lassen.',
+      'Ist es ein Haustier, ein geschütztes (etwa Igel oder Eichhörnchen) oder ein zu kleines Tier in der Kastenfalle: Tür auf, zurücktreten, laufen lassen.',
       'Lebt das Tier, töte es sofort. Nicht erst die anderen Fallen ansehen.',
       'Prüf, ob es wirklich tot ist (siehe unten).',
       'Stell die Falle neu oder bau sie ab, wenn du genug hast.',
@@ -211,10 +211,10 @@ export default {
       {
         titel: 'Schnell und sicher töten',
         punkte: [
-          'Kleine Säugetiere (Ratte, Eichhörnchen, Hase): ein harter, entschlossener Schlag mit dem Knüppel auf den Hinterkopf, gleich hinter den Ohren. Danach sofort die Halsadern durchschneiden und ausbluten lassen.',
+          'Kleine Säugetiere (Ratte, Hase): ein harter, entschlossener Schlag mit dem Knüppel auf den Hinterkopf, gleich hinter den Ohren. Danach sofort die Halsadern durchschneiden und ausbluten lassen.',
           'Vögel: Schlag auf den Hinterkopf, dann Kopf abtrennen oder Hals durchschneiden.',
           'Fische: kräftiger Schlag auf den Kopf knapp hinter den Augen, dann Kiemenschnitt oder sofort ausnehmen.',
-          'Krebse: wenn du kannst, zuerst mit einem kräftigen Messerstich und Schnitt längs durch die Kopfmitte töten, sonst einzeln kopfvoran in sprudelnd kochendes Wasser, damit es weiterkocht. Im Alltag ist Kochen ohne Betäubung verboten.',
+          'Krebse: nie lebend ins kochende Wasser, das ist verboten und ein langsamer Tod. Im Alltag werden sie zuerst mit Strom in einem eigens gebauten Gerät betäubt. Das hast du draussen nicht. Dann bleibt die Klinge: Krebs auf den Rücken legen, mit einem schweren, scharfen Messer in einem Zug längs durch die Mitte von Kopf und Brust spalten, gleich danach den Schwanz ebenso. So sind alle Nervenknoten zerstört. Erst dann kochen.',
           'Zögern ist das Grausamste. Entscheide dich vorher, dann einmal richtig.',
         ],
       },
@@ -247,7 +247,7 @@ export default {
       NOT,
       'Ein gefangenes Tier beisst und kratzt aus Todesangst. Nie mit blosser Hand greifen. Bisswunden sofort gründlich auswaschen, sie entzünden sich leicht. Bei Rötung, Schwellung oder Fieber brauchst du ärztliche Hilfe.',
       'Kannst du die Runde nicht mehr zweimal täglich gehen, bau die Fallen ab. Kein Tier soll in einer vergessenen Falle sterben.',
-      'Nur von magerem Fleisch (Hase, Eichhörnchen) kannst du nicht leben. Ohne Fett oder Kohlenhydrate dazu wirst du nach Tagen krank: Durchfall, Übelkeit, Schwäche. Iss Hirn, Leber und Fett mit und such Pflanzenkost dazu.',
+      'Nur von magerem Fleisch (Hase, Kaninchen) kannst du nicht leben. Ohne Fett oder Kohlenhydrate dazu wirst du nach Tagen krank: Durchfall, Übelkeit, Schwäche. Iss Hirn, Leber und Fett mit und such Pflanzenkost dazu.',
     ],
     tipp: 'Leg die Fallenrunde so, dass sie am Wasser und an deinen Sammelplätzen vorbeiführt. Dann kommst du nie mit leeren Händen heim, auch wenn alle Fallen leer sind.',
   },
@@ -286,14 +286,14 @@ export default {
       },
       {
         titel: 'Krebse',
-        text: 'In vielen Bächen, Weihern und Seen leben Krebse. Sie kommen nachts aus ihren Verstecken. Leg bei Dämmerung Fischreste oder Innereien ins flache Wasser, warte eine Stunde und sammle sie mit der Hand von hinten am Rücken auf, oder leg eine Reuse mit Köder aus. Zehn Minuten in sprudelndem Wasser kochen. Essbar sind Schwanz und Scheren.',
+        text: 'In vielen Bächen, Weihern und Seen leben Krebse. Die drei einheimischen Arten (Edelkrebs, Dohlenkrebs, Steinkrebs) sind selten geworden und vielerorts ganz geschützt. Häufig sind dafür eingeschleppte Arten, die die einheimischen verdrängen, vor allem der Signalkrebs: gross, glatt, mit einem hellen, weiss-bläulichen Fleck am Scherengelenk. Wenn überhaupt, nimm diese. Krebse kommen nachts aus ihren Verstecken. Leg bei Dämmerung Fischreste oder Innereien ins flache Wasser, warte eine Stunde und sammle sie mit der Hand von hinten am Rücken auf, oder leg eine Reuse mit Köder aus. Zuerst töten (siehe «Fallen kontrollieren»), dann zehn Minuten in sprudelndem Wasser kochen. Essbar sind Schwanz und Scheren. Trag nie lebende Krebse oder nasses Gerät von einem Gewässer ins andere, so verschleppst du die Krebspest.',
       },
       {
         titel: 'Schleuder und Wurfholz',
         punkte: [
           'Schleuder: Astgabel aus Hartholz (Hasel, Esche), dazu Gummi aus Veloschlauch oder Einmachgummis und ein Lederfleck. Glatte, runde Steine in Baumnussgrösse.',
           'Triff zuerst zehnmal hintereinander eine Büchse auf zehn Schritte. Vorher schiess auf kein Tier, du verletzt es nur.',
-          'Nur auf kleine Tiere in kurzer Distanz: Tauben, Krähen, Eichhörnchen. Ziel auf den Kopf.',
+          'Nur auf kleine Tiere in kurzer Distanz: Tauben, Krähen. Ziel auf den Kopf.',
           'Wurfholz: ein armlanger, handgelenkdicker, leicht gebogener Knüppel aus schwerem Holz. Seitlich und flach werfen, so dass er sich dreht. Am ehesten etwas für Vögel, die dicht am Boden zusammenstehen.',
           'Liegt ein Tier verletzt da, geh sofort hin und töte es mit einem Schlag auf den Hinterkopf.',
         ],
@@ -305,7 +305,7 @@ export default {
     ],
     achtung: [
       NOT,
-      'Auch Fischen und Krebsfang brauchen in der Schweiz normalerweise ein Patent. Reusen und Legeleinen sind für Private in der Regel verboten, die einheimischen Krebse sind selten und vielerorts geschützt, und Schleudern mit Armstütze gelten als verbotene Waffe.',
+      'Auch Fischen und Krebsfang brauchen in der Schweiz normalerweise ein Patent. Reusen und Legeleinen sind für Private in der Regel verboten, die einheimischen Krebse sind selten und vielerorts geschützt, und auch für eingeschleppte Krebse braucht es eine Bewilligung. Schleudern mit Armstütze gelten als verbotene Waffe.',
       'Kein Speer, kein Pfeil, keine Schleuder auf Reh, Hirsch oder Wildschwein. Du tötest sie damit nicht, sie verenden langsam irgendwo im Wald.',
       'Süsswasserfisch und Krebse immer ganz durchgaren, nie roh essen. Sie können Bandwürmer und andere Parasiten tragen.',
       'Schau, was hinter deinem Ziel ist. Ein Stein aus der Schleuder fliegt weit über hundert Schritte.',
@@ -342,7 +342,7 @@ export default {
           'Die Falle wählen, die am wenigsten Leid macht: zuerst Kastenfalle, dann Drückfalle, zuletzt Schlinge.',
           'Morgens und abends kontrollieren, ohne Ausnahme.',
           'Sofort und sicher töten. Nicht zögern, nicht üben am lebenden Tier.',
-          'Keine geschützten Tiere, keine Haustiere, keine Muttertiere mit Jungen, wenn du es erkennst. Im Frühling und Frühsommer säugen viele Tiere.',
+          'Keine geschützten Tiere (Liste unter «Fallenarten nach Tier»), keine Haustiere, keine Muttertiere mit Jungen, wenn du es erkennst. Im Frühling und Frühsommer säugen viele Tiere.',
           'Nichts bauen, was Menschen oder Hunde verletzen kann.',
           'Aufhören und alles abbauen, sobald die Not vorbei ist oder du weiterziehst.',
         ],

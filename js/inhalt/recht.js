@@ -13,6 +13,7 @@ export default {
           'Dazu kommt die Berechtigung: In Patentkantonen (zum Beispiel Graubünden, Wallis, Bern) löst du ein Patent beim Kanton. In Revierkantonen (zum Beispiel Zürich, Aargau, St. Gallen) pachtet eine Jagdgesellschaft das Revier von Gemeinde oder Kanton, und du musst dort Mitglied oder Gast sein.',
           'Im Kanton Genf jagen Private gar nicht. Dort regulieren staatliche Wildhüter den Bestand.',
           'Wild gehört nicht dem, der es findet. Auch tot aufgefundene oder angefahrene Tiere darfst du nicht mitnehmen.',
+          'Geschützt ist jedes Wildtier, das das Jagdgesetz nicht ausdrücklich als jagdbar nennt: zum Beispiel Eichhörnchen, Biber, Luchs, Wolf, alle Greifvögel und Eulen und fast alle Singvögel. Igel, Fledermäuse, Frösche, Kröten, Molche, Schlangen und Eidechsen schützt das Naturschutzrecht.',
         ],
       },
       {
@@ -29,8 +30,8 @@ export default {
         punkte: [
           'Auch Fischen ist kantonal geregelt und braucht in der Regel ein Patent oder eine Tageskarte.',
           'Für längere Patente verlangen die Kantone einen Sachkundenachweis: einen kurzen Kurs über Fische, Gesetz und tierschonendes Töten.',
-          'An einigen grösseren Seen gilt ein Freiangelrecht: vom Ufer aus mit einer einfachen Rute ohne Patent. Wo und mit welchen Auflagen, sagt dir das kantonale Fischereiamt.',
-          'Es gibt Schonzeiten und Mindestmasse je nach Fischart und Gewässer. Reusen, Netze und Legeleinen sind in der Regel Berufsfischern vorbehalten. Auch der Krebsfang ist kantonal geregelt, einheimische Krebse sind vielerorts ganz geschützt.',
+          'An einigen grösseren Seen gilt ein Freiangelrecht: vom Ufer aus mit einer einfachen Rute ohne Patent. Die Auflagen sind kantonal verschieden (oft nur eine Rute, einfacher Haken, natürlicher Köder, teils eine Gratiskarte oder der Sachkundenachweis). Wo es gilt, sagt dir das kantonale Fischereiamt.',
+          'Es gibt Schonzeiten und Mindestmasse je nach Fischart und Gewässer. Reusen, Netze und Legeleinen sind in der Regel Berufsfischern vorbehalten. Auch der Krebsfang ist kantonal geregelt und braucht eine Bewilligung, selbst bei eingeschleppten Arten wie dem Signalkrebs. Die drei einheimischen Arten (Edelkrebs, Dohlenkrebs, Steinkrebs) sind bedroht und vielerorts ganz geschützt. Krebse nie lebend in ein anderes Gewässer bringen: So verschleppst du die Krebspest.',
         ],
       },
       {
@@ -59,25 +60,25 @@ export default {
     abschnitte: [
       {
         titel: 'Grundregel',
-        text: 'Ein schweizweites Verbot, im Wald Feuer zu machen, gibt es nicht. Ob und wo du darfst, regeln Kantone und Gemeinden, und einige sind deutlich strenger als andere, vor allem auf der Alpensüdseite. In Naturschutzgebieten und im Nationalpark ist Feuer ganz verboten. Wo es erlaubt ist, gilt: am besten eine bestehende, befestigte Feuerstelle benutzen, das Feuer nie allein lassen und ganz löschen.',
+        text: 'Ein schweizweites Verbot, im Wald Feuer zu machen, gibt es nicht. Ob und wo du darfst, regeln Kantone und Gemeinden, und einige sind deutlich strenger als andere, vor allem auf der Alpensüdseite. Im Nationalpark ist Feuer ganz verboten, in Naturschutzgebieten fast immer. Wo es erlaubt ist, gilt: am besten eine bestehende, befestigte Feuerstelle benutzen, das Feuer nie allein lassen und ganz löschen.',
       },
       {
         titel: 'Gefahrenstufen',
         tabelle: {
           kopf: ['Stufe', 'Gefahr', 'Was das heisst'],
           zeilen: [
-            ['1', 'gering', 'Feuer mit normaler Vorsicht'],
-            ['2', 'mässig', 'aufpassen, nur gute Feuerstellen'],
+            ['1', 'gering', 'Feuer überwachen, Funken sofort löschen'],
+            ['2', 'mässig', 'dazu: nichts Glimmendes wegwerfen'],
             ['3', 'erheblich', 'nur feste Feuerstellen, bei Wind keines'],
-            ['4', 'gross', 'meist Verbot in Kraft, kein Feuer'],
-            ['5', 'sehr gross', 'kein Feuer im Freien'],
+            ['4', 'gross', 'meist Verbot im Wald und in Waldesnähe'],
+            ['5', 'sehr gross', 'kein Feuer im Freien, meist Totalverbot'],
           ],
         },
       },
       {
         titel: 'Feuerverbot',
         punkte: [
-          'Die Stufe ist eine Warnung. Verbindlich ist das Verbot, das Kanton oder Gemeinde aussprechen. Es kann schon bei Stufe 3 kommen.',
+          'Die Stufe ist eine Warnung des Bundes und führt nicht von selbst zu einem Verbot. Verbindlich ist, was Kanton oder Gemeinde anordnen. Das kann schon bei Stufe 3 kommen.',
           'Feuerverbot im Wald und in Waldesnähe: kein Feuer im Wald und in einem Abstand davon, den der Kanton festlegt, oft 50 bis 200 Meter.',
           'Absolutes Feuerverbot im Freien: nirgends draussen Feuer, auch nicht im Garten, meist auch kein Feuerwerk.',
           'Ob fest gebaute Grillstellen, Gasgrill und Gaskocher ausgenommen sind, steht in der jeweiligen Verfügung. Nicht raten, nachlesen.',
@@ -135,8 +136,8 @@ export default {
       {
         titel: 'Was nicht geht',
         punkte: [
-          'Geschützte Pflanzen pflücken, ausgraben oder beschädigen. Dazu gehören alle wilden Orchideen und viele Alpenblumen. Die Kantone schützen zusätzlich weitere Arten, oft Edelweiss, Enziane, Alpenrosen oder Türkenbund.',
-          'In Naturschutzgebieten sammeln oder die Wege verlassen. Im Nationalpark darfst du gar nichts mitnehmen.',
+          'Geschützte Pflanzen pflücken, ausgraben oder beschädigen. Dazu gehören alle wilden Orchideen und viele Alpenblumen. Die Kantone schützen zusätzlich weitere Arten, je nach Kanton etwa Edelweiss, Enziane oder Alpenrosen.',
+          'In Naturschutzgebieten sammeln oder die Wege verlassen, wo es die Tafel am Eingang verbietet (das ist die Regel). Im Nationalpark darfst du gar nichts mitnehmen.',
           'Pflanzen mit der Wurzel ausreissen oder ganze Bestände abernten.',
           'Durch hohes Gras, Äcker und Kulturen laufen. Das Betretungsrecht gilt für Wald und Weide, nicht für die Heuwiese vor dem Schnitt und nicht für den Garten.',
           'Obst von Bäumen, Nüsse vom Hofbaum, Gemüse vom Feld: Das gehört dem Bauern, auch wenn es am Boden liegt. Fragen kostet nichts.',
@@ -146,9 +147,10 @@ export default {
       {
         titel: 'Pilze: kantonal sehr verschieden',
         punkte: [
-          'Viele Kantone begrenzen die Menge pro Person und Tag, häufig auf ein bis zwei Kilo. Andere kennen keine Grenze.',
-          'Einige Kantone und Gemeinden haben Schontage, an denen gar nicht gesammelt werden darf, oft in den ersten Tagen des Monats.',
-          'Mancherorts ist das Sammeln in organisierten Gruppen oder bei Nacht verboten.',
+          'Jeder Kanton regelt es anders, manche überlassen es den Gemeinden (St. Gallen), andere haben gar keine Grenze (Aargau, Baselland).',
+          'Graubünden: höchstens 2 kg pro Person und Tag, vom 1. bis 10. jedes Monats gar nicht, und keine Sammelgruppen von mehr als drei Personen ausser Familien.',
+          'Zürich: höchstens 1 kg pro Person und Tag, Schontage ebenfalls vom 1. bis 10. des Monats.',
+          'Bern und Freiburg: 2 kg pro Person und Tag ohne Schontage. In Freiburg nur von 7 bis 20 Uhr.',
           'Die Regeln stehen bei der Gemeinde, beim kantonalen Amt für Wald oder Natur und bei der amtlichen Pilzkontrolle.',
           'Zeig unbekannte Pilze in normalen Zeiten immer der Pilzkontrollstelle. Das ist meist gratis.',
         ],
@@ -159,7 +161,7 @@ export default {
           'Höchstens ein Drittel von einem Bestand nehmen, den Rest stehen lassen.',
           'Nur nehmen, was du sicher kennst und heute oder morgen verarbeitest.',
           'Blätter und Triebe schneiden statt reissen. Wurzeln nur von häufigen Pflanzen und nur vereinzelt.',
-          'Im Frühling und Frühsommer Hunde an die Leine und nicht durchs Dickicht: Dort liegen Jungtiere und brüten Vögel. Viele Kantone schreiben das vor.',
+          'Im Frühling und Frühsommer Hunde an die Leine und nicht durchs Dickicht: Dort liegen Jungtiere und brüten Vögel. Viele Kantone schreiben die Leine im Wald und am Waldrand vor, meist vom 1. April bis 31. Juli (so im Aargau, in Solothurn und in beiden Basel).',
           'Wildruhezonen im Winter nicht betreten. Sie sind markiert.',
         ],
       },
@@ -195,19 +197,33 @@ export default {
       {
         titel: 'Hausschlachtung für dich selbst',
         punkte: [
-          'Geflügel und Kaninchen aus eigener Haltung darfst du für den Eigengebrauch zu Hause schlachten, wenn du fachkundig bist und richtig betäubst.',
-          'Bei grösseren Tieren ist die Schlachtung für den Eigengebrauch nur auf dem eigenen Hof und unter Auflagen möglich. Was genau gilt, sagt dir das kantonale Veterinäramt.',
-          'Eigengebrauch heisst: für deinen Haushalt. Nicht verkaufen, nicht an Dritte abgeben, nicht in der Beiz auftischen.',
-          'Schlachtabfälle gehören in die Tierkörpersammelstelle der Gemeinde, nicht in den Kompost, den Bach oder den Wald.',
+          'Eigengebrauch heisst: für deinen Haushalt und die engste Familie. Nicht verkaufen, nicht verschenken, nicht in der Beiz auftischen.',
+          'Geflügel und Kaninchen aus eigener Haltung darfst du dafür zu Hause schlachten, wenn du es gelernt hast: erst betäuben, dann sofort entbluten.',
+          'Geflügel bis 5 kg, Tauben und Wachteln: Als Betäubung gilt ein kräftiger, gezielter Schlag auf den Kopf mit einem harten Gegenstand. Er tötet nicht sicher, darum gleich danach den Hals durchtrennen.',
+          'Kaninchen: Kopf- oder Genickschlag ist bei der Schlachtung nicht zulässig. Der Kopfschlag gilt nur bei Jungtieren bis 1,5 kg als Betäubung. Schlachtreife Tiere brauchen ein Bolzenschuss- oder Schussschlaggerät für Kleintiere.',
+          'Schwein, Schaf, Ziege, Rind: für den Eigengebrauch nur auf dem Betrieb, auf dem das Tier lebt. Dort sind Schlachtbetrieb und amtliche Fleischkontrolle nicht vorgeschrieben, Betäubung (Bolzen- oder Kugelschuss, beim Schwein auch Strom) und Fachkunde aber genauso. Manche Kantone verlangen eine Meldung, frag das Veterinäramt.',
+          'Ohne Fleischkontrolle untersucht niemand dein Schwein auf Trichinen. Frag das Veterinäramt nach einer freiwilligen Untersuchung und gar das Fleisch immer ganz durch.',
+          'Schlachtabfälle gehören in die Tierkörpersammelstelle der Gemeinde, nicht in den Kompost, den Bach oder den Wald. Einzelne kleine Tiere bis 10 kg darfst du auf eigenem Grund vergraben.',
         ],
       },
       {
         titel: 'Fische, Krebse, Wild',
         punkte: [
           'Fische musst du nach dem Fang sofort betäuben und töten. Darum der Sachkundenachweis für Angler.',
-          'Auch Krebse und Hummer müssen vor dem Töten betäubt werden. Lebend in kochendes Wasser ist im Alltag nicht mehr erlaubt.',
+          'Auch Krebse und Hummer müssen vor dem Töten betäubt werden. Der Bund empfiehlt dafür die Betäubung mit Strom in einem eigens gebauten Gerät, danach sofort töten: kochen oder die Nervenzentren mit der Klinge zerstören. Unbetäubt in kochendes Wasser ist seit 2018 verboten.',
           'Wild erlegen und versorgen dürfen nur Jagdberechtigte.',
           'Ein schwer verletztes oder leidendes Tier soll rasch erlöst werden, aber von jemandem, der es kann: Tierarzt, Wildhüter, Polizei (117), Metzger.',
+        ],
+      },
+      {
+        titel: 'Tiere halten: Pflichten',
+        punkte: [
+          'Anmelden: Wer Geflügel (auch nur drei Hennen), Bienen, Schafe, Ziegen, Rinder, Schweine oder Pferde hält, registriert die Haltung beim Kanton. Kaninchen gehören nicht dazu.',
+          'Kennzeichnen: Rinder, Schafe und Ziegen tragen zwei Ohrmarken, Schweine eine. Geburt, Zugang, Abgang und Tod werden der Tierverkehrsdatenbank gemeldet, und wer Tiere verstellt, braucht ein Begleitdokument.',
+          'Seuchen melden: Bei Verdacht sofort den Tierarzt rufen, bei Bienen den Bieneninspektor (Faulbrut, Sauerbrut). Schafhaltungen, auch kleine, werden seit Oktober 2024 jeden Winter auf Moderhinke untersucht.',
+          'Eingriffe: Enthornen und Kastrieren sind nur unter Schmerzausschaltung erlaubt. Halter dürfen das nur bei ganz jungen Tieren und nur mit Kurs und Sachkundenachweis selbst tun, sonst macht es der Tierarzt. Federn am lebenden Tier rupfen ist verboten.',
+          'Futter: Küchen- und Speisereste dürfen seit 2011 nicht mehr an Schweine und andere Nutztiere verfüttert werden.',
+          'Haltung: Gesellige Tiere dürfen nicht allein gehalten werden. Die verbindlichen Mindestmasse für Stall und Auslauf stehen in der Tierschutzverordnung, die Zahlen im Kapitel «Tiere» sind Faustwerte. Das Bundesamt für Veterinärwesen hat pro Tierart ein Merkblatt, und ab einer gewissen Tierzahl brauchst du einen Sachkundenachweis.',
         ],
       },
       {

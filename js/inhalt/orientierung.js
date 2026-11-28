@@ -10,7 +10,7 @@ export default {
           'Oben ist Norden. Die Schrift steht aufrecht, wenn Norden oben ist.',
           'Massstab 1:25 000: 4 cm auf der Karte sind 1 km im Gelände. Bei 1:50 000 sind es 2 cm.',
           'Das feine Gitter aus Linien hat Quadrate von 1 km Seitenlänge. Damit schätzt du Distanzen ohne Massstab.',
-          'Blau ist Wasser, Grün ist Wald, Schwarz sind Wege, Häuser und Fels, Braun sind die Höhenlinien.',
+          'Blau ist Wasser, Grün ist Wald, Schwarz sind Wege, Häuser und Fels, Braun sind die Höhenlinien (im Fels und Geröll schwarz, auf Gletschern blau).',
           'Ausgezogene Linien sind Strassen und breite Wege, gestrichelte sind Fusswege und Pfade.',
         ],
       },
@@ -21,7 +21,7 @@ export default {
           'Linien eng beieinander: steil. Linien weit auseinander: flach.',
           'Bilden die Linien ein V oder U, das bergauf zeigt, ist es ein Tal oder Graben. Oft fliesst dort ein blauer Bach.',
           'Zeigt das V oder U bergab, ist es ein Rücken oder Grat.',
-          'Geschlossene Ringe sind eine Kuppe. Die Zahlen an den Linien stehen so, dass ihr Fuss talwärts zeigt.',
+          'Geschlossene Ringe sind eine Kuppe. Die Höhenzahlen in den Linien liest du bergauf: Ihr Kopf zeigt zum Berg, ihr Fuss ins Tal.',
         ],
       },
       {
@@ -130,7 +130,7 @@ export default {
       },
       {
         titel: 'Wie genau ist der Behelf?',
-        text: 'Für die Frage «Ist da Norden oder Osten?» reicht er gut. Für eine genaue Marschrichtung nicht. Die Magnetisierung lässt mit der Zeit nach, also ab und zu neu streichen. Ohne Magnet geht es praktisch nicht: Reiben an Haaren oder Stoff, wie man es manchmal liest, bringt kaum etwas Verlässliches. Der Unterschied zwischen magnetischem Norden und Kartennorden beträgt in der Schweiz zurzeit nur wenige Grad. Für das Wandern kannst du ihn vergessen.',
+        text: 'Für die Frage «Ist da Norden oder Osten?» reicht er gut. Für eine genaue Marschrichtung nicht. Die Magnetisierung lässt mit der Zeit nach, also ab und zu neu streichen. Ohne Magnet geht es praktisch nicht: Reiben an Haaren oder Stoff, wie man es manchmal liest, bringt kaum etwas Verlässliches. Die Missweisung, also der Unterschied zwischen magnetischem Norden und Kartennorden, beträgt in der Schweiz zurzeit nur wenige Grad nach Osten und wächst langsam. Jedes Grad macht auf einen Kilometer rund 17 Meter aus. Von Geländepunkt zu Geländepunkt spielt das keine Rolle. Auf langen Strecken im Nebel ziel sicherheitshalber auf eine lange Linie wie einen Weg oder Bach statt auf einen Punkt.',
       },
     ],
     achtung: [
@@ -158,7 +158,7 @@ export default {
       },
       {
         titel: 'Was an der Tabelle ungenau ist',
-        text: 'Während der Sommerzeit musst du überall eine Stunde dazuzählen: Die Sonne steht dann erst gegen 13.30 Uhr im Süden. Genau im Osten geht sie nur im Frühling und Herbst auf. Im Sommer geht sie im Nordosten auf und im Nordwesten unter, im Winter im Südosten auf und im Südwesten unter. Verlässlich ist nur der Mittag: Wenn die Schatten am kürzesten sind, steht die Sonne im Süden, und die Schatten zeigen nach Norden.',
+        text: 'Während der Sommerzeit musst du überall eine Stunde dazuzählen: Die Sonne steht dann erst gegen 13.30 Uhr im Süden. Die Tabelle passt nur im Frühling und Herbst. Im Sommer geht die Sonne im Nordosten auf und im Nordwesten unter und steht um 9 Uhr Winterzeit noch fast im Osten. Im Winter geht sie im Südosten auf und im Südwesten unter. Verlässlich ist nur der Mittag: Wenn die Schatten am kürzesten sind, steht die Sonne im Süden, und die Schatten zeigen nach Norden.',
       },
       {
         titel: 'Uhr-Methode',
@@ -168,11 +168,8 @@ export default {
           'Halt die Uhr waagrecht und dreh sie, bis der Stundenzeiger genau zur Sonne zeigt.',
           'Halbier den Winkel zwischen dem Stundenzeiger und der 12, und zwar auf der kürzeren Seite. Diese Mittellinie zeigt nach Süden.',
           'Prüf mit dem Kopf: Am Vormittag muss Süden rechts von der Sonne liegen, am Nachmittag links davon.',
+          'Rechne mit einem groben Ergebnis. Im Winter und um Mittag stimmt es recht gut. Im Sommer kann es am Vormittag und Nachmittag um 20 bis 30 Grad danebenliegen, auch weil die Sonne in der Schweiz erst gegen 12.30 Uhr im Süden steht. Gut für «ungefähr dort ist Süden», nicht für eine Marschrichtung über Kilometer.',
         ],
-      },
-      {
-        titel: 'Wie genau ist die Uhr-Methode?',
-        text: 'Sie gibt dir eine grobe Richtung, mehr nicht. Im Winter und in den Stunden um Mittag stimmt sie recht gut. Im Sommer, wenn die Sonne hoch steht, kann sie am Vormittag und Nachmittag um 20 Grad und mehr danebenliegen. Dazu kommt, dass die Sonne in der Schweiz rund eine halbe Stunde später im Süden steht, als die Uhr es annimmt. Nimm sie also für «ungefähr dort ist Süden», nicht für eine Marschrichtung über Kilometer.',
       },
       {
         titel: 'Schattenstab',
@@ -191,14 +188,11 @@ export default {
           'Such den Grossen Wagen: sieben helle Sterne, vier bilden einen Kasten, drei die gebogene Deichsel. Je nach Jahreszeit und Uhrzeit steht er aufrecht, auf dem Kopf oder auf der Seite.',
           'Nimm die zwei Kastensterne, die am weitesten von der Deichsel entfernt sind, also die hintere Kastenwand.',
           'Verlängere die Linie durch diese zwei Sterne in die Richtung, in die der Kasten offen ist, also weg vom Kastenboden.',
-          'Trag den Abstand der zwei Sterne fünfmal ab. Dort steht ein einzelner, mittelheller Stern: der Polarstern.',
+          'Trag den Abstand der zwei Sterne fünfmal ab. Dort steht ein einzelner, mittelheller Stern: der Polarstern. Er ist nicht der hellste am Himmel, steht aber die ganze Nacht am selben Ort, in der Schweiz etwa auf halber Höhe zwischen Horizont und dem Punkt über deinem Kopf.',
           'Fäll von ihm das Lot zum Horizont. Dort ist Norden, auf etwa ein Grad genau.',
           'Leg einen Stock oder zwei Steine in dieser Linie auf den Boden, damit du die Richtung am Morgen noch hast.',
+          'Ist der Wagen verdeckt: Auf der anderen Seite des Polarsterns, etwa gleich weit weg, steht die Kassiopeia, fünf Sterne als breites W oder M. Die offene Seite des W zeigt ungefähr zum Polarstern.',
         ],
-      },
-      {
-        titel: 'Wenn der Wagen verdeckt ist',
-        text: 'Auf der anderen Seite des Polarsterns, etwa gleich weit weg, steht die Kassiopeia: fünf Sterne in Form eines breiten W oder M. Die offene Seite des W zeigt ungefähr zum Polarstern. Der Polarstern ist nicht der hellste Stern am Himmel, aber er steht als einziger die ganze Nacht am selben Ort, in der Schweiz etwa auf halber Höhe zwischen Horizont und dem Punkt über deinem Kopf. Im Winter hilft auch der Orion: Die drei Gürtelsterne gehen ziemlich genau im Osten auf und im Westen unter.',
       },
       {
         titel: 'Moos, Ameisen und andere Mythen',
@@ -206,6 +200,7 @@ export default {
           'Moos an der Nordseite: unzuverlässig. Moos wächst dort, wo es feucht und schattig ist, und das ist im Wald oft rundherum, auf der Wetterseite oder am Hang auf der Bergseite.',
           'Ameisenhaufen, Jahrringe, einseitig gewachsene Baumkronen: hängen von Licht, Wind und Hang ab, nicht verlässlich von der Himmelsrichtung.',
           'Schnee bleibt an Nordhängen länger liegen: stimmt im Grossen, über ein ganzes Tal gesehen. Für einen einzelnen Fleck im Wald taugt es nicht.',
+          'Orion im Winter: Die drei Gürtelsterne gehen ziemlich genau im Osten auf und im Westen unter. Das stimmt.',
           'Freistehende Bäume sind auf der Wetterseite (bei uns meist West bis Nordwest) oft stärker bemoost und verwittert: ein Hinweis, kein Beweis.',
           'Satellitenschüsseln zeigen in der Schweiz nach Süden bis Südsüdost. Das stimmt recht verlässlich.',
         ],
@@ -257,7 +252,7 @@ export default {
             ['Reh', '4 bis 5 cm', 'schmal, spitz, zwei Hufhälften'],
             ['Rothirsch', '7 bis 9 cm', 'wie Reh, viel grösser'],
             ['Gämse', 'etwa 6 cm', 'Hälften vorn gespreizt, keilförmig'],
-            ['Wildschwein', '5 bis 8 cm', 'hinten zwei Punkte seitlich'],
+            ['Wildschwein', '5 bis 10 cm', 'hinten zwei Punkte seitlich'],
             ['Fuchs', 'etwa 5 cm', 'oval, Abdrücke in einer Linie'],
             ['Hund', 'je nach Rasse', 'rundlich, Spur im Zickzack'],
           ],
@@ -310,7 +305,7 @@ export default {
         punkte: [
           'Bis etwa 25 Grad gehst du normal. Um 30 Grad machst du von selbst Kehren. Ab etwa 40 Grad brauchst du die Hände.',
           'Ab 30 Grad können Lawinen abgehen. Das entspricht den steilsten Stellen einer schwarzen Skipiste.',
-          'Auf der Karte 1:25 000: Liegen die dickeren Höhenlinien (alle 100 Höhenmeter) weniger als 7 mm auseinander, ist der Hang steiler als 30 Grad.',
+          'Auf der Karte 1:25 000: Steigt das Gelände auf weniger als 7 mm um 100 Höhenmeter, ist der Hang steiler als 30 Grad. Zähl dafür die Höhenlinien ab, ihr Abstand in Metern steht am Kartenrand.',
           'Von oben wirkt ein Hang flacher, von unten und von vorn steiler, als er ist. Am ehrlichsten siehst du ihn von der Seite.',
           'Nasses Gras, Laub auf Fels und harter Schnee sind schon bei mässiger Neigung Rutschbahnen.',
         ],
@@ -398,10 +393,10 @@ export default {
         titel: 'Wenn der Helikopter kommt',
         punkte: [
           'Stell dich an den Rand des Landeplatzes, Rücken zum Wind, Arme als Y nach oben. Bleib an deinem Platz, auch wenn es stürmt. Du bist der Fixpunkt für den Piloten.',
-          'Landeplatz: möglichst eben, etwa 25 mal 25 Meter frei, keine Kabel und Leitungen darüber.',
+          'Landeplatz: möglichst eben und fest, etwa 25 mal 25 Meter ohne Hindernisse, keine Kabel und Leitungen in der Nähe. Sag der Zentrale, wenn es welche gibt.',
           'Alles Lose festmachen oder beschweren: Jacken, Rettungsdecke, Rucksäcke, Mützen. Der Rotorwind reisst alles weg.',
-          'Kurz bevor er aufsetzt: an deinem Platz in die Knie gehen und die Augen schützen. Alle anderen warten abseits.',
-          'Nähere dich erst, wenn die Besatzung ein Zeichen gibt, und nur von vorn, im Blickfeld des Piloten. Nie von hinten und nie von der Bergseite her.',
+          'Dreht der Helikopter zuerst eine Runde, ist das normal: Der Pilot schaut sich den Platz an. Kurz bevor er aufsetzt: an deinem Platz in die Knie gehen, Blick zum Piloten, Augen schützen. Alle anderen warten abseits.',
+          'Nähere dich erst, wenn der Rotor steht oder die Besatzung dich holt, und nur von vorn, im Blickfeld des Piloten. Nie von hinten und am Hang nie von der Bergseite her.',
           'Winken ohne Not ist ein Hilferuf. Wenn alles gut ist: stehen bleiben, nicht winken, oder klar das N zeigen.',
         ],
       },
@@ -421,7 +416,7 @@ export default {
       },
       {
         titel: 'Zeichen richtig legen',
-        text: 'Mach die Zeichen so gross wie möglich: mindestens drei Meter hoch, besser sechs bis zehn, und die Striche so breit wie ein Mensch. Gerade Linien und rechte Winkel fallen aus der Luft auf, weil die Natur sie kaum macht. Entscheidend ist der Kontrast: dunkle Äste, Steine oder ausgehobene Erde auf Schnee und hellem Boden, helle Steine oder Kleider auf dunkler Wiese. Im Schnee die Buchstaben tief austreten, der Schatten in der Spur macht sie sichtbar. Leg die Zeichen auf eine offene Fläche, nicht unter Bäume.',
+        text: 'Mach die Zeichen so gross wie möglich: mindestens zweieinhalb Meter lang, so verlangt es die internationale Regel, besser sechs bis zehn, und die Striche so breit wie ein Mensch. Gerade Linien und rechte Winkel fallen aus der Luft auf, weil die Natur sie kaum macht. Entscheidend ist der Kontrast: dunkle Äste, Steine oder ausgehobene Erde auf Schnee und hellem Boden, helle Steine oder Kleider auf dunkler Wiese. Im Schnee die Buchstaben tief austreten, der Schatten in der Spur macht sie sichtbar. Leg die Zeichen auf eine offene Fläche, nicht unter Bäume.',
       },
     ],
     achtung: [
