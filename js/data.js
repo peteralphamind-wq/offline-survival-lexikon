@@ -20,6 +20,9 @@ import recht from './inhalt/recht.js';
 import kalender from './inhalt/kalender.js';
 import nachbarn from './inhalt/nachbarn.js';
 import energie from './inhalt/energie.js';
+import nachtragGrund from './inhalt/nachtrag-grund.js';
+import nachtragMedizin from './inhalt/nachtrag-medizin.js';
+import nachtragDauer from './inhalt/nachtrag-dauer.js';
 import bilderHandwerk from './bilder/handwerk.js';
 import bilderPflanzen from './bilder/pflanzen.js';
 import bilderZeichen from './bilder/zeichen.js';
@@ -31,6 +34,16 @@ import bilderGesundheit from './bilder/gesundheit.js';
 import bilderMiteinander from './bilder/miteinander.js';
 import bilderEnergie from './bilder/energie.js';
 import bilderFotos from './bilder/fotos.js';
+import bilderNAnbau from './bilder/n-anbau.js';
+import bilderNWild from './bilder/n-wild.js';
+import bilderNTiere from './bilder/n-tiere.js';
+import bilderNFleisch from './bilder/n-fleisch.js';
+import bilderNVorrat from './bilder/n-vorrat.js';
+import bilderNJagd from './bilder/n-jagd.js';
+import bilderNErste from './bilder/n-erste.js';
+import bilderNDauer from './bilder/n-dauer.js';
+import bilderNMedizin from './bilder/n-medizin.js';
+import bilderNGrund from './bilder/n-grund.js';
 
 export function slug(text) {
   return text
@@ -43,7 +56,7 @@ export function slug(text) {
 
 export const GRUPPEN = [
   { id: 'g1', name: 'Zuerst überleben', text: 'Was dich die ersten Tage trägt' },
-  { id: 'g2', name: 'Essen sichern', text: 'Anbauen, halten, haltbar machen' },
+  { id: 'g2', name: 'Essen sichern', text: 'Sammeln, anbauen, halten, haltbar machen' },
   { id: 'g3', name: 'Draussen zurechtfinden', text: 'Werkzeug, Wege, Wetter, Energie' },
   { id: 'g4', name: 'Kopf und Gemeinschaft', text: 'Damit du nicht allein durchmusst' },
 ];
@@ -61,6 +74,7 @@ const roh = [
     themen: [
       'Kartoffeln', 'Wurzelgemüse', 'Blattgemüse', 'Hülsenfrüchte', 'Kräuter und Gewürze',
       'Pilze züchten', 'Saatgut aufbewahren', 'Fruchtbarkeit des Bodens',
+      'Wie viel Land für wie viele Leute', 'Neues Beet und Setzlinge', 'Getreide', 'Kürbis, Mais, Zwiebeln und Co.', 'Obstbäume und Beeren', 'Öl und Fett aus Pflanzen',
       {
         name: 'Insekten essen',
         punkte: ['Erkennen und sicheres Sammeln', 'Parasiten entfernen durch Kochen oder Braten', 'Haltbar machen: trocknen, zu Mehl vermahlen'],
@@ -70,13 +84,13 @@ const roh = [
   {
     id: 'tiere', nr: '03', gruppe: 'g2', icon: 'tiere',
     name: 'Tiere halten', titel: 'Tiere halten',
-    themen: ['Hühner', 'Enten und Gänse', 'Schafe', 'Ziegen', 'Rinder', 'Schweine', 'Kaninchen', 'Bienen'],
+    themen: ['Hühner', 'Enten und Gänse', 'Schafe', 'Ziegen', 'Rinder', 'Schweine', 'Kaninchen', 'Bienen', 'Heu machen', 'Melken von Hand', 'Geburt und Klauenpflege'],
   },
   {
     id: 'tierprodukte', nr: '04', gruppe: 'g2', icon: 'tierprodukte',
     name: 'Tierprodukte', titel: 'Tierische Produkte',
     themen: [
-      'Milch verarbeiten', 'Käse und Joghurt', 'Butter und Sahne', 'Schlachtung Schritt für Schritt',
+      'Milch verarbeiten', 'Käse und Joghurt', 'Butter und Sahne', 'Schlachtung Schritt für Schritt', 'Schaf, Ziege und Schwein schlachten',
       'Zerlegung und Fleischteile', 'Wurst und Pökeln', 'Trockenfleisch und Biltong', 'Häute gerben',
       'Wolle scheren und verarbeiten', 'Federn und Daunen', 'Knochen und Mark nutzen', 'Innereien verwerten',
     ],
@@ -88,6 +102,7 @@ const roh = [
     themen: [
       'Einkochen', 'Trocknen', 'Fermentieren', 'Räuchern', 'Salzen', 'Wurzelkeller und Lehmgruben',
       'Vorrat für den Winter stapeln', 'Temperatur konstant halten',
+      'Brot und Brei', 'Essig und Most', 'Salz: Bedarf und Herkunft', 'Temperatur schätzen ohne Thermometer',
     ],
   },
   {
@@ -104,36 +119,38 @@ const roh = [
     themen: [
       'Fallenarten nach Tier', 'Schlingen und Drückfallen', 'Köder und Duftstoffe', 'Fallenstellen und Tarnung',
       'Fallen kontrollieren', 'Jagd ohne Gewehr', 'Fallenrecht und Ethik',
-      'Reh, Hirsch und Gämse', 'Wildschwein', 'Hase, Murmeltier und Kleinwild', 'Wild aufbrechen und verwerten',
+      'Reh, Hirsch und Gämse', 'Wildschwein', 'Hase, Murmeltier und Kleinwild', 'Wild aufbrechen und verwerten', 'Fischen',
     ],
   },
   {
     id: 'unterschlupf', nr: '08', gruppe: 'g1', icon: 'unterschlupf',
     name: 'Unterschlupf', titel: 'Unterschlupf bauen',
-    themen: ['Standortwahl', 'Notunterschlupf', 'Langzeitunterkunft', 'Dach und Isolierung', 'Türen und Fenster', 'Schlafplätze', 'Hygiene im Lager'],
+    themen: ['Die ersten 24 Stunden', 'Standortwahl', 'Notunterschlupf', 'Langzeitunterkunft', 'Dach und Isolierung', 'Türen und Fenster', 'Schlafplätze', 'Hygiene im Lager', 'Seife und Lauge'],
   },
   {
     id: 'medizin', nr: '09', gruppe: 'g1', icon: 'medizin',
     name: 'Medizin', titel: 'Heilpflanzen und Medizin',
     themen: [
-      'Wunden und Blutungen', 'Fieber und Entzündung', 'Verdauung und Magen', 'Atemwege',
-      'Schmerzmittel aus der Natur', 'Salben und Umschläge', 'Erste Hilfe ohne Werkzeug', 'Giftpflanzen erkennen',
+      'Erste Hilfe ohne Werkzeug', 'Wunden und Blutungen', 'Fieber und Entzündung', 'Verdauung und Magen', 'Atemwege',
+      'Schmerzmittel aus der Natur', 'Salben und Umschläge', 'Giftpflanzen erkennen',
+      'Kälte, Hitze und Bisse', 'Haut, Augen und Ungeziefer', 'Hausapotheke aus alten Beständen', 'Geburt und Neugeborenes',
     ],
   },
   {
     id: 'werkzeug', nr: '10', gruppe: 'g3', icon: 'werkzeug',
     name: 'Werkzeug', titel: 'Ausrüstung und Werkzeug',
-    themen: ['Messer und Klingen', 'Seile und Bindungen', 'Behälter und Gefässe', 'Werkzeug aus Holz und Stein', 'Kleidung nähen und flicken', 'Schuhe aus Leder'],
+    themen: ['Messer und Klingen', 'Seile und Bindungen', 'Behälter und Gefässe', 'Werkzeug aus Holz und Stein', 'Kleidung nähen und flicken', 'Schuhe aus Leder', 'Kleidung für Kälte und Nässe',
+      'Axt, Beil und Säge', 'Schnur, Seil und Körbe', 'Tragen, Schlitten und Karren'],
   },
   {
     id: 'orientierung', nr: '11', gruppe: 'g3', icon: 'orientierung',
     name: 'Orientierung', titel: 'Orientierung',
-    themen: ['Karte ohne Elektronik', 'Kompass und Magnetnadel', 'Sterne und Sonne', 'Spuren lesen', 'Geländeanalyse', 'Notfall-Signale'],
+    themen: ['Karte ohne Elektronik', 'Kompass und Magnetnadel', 'Sterne und Sonne', 'Spuren lesen', 'Geländeanalyse', 'Notfall-Signale', 'Verirrt: was jetzt', 'Lawinen, Eis und Wasser'],
   },
   {
     id: 'psyche', nr: '12', gruppe: 'g4', icon: 'psyche',
     name: 'Psyche & Gruppe', titel: 'Psychologie und Gemeinschaft',
-    themen: ['Alleinsein aushalten', 'Gruppenbildung', 'Konflikte lösen', 'Wissen weitergeben', 'Rituale und Hoffnung'],
+    themen: ['Alleinsein aushalten', 'Gruppenbildung', 'Konflikte lösen', 'Wissen weitergeben', 'Rituale und Hoffnung', 'Abschied und Bestattung'],
   },
   {
     id: 'signale', nr: '13', gruppe: 'g3', icon: 'signale',
@@ -157,9 +174,10 @@ const roh = [
     themen: ['Schweiz: Jagdrecht und Fallen', 'Feuer im Wald – Verbote und Ausnahmen', 'Wildpflanzen sammeln – was ist erlaubt', 'Tierschutzgesetze bei Schlachtung'],
   },
   {
-    id: 'kalender', nr: '17', gruppe: 'g3', icon: 'kalender',
-    name: 'Saisonkalender', titel: 'Saisonale Kalender pro Region',
-    themen: ['Alpenraum: Anbau- und Erntezeiten', 'Frühling, Sommer, Herbst, Winter', 'Was wann gesammelt und geerntet wird', 'Vorbereitungszeiten vor dem Winter'],
+    id: 'kalender', nr: '17', gruppe: 'g2', icon: 'kalender',
+    name: 'Jetzt essen', titel: 'Saisonkalender: was jetzt wächst',
+    themen: ['Alpenraum: Anbau- und Erntezeiten', 'Frühling, Sommer, Herbst, Winter', 'Was wann gesammelt und geerntet wird', 'Vorbereitungszeiten vor dem Winter',
+      'Das erste Jahr: Essen vor der ersten Ernte', 'Essbare Wildpflanzen erkennen'],
   },
   {
     id: 'nachbarn', nr: '18', gruppe: 'g4', icon: 'nachbarn',
@@ -172,7 +190,7 @@ const roh = [
     hinweis: 'Strom gibt es nur noch, wenn du ihn selbst machst. Vieles geht aber auch ganz ohne: mit Wasser, Wind, Feuer und Muskelkraft.',
     themen: [
       'Strom verstehen: Volt, Ampere, Watt', 'Wasserrad bauen', 'Windrad bauen', 'Generator aus alten Motoren', 'Dynamo selbst wickeln',
-      'Batterien laden und pflegen', 'Leitungen, Sicherungen und Sicherheit', 'Kraft ohne Strom: Mühle, Säge, Pumpe', 'Licht ohne Steckdose',
+      'Batterien laden und pflegen', 'Leitungen, Sicherungen und Sicherheit', 'Kraft ohne Strom: Mühle, Säge, Pumpe', 'Licht ohne Steckdose', 'Dieses Handy am Leben halten',
     ],
   },
 ];
@@ -191,9 +209,11 @@ export const ARTIKEL = {};
 for (const [kat, artikel] of Object.entries(INHALT)) {
   for (const [slug, a] of Object.entries(artikel)) ARTIKEL[`${kat}/${slug}`] = a;
 }
+// Nachträge: Schlüssel dort bereits voll als 'kapitel-id/slug'.
+for (const nachtrag of [nachtragGrund, nachtragMedizin, nachtragDauer]) Object.assign(ARTIKEL, nachtrag);
 
 // Zeichnungen: Liste aus { wo: 'kapitel/slug', nach: 'Abschnittstitel', titel, alt, svg }. Aufbau siehe BILDER.md.
-export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander, ...bilderEnergie, ...bilderFotos];
+export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander, ...bilderEnergie, ...bilderFotos, ...bilderNAnbau, ...bilderNWild, ...bilderNTiere, ...bilderNFleisch, ...bilderNVorrat, ...bilderNJagd, ...bilderNErste, ...bilderNDauer, ...bilderNMedizin, ...bilderNGrund];
 
 // Schnellzugriff für den Ernstfall: [Kategorie-ID, Thema, Beschriftung]
 export const NOTFALL = [

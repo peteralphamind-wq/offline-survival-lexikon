@@ -5,7 +5,7 @@ import fs from 'node:fs';
 const WURZEL = new URL('..', import.meta.url).pathname;
 
 const nur = process.argv.slice(2);
-const FELDER = ['kurz', 'brauchst', 'schritte', 'abschnitte', 'achtung', 'tipp'];
+const FELDER = ['kurz', 'brauchst', 'schritte', 'abschnitte', 'achtung', 'tipp', 'stichworte'];
 const AB_FELDER = ['titel', 'text', 'punkte', 'schritte', 'tabelle'];
 let fehler = 0;
 const melde = (wo, was) => { fehler++; console.log(`FEHLER  ${wo}: ${was}`); };
@@ -26,7 +26,7 @@ for (const kat of KATEGORIEN) {
     if (!istText(a.kurz)) melde(wo, 'kurz fehlt');
     else if (a.kurz.length > 240) melde(wo, `kurz ist zu lang (${a.kurz.length} > 240 Zeichen)`);
     if (!a.schritte && !a.abschnitte) melde(wo, 'braucht schritte oder abschnitte');
-    for (const f of ['brauchst', 'schritte', 'achtung']) if (f in a && !istListe(a[f])) melde(wo, `${f} muss eine Liste aus Texten sein`);
+    for (const f of ['brauchst', 'schritte', 'achtung', 'stichworte']) if (f in a && !istListe(a[f])) melde(wo, `${f} muss eine Liste aus Texten sein`);
     if ('tipp' in a && !istText(a.tipp)) melde(wo, 'tipp muss Text sein');
     if ('abschnitte' in a) {
       if (!Array.isArray(a.abschnitte) || !a.abschnitte.length) melde(wo, 'abschnitte muss eine Liste sein');

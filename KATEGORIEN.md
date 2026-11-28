@@ -18,6 +18,12 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Pilze züchten
 - Saatgut aufbewahren
 - Fruchtbarkeit des Bodens
+- Wie viel Land für wie viele Leute
+- Neues Beet und Setzlinge
+- Getreide
+- Kürbis, Mais, Zwiebeln und Co.
+- Obstbäume und Beeren
+- Öl und Fett aus Pflanzen
 - **02.7 — Insekten essen** (Heuschrecken, Grillen, Ameisen, Würmer, Bienenlarven)
   - Erkennen und sicheres Sammeln
   - Parasiten entfernen durch Kochen/Braten
@@ -33,12 +39,16 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Schweine
 - Kaninchen
 - Bienen
+- Heu machen
+- Melken von Hand
+- Geburt und Klauenpflege
 
 ## 04 — Tierische Produkte
 - Milch verarbeiten
 - Käse und Joghurt
 - Butter und Sahne
 - Schlachtung Schritt für Schritt
+- Schaf, Ziege und Schwein schlachten
 - Zerlegung und Fleischteile
 - Wurst und Pökeln
 - Trockenfleisch und Biltong
@@ -57,6 +67,10 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Wurzelkeller und Lehmgruben
 - Vorrat für den Winter stapeln
 - Temperatur konstant halten
+- Brot und Brei
+- Essig und Most
+- Salz: Bedarf und Herkunft
+- Temperatur schätzen ohne Thermometer
 - Zu jedem Lebensmittel: wie es über den Winter oder länger haltbar gemacht wird
 
 ## 06 — Feuer
@@ -82,6 +96,7 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Wildschwein
 - Hase, Murmeltier und Kleinwild
 - Wild aufbrechen und verwerten
+- Fischen
 
 ## 08 — Unterschlupf bauen
 - Standortwahl
@@ -158,6 +173,8 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Frühling, Sommer, Herbst, Winter
 - Was wann gesammelt und geerntet wird
 - Vorbereitungszeiten vor dem Winter
+- Das erste Jahr: Essen vor der ersten Ernte
+- Essbare Wildpflanzen erkennen
 
 ## 18 — Soziale Infrastruktur (ERGÄNZUNG)
 - Vertrauen zu Nachbarn aufbauen

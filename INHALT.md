@@ -32,11 +32,12 @@ export default {
     ],
     achtung: ['Was gefährlich ist oder schiefgehen kann.'],  // optional
     tipp: 'Ein praktischer Kniff aus der Erfahrung.',         // optional
+    stichworte: ['melken', 'Euter', 'Milch holen'],          // optional: Wörter, die jemand in Not in die Suche tippt und die im Titel fehlen
   },
 };
 ```
 
-Regeln: Jeder Artikel braucht `kurz` und dazu `schritte` oder `abschnitte`. Nur reiner Text, kein HTML, kein Markdown. Tabellen höchstens 4 Spalten mit kurzen Zellen (Handybildschirm). Abschnittstitel höchstens 40 Zeichen. Andere Felder gibt es nicht.
+Regeln: Jeder Artikel braucht `kurz` und dazu `schritte` oder `abschnitte`. Nur reiner Text, kein HTML, kein Markdown. Tabellen höchstens 4 Spalten mit kurzen Zellen (Handybildschirm). Abschnittstitel höchstens 40 Zeichen. Andere Felder gibt es nicht. Verweise auf andere Artikel schreibst du als «Titel des Themas» in Guillemets, genau wie das Thema heisst: Die App macht daraus einen Link.
 
 ## Umfang
 

@@ -2,6 +2,7 @@
 export default {
   'strom-verstehen-volt-ampere-watt': {
     kurz: 'Volt ist der Druck, Ampere die Menge, Watt die Leistung. Mit diesen drei Wörtern kannst du ausrechnen, was dein Wasserrad schafft, wie lange die Batterie hält und welches Kabel du brauchst.',
+    brauchst: ['Nichts ausser Zettel und Stift', 'Typenschilder deiner Geräte: Dort stehen Volt, Ampere oder Watt', 'Hilfreich: eine 12-Volt-Glühlampe mit zwei Drähten als Prüflampe'],
     abschnitte: [
       {
         titel: 'Das Wasser-Bild',
@@ -61,7 +62,7 @@ export default {
 
   'wasserrad-bauen': {
     kurz: 'Ein Bach mit etwas Gefälle liefert Tag und Nacht Kraft. Das oberschlächtige Rad aus Holz ist langsam, gutmütig und mit Zimmermannswerkzeug zu bauen. Zuerst messen, dann bauen.',
-    brauchst: ['Bach mit mindestens 2,5 m Gefälle auf kurzer Strecke', 'Hartholz für Welle und Lager, Bretter für Kranz und Zellen', 'Zwei Stahlzapfen oder alte Radlager', 'Rinne oder Rohr für die Zuleitung', 'Säge, Bohrer, Beil, Nägel, Schrauben oder Holzdübel', 'Riemen, Velokette oder altes Getriebe'],
+    brauchst: ['Bach mit mindestens 2,5 m Gefälle auf kurzer Strecke und einigen Litern pro Sekunde', 'Welle: Stamm aus Eiche oder Lärche, 15 bis 20 cm dick, oder dickes Stahlrohr', 'Zwei Stahlzapfen, 3 bis 4 cm dick, und zwei Eisenringe für die Wellenenden', 'Zwei Lager: Hartholzklötze oder alte Steh- oder Radlager, dazu Talg oder Fett', 'Bretter, 3 cm dick, für Kränze, Radboden und Zellen; Kanthölzer für 12 bis 16 Speichen', 'Balken und Steine oder Beton für zwei Lagerböcke', 'Rinne oder Rohr für die Zuleitung, Brett für das Schütz, Stäbe für den Rechen', 'Nägel, Schrauben oder Holzdübel, Keile; Harz, Teer oder Lehm zum Abdichten', 'Riemen, Seil oder Velokette mit Rollen und Ritzeln für die Übersetzung', 'Werkzeug: Säge, Beil, Bohrer, Stemmeisen, Hammer, Meter, Schnur, Eimer, Wasserwaage oder durchsichtiger Schlauch'],
     schritte: [
       'Durchmesser festlegen: Fallhöhe minus etwa 40 cm. Oben braucht die Rinne Platz, unten muss das Rad eine Handbreit über dem abfliessenden Wasser hängen. Bei 3 m Gefälle also ein Rad von etwa 2,6 m. Breite 30 bis 50 cm, das schluckt gut 20 Liter pro Sekunde.',
       'Welle: ein gerader Stamm aus Eiche oder Lärche, 15 bis 20 cm dick, oder ein dickes Stahlrohr. In beide Enden mittig einen Stahlzapfen von 3 bis 4 cm Dicke einlassen (alte Achse, Rundstahl) und das Holz darum mit einem Eisenring gegen das Spalten sichern.',
@@ -112,6 +113,23 @@ export default {
           'Ein Holzrad muss gleichmässig nass bleiben. Steht es lange, trocknet die obere Hälfte aus und das Rad läuft unrund: alle paar Tage eine halbe Umdrehung weiterdrehen.',
         ],
       },
+      {
+        titel: 'Wo du das findest',
+        tabelle: {
+          kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
+          zeilen: [
+            ['Welle', 'Eiche oder Lärche aus dem Wald; Stahlrohr, Kardanwelle oder Achse von Lastwagen und Landmaschinen', 'Jedes gerade, zähe Hartholz wie Esche oder Robinie. Buche fault im Nassen schnell'],
+            ['Zapfen und Ringe', 'Achsen, Rundstahl, dickes Wasserrohr; Ringe aus Rohrstücken oder Fassreifen', 'Zapfen direkt an die Hartholzwelle schnitzen, dafür doppelt so dick, und öfter schmieren'],
+            ['Lager', 'Stehlager von Landmaschinen, Radnaben von Auto oder Anhänger', 'Halbschalen aus Weissbuche, Eiche oder Obstholz, dick mit Talg oder Fett'],
+            ['Bretter und Balken', 'Scheunen, Schalungsbretter, Paletten, alte Böden', 'Selbst spalten und behauen. Lärche und Eiche halten im Nassen am längsten'],
+            ['Nägel, Schrauben', 'Aus Abbruchholz ziehen und gerade klopfen', 'Dübel aus trockenem Hartholz in gebohrte Löcher schlagen, dazu Keile'],
+            ['Gerinne', 'Dachrinnen, Kunststoffrohre, längs halbierte Fässer', 'Ausgehöhlter Halbstamm oder drei Bretter als U, Fugen mit Harz, Teer oder Lehm gedichtet'],
+            ['Riemen', 'Keilriemen aus Autos, Flachriemen von Landmaschinen, Förderband', 'Vernähte Lederstreifen, Feuerwehrschlauch, Hanfseil in einer Rille; Veloschlauch nur für kleine Kräfte'],
+            ['Rollen und Ritzel', 'Velo (Kettenblatt, Ritzel, Kette), Auto (Riemenscheiben), Waschmaschine (grosse Riemenscheibe)', 'Scheibe aus verleimten Brettern, rund gesägt, mit eingeschnittener Rille'],
+            ['Schmierfett', 'Fettpresse, Radlager, Altöl', 'Talg, Schweineschmalz, Wollfett'],
+          ],
+        },
+      },
     ],
     achtung: [
       'Ein laufendes Rad wiegt mit Wasser mehrere hundert Kilo und lässt sich nicht von Hand aufhalten. Riemen, Ketten und Speichen ziehen Ärmel, Haare und Kinderhände ein. Alles Drehende abdecken oder absperren.',
@@ -124,7 +142,7 @@ export default {
 
   'windrad-bauen': {
     kurz: 'Ein Windrad lohnt sich nur an einem freien, windigen Platz. Dort liefert ein Rotor mit zwei Metern Durchmesser Strom für Licht und Funk. In vielen Tälern weht zu wenig: Wasser ist fast immer besser.',
-    brauchst: ['Generator, der langsam schon Spannung bringt (siehe «Generator aus alten Motoren»)', 'Astfreies, leichtes Holz oder ein Rohr von 15 bis 20 cm für die Flügel', 'Stahlblech oder Sperrholz für Nabe und Windfahne', 'Mast: Stahlrohr oder gerader Stamm, 6 bis 10 m', 'Drahtseil oder Ketten zum Abspannen, Erdanker', 'Kabel, Kurzschluss-Schalter, Sicherung'],
+    brauchst: ['Generator, der langsam schon Spannung bringt (siehe «Generator aus alten Motoren» oder «Dynamo selbst wickeln»)', 'Flügel: drei astfreie Bretter aus Fichte oder Lärche, je 1 m lang, 15 cm breit, 4 cm dick, oder ein Rohr von 15 bis 20 cm', 'Nabe: zwei Scheiben aus Stahlblech oder Sperrholz, 25 bis 30 cm, und neun durchgehende Schrauben mit Muttern', 'Gondel: Kantholz oder Stahlprofil von gut 1 m; Blech oder Sperrholz, 40 auf 50 cm, für die Windfahne', 'Drehlager: Rohrstück, das über das Mastende passt, und Fett', 'Mast: Stahlrohr oder gerader Stamm, 6 bis 10 m', 'Drei bis vier Abspannseile aus Drahtseil oder Kette, Seilklemmen oder Spanner, Erdanker', 'Kabel bis zur Batterie, Stecker, kräftiger Schalter für die Kurzschlussbremse, Gleichrichter, Sicherung', 'Leinöl oder Farbe für die Flügel, Seil zum Aufrichten', 'Werkzeug: Säge, Ziehmesser oder Hobel, Raspel, Bohrer, Schraubenschlüssel, Meter, Winkel, Schaufel'],
     schritte: [
       'Zuerst den Generator wählen und testen. Der Rotor richtet sich nach ihm: Ein Rotor von 2 m dreht bei mässigem Wind etwa 200 bis 300-mal pro Minute. Bringt der Generator dabei mehr als 13 Volt, passt er ohne Getriebe.',
       'Drei Flügel von je 1 m Länge schnitzen: Brett aus Fichte oder Lärche, an der Nabe 15 cm breit und 4 cm dick, an der Spitze 7 cm breit und 1,5 cm dick. Die Seite gegen den Wind bleibt flach, die Rückseite wird gewölbt wie ein Flugzeugflügel, vorne rund, hinten dünn auslaufend.',
@@ -176,6 +194,24 @@ export default {
           'Den Rotor nie frei ohne Last drehen lassen. Ohne Batterie am Kabel dreht er hoch, bis Flügel brechen, und der Generator liefert gefährlich hohe Spannung.',
         ],
       },
+      {
+        titel: 'Wo du das findest',
+        tabelle: {
+          kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
+          zeilen: [
+            ['Generator', 'E-Bike-Nabe, Laufband, Waschmaschine mit Direktantrieb', 'Selbst gewickelter Scheibengenerator, siehe «Dynamo selbst wickeln»'],
+            ['Flügelholz', 'Astfreie Bretter aus Dachstock, Täfer, Möbeln', 'Gerade gewachsene Fichte spalten und trocknen; Abwasserrohr aus Kunststoff (wird spröde)'],
+            ['Nabe', 'Stahlblech von Maschinen, Bremsscheibe, Kreissägeblatt, Sperrholz', 'Zwei Lagen Hartholzbrett, kreuzweise verleimt und verschraubt'],
+            ['Drehlager', 'Zwei Wasserrohre, die ineinanderpassen; Lenkkopf eines Velos', 'Hartholzklotz mit Loch auf einem Eisendorn, gut gefettet'],
+            ['Mast', 'Gerüstrohr, Wasserleitungsrohr, Fahnenmast', 'Geschälter Fichten- oder Lärchenstamm, unten 15 cm dick'],
+            ['Abspannung', 'Drahtseil von Seilwinden, Ketten, Wäscheleine mit Stahlkern', 'Mehrfach verdrillter Zaundraht. Hanfseil nur als Notlösung: Es längt sich und fault'],
+            ['Erdanker', 'Armierungseisen, Zaunpfähle aus Stahl', 'Schräg eingeschlagene Hartholzpfähle oder ein quer eingegrabener Balken, 80 cm tief'],
+            ['Bremsschalter', 'Batterietrennschalter aus Lastwagen, Herdschalter', 'Zwei Kabelschuhe, die du bei wenig Wind fest zusammenschraubst'],
+            ['Kabel', 'Verlängerungskabel, Hausinstallation, Starterkabel', 'Mehrere dünne Kabel parallel'],
+            ['Holzschutz', 'Leinöl, Farbe, Lack', 'Bienenwachs oder heisses Fett einreiben, jedes Jahr erneuern'],
+          ],
+        },
+      },
     ],
     achtung: [
       'Die Flügelspitzen laufen schneller als 100 km/h. Ein abgebrochener Flügel fliegt Dutzende Meter weit. Nie in der Drehebene stehen, und den Mast so weit von Wegen und Hütten aufstellen, wie er hoch ist.',
@@ -188,7 +224,7 @@ export default {
 
   'generator-aus-alten-motoren': {
     kurz: 'Fast jeder Elektromotor mit Dauermagneten wird zum Generator, wenn du ihn drehst. Die Kunst ist, einen zu finden, der schon langsam genug Spannung bringt. Die Auto-Lichtmaschine ist dafür meist die falsche Wahl.',
-    brauchst: ['Motor mit Dauermagneten vom Schrottplatz', 'Dioden oder Gleichrichter aus Netzteilen oder Lichtmaschinen', 'Riemen- oder Kettenräder für die Übersetzung', '12-Volt-Glühlampe als Prüflampe', 'Wenn irgend möglich: ein Messgerät (Multimeter)'],
+    brauchst: ['Motor mit Dauermagneten: E-Bike-Nabe, Laufband, Waschmaschine, Lüfter oder Schrittmotor', 'Vier oder sechs Dioden oder ein fertiger Brückengleichrichter; bei Gleichstrom-Motoren eine Sperrdiode', 'Stück Aluminium oder Blech zum Kühlen der Dioden', 'Riemenscheiben mit Riemen oder Kettenräder mit Kette für die Übersetzung', 'Brett oder Winkeleisen und Schrauben, um den Motor festzumachen', 'Kabel, Sicherung mit Halter, Klemmen oder Lötzeug, Isolierband', '12-Volt-Glühlampe mit zwei Drähten als Prüflampe; wenn irgend möglich ein Messgerät (Multimeter)', 'Werkzeug: Schraubenzieher, Schraubenschlüssel, Zange, Messer, Bohrmaschine oder Handkurbel zum Testen'],
     abschnitte: [
       {
         titel: 'Was auf dem Schrottplatz taugt',
@@ -243,6 +279,22 @@ export default {
           'Ein Messgerät ist Gold wert: Es zeigt dir Spannung, Strom, kaputte Dioden, Kabelbrüche und den Füllstand der Batterie. Such in Werkstätten, Garagen und Bastelkellern danach und hüte es wie ein gutes Messer. Auch alte Zeiger-Instrumente aus Ladegeräten und Armaturenbrettern helfen.',
         ],
       },
+      {
+        titel: 'Wo du das findest',
+        tabelle: {
+          kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
+          zeilen: [
+            ['Motor mit Dauermagneten', 'E-Bike (Nabe), Laufband, Waschmaschine mit Direktantrieb, Kühler- und Heizgebläse im Auto, Drucker und Kopierer', 'Selbst wickeln, siehe «Dynamo selbst wickeln»'],
+            ['Dioden, Gleichrichter', 'Netzteile, Ladegeräte, Schweissgeräte; Diodenplatte in jeder Auto-Lichtmaschine', 'Kein Ersatz, darum Netzteile und Lichtmaschinen sammeln. Ein Gleichstrom-Motor braucht nur eine einzige Diode'],
+            ['Kühlblech', 'Kühlkörper aus Verstärkern, Computern, Netzteilen', 'Jedes Stück Aluminium- oder Kupferblech, ein alter Pfannendeckel'],
+            ['Riemen, Kette, Räder', 'Velo, Auto, Waschmaschine, Landmaschinen', 'Lederriemen, Seil in Rille, Scheiben aus Holz'],
+            ['Prüflampe', 'Blinker-, Brems- oder Innenlicht aus dem Auto samt Fassung', 'Velo-Birnchen (6 Volt) für kleine Spannungen'],
+            ['Messgerät', 'Werkstätten, Garagen, Bastelkeller, Schulzimmer', 'Zeigerinstrumente aus Ladegeräten und Armaturenbrettern; Vergleich mit einer Lampe an voller Batterie'],
+            ['Lot und Lötkolben', 'Werkstatt; Lötzinn lässt sich von alten Platinen abschmelzen, ein Kupferbolzen im Feuer ist der Kolben', 'Blank schaben, verdrillen, mit dünnem Kupferdraht stramm umwickeln (Würgeverbindung) und klemmen'],
+            ['Isolierung', 'Isolierband, Schrumpfschlauch, abgezogener Kabelmantel als Röhrchen', 'Stoffstreifen, mit Harz oder Bienenwachs getränkt; Stück Veloschlauch'],
+          ],
+        },
+      },
     ],
     achtung: [
       'Ein Generator ohne Last kann bei hoher Drehzahl weit über 100 Volt liefern, Waschmaschinen- und E-Bike-Motoren ganz besonders. Das ist lebensgefährlich. Offene Kabelenden eines drehenden Generators nie anfassen.',
@@ -253,9 +305,118 @@ export default {
     tipp: 'Schreib mit einem Nagel aufs Gehäuse, was du über einen Motor herausgefunden hast: «12 V bei 400 U/min». In einem Jahr weisst du es nicht mehr, und der Nächste, der ihn findet, dankt dir.',
   },
 
+  'dynamo-selbst-wickeln': {
+    kurz: 'Ein Magnet, der sich an einer Kupferspule vorbeibewegt, erzeugt Spannung. Mit Magneten aus Schrott und selbst gewickelten Spulen baust du daraus einen Scheibengenerator, der einige Watt bis einige zehn Watt bringt.',
+    brauchst: ['Gerade Zahl gleicher Dauermagnete, 8 bis 12 Stück', 'Kupferlackdraht, 0,5 bis 1 mm dick, für einen kleinen Generator etwa 100 bis 200 m', 'Rotorscheibe aus Stahl, 4 bis 6 mm dick, oder aus Sperrholz', 'Statorplatte aus Holz oder Kunststoff', 'Welle mit Lager, am einfachsten die Vorderradnabe eines Velos', 'Gestell aus Holz oder Winkeleisen, Schrauben und Muttern', 'Kleber, Harz, Lack oder Wachs; Faden zum Abbinden der Spulen', 'Wickelhilfe: zwei Brettchen, Holzkern, lange Schraube, Kurbel', 'Dioden für den Gleichrichter, Kabel, Sicherung, Klemmen oder Lötzeug, Isolierband', 'LED oder kleine Glühlampe zum Prüfen; wenn möglich ein Messgerät', 'Für den Schütteldynamo: Röhrchen, Stabmagnet, dünner Lackdraht, LED, zwei Korken', 'Werkzeug: Säge, Bohrer, Zirkel oder Schnur, Messer, Schmirgel, Zange, Schraubenschlüssel, Schutzbrille'],
+    schritte: [
+      'Magnete zählen und sortieren: Du brauchst eine gerade Zahl gleich grosser, gleich starker Magnete. 8 bis 12 Stück sind ein guter Anfang. Wie du die Pole findest, steht unten.',
+      'Rotorscheibe herstellen: rund, flach, am besten aus Stahl von 4 bis 6 mm. Die Grösse ergibt sich aus den Magneten: Am Rand sollen alle im Kreis Platz haben, mit etwa einer Magnetbreite Lücke dazwischen. Acht Magnete von 4 cm Breite ergeben eine Scheibe von rund 25 cm.',
+      'Teilung anreissen: Mitte suchen, Kreis ziehen, in so viele gleiche Felder teilen, wie du Magnete hast (bei 8 Stück alle 45 Grad). Eine Schablone aus Karton hilft später auch beim Stator.',
+      'Magnete aufkleben, abwechselnd Nordpol und Südpol nach oben. Jeden Magneten von der Seite auf seinen Platz schieben, nicht von oben fallen lassen. Kleber aushärten lassen und jeden Magneten zusätzlich sichern: Blechlasche, Holzring um alle herum oder Vergiessen mit Harz.',
+      'Wickelhilfe bauen: zwei Brettchen als Wangen, dazwischen ein Kern, so gross wie ein Magnet und etwa 1 cm dick, alles auf einer langen Schraube mit Kurbel. In die Wangen vier Kerben sägen, durch die du später Fäden ziehst.',
+      'Spulen wickeln: so viele wie Magnete. Alle mit genau gleich vielen Windungen, alle in derselben Drehrichtung, den Draht straff und Lage neben Lage. Laut mitzählen oder Striche machen. Den Anfang jeder Spule mit einem Knoten markieren.',
+      'Jede Spule vor dem Abnehmen mit Faden durch die Kerben abbinden, dann mit Harz, Lack oder heissem Wachs tränken, damit sie ihre Form behält. Beide Drahtenden 10 cm lang lassen.',
+      'Stator: Die Spulen im selben Kreis und in derselben Teilung wie die Magnete auf eine Platte aus Holz oder Kunststoff kleben, in der Mitte ein Loch für die Welle. Kein Stahl und kein Aluminium unter die Spulen.',
+      'Spulen in Reihe schalten und dabei jede einzeln prüfen, wie unten beschrieben. Drahtenden blank schaben, verdrillen, löten oder klemmen und isolieren.',
+      'Zusammenbauen: Rotor auf die Nabe, Stator fest ans Gestell, Magnete zeigen zu den Spulen. Der Abstand soll so klein sein wie möglich, 1 bis 3 mm. Von Hand durchdrehen: Nichts darf streifen, die Scheibe darf nicht eiern.',
+      'Testen: die zwei Enden an eine LED oder ein Lämpchen hängen und drehen. Leuchtet es, kommt der Gleichrichter dahinter und dann Sicherung und Batterie, siehe «Generator aus alten Motoren».',
+    ],
+    abschnitte: [
+      {
+        titel: 'So entsteht der Strom',
+        text: 'Wenn sich das Magnetfeld in einer Drahtschleife ändert, entsteht darin Spannung. Mehr Windungen, stärkere Magnete, kleinerer Abstand und schnellere Bewegung geben mehr Spannung, und zwar ziemlich genau im gleichen Verhältnis: doppelt so viele Windungen oder doppelte Drehzahl heisst etwa doppelte Spannung. Der Strom, den die Spule aushält, hängt dagegen von der Drahtdicke ab. Weil abwechselnd Nord- und Südpole vorbeiziehen, entsteht Wechselstrom.',
+      },
+      {
+        titel: 'Kleinste Übung: Schütteldynamo',
+        schritte: [
+          'Ein Röhrchen suchen, in dem ein Stabmagnet oder ein Stapel runder Magnete locker gleitet: Kunststoffrohr, Tablettenröhrchen, dicker Filzstift. Länge etwa drei- bis viermal die Länge des Magnetstapels.',
+          'In der Mitte des Röhrchens zwischen zwei Kartonscheiben eine Spule wickeln, etwa so breit wie der Magnetstapel lang ist: dünner Lackdraht, so viele Windungen wie du Geduld hast, mindestens einige hundert. Das ist ein Erfahrungswert: Leuchtet nichts, wickle weiter.',
+          'Beide Drahtenden blank schaben und an die zwei Beinchen einer LED drehen. Rote LED leuchten schon bei knapp 2 Volt, weisse brauchen etwa 3.',
+          'Magnet einlegen, beide Enden des Röhrchens mit Korken verschliessen und kräftig längs schütteln. Die LED blitzt jedes Mal, wenn der Magnet durch die Spule schiesst.',
+          'Eine LED leuchtet nur bei einer Stromrichtung. Eine zweite, verkehrt herum parallel dazu, nutzt auch den Rückweg.',
+          'Kurbel-Variante: Magnete auf eine Achse kleben und dicht vor einer Spule drehen, in deren Loch ein Bündel Eisennägel steckt. Das Eisen verstärkt die Wirkung deutlich.',
+        ],
+      },
+      {
+        titel: 'Magnete gewinnen und ordnen',
+        punkte: [
+          'Festplatten aus Computern: je zwei sehr starke, nierenförmige Magnete auf Stahlwinkeln. Die besten Fundstücke. Achtung: Sie haben oft Nord und Süd nebeneinander auf derselben Fläche. Vor dem Aufkleben prüfen.',
+          'Lautsprecher: ein schwarzer Ring aus Ferrit zwischen zwei Eisenplatten, schwächer, aber gross. Die Platten mit einem Holzkeil abhebeln; Ferrit ist spröde wie Keramik.',
+          'Weitere Quellen: Velodynamos, Schranktür-Schnapper, Kopfhörer, Magnetleisten, kleine Gleichstrom-Motoren. Die Magnete in E-Bike-Naben sind stark, aber fest verklebt und brechen beim Lösen: Lass die Nabe ganz und nimm sie als fertigen Generator.',
+          'Pole ordnen ohne Kompass: Alle Magnete zu einem Stapel zusammenschnappen lassen und bei jedem die obere Fläche mit einem Punkt markieren. Dann zeigen alle Punkte denselben Pol. Auf der Scheibe klebst du abwechselnd Punkt oben, Punkt unten.',
+          'Kontrolle: Ein loser Magnet, den du flach über die fertige Scheibe führst, wird abwechselnd angezogen und weggestossen.',
+          'Stahl hinter den Magneten leitet das Feld von einem Magneten zum nächsten und verstärkt es vorn spürbar. Noch besser ist eine zweite Stahlscheibe, die sich hinter dem Stator mitdreht.',
+          'Starke Magnete nie erhitzen oder hämmern: Über etwa 80 Grad und bei Schlägen verlieren sie Kraft.',
+        ],
+      },
+      {
+        titel: 'Kupferlackdraht finden',
+        punkte: [
+          'Lackdraht ist Kupferdraht mit einer hauchdünnen, meist rotbraunen oder goldenen Lackschicht als Isolation. Er steckt in allem, was brummt oder dreht.',
+          'Quellen: Trafos aus Netzteilen und Geräten, Vorschaltgeräte von Leuchtstoffröhren, Relais, Motor- und Lichtmaschinenwicklungen, Zündspulen, Lautsprecherspulen (wenig).',
+          'Viele Wicklungen sind mit Lack verbacken. Such Stücke, bei denen sich der Draht abwickeln lässt, ohne zu reissen, und wickle ihn gleich auf eine Rolle. Knicke und abgeschabte Stellen sind spätere Kurzschlüsse.',
+          'Dünn wie ein Haar (0,1 mm): viel Spannung, fast kein Strom. Für den Schütteldynamo.',
+          'Dünn wie ein Nähfaden (0,3 bis 0,5 mm): gut für kleine Generatoren bis etwa 1 Ampere.',
+          'Dick wie eine dünne Stricknadel (0,8 bis 1,2 mm): für Generatoren, die eine Batterie laden, einige Ampere. Als Erfahrungswert verträgt eine offene Spule etwa 5 Ampere pro Quadratmillimeter Kupfer.',
+          'Enden blank machen: Lack mit dem Messerrücken oder Schmirgel rundum abschaben, bis das Kupfer rosa glänzt, oder kurz in die Flamme halten und dann abreiben. Ein nicht blankes Ende ist der häufigste Fehler überhaupt.',
+        ],
+      },
+      {
+        titel: 'Spulen in Reihe schalten',
+        punkte: [
+          'Bei gleich vielen Spulen wie Magneten steht jede Spule gleichzeitig vor einem Magneten, aber jede zweite vor dem anderen Pol. Darum werden benachbarte Spulen abwechselnd verbunden: Ende an Ende, dann Anfang an Anfang, dann wieder Ende an Ende.',
+          'Übrig bleiben zwei freie Drähte, der Anfang der ersten und der letzten Spule (bei gerader Spulenzahl): Das sind die Anschlüsse.',
+          'Prüfen statt glauben: Erst eine Spule an die Prüflampe oder LED, drehen, Helligkeit merken. Dann die zweite dazuschalten. Wird es heller, stimmt es. Wird es dunkler oder geht aus, die zwei Drähte der neuen Spule vertauschen. So Spule um Spule.',
+          'Mit Messgerät: Jede richtig angeschlossene Spule bringt gleich viel Volt dazu.',
+          'Ausbau für später: Mit drei Spulen auf vier Magnete (zum Beispiel 9 Spulen und 12 Magnete), in drei Gruppen geschaltet, entsteht Drehstrom. Der Generator läuft ruhiger und braucht sechs Dioden.',
+        ],
+      },
+      {
+        titel: 'Was er leistet und nachbessern',
+        punkte: [
+          'Ehrlich: Ein erster, handgewickelter Scheibengenerator bringt einige Watt bis einige zehn Watt. Das reicht für Licht und zum langsamen Laden, nicht für mehr.',
+          'Anhaltspunkt aus der Selbstbau-Praxis, kein Versprechen: Acht starke Festplatten- oder Neodym-Magnete auf Stahl, acht Spulen zu je 100 Windungen mit 0,7 mm Draht, 2 mm Abstand und 300 Umdrehungen pro Minute geben ohne Last grob 12 Volt.',
+          'Zum Laden einer 12-Volt-Batterie brauchst du ohne Last deutlich über 15 Volt, weil Gleichrichter und Spulen etwas wegnehmen.',
+          'Zu wenig Spannung: Abstand verkleinern, schneller drehen (Übersetzung), mehr Windungen, Stahl hinter die Magnete, stärkere Magnete.',
+          'Spannung da, bricht aber unter Last ein, und die Spulen werden heiss: Der Draht ist zu dünn. Dickerer Draht mit weniger Windungen und dafür mehr Drehzahl.',
+          'So kommst du ans Ziel: zuerst eine einzige Probespule mit abgezählten Windungen wickeln, bei der Drehzahl deines Rads messen oder mit der Lampe schätzen, dann hochrechnen. Doppelt so viele Windungen geben etwa doppelte Spannung.',
+          'Ein Scheibengenerator ruckt und brummt unter Last leicht. Das ist normal. Ein fertiger Nabenmotor vom Schrottplatz ist fast immer besser als der erste Selbstbau, aber nur der Selbstbau lässt sich in jeder Grösse und für jede Drehzahl bauen.',
+        ],
+      },
+      {
+        titel: 'Wo du das findest',
+        tabelle: {
+          kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
+          zeilen: [
+            ['Magnete', 'Festplatten (sehr stark), Lautsprecher, Velodynamos, Schranktür-Schnapper, Kopfhörer', 'Kein Ersatz, ohne Dauermagnete geht es nicht. Mehrere schwache gestapelt ergeben einen stärkeren'],
+            ['Kupferlackdraht', 'Trafos, Vorschaltgeräte von Leuchtstoffröhren, Relais, Motor- und Lichtmaschinenwicklungen, Zündspulen', 'Dünner isolierter Klingel- oder Telefondraht. Er braucht mehr Platz, geht aber'],
+            ['Rotorscheibe', 'Bremsscheibe, Kreissägeblatt ohne Zähne, Stahlblech von Maschinen', 'Sperrholz oder Hartholz, 2 cm dick, mit einer Unterlagscheibe aus Stahl unter jedem Magneten'],
+            ['Statorplatte', 'Sperrholz, Schneidbrett, Kunststoffplatte', 'Hartholzbrett. Kein Metall: Darin entstehen Wirbelströme, die bremsen'],
+            ['Welle und Lager', 'Vorderradnabe eines Velos (Achse und Lager in einem), Radnabe eines Anhängers', 'Stahlstab in zwei Hartholzlagern mit Fett'],
+            ['Kleber, Tränkung', 'Zweikomponenten-Kleber, Lack, Silikon', 'Fichtenharz, mit etwas Wachs oder Fett warm gemischt; Magnete immer zusätzlich mechanisch sichern'],
+            ['Dioden', 'Netzteile, Ladegeräte, Lichtmaschinen', 'Kein Ersatz. Für eine Glühlampe direkt am Generator brauchst du keine'],
+            ['LED, Prüflampe', 'Kontrolllämpchen aus Geräten, Velolampen, Taschenlampen, Autolampen', 'Kompass mit zehn Windungen Draht darum: Die Nadel zuckt, sobald Strom fliesst'],
+            ['Schmirgel', 'Werkstatt', 'Messerrücken, feiner Sandstein, kurz in die Flamme halten und abreiben'],
+            ['Lot und Lötkolben', 'Werkstatt; Lötzinn lässt sich von alten Platinen abschmelzen, ein Kupferbolzen im Feuer ist der Kolben', 'Blank schaben, verdrillen, mit dünnem Kupferdraht stramm umwickeln (Würgeverbindung) und klemmen'],
+            ['Isolierung', 'Isolierband, Schrumpfschlauch, abgezogener Kabelmantel als Röhrchen', 'Stoffstreifen, mit Harz oder Bienenwachs getränkt; Stück Veloschlauch'],
+          ],
+        },
+      },
+    ],
+    achtung: [
+      'Starke Magnete schnappen aus einer Handbreit Entfernung zusammen und quetschen Finger blutig. Sie zerspringen dabei in messerscharfe Splitter: Brille tragen, Magnete einzeln und weit auseinander lagern, Werkzeug aus Stahl fernhalten.',
+      'Magnete gehören nicht in die Nähe von Menschen mit Herzschrittmacher und nicht neben Kompass, Uhr und Funkgerät.',
+      'Auch dieser Generator kann ohne Last bei hoher Drehzahl gefährliche Spannung liefern. Über 50 Volt Wechselspannung oder 120 Volt Gleichspannung wird es lebensgefährlich. Mit wenigen Windungen anfangen und offene Drahtenden eines drehenden Generators nicht anfassen.',
+      'Die drehende Scheibe trägt schwere Magnete am Rand. Löst sich einer, fliegt er wie ein Geschoss: gut sichern, nie in der Drehebene stehen, beim ersten Lauf langsam steigern.',
+      'Kondensatoren in Mikrowellen, Netzteilen, Röhrenfernsehern und Blitzgeräten können lange nach dem Ausstecken tödlich geladen sein. Mikrowellen gar nicht öffnen: Die Magnete darin lohnen das Risiko nicht, und manche enthalten eine Keramik, deren Staub giftig ist.',
+      'Lackdraht-Enden sind spitz und federn. Beim Abwickeln und Wickeln die Augen schützen.',
+    ],
+    tipp: 'Wickle die erste Spule absichtlich nur als Probe und schreib Windungen, Drahtdicke und Ergebnis auf ein Brettchen an der Werkbank. Die zweite Maschine wird immer doppelt so gut wie die erste, aber nur, wenn du noch weisst, was du bei der ersten gemacht hast.',
+  },
+
   'batterien-laden-und-pflegen': {
     kurz: 'Die Batterie ist das Fass, in das dein Rad den Strom füllt. Eine Bleibatterie aus Auto oder Lastwagen hält Jahre, wenn du sie nie ganz leerst, nie überlädst und beim Laden lüftest.',
-    brauchst: ['12-Volt-Bleibatterie aus Auto, Traktor oder Lastwagen', 'Messgerät oder Prüflampe', 'Regenwasser oder destilliertes Wasser', 'Schutzbrille oder dicht schliessende Brille, Handschuhe', 'Fett für die Pole, alter Auto-USB-Lader'],
+    brauchst: ['12-Volt-Bleibatterie aus Auto, Traktor, Lastwagen oder Wohnmobil', 'Zwei Polklemmen und kurze, dicke Kabel; Sicherung direkt am Pluspol', 'Messgerät oder Prüflampe', 'Destilliertes Wasser oder sauberes Regenwasser', 'Fett oder Vaseline für die Pole; Drahtbürste oder Messer zum Blankmachen', 'Schutzbrille oder dicht schliessende Brille, Handschuhe, ein Eimer Wasser in Griffweite', 'Kunststoffwanne oder Holzkiste als Unterlage; luftiger, frostfreier Platz ausserhalb des Schlafraums', 'Autolampen als Heizlast oder ein Laderegler', 'Alter Auto-USB-Lader für Handy und Lampen', 'Schraubenschlüssel für die Polklemmen, Griff mit Band umwickelt'],
     abschnitte: [
       {
         titel: 'Welcher Akku taugt',
@@ -318,6 +479,23 @@ export default {
           'AA- und AAA-Akkus (NiMH) lassen sich mit einem 12-Volt-Ladegerät aus dem Auto oder Modellbau laden und sind harmlos.',
         ],
       },
+      {
+        titel: 'Wo du das findest',
+        tabelle: {
+          kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
+          zeilen: [
+            ['Bleibatterie', 'Autos, Traktoren, Lastwagen, Wohnmobile, Boote, Stapler, Notlicht- und Alarmanlagen', 'Kein lohnender Selbstbau. Ohne Batterie brauchst du den Strom direkt, solange das Rad läuft'],
+            ['Polklemmen', 'Am selben Fahrzeug samt Kabel abschrauben', 'Blankes Kabelende um den Pol schlingen und mit einer Schlauchbride festziehen'],
+            ['Destilliertes Wasser', 'Garagen, Vorrat fürs Bügeleisen, Auffangbehälter von Wäschetrocknern', 'Regenwasser oder Schmelzwasser von sauberem Schnee, in Glas oder Kunststoff gefangen; selbst destillieren, siehe «Solar-Destillation»'],
+            ['Polfett', 'Vaseline, Lagerfett', 'Talg oder Wollfett, dünn aufgetragen'],
+            ['Schutzbrille', 'Werkstatt; Skibrille, Schwimm- oder Taucherbrille', 'Gewöhnliche Brille ist besser als nichts. Gesicht nie über die Zellen halten'],
+            ['Laderegler', 'Solaranlagen von Wohnmobil, Alphütte, Weidezaun; Regler einer Lichtmaschine', 'Von Hand: Spannung beobachten und Lampen als Heizlast zuschalten'],
+            ['Heizlast', 'Scheinwerfer- und Blinkerlampen aus Autos', 'Heckscheiben- oder Sitzheizung, 12-Volt-Tauchsieder aus dem Auto'],
+            ['USB-Lader', 'Stecker für den Zigarettenanzünder, in fast jedem Auto', 'Kein sicherer Ersatz. Handys nie direkt an 12 Volt hängen'],
+            ['Messgerät', 'Werkstätten, Garagen, Bastelkeller, Schulzimmer', 'Zeigerinstrumente aus Ladegeräten und Armaturenbrettern; Vergleich mit einer Lampe an voller Batterie'],
+          ],
+        },
+      },
     ],
     achtung: [
       'Beim Laden entsteht Knallgas (Wasserstoff und Sauerstoff). Ein Funke genügt, und die Batterie explodiert und verspritzt Säure. Darum: gut lüften, nie im Schlafraum laden, kein Feuer, keine Kerze, nicht rauchen. Klemmen nie an- oder abhängen, solange geladen wird; zuerst den Generator stoppen.',
@@ -331,7 +509,7 @@ export default {
 
   'leitungen-sicherungen-und-sicherheit': {
     kurz: 'Bei 12 Volt bringt dich nicht der Stromschlag in Gefahr, sondern das Feuer: Zu dünne Kabel und Kurzschlüsse an der Batterie werden glühend heiss. Dicke Kabel, kurze Wege, eine Sicherung direkt am Pluspol.',
-    brauchst: ['Kupferkabel aus Autos, Hausinstallationen, Verlängerungskabeln', 'Sicherungen samt Halter aus Autos', 'Kabelschuhe, Lüsterklemmen oder Lötzeug', 'Isolierband, Schrumpfschlauch oder Stoffband mit Harz'],
+    brauchst: ['Kupferkabel in passender Dicke (siehe Tabelle), für Plus und Minus', 'Sicherungen samt Halter, eine pro Stromkreis', 'Kabelschuhe, Lüsterklemmen, Schrauben mit Unterlagscheiben oder Lötzeug', 'Isolierband, Schrumpfschlauch oder Stoffband mit Harz', 'Schalter; wenn möglich ein Hauptschalter für die Batterie', 'Rotes Band oder Farbe zum Markieren von Plus', 'Schlauch oder Rohr als Kabelschutz; Briden, Schnur oder Lederstreifen mit Nägeln zum Befestigen', 'Werkzeug: Messer, Zange, Seitenschneider, Schraubenzieher, Schmirgelpapier', 'Für den Notfall: trockener Holzstiel in Griffweite'],
     abschnitte: [
       {
         titel: 'Warum 12 Volt dicke Kabel braucht',
@@ -400,6 +578,22 @@ export default {
           'Auch wenn es ihr gut geht: einen Tag ruhen lassen und nicht allein lassen. Nach einem Schlag durch die Brust kann das Herz noch Stunden später stolpern.',
         ],
       },
+      {
+        titel: 'Wo du das findest',
+        tabelle: {
+          kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
+          zeilen: [
+            ['Dünne Kabel bis 2,5 mm²', 'Hausinstallation (steckt in Rohren und lässt sich herausziehen), Verlängerungskabel, Kabelbaum im Auto', 'Mehrere dünne Kabel parallel'],
+            ['Dicke Kabel', 'Starterkabel, Batteriekabel aus Auto und Lastwagen, Schweisskabel, Zuleitung zum Kochherd', 'Mehrere Kabel parallel; Kupferrohr aus Heizung oder Wasserleitung als starre Stromschiene, mit Stoff und Harz umwickelt'],
+            ['Sicherungen', 'Sicherungskasten jedes Autos; Glasröhrchen-Sicherungen aus Geräten', 'Ein einzelnes Litzendrähtchen, frei über Stein gespannt'],
+            ['Kabelschuhe, Klemmen', 'Lüsterklemmen aus Lampen und Abzweigdosen, Kabelschuhe aus Autos', 'Stück Kupferrohr flach hämmern und bohren; Schraube mit zwei Unterlagscheiben'],
+            ['Lot und Lötkolben', 'Werkstatt; Lötzinn lässt sich von alten Platinen abschmelzen, ein Kupferbolzen im Feuer ist der Kolben', 'Blank schaben, verdrillen, mit dünnem Kupferdraht stramm umwickeln (Würgeverbindung) und klemmen'],
+            ['Isolierung', 'Isolierband, Schrumpfschlauch, abgezogener Kabelmantel als Röhrchen', 'Stoffstreifen, mit Harz oder Bienenwachs getränkt; Stück Veloschlauch'],
+            ['Schalter', 'Lichtschalter aus Haus und Auto für kleine Ströme, Batterietrennschalter aus Lastwagen und Booten', 'Stecker ziehen; zwei Kupferbleche auf einem Brett, die ein Hebel verbindet'],
+            ['Kabelschutz', 'Gartenschlauch, Elektrorohr, Wasserrohr', 'Holzleiste mit eingeschnittener Nut, Deckleiste darüber'],
+          ],
+        },
+      },
     ],
     achtung: [
       'Das grösste Risiko im Alltag ist der Kurzschluss direkt an der Batterie: Werkzeug, Ring, Uhrenarmband oder Kette quer über beide Pole wird in einer Sekunde glühend. Schmuck ab, Pole abdecken, isoliertes Werkzeug oder Griff mit Band umwickeln.',
@@ -412,6 +606,7 @@ export default {
 
   'kraft-ohne-strom-muehle-saege-pumpe': {
     kurz: 'Oft ist es klüger, die Drehung von Wasserrad, Tier oder Mensch direkt zu nutzen. Mahlen, stampfen, schleifen, sägen und Wasser heben ging jahrhundertelang ohne ein einziges Kabel.',
+    brauchst: ['Antrieb: Wasserrad, Zugtier oder Mensch', 'Wellen aus Hartholz oder Stahl, Lager, Talg oder Fett', 'Riemen und Riemenscheiben, Kurbeln, Holznocken, Keile', 'Mühle: zwei runde Mahlsteine und ein Winkelgetriebe. Stampfe: Stössel, Führung und Trog', 'Widder: Stahlrohr, T-Stücke, zwei Rückschlagventile, Druckbehälter, Schlauch, Hanf oder Dichtband für die Gewinde', 'Seilpumpe: Seil, Rohr, Scheiben aus Gummi oder Leder, alte Velofelge', 'Altes Velo; Hinterachse eines Autos als Winkelgetriebe', 'Werkzeug: Säge, Beil, Bohrer, Stemmeisen, Hammer, Rohrzange, Schraubenschlüssel'],
     abschnitte: [
       {
         titel: 'Erst drehen, dann erst Strom',
@@ -478,6 +673,7 @@ export default {
 
   'licht-ohne-steckdose': {
     kurz: 'Eine LED an der 12-Volt-Batterie ist das hellste und sparsamste Licht, das du haben kannst. Daneben gehen Öllampe, Kerze und Kienspan ganz ohne Strom. Offene Flammen brauchen Aufsicht und frische Luft.',
+    brauchst: ['Strom-Licht: LED-Lampen für 12 Volt, Kabel, Schalter, Sicherung, geladene Batterie', 'Velo-Licht: Nabendynamo im Rad und die zugehörige Velolampe, zwei Drähte', 'Öllampe: Glas oder Tonschale, Baumwolle für den Docht, ein Stück Draht, Speiseöl oder Fett', 'Kerzen: Talg oder Bienenwachs, Baumwolldocht, Topf, Tuch zum Sieben', 'Kienspan: harziges Holz von Föhre oder Fichte, Beil, Halter aus Eisen, Schale mit Wasser oder Sand', 'Feuerzeug, Zündhölzer oder Glut zum Anzünden; Deckel oder Sand zum Löschen'],
     abschnitte: [
       {
         titel: 'LED an 12 Volt',
