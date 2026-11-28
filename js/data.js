@@ -140,7 +140,7 @@ const roh = [
     id: 'werkzeug', nr: '10', gruppe: 'g3', icon: 'werkzeug',
     name: 'Werkzeug', titel: 'Ausrüstung und Werkzeug',
     themen: ['Messer und Klingen', 'Seile und Bindungen', 'Behälter und Gefässe', 'Werkzeug aus Holz und Stein', 'Kleidung nähen und flicken', 'Schuhe aus Leder', 'Kleidung für Kälte und Nässe',
-      'Axt, Beil und Säge', 'Schnur, Seil und Körbe', 'Tragen, Schlitten und Karren'],
+      'Axt, Beil und Säge', 'Schnur, Seil und Körbe', 'Tragen, Schlitten und Karren', 'Schmieden und Metall richten'],
   },
   {
     id: 'orientierung', nr: '11', gruppe: 'g3', icon: 'orientierung',
@@ -240,6 +240,7 @@ export const ERSTE_STUNDEN = [
   ['wasser', 'Kochen', null, 'Wasser trinkbar machen', 'Sprudelnd aufkochen genügt'],
   ['orientierung', 'Verirrt: was jetzt', null, 'Verirrt', 'Stehen bleiben, überlegen, markieren'],
   ['orientierung', 'Notfall-Signale', null, 'Andere Menschen erreichen', '6 Zeichen pro Minute, 1 Minute Pause'],
+  ['energie', 'Dieses Handy am Leben halten', null, 'Dieses Handy am Leben halten', 'Flugmodus, dunkel stellen, das Wichtigste auf Papier abschreiben'],
   ['wetter', 'Wolkenformen lesen', 'Gewitter in den Bergen', 'Gewitter', 'Weg von Grat und Gipfel, Füsse zusammen, klein machen.'],
   ['orientierung', 'Lawinen, Eis und Wasser', null, 'Lawine oder ins Eis eingebrochen', 'Verschüttete sofort suchen und graben. Eis: flach hinlegen, zum Ufer robben.'],
 ].map(notfallEintrag);

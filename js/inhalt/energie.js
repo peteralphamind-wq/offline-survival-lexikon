@@ -464,7 +464,7 @@ export default {
 
   'batterien-laden-und-pflegen': {
     kurz: 'Die Batterie ist das Fass, in das dein Rad den Strom füllt. Eine Bleibatterie aus Auto oder Lastwagen hält Jahre, wenn du sie nie ganz leerst, nie überlädst und beim Laden lüftest.',
-    brauchst: ['12-Volt-Bleibatterie aus Auto, Traktor, Lastwagen oder Wohnmobil', 'Zwei Polklemmen und kurze, dicke Kabel; Sicherung direkt am Pluspol', 'Messgerät oder Prüflampe', 'Destilliertes Wasser oder sauberes Regenwasser', 'Fett oder Vaseline für die Pole; Drahtbürste oder Messer zum Blankmachen', 'Schutzbrille oder dicht schliessende Brille, Handschuhe, ein Eimer Wasser in Griffweite', 'Kunststoffwanne oder Holzkiste als Unterlage; luftiger, frostfreier Platz ausserhalb des Schlafraums', 'Autolampen als Heizlast oder ein Laderegler', 'Alter Auto-USB-Lader für Handy und Lampen', 'Schraubenschlüssel für die Polklemmen, Griff mit Band umwickelt'],
+    brauchst: ['12-Volt-Bleibatterie aus Auto, Traktor, Lastwagen oder Wohnmobil', 'Zwei Polklemmen und kurze, dicke Kabel; Sicherung direkt am Pluspol', 'Messgerät oder Prüflampe', 'Destilliertes Wasser oder sauberes Regenwasser', 'Fett oder Vaseline für die Pole; Drahtbürste oder Messer zum Blankmachen', 'Schutzbrille oder dicht schliessende Brille, Handschuhe, ein Eimer Wasser in Griffweite', 'Kunststoffwanne oder Holzkiste als Unterlage; luftiger, frostfreier Platz ausserhalb des Schlafraums', 'Autolampen als Heizlast', 'Alter Auto-USB-Lader für Handy und Lampen', 'Schraubenschlüssel für die Polklemmen, Griff mit Band umwickelt'],
     abschnitte: [
       {
         titel: 'Welcher Akku taugt',
@@ -549,7 +549,7 @@ export default {
             ['Destilliertes Wasser', 'Garagen, Vorrat fürs Bügeleisen, Auffangbehälter von Wäschetrocknern', 'Regenwasser oder Schmelzwasser von sauberem Schnee, in Glas oder Kunststoff gefangen; selbst destillieren, siehe «Solar-Destillation»'],
             ['Polfett', 'Vaseline, Lagerfett', 'Talg oder Wollfett, dünn aufgetragen'],
             ['Schutzbrille', 'Werkstatt; Skibrille, Schwimm- oder Taucherbrille', 'Gewöhnliche Brille ist besser als nichts. Gesicht nie über die Zellen halten'],
-            ['Laderegler', 'Solaranlagen von Wohnmobil, Alphütte, Weidezaun; Regler einer Lichtmaschine', 'Von Hand: Spannung beobachten und Lampen als Heizlast zuschalten'],
+            ['Lastabwurf-Regler', 'Kleine Wind- und Wasseranlagen (selten)', 'Von Hand: Dauerlast und Schütz. Solar-Laderegler und Lichtmaschinen-Regler passen NICHT an den Generator'],
             ['Heizlast', 'Scheinwerfer- und Blinkerlampen aus Autos', 'Heckscheiben- oder Sitzheizung, 12-Volt-Tauchsieder aus dem Auto'],
             ['USB-Lader', 'Stecker für den Zigarettenanzünder, in fast jedem Auto', 'Kein sicherer Ersatz. Handys nie direkt an 12 Volt hängen'],
             ['Messgerät', 'Werkstätten, Garagen, Bastelkeller, Schulzimmer', 'Zeigerinstrumente aus Ladegeräten und Armaturenbrettern; Vergleich mit einer Lampe an voller Batterie'],

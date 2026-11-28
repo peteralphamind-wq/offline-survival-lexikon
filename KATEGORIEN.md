@@ -124,6 +124,11 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Werkzeug aus Holz und Stein
 - Kleidung nähen und flicken
 - Schuhe aus Leder
+- Kleidung für Kälte und Nässe
+- Axt, Beil und Säge
+- Schnur, Seil und Körbe
+- Tragen, Schlitten und Karren
+- Schmieden und Metall richten
 
 ## 11 — Orientierung
 - Karte ohne Elektronik
