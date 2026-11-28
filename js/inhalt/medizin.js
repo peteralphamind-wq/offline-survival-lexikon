@@ -389,7 +389,7 @@ export default {
     ],
     achtung: [
       'Fettsalben und Öl gehören nicht auf frische, tiefe, nässende oder entzündete Wunden. Sie schliessen Keime ein. Erst wenn die Wunde zu ist.',
-      'Frische Verbrennung: 10 bis 20 Minuten unter kühles, nicht eiskaltes Wasser, dann sauber und locker abdecken. Kein Öl, keine Salbe, kein Mehl, keine Butter. Blasen nicht aufstechen.',
+      'Frische Verbrennung: sofort 10 bis 20 Minuten unter fliessendes, kühles bis handwarmes Wasser (nicht eiskalt, kein Eis), dann sauber und locker abdecken. Bei grossen Flächen und kleinen Kindern kürzer, sonst kühlen sie aus. Kein Öl, keine Salbe, kein Mehl, keine Butter. Blasen nicht aufstechen.',
       'Zum Arzt mit Verbrennungen, die grösser sind als die Handfläche der betroffenen Person und Blasen haben, die im Gesicht, an Händen, Füssen, Gelenken oder im Schritt liegen oder weiss, lederartig und schmerzlos sind. Bei Kindern schon bei kleineren Flächen.',
       'Selbstbehandlung hört auf, wenn sich die Rötung ausbreitet, ein roter Streifen Richtung Herz zieht, Eiter kommt, der Schmerz zunimmt oder Fieber dazukommt.',
       'Wachs und Öl nie direkt über die Flamme stellen, immer im Wasserbad. Überhitztes Fett brennt, und Wasser löscht es nicht: Deckel drauf.',
@@ -473,7 +473,7 @@ export default {
           kopf: ['Nummer', 'Wofür'],
           zeilen: [
             ['144', 'Sanität, Rettung'],
-            ['112', 'Notruf Europa, geht in jedem Netz'],
+            ['112', 'Notruf Europa, nimmt jedes Netz (SIM nötig)'],
             ['1414', 'Rega (im Wallis 144)'],
             ['145', 'Tox Info, Vergiftungen'],
             ['117 / 118', 'Polizei / Feuerwehr'],

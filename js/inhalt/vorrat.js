@@ -24,7 +24,7 @@ export default {
         ['Bohnen, Erbsen, anderes Gemüse', '100 Grad', '120 Min., zweimal', '1 Jahr'],
         ['Fleisch, Wurstmasse, Brühe', '100 Grad', '120 Min., zweimal', '1 Jahr'],
       ] } },
-      { titel: 'Sauer oder nicht sauer?', text: 'Das ist die wichtigste Frage beim Einkochen. In saurer Umgebung (Obst, Beeren, Rhabarber, alles in Essig, Sauerkraut) kann der Botulismus-Keim nicht wachsen, da reicht das einfache Wasserbad. Säurearm sind alle Gemüse, Bohnen, Erbsen, Pilze, Kürbis, Fleisch, Fisch, Brühe und fertige Eintöpfe. Tomaten liegen an der Grenze, darum pro Halbliterglas einen Esslöffel Zitronensaft oder Essig dazugeben.' },
+      { titel: 'Sauer oder nicht sauer?', text: 'Das ist die wichtigste Frage beim Einkochen. In saurer Umgebung (Obst, Beeren, Rhabarber, alles in Essig, Sauerkraut) kann der Botulismus-Keim nicht wachsen, da reicht das einfache Wasserbad. Säurearm sind alle Gemüse, Bohnen, Erbsen, Pilze, Kürbis, Fleisch, Fisch, Brühe und fertige Eintöpfe. Tomaten liegen an der Grenze, darum pro Halbliterglas einen Esslöffel Zitronensaft oder zwei Esslöffel Essig dazugeben.' },
       { titel: 'Säurearmes sicher einkochen', punkte: [
         'Der Keim lebt im Boden und sitzt als Spore an Gemüse und Fleisch. Die Sporen überleben stundenlanges Kochen bei 100 Grad. Im verschlossenen Glas ohne Luft keimen sie aus und bilden ein Gift, das man oft weder sieht noch riecht noch schmeckt.',
         'Am sichersten ist ein Druck-Einkochtopf, der rund 120 Grad erreicht. Dafür gelten eigene Zeiten nach Anleitung des Geräts.',
@@ -100,7 +100,7 @@ export default {
       'Immer mit sauberem Besteck entnehmen und den Rest wieder unter die Lake drücken.',
     ],
     abschnitte: [
-      { titel: 'Anderes Gemüse in Lake', text: 'Ganzes oder grob geschnittenes Gemüse gibt nicht genug eigenen Saft. Es kommt in eine Salzlake: 30 g Salz auf einen Liter Wasser, für Gurken 50 g. Gemüse dicht ins Glas schichten, mit Lake übergiessen, bis alles bedeckt ist, beschweren und gleich vorgehen wie beim Kraut. Gewürze wie Dill, Knoblauch, Senfkörner, Lorbeer oder Meerrettich nach Lust dazugeben.' },
+      { titel: 'Anderes Gemüse in Lake', text: 'Ganzes oder grob geschnittenes Gemüse gibt nicht genug eigenen Saft. Es kommt in eine Salzlake: 30 g Salz auf einen Liter Wasser, für Gurken 50 g. Ist das Glas sehr dicht gepackt und braucht nur wenig Lake, nimm 40 g, damit auf Gemüse und Wasser zusammen rund 2 Prozent Salz kommen. Gemüse dicht ins Glas schichten, mit Lake übergiessen, bis alles bedeckt ist, beschweren und gleich vorgehen wie beim Kraut. Gewürze wie Dill, Knoblauch, Senfkörner, Lorbeer oder Meerrettich nach Lust dazugeben.' },
       { titel: 'Was sich eignet', tabelle: { kopf: ['Gemüse', 'Salz', 'Fertig nach', 'Hält kühl etwa'], zeilen: [
         ['Weisskabis, Rotkabis', '20 g pro kg', '4 bis 6 Wochen', '6 bis 9 Monate'],
         ['Rüben (Sauerrüben)', '20 g pro kg', '4 bis 6 Wochen', '6 Monate'],

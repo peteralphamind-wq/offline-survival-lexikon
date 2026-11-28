@@ -330,7 +330,7 @@ export default {
           'Alle hinaus an die frische Luft, Tür und Öffnungen aufreissen.',
           'Feuer, Kocher oder Glut ins Freie bringen oder löschen, wenn das ohne langen Aufenthalt im Raum geht.',
           'Betroffene hinlegen, warm halten, ruhig atmen lassen. Nicht mehr anstrengen.',
-          'Bewusstlose in die Seitenlage bringen und die Atmung überwachen.',
+          'Bewusstlose in die Seitenlage bringen und die Atmung überwachen. Atmet jemand nicht normal: Herzdruckmassage.',
           'Hilfe rufen: Sanität 144 oder Rega 1414. Auch wer sich schnell erholt, soll sich schonen und, wenn möglich, untersuchen lassen.',
         ],
       },
@@ -439,7 +439,7 @@ export default {
         punkte: [
           'Brennende Kleider: nicht rennen. Hinlegen und am Boden rollen, oder jemand erstickt die Flammen mit Decke oder Jacke, vom Kopf weg nach unten.',
           'Brennendes Fett oder Öl: Deckel drauf, vom Feuer nehmen. Nie Wasser, das gibt eine Feuerwolke.',
-          'Verbrennung: sofort etwa 10 Minuten mit handwarmem, sauberem Wasser kühlen. Bei grossen Flächen und bei Kindern nur kurz, sonst kühlen sie aus.',
+          'Verbrennung: sofort 10 bis 20 Minuten mit kühlem bis handwarmem, sauberem Wasser kühlen (nicht eiskalt, kein Eis). Bei grossen Flächen und bei kleinen Kindern kürzer, sonst kühlen sie aus.',
           'Festgeklebte Kleider nicht abreissen, Blasen nicht aufstechen, sauber und locker abdecken. Weiter im Kapitel «Medizin».',
         ],
       },

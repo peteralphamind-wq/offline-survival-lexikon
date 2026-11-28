@@ -142,7 +142,7 @@ export default {
         'Fell wie einen Pullover nach unten über den Körper bis zum Kopf abziehen. Kopf und Vorderpfoten abtrennen.',
         'Bauchdecke vorsichtig vom Becken bis zum Brustbein öffnen, zwei Finger unter die Klinge, damit du den Darm nicht anschneidest.',
         'Eingeweide herausnehmen. Die Harnblase zugedrückt herauslösen, Galle von der Leber schneiden.',
-        'Leber anschauen: Sie soll glatt und gleichmässig dunkelrot sein. Bei weissen Punkten oder Knoten die Innereien wegwerfen und das Fleisch nur gut durchgegart essen.',
+        'Leber anschauen: Sie soll glatt und gleichmässig dunkelrot sein. Bei einzelnen weissen Flecken nur in der Leber die Innereien wegwerfen und das Fleisch nur gut durchgegart essen. Bei vielen weissen Punkten oder Knoten in Leber und Milz oder einer stark vergrösserten Milz das ganze Tier nicht essen und die Hände waschen.',
         'Kalt abspülen, abtrocknen, sofort kühlen.',
       ] },
       { titel: 'Schaf, Ziege, Schwein, Rind', text: 'Der Ablauf ist gleich: Tier ruhig fixieren, betäuben (üblich ist ein Bolzenschussgerät, das an einer genau bestimmten Stelle am Kopf angesetzt wird), innert Sekunden die grossen Blutgefässe am Hals oder an der Brust öffnen, ausbluten lassen, aufhängen, enthäuten (Schwein: bei rund 60 bis 65 Grad brühen und die Borsten abschaben), ausweiden, ohne Darm, Blase und Galle zu verletzen, den Körper längs spalten und kühlen.' },
@@ -414,7 +414,7 @@ export default {
       { titel: 'Mark', text: 'Das Mark in den grossen Röhrenknochen ist fast reines Fett und damit eine der energiereichsten Speisen am ganzen Tier. Knochen der Länge nach spalten oder quer sägen, 15 bis 20 Minuten in der Glut oder im Ofen rösten oder in der Suppe mitkochen und das Mark heiss herauslöffeln. Mit Salz auf Brot ist das ein Festessen.' },
       { titel: 'Brühe aufbewahren', punkte: [
         'Im Kalten (unter 5 Grad) hält Brühe 3 bis 4 Tage, unter einer geschlossenen Fettschicht etwas länger.',
-        'Ohne Kühlung: jeden Tag einmal richtig aufkochen und zugedeckt stehen lassen. So hält der Suppentopf über mehrere Tage.',
+        'Ohne Kühlung: morgens und abends einige Minuten sprudelnd aufkochen und zugedeckt am kühlsten Platz stehen lassen. So hält der Suppentopf zwei, drei Tage.',
         'Stark eingekocht wird Brühe zu einer festen Gallerte, die du in Stücke schneiden und an der Luft trocknen kannst. Trocken gelagert hält das Wochen, ein Stück im heissen Wasser gibt wieder Suppe.',
         'Im Glas einkochen geht nur mit der Vorsicht für säurearme Lebensmittel, siehe Kapitel «Haltbar machen», Thema «Einkochen».',
       ] },

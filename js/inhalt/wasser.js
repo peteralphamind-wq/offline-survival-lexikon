@@ -70,7 +70,7 @@ export default {
             ['Kochen', 'ja', 'ja', 'nein'],
             ['Tragbarer Filter', 'ja', 'meist nein', 'nein'],
             ['Chlortabletten', 'teils', 'ja', 'nein'],
-            ['Sonne (SODIS)', 'ja', 'ja', 'nein'],
+            ['Sonne (SODIS)', 'meist', 'meist', 'nein'],
             ['Tuch, Sand, Kohle', 'nein', 'nein', 'nein'],
           ],
         },
@@ -84,7 +84,7 @@ export default {
         punkte: [
           'Tabletten zur Wasserdesinfektion genau nach Packung dosieren. Üblich sind 30 Minuten Wartezeit, bei kaltem Wasser und gegen Giardien (Darmparasiten) bis 2 Stunden.',
           'Deckel nach ein paar Minuten kurz lösen und die Flasche kippen, damit auch das Gewinde benetzt wird.',
-          'Notlösung Javelwasser: nur reines, ohne Duft und Zusätze. Bei rund 5 % Wirkstoff 2 Tropfen pro Liter klares Wasser, bei rund 2,5 % 4 Tropfen. Mischen, 30 Minuten warten. Es soll danach schwach nach Schwimmbad riechen, sonst wiederholen.',
+          'Notlösung Javelwasser: nur reines, ohne Duft und Zusätze. Bei rund 5 % Wirkstoff 2 Tropfen pro Liter klares Wasser, bei rund 2,5 % 4 Tropfen. Mischen, 30 Minuten warten, bei sehr kaltem Wasser eine Stunde. Es soll danach schwach nach Schwimmbad riechen, sonst wiederholen.',
           'Chlor schafft Kryptosporidien nicht zuverlässig (Parasiten aus Tierkot, häufig unter Viehweiden). Dort lieber kochen oder filtern.',
         ],
       },

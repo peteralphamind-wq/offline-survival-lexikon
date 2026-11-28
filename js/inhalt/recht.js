@@ -10,7 +10,7 @@ export default {
         punkte: [
           'Der Bund gibt den Rahmen vor (Jagdgesetz): welche Tiere geschützt sind, welche gejagt werden dürfen, Schonzeiten, verbotene Mittel. Alles Weitere regeln die Kantone.',
           'Wer jagen will, braucht eine bestandene Jagdprüfung. Die Ausbildung dauert je nach Kanton ein bis zwei Jahre, mit Theorie, Praxis und Schiessnachweis.',
-          'Dazu kommt die Berechtigung: In Patentkantonen (zum Beispiel Graubünden, Wallis, Bern) löst du ein Patent beim Kanton. In Revierkantonen (zum Beispiel Zürich, Aargau, St. Gallen) pachtet eine Jagdgesellschaft das Revier von der Gemeinde, und du musst dort Mitglied oder Gast sein.',
+          'Dazu kommt die Berechtigung: In Patentkantonen (zum Beispiel Graubünden, Wallis, Bern) löst du ein Patent beim Kanton. In Revierkantonen (zum Beispiel Zürich, Aargau, St. Gallen) pachtet eine Jagdgesellschaft das Revier von Gemeinde oder Kanton, und du musst dort Mitglied oder Gast sein.',
           'Im Kanton Genf jagen Private gar nicht. Dort regulieren staatliche Wildhüter den Bestand.',
           'Wild gehört nicht dem, der es findet. Auch tot aufgefundene oder angefahrene Tiere darfst du nicht mitnehmen.',
         ],
@@ -30,7 +30,7 @@ export default {
           'Auch Fischen ist kantonal geregelt und braucht in der Regel ein Patent oder eine Tageskarte.',
           'Für längere Patente verlangen die Kantone einen Sachkundenachweis: einen kurzen Kurs über Fische, Gesetz und tierschonendes Töten.',
           'An einigen grösseren Seen gilt ein Freiangelrecht: vom Ufer aus mit einer einfachen Rute ohne Patent. Wo und mit welchen Auflagen, sagt dir das kantonale Fischereiamt.',
-          'Es gibt Schonzeiten und Mindestmasse je nach Fischart und Gewässer. Reusen, Netze und Legeleinen sind Berufsfischern vorbehalten.',
+          'Es gibt Schonzeiten und Mindestmasse je nach Fischart und Gewässer. Reusen, Netze und Legeleinen sind in der Regel Berufsfischern vorbehalten. Auch der Krebsfang ist kantonal geregelt, einheimische Krebse sind vielerorts ganz geschützt.',
         ],
       },
       {
@@ -196,7 +196,7 @@ export default {
         titel: 'Hausschlachtung für dich selbst',
         punkte: [
           'Geflügel und Kaninchen aus eigener Haltung darfst du für den Eigengebrauch zu Hause schlachten, wenn du fachkundig bist und richtig betäubst.',
-          'Bei grösseren Tieren ist die Schlachtung für den Eigengebrauch nur unter Auflagen möglich. Was genau gilt, sagt dir das kantonale Veterinäramt.',
+          'Bei grösseren Tieren ist die Schlachtung für den Eigengebrauch nur auf dem eigenen Hof und unter Auflagen möglich. Was genau gilt, sagt dir das kantonale Veterinäramt.',
           'Eigengebrauch heisst: für deinen Haushalt. Nicht verkaufen, nicht an Dritte abgeben, nicht in der Beiz auftischen.',
           'Schlachtabfälle gehören in die Tierkörpersammelstelle der Gemeinde, nicht in den Kompost, den Bach oder den Wald.',
         ],

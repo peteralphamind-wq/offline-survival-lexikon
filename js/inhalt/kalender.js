@@ -64,7 +64,7 @@ export default {
       ] } },
       { titel: "Frühling: säen und hungern", punkte: [
         "Die knappste Zeit des Jahres. Die Vorräte gehen zu Ende und im Garten ist noch nichts reif. Plan deinen Vorrat bis Ende Mai, nicht bis März.",
-        "Wildkräuter überbrücken: Brennnessel, Löwenzahn, Bärlauch, Giersch. Siehe «Was wann gesammelt und geerntet wird».",
+        "Wildkräuter überbrücken: Brennnessel, Löwenzahn, Bärlauch. Siehe «Was wann gesammelt und geerntet wird».",
         "Boden erst bearbeiten, wenn er abgetrocknet ist und nicht mehr an den Schuhen klebt.",
         "Zuerst die Frostharten säen (Erbsen, Ackerbohnen, Spinat, Rüebli), die Frostempfindlichen erst nach Mitte Mai.",
         "Hühner legen wieder, Ziegen und Schafe werfen: Milch und Eier kommen zurück.",
