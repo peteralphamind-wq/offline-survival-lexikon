@@ -14,7 +14,7 @@ Das Lexikon ist ein Survival-Kit für eine Zeit ohne Technik. Stell dir beim Sch
 - Statt «Arzt» oder «Fachperson»: «die erfahrenste Person, die ihr habt» (Hebamme, Pflegende, Bäuerin, Jäger). Wissen in der Gruppe ist die neue Infrastruktur.
 - Keine Notrufnummern, keine Ämter, keine Produkte, die man kaufen muss. Wenn etwas früher aus dem Laden kam (Javelwasser, Schraubglas, Draht, Lichtmaschine): als «falls du noch welches hast» behandeln und zeigen, wie es ohne geht oder was man aus alten Geräten ausbauen kann.
 - Einzige Ausnahme, weil die App heute schon benutzt wird: In den Kapiteln «Medizin» und «Seelische Erste Hilfe» darf bei lebensbedrohlichen Zuständen EIN kurzer Satz in `achtung` stehen: «Gibt es noch ärztliche Hilfe: sofort holen.» Mehr nicht.
-- Keine improvisierte Chirurgie, keine Medikamenten-Dosierungen, die nicht schon geprüft im Lexikon stehen. Was nur eine Operation oder ein Antibiotikum retten kann, wird als das benannt, was es ist.
+- Keine improvisierte Chirurgie. Medikamenten-Dosierungen stehen nur an einer Stelle (Hausapotheke: Schmerzmittel, Kinderdosis, Antibiotika-Tabelle), jede mit Quelle in `FACHPRUEFUNG.md`; andere Artikel verweisen dorthin und nennen keine eigenen Dosen. Was nur eine Operation oder ein Antibiotikum retten kann, wird als das benannt, was es ist.
 
 ## Aufbau eines Artikels
 
