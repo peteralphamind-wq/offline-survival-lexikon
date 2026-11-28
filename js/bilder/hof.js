@@ -183,7 +183,7 @@ export default [
       + li('M20 132L320 132', { c: M, sw: 1.5 })
       + t(92, 104, '25 kg', { b: 1 }) + t(272, 44, '100 kg', { b: 1 })
       + t(196, 122, 'Mast 5–7 Monate')
-      + t(92, 150, '2 Ferkel kaufen') + t(92, 166, 'im Frühling', { m: 1 })
+      + t(92, 150, '2 Ferkel holen') + t(92, 166, 'im Frühling', { m: 1 })
       + t(270, 150, 'schlachten') + t(270, 166, 'im Spätherbst', { m: 1 })
       + t(20, 187, 'Futter: 2–3 kg Getreide oder Ersatz am Tag', { a: 'start', m: 1 })),
   },
