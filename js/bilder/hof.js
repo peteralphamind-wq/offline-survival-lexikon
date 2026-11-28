@@ -23,6 +23,20 @@ const li = (d, o = {}) => `<path d="${d}"${o.c ? ` stroke="${o.c}"` : ''}${o.sw 
 const monate = (y, x0 = 20, b = 25) => 'JFMAMJJASOND'.split('').map((m, i) => t(x0 + b * i + b / 2, y, m, { m: 1 })).join('');
 const raster = (y1, y2, x0 = 20, b = 25) => li(Array.from({ length: 13 }, (_, i) => `M${x0 + b * i} ${y1}L${x0 + b * i} ${y2}`).join(''), { c: 'var(--line)', sw: 1 });
 
+// Station eines Ablaufs: Nummer, Bildzeichen (um den Ursprung gezeichnet, 50 hoch), Zeilen (erste fett)
+const st = (cx, y, n, bild, z) => `<circle cx="${cx - 36}" cy="${y + 8}" r="9" stroke="var(--accent)" stroke-width="1.5"/>${t(cx - 36, y + 12.5, n, { f: 12, b: 1 })}<g transform="translate(${cx} ${y})">${bild}</g>${z.map((x, i) => t(cx, y + 70 + i * 16, x, i ? { m: 1 } : { b: 1 })).join('')}`;
+const weiter = (cx, y, d = 110) => pf(cx + 30, y + 28, cx + d - 52, y + 28);
+const fl = (d, c = 'currentColor', o = 0.8) => `<path d="${d}" fill="${c}" fill-opacity="${o}" stroke="none"/>`;
+const topf = (inhalt = '') => `${inhalt}<path d="M-18 16L-18 38Q-18 42 -14 42L14 42Q18 42 18 38L18 16ZM-18 22L-24 22M18 22L24 22"/>`;
+const imTopf = (y, c, o) => fl(`M-17 ${y}L-17 38Q-17 41 -14 41L14 41Q17 41 17 38L17 ${y}Z`, c, o);
+const flamme = '<path d="M-12 53L-8 47L-4 53L0 47L4 53L8 47L12 53" stroke="var(--g1)" stroke-width="2"/>';
+const dampf = '<path d="M-8 10Q-12 6 -8 2M0 10Q-4 6 0 2M8 10Q4 6 8 2" stroke="var(--muted)" stroke-width="1.5"/>';
+const glas = (inhalt = '') => `${inhalt}<path d="M-11 12L-11 42Q-11 46 -7 46L7 46Q11 46 11 42L11 12Z"/><path d="M-13 8L13 8" stroke-width="4"/>`;
+const imGlas = (y, c, o) => fl(`M-10 ${y}L10 ${y}L10 42Q10 45 7 45L-7 45Q-10 45 -10 42Z`, c, o);
+const schale = (inhalt = '') => `${inhalt}<path d="M-25 18L-19 44L19 44L25 18"/>`;
+const inSchale = (y, c, o) => { const d = 25 - (y - 18) * 6 / 26; return fl(`M${-d} ${y}L-19 44L19 44L${d} ${y}Z`, c, o); };
+const uhr = (x, y) => `<circle cx="${x}" cy="${y}" r="8" fill="var(--surface)" stroke-width="1.5"/><path d="M${x} ${y - 4}L${x} ${y}L${x + 3} ${y + 2}" stroke-width="1.5"/>`;
+
 export default [
   // ---------- Tiere halten ----------
   {
@@ -197,9 +211,9 @@ export default [
       + t(14, 74, 'Decken', { a: 'start' })
       + li('M68 58L68 84M100 100L100 126M145 72L145 84M189 100L189 126M260 72L260 84', { c: M, sw: 1.5 })
       + '<circle cx="68" cy="92" r="6" fill="var(--g1)" stroke="none"/>' + t(68, 50, 'Wurf', { b: 1 })
-      + '<circle cx="100" cy="92" r="4" fill="currentColor" stroke="none"/>' + t(98, 140, '3 Wochen:') + t(98, 156, 'aus dem Nest', { m: 1 })
+      + '<circle cx="100" cy="92" r="4" fill="currentColor" stroke="none"/>' + t(92, 140, '3 Wochen:') + t(92, 156, 'aus dem Nest', { m: 1 })
       + re(134, 86, 22, 12, { c: G2, fo: 0.6, rx: 2, sw: 1.5 }) + t(145, 48, '6–8 Wochen:') + t(145, 64, 'absetzen', { m: 1 })
-      + re(178, 86, 22, 12, { c: G3, fo: 0.6, rx: 2, sw: 1.5 }) + t(192, 140, '10–12 Wochen:') + t(192, 156, 'Böcke trennen', { m: 1 })
+      + re(178, 86, 22, 12, { c: G3, fo: 0.6, rx: 2, sw: 1.5 }) + t(198, 140, '10–12 Wochen:') + t(198, 156, 'Böcke trennen', { m: 1 })
       + re(211, 86, 99, 12, { c: 'var(--danger)', fo: 0.4, rx: 2, sw: 1.5 }) + t(258, 32, '3–5 Monate:') + t(258, 48, 'schlachtreif,', { m: 1 }) + t(258, 64, '2,5–3 kg', { m: 1 })),
   },
   {
@@ -235,7 +249,7 @@ export default [
       + t(234, 32, 'Deckel', { a: 'start' }) + t(234, 60, 'Honigraum', { a: 'start' }) + t(234, 116, 'Brutraum', { a: 'start' }) + t(234, 153, 'Boden', { a: 'start' })
       + mass(226, 160, 226, 212) + t(234, 191, '30–50 cm', { a: 'start' })
       + re(12, 96, 18, 118, { c: G2, fo: 0.35, rx: 8 }) + t(8, 86, 'Hecke', { a: 'start' })
-      + pf(102, 146, 46, 72, A)
+      + pf(102, 146, 62, 74, A)
       + t(72, 176, 'Flugloch') + t(72, 192, 'nach Südost', { m: 1 })
       + mass(32, 226, 104, 226) + t(68, 242, '2 m')),
   },
@@ -253,5 +267,82 @@ export default [
       + re(188, 152, 32, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(182, 165, 'Varroa behandeln, auffüttern', { a: 'end' })
       + re(220, 178, 25, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(214, 191, '2. Varroa-Behandlung', { a: 'end' })
       + re(270, 204, 50, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(264, 217, 'Oxalsäure, dann Ruhe', { a: 'end' })),
+  },
+  // ---------- Tierische Produkte ----------
+  {
+    wo: 'tierprodukte/milch-verarbeiten',
+    nach: 'Schritt für Schritt',
+    titel: 'Der Weg der Milch: sauber melken, abseihen, zum Trinken erhitzen, sofort kühlen und kalt lagern.',
+    alt: 'Ablauf in fünf Stationen: 1 melken und die ersten Strahlen ansehen, 2 durch ein sauberes Tuch abseihen, 3 erhitzen auf 72 Grad für 15 bis 30 Sekunden oder 63 Grad für 30 Minuten, 4 in kaltem fliessendem Wasser kühlen, 5 unter 5 Grad lagern, roh zwei bis drei Tage, abgekocht drei bis fünf Tage',
+    svg: svg(246,
+      st(60, 10, 1, '<path d="M-15 12L-11 44L11 44L15 12Z"/><path d="M-15 12Q0 -10 15 12" stroke-width="1.5"/>' + fl('M-13.3 26L-11 44L11 44L13.3 26Z'), ['Melken', 'erste Strahlen', 'ansehen'])
+      + weiter(60, 10)
+      + st(170, 10, 2, '<path d="M-13 26L-13 46L13 46L13 26"/><path d="M-20 20Q0 40 20 20" stroke="var(--accent)"/><path d="M0 2L0 24" stroke-width="4"/><path d="M0 36L0 41" stroke-width="2"/>', ['Abseihen', 'durch sauberes', 'Tuch'])
+      + weiter(170, 10)
+      + st(280, 10, 3, topf(imTopf(24)) + dampf + flamme, ['Erhitzen', '72 °C: 15–30 s', '63 °C: 30 min'])
+      + st(100, 130, 4, '<path d="M-26 22L-22 46L22 46L26 22"/>' + fl('M-24.5 31L-22 46L22 46L24.5 31Z', G3, 0.4) + '<path d="M-9 8L-9 38L9 38L9 8Z" fill="var(--surface)"/>' + fl('M-8 18L8 18L8 37L-8 37Z'), ['Sofort kühlen', 'zugedeckt in kaltes,', 'fliessendes Wasser'])
+      + pf(136, 158, 196, 158)
+      + st(250, 130, 5, glas(imGlas(20)), ['Lagern unter 5 °C', 'roh 2–3 Tage,', 'abgekocht 3–5 Tage'])),
+  },
+  {
+    wo: 'tierprodukte/kaese-und-joghurt',
+    nach: 'Joghurt',
+    titel: 'Joghurt ist eine Frage der Temperatur: aufkochen, auf 42 bis 45 Grad abkühlen, Joghurt einrühren und 6 bis 10 Stunden warm und ruhig halten.',
+    alt: 'Temperaturverlauf über die Zeit: Die Kurve steigt zum Aufkochen, bleibt ein paar Minuten heiss, fällt auf 42 bis 45 Grad, dort wird Joghurt eingerührt, bleibt 6 bis 10 Stunden auf dieser Höhe und fällt am Ende beim Kühlstellen',
+    svg: svg(190,
+      li('M26 16L26 152L326 152' + spitze(26, 152, 326, 152), { c: M, sw: 1.5 }) + t(15, 86, 'Temperatur', { m: 1, r: -90 })
+      + re(140, 94, 130, 9, { c: G1, fo: 0.35, rx: 2, sw: 0 })
+      + li('M34 138L70 30L100 30L140 98L270 98L312 140', { c: G1, sw: 3 })
+      + t(110, 28, 'aufkochen, ein paar', { a: 'start' }) + t(110, 44, 'Minuten heiss halten', { a: 'start' })
+      + t(205, 86, '42–45 °C', { b: 1, f: 14 }) + t(205, 120, '6–10 Stunden warm,') + t(205, 136, 'nicht rühren')
+      + li('M140 104L140 160', { c: M, sw: 1.5 }) + '<circle cx="140" cy="98" r="5" fill="var(--g1)" stroke="none"/>'
+      + t(34, 176, '1–2 EL Joghurt pro Liter einrühren', { a: 'start' })
+      + t(330, 76, 'kühl stellen', { a: 'end' }) + li('M300 82L300 122', { c: M, sw: 1.5 })),
+  },
+  {
+    wo: 'tierprodukte/kaese-und-joghurt',
+    nach: 'Einfacher Labkäse',
+    titel: 'Labkäse in sechs Stationen: Milch dicklegen, Bruch schneiden, warm rühren, formen und pressen, salzen und im Keller reifen lassen.',
+    alt: 'Ablauf in sechs Stationen: 1 Milch auf 32 Grad erwärmen und Lab einrühren, 2 30 bis 45 Minuten stehen lassen bis schnittfest, 3 in haselnussgrosse Würfel schneiden, 4 auf 38 bis 40 Grad erwärmen und 20 bis 30 Minuten rühren, 5 in die Form schöpfen, beschweren und wenden, 6 salzen und bei 10 bis 15 Grad reifen',
+    svg: svg(246,
+      st(60, 10, 1, topf(imTopf(22)) + flamme + fl('M0 0Q-6 9 0 12Q6 9 0 0Z', A, 1), ['32 °C', 'Milch erwärmen,', 'Lab einrühren'])
+      + weiter(60, 10)
+      + st(170, 10, 2, topf(imTopf(22)) + uhr(16, 8), ['30–45 Minuten', 'stehen lassen,', 'bis schnittfest'])
+      + weiter(170, 10)
+      + st(280, 10, 3, topf(imTopf(22)) + '<path d="M-9 22L-9 41M0 22L0 41M9 22L9 41M-17 31L17 31" stroke="var(--surface)" stroke-width="2"/><path d="M6 2L10 16" stroke-width="3"/>', ['Schneiden', 'Würfel wie', 'Haselnüsse'])
+      + st(60, 130, 4, topf(imTopf(22, G2, 0.3)) + '<g fill="currentColor" stroke="none"><circle cx="-10" cy="30" r="2.5"/><circle cx="-3" cy="36" r="2.5"/><circle cx="5" cy="29" r="2.5"/><circle cx="11" cy="36" r="2.5"/><circle cx="-9" cy="37" r="2.5"/><circle cx="0" cy="28" r="2.5"/></g><path d="M12 26L22 2" stroke-width="2"/>' + flamme, ['38–40 °C', '20–30 Minuten', 'sanft rühren'])
+      + weiter(60, 130)
+      + st(170, 130, 5, fl('M-15 24L15 24L15 45L-15 45Z', 'currentColor', 0.75) + '<path d="M-16 20L-16 46L16 46L16 20"/><ellipse cx="0" cy="15" rx="12" ry="8" fill="var(--muted)" stroke="none"/><path d="M-20 38L-25 44M20 38L25 44" stroke="var(--g3)" stroke-width="2"/>', ['Formen', 'beschweren,', 'oft wenden'])
+      + weiter(170, 130)
+      + st(280, 130, 6, '<rect x="-19" y="22" width="38" height="20" rx="7" fill="var(--accent)" fill-opacity="0.5" stroke="var(--accent)" stroke-width="2"/><path d="M-26 46L26 46" stroke-width="3"/>', ['Salzen, reifen', 'im Keller bei', '10–15 °C'])),
+  },
+  {
+    wo: 'tierprodukte/butter-und-sahne',
+    nach: 'Schritt für Schritt',
+    titel: 'Von der Milch zur Butter: Rahm aufsteigen lassen, abschöpfen, bei Kellertemperatur schütteln, Buttermilch abgiessen und die Butter kalt waschen.',
+    alt: 'Ablauf in fünf Stationen: 1 Milch 12 bis 24 Stunden kühl stehen lassen, 2 Rahm abschöpfen und auf 12 bis 15 Grad bringen, 3 im halb vollen Glas 10 bis 30 Minuten schütteln, 4 Buttermilch abgiessen, 5 Butter mit kaltem Wasser waschen und kneten, bis das Wasser klar bleibt',
+    svg: svg(246,
+      st(60, 10, 1, schale(inSchale(26) + inSchale(20, A, 1) + inSchale(26, 'var(--surface)', 0)), ['12–24 Stunden', 'Milch kühl', 'stehen lassen'])
+      + weiter(60, 10)
+      + st(170, 10, 2, schale(inSchale(24)) + '<ellipse cx="2" cy="20" rx="9" ry="4" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/><path d="M9 17L24 0" stroke="var(--accent)" stroke-width="2.5"/>', ['Rahm abschöpfen', 'auf 12–15 °C', 'bringen'])
+      + weiter(170, 10)
+      + st(280, 10, 3, '<g transform="rotate(-18 0 28)">' + glas(imGlas(29, A, 0.6)) + '</g><path d="M-24 14Q-30 27 -24 40M26 12Q32 25 26 38" stroke="var(--muted)" stroke-width="1.5"/>', ['Schütteln', 'Glas halb voll,', '10–30 Minuten'])
+      + st(100, 130, 4, glas(imGlas(30, 'currentColor', 0.3)) + '<g fill="var(--accent)" stroke="none"><circle cx="-4" cy="27" r="4"/><circle cx="4" cy="30" r="4"/><circle cx="-2" cy="34" r="4"/></g>', ['Buttermilch', 'abgiessen und', 'aufheben'])
+      + pf(136, 158, 196, 158)
+      + st(250, 130, 5, schale(inSchale(26, G3, 0.35)) + '<rect x="-11" y="22" width="22" height="14" rx="4" fill="var(--accent)" stroke="none"/>', ['Waschen, kneten', 'kaltes Wasser, bis', 'es klar bleibt'])),
+  },
+  {
+    wo: 'tierprodukte/butter-und-sahne',
+    nach: 'Womit du rechnen kannst',
+    titel: 'Mengen im Verhältnis: Aus zehn Litern Kuhmilch wird rund ein Liter Rahm und daraus etwa 300 bis 400 g Butter.',
+    alt: 'Zehn Literflaschen Milch, ein Pfeil zu einer Flasche Rahm, ein Pfeil zu einem kleinen Butterstück von 300 bis 400 Gramm',
+    svg: svg(140,
+      [0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => { const x = 22 + (i % 5) * 19, y = 14 + Math.floor(i / 5) * 40; return fl(`M${x} ${y + 8}L${x + 13} ${y + 8}L${x + 13} ${y + 32}L${x} ${y + 32}Z`) + li(`M${x} ${y + 3}L${x} ${y + 32}L${x + 13} ${y + 32}L${x + 13} ${y + 3}`, { sw: 1.5 }); }).join('')
+      + pf(124, 52, 150, 52)
+      + fl('M164 42L177 42L177 66L164 66Z', A, 0.9) + li('M164 37L164 66L177 66L177 37', { sw: 1.5 })
+      + pf(196, 52, 222, 52)
+      + '<rect x="240" y="46" width="34" height="20" rx="3" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/>'
+      + t(66, 112, '10 l Kuhmilch') + t(170, 112, '1 l Rahm') + t(266, 112, '300–400 g Butter')
+      + t(170, 132, 'Ziegenmilch rahmt viel schlechter auf.', { m: 1 })),
   },
 ];

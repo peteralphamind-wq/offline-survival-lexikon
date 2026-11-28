@@ -1,8 +1,8 @@
 // Artikel für das Kapitel «medizin». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
 export default {
   'wunden-und-blutungen': {
-    kurz: 'Starke Blutung: sofort fest draufdrücken, Druckverband, 144. Kleine Wunden mit sauberem Wasser spülen und abdecken. Pflanzen kommen erst danach und nur bei Kleinigkeiten.',
-    brauchst: ['Sauberster Stoff, den du hast', 'Stoffstreifen oder Binde', 'Trinkwasser', 'Handschuhe oder Plastiksack'],
+    kurz: 'Starke Blutung: sofort fest draufdrücken, Druckverband, hinlegen, warm halten. Jede Wunde gründlich mit abgekochtem Wasser spülen, sauber abdecken und täglich anschauen. Pflanzen nur bei Kleinigkeiten.',
+    brauchst: ['Sauberster Stoff, den du hast, am besten ausgekocht', 'Stoffstreifen oder Binde', 'Abgekochtes, abgekühltes Wasser', 'Handschuhe oder Plastiksack, falls vorhanden'],
     schritte: [
       'Starke Blutung: Schütz deine Hand mit Handschuh oder Plastiksack, wenn einer da ist. Nicht danach suchen, wenn es spritzt.',
       'Leg die Person hin. Wer viel Blut verliert, kippt sonst um.',
@@ -10,9 +10,10 @@ export default {
       'Was die Blutung stoppt, ist der Druck. Arm oder Bein kannst du zusätzlich hochhalten, wenn es nicht gebrochen aussieht, aber lass dafür nie den Druck los.',
       'Druckverband: Stoff auf die Wunde, darauf ein festes Polster (zusammengerolltes Tuch, Verbandpäckli), dann straff umwickeln und verknoten.',
       'Blutet es durch: zweites Polster obendrauf und nochmals wickeln. Den ersten Verband nicht abnehmen.',
-      'Ruf 144 (oder 112). Im Gebirge Rega 1414.',
+      'Ruf laut jemanden aus der Gruppe dazu: Eine Person drückt, die andere holt Stoff, Decken und Wasser.',
       'Person flach lagern, zudecken, auch von unten gegen die Bodenkälte. Nicht allein lassen.',
       'Schau alle paar Minuten: Sind Finger oder Zehen hinter dem Verband noch warm und rosa? Wenn nicht, ein wenig lockern.',
+      'Steht die Blutung: Verband einen Tag in Ruhe lassen. Dann festgeklebten Stoff mit abgekochtem Wasser aufweichen, lösen, spülen, frisch verbinden. Wer viel Blut verloren hat, liegt ein paar Tage, trinkt viel und steht nur langsam auf.',
     ],
     abschnitte: [
       {
