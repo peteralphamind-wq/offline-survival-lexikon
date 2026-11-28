@@ -373,6 +373,15 @@ ul, ol { list-style: none; }
 .tabelle td { border-top: 1px solid var(--line); }
 .tabelle td:first-child { font-weight: 650; }
 
+/* Sehr schmal: Tabellen etwas dichter setzen, damit drei Spalten ohne Schieben passen */
+@media (max-width: 359px) {
+  .tabelle { font-size: .875rem; }
+  .tabelle th, .tabelle td { padding: 10px 7px; }
+  .tabelle th { letter-spacing: .02em; }
+  .tabelle th:first-child, .tabelle td:first-child { padding-left: 12px; }
+  .tabelle th:last-child, .tabelle td:last-child { padding-right: 12px; }
+}
+
 /* Schmaler Bildschirm: breite Tabellen werden zu Karten, jede Zeile ein Block mit beschrifteten Werten */
 @media (max-width: 560px) {
   .tabelle.stapel thead, :root[data-size] .tabelle.t3 thead {

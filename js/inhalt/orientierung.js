@@ -397,10 +397,10 @@ export default {
       {
         titel: 'Wenn der Helikopter kommt',
         punkte: [
-          'Steh still, Rücken zum Wind, Arme als Y nach oben. Bleib stehen, auch wenn es stürmt. Du bist der Fixpunkt für den Piloten.',
+          'Stell dich an den Rand des Landeplatzes, Rücken zum Wind, Arme als Y nach oben. Bleib an deinem Platz, auch wenn es stürmt. Du bist der Fixpunkt für den Piloten.',
           'Landeplatz: möglichst eben, etwa 25 mal 25 Meter frei, keine Kabel und Leitungen darüber.',
           'Alles Lose festmachen oder beschweren: Jacken, Rettungsdecke, Rucksäcke, Mützen. Der Rotorwind reisst alles weg.',
-          'Geh in die Hocke, wenn er anfliegt, und schütz die Augen. Alle anderen warten abseits.',
+          'Kurz bevor er aufsetzt: an deinem Platz in die Knie gehen und die Augen schützen. Alle anderen warten abseits.',
           'Nähere dich erst, wenn die Besatzung ein Zeichen gibt, und nur von vorn, im Blickfeld des Piloten. Nie von hinten und nie von der Bergseite her.',
           'Winken ohne Not ist ein Hilferuf. Wenn alles gut ist: stehen bleiben, nicht winken, oder klar das N zeigen.',
         ],
@@ -426,7 +426,7 @@ export default {
     ],
     achtung: [
       'Verlass einen Verletzten nur, wenn es keinen anderen Weg gibt, Hilfe zu holen. Lass ihn dann warm eingepackt, geschützt und gut sichtbar zurück und merk dir den Ort genau.',
-      'Notsignale ohne Not sind verboten und binden Retter, die anderswo fehlen. Hast du versehentlich Alarm ausgelöst oder hat sich die Lage erledigt: sofort melden.',
+      'Notsignale ohne Not binden Retter, die anderswo fehlen, und Missbrauch kann bestraft werden. Hast du versehentlich Alarm ausgelöst oder hat sich die Lage erledigt: sofort melden.',
       'Ein Helikopter fliegt nicht bei jedem Wetter und nicht immer bei Nacht. Richte dich darauf ein, die Nacht zu überstehen: Kälteschutz zuerst.',
     ],
     tipp: 'Die meisten Rucksäcke haben am Brustgurt eine kleine Pfeife in der Schnalle. Schau jetzt nach, ob deiner auch eine hat. Dreimal habe ich das Leuten gezeigt, die seit zehn Jahren mit einer Pfeife vor dem Mund herumliefen und es nicht wussten.',
