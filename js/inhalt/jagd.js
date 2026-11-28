@@ -34,12 +34,12 @@ export default {
         schritte: [
           'Tunnel: Nagle Boden, zwei Seiten und Dach zu einer langen Röhre zusammen (Masse in der Tabelle). Das Dach ist vorne vier Finger breit kürzer als Boden und Seiten: In dieser Lücke läuft später die Tür. Innen bleibt alles glatt, kein Nagel steht vor.',
           'Rückwand: Verschliess das hintere Ende mit Drahtgitter oder mit Stäben, einen Finger breit auseinander. Das Tier sieht hindurch, hält die Kiste für einen Durchgang und geht eher hinein als in ein dunkles Loch.',
-          'Führung: Du brauchst vier fingerdicke Leisten, jede so lang wie die Kiste hoch ist und eine Türhöhe dazu. Nagle sie senkrecht innen an die Seitenwände, zwei links, zwei rechts: die vordere bündig mit der Vorderkante, die hintere dicht vor der Dachkante. Dazwischen bleibt ein Spalt, etwas breiter als ein Brett dick. Die Leisten stehen unten auf dem Boden und ragen oben über die Kiste hinaus (Vorderansicht im Bild).',
-          'Falltür: ein Brett, knapp so breit wie die Kiste innen und eine Handbreit höher. Es steckt von oben im Spalt zwischen den Leisten, links und rechts bleibt Luft wie ein Messerrücken dick. Unten steht es auf dem Boden und verschliesst die ganze Öffnung. Es muss von selbst hinunterfallen, ohne zu klemmen. Schleif die Kanten ab, bis es das zehnmal hintereinander tut.',
+          'Führung: Du brauchst vier fingerdicke Leisten, jede so lang wie die Kiste hoch ist und eine Türhöhe dazu. Nagle sie senkrecht innen an die Seitenwände, zwei links, zwei rechts: die vordere bündig mit der Vorderkante, die hintere dicht vor der Dachkante. Dazwischen bleibt ein Spalt, etwas breiter als ein Brett dick. Die Leisten stehen unten auf dem Boden und ragen oben über die Kiste hinaus (Vorderansicht im Bild). Bind oder nagle oben ein Querholz über die beiden vorderen Leisten, dann spreizen sie sich nicht.',
+          'Falltür: ein Brett, knapp so breit wie die Kiste innen und eine Handbreit höher. Es steckt von oben im Spalt zwischen den Leisten, links und rechts bleibt Luft wie ein Messerrücken dick. Unten steht es auf dem Boden und verschliesst die ganze Öffnung. Es muss von selbst hinunterfallen, ohne zu klemmen. Schleif die Kanten ab, bis es das zehnmal hintereinander tut. Bei der Rattenfalle nagelst du ein Brettchen oder einen Blechstreifen vorn auf die Dachkante, das zwischen den hinteren Leisten bis knapp an die Tür reicht. Kein Spalt darf breiter sein als dein kleiner Finger.',
           'Loch: Schneid oder bohr eine Handbreit vor der Rückwand ein Loch ins Dach, so weit wie zwei Finger nebeneinander.',
-          'Stütze und Hebel: Befestige in der Mitte auf dem Dach eine handhohe Astgabel oder einen Klotz mit Kerbe. Leg einen geraden Stab hinein, der von der Tür bis über das Loch reicht. Er wippt wie eine Schaukel.',
-          'Tür anhängen: Bind die Tür mit einer kurzen Schnur ans vordere Hebelende. Liegt der Hebel waagrecht, steht die Öffnung ganz frei.',
-          'Stellholz: Schnitz in einen fingerdicken, gut handlangen Stab zwei Finger breit unter dem oberen Ende eine Kerbe. Bind das obere Ende mit einer Schnur ans hintere Hebelende und steck den Stab von oben durchs Loch. Die Kerbe hakt unter der Dachkante ein, das Gewicht der Tür zieht sie fest. Unten ans Stellholz bindest du den Köder.',
+          'Stütze und Hebel: Befestige in der Mitte auf dem Dach eine Astgabel oder einen Klotz mit Kerbe, so hoch wie die Kiste aussen (Marder rund 25 cm, Ratte rund 15 cm). Nagle sie seitlich an die Seitenwand, damit sie nicht wackelt. Leg einen geraden Stab hinein, der vorn bis über die Tür und hinten bis über das Loch reicht. Er wippt wie eine Schaukel.',
+          'Tür anhängen: Bohr oben in die Tür ein Loch und bind sie mit einer kurzen Schnur ans vordere Hebelende. Gestellt ist die Falle, wenn die Unterkante der Tür so hoch steht wie die Unterseite des Dachs. Der Hebel steht dann schräg: vorn hoch über den Leisten, hinten tiefer, aber noch über dem Dach.',
+          'Stellholz: Schnitz in einen fingerdicken, gut handlangen Stab zwei Finger breit unter dem oberen Ende eine Kerbe. Bind das obere Ende mit einer Schnur ans hintere Hebelende und steck den Stab von oben durchs Loch. Die Kerbe hakt unter der Dachkante ein, das Gewicht der Tür zieht sie fest. Die Schnur am Stellholz ist so lang, dass die Kerbe gerade einhakt, wenn die Tür ganz oben ist. Unten ans Stellholz bindest du den Köder.',
           'Probe: Tipp das Stellholz von vorne mit einem langen Stock an. Die Kerbe muss bei leichtem Druck abrutschen, das Stellholz schnellt nach oben, die Tür fällt. Hält es zu fest, mach die Kerbe flacher.',
           'Beschwer die Tür oben mit einem angebundenen Stein, sonst hebt ein Marder sie mit der Nase wieder hoch. Stell die Falle eben hin, mit der Öffnung zum Wechsel oder längs an eine Mauer, und deck sie mit ein paar Ästen ab.',
           'Vor dem ersten Fang lesen: Wie du das Tier aus der Kiste holst und tötest, ohne gebissen zu werden, steht in «Fallen kontrollieren» unter «Schnell und sicher töten».',
@@ -83,12 +83,12 @@ export default {
       'Stell nur so viele Fallen, wie du morgens und abends sicher kontrollieren kannst.',
     ],
     tipp: 'Die beste Falle im Notfall ist oft die langweiligste: ein Eimer im Vorratsraum. Mäuse kommen von selbst zu dir, dem Hasen musst du nachlaufen.',
-    stichworte: ['Tiere fangen', 'Lebendfalle', 'Kistenfalle', 'Falle bauen', 'Marder', 'Ratten', 'Tauben fangen', 'Vogelfalle', 'Fleisch', 'Hunger'],
+    stichworte: ['Tiere fangen', 'Lebendfalle', 'Kistenfalle', 'Falle bauen', 'Marderfalle', 'Rattenfalle', 'Tauben fangen', 'Vogelfalle', 'Fleisch', 'Hunger'],
   },
 
   'schlingen-und-drueckfallen': {
     kurz: 'Schlinge und Drückfalle sind die zwei einfachsten Fallen aus dem Survival-Handbuch. Beide funktionieren nur sauber gebaut, und beide können Tiere quälen, wenn du pfuschst.',
-    brauchst: ['Dünner Draht (Blumendraht, Litze aus einem Kabel), eine gute Armlänge pro Schlinge, doppelt genommen', 'Messer', 'Flacher, schwerer Stein', 'Drei gerade Stöcke, fingerdick', 'Köder'],
+    brauchst: ['Dünner Draht (Blumendraht, Litze aus einem Kabel), zwei gute Armlängen pro Schlinge', 'Messer', 'Flacher, schwerer Stein', 'Drei gerade Stöcke, fingerdick', 'Köder'],
     abschnitte: [
       {
         titel: 'Was sie tun',
@@ -98,7 +98,7 @@ export default {
         titel: 'Schlinge für Hasen',
         schritte: [
           'Such einen Wechsel: einen schmalen, ausgetretenen Pfad durch Gras oder unter einer Hecke, mit frischen Kotkugeln.',
-          'Draht: Dünner Draht reisst, wenn ein Hase daran zerrt. Nimm ihn doppelt und verdrill die zwei Stränge fest miteinander, etwa eine gute Armlänge.',
+          'Draht: Dünner Draht reisst, wenn ein Hase daran zerrt. Nimm zwei gute Armlängen Draht pro Schlinge: doppelt genommen und verdrillt bleibt eine gute Armlänge. Reicht das Ende nicht bis zum Pflock, verlängere mit fester Schnur.',
           'Dreh am Drahtende eine kleine Öse, so gross wie ein Bleistift dick ist. Zieh das andere Ende durch. Die Schlaufe muss von selbst leicht zugehen.',
           'Feldhase: Mach die Schlaufe so weit, wie deine Hand lang ist (15 bis 18 cm). Die Unterkante hängt eine Faust mit aufgestelltem Daumen über dem Boden (rund 15 cm). Der Hase trägt den Kopf hoch: Eine kleinere, tiefere Schlaufe stösst er weg, oder sie fasst nur einen Lauf, und das Tier quält sich.',
           'Wildkaninchen (kleiner, graubraun, lebt in Erdbauen, bei uns nur stellenweise): Schlaufe faustgross, Unterkante vier Finger breit über dem Boden.',
@@ -131,7 +131,7 @@ export default {
       'Keine grossen Schlagfallen und keine Schlingen auf Kopfhöhe oder an federnden Bäumen, wo Menschen durchgehen.',
     ],
     tipp: 'Die Vierer-Stütze sieht einfach aus und fällt dir beim ersten Mal zwanzigmal zusammen. Üb sie zu Hause mit einem Brett statt einem Stein. Das ist harmlos und ziemlich gut gegen Hochmut.',
-    stichworte: ['Drahtschlinge', 'Hasen fangen', 'Mäuse fangen', 'Mausefalle', 'Rattenfalle', 'Steinfalle', 'Falle bauen', 'Kabel', 'Mäuse im Vorrat'],
+    stichworte: ['Drahtschlinge', 'Hasenschlinge', 'Hasen fangen', 'Mäuse fangen', 'Mausefalle', 'Rattenfalle', 'Steinfalle', 'Falle bauen', 'Kabel', 'Mäuse im Vorrat'],
   },
 
   'koeder-und-duftstoffe': {
@@ -251,7 +251,7 @@ export default {
       {
         titel: 'Schnell und sicher töten',
         punkte: [
-          'Aus der Kastenfalle: Greif nie hinein, und schlag nicht, solange das Tier im Tunnel sitzt. Stülp einen festen Sack (Jute, dicker Stoff) über das Türende samt Leisten und bind ihn hinter der Tür straff um die Kiste. Fass die Tür durch den Stoff und zieh sie hoch. Treib das Tier mit einem Stock von hinten durchs Gitter in den Sack. Dreh den Sack hinter dem Tier zu, zieh ihn ab, leg ihn auf den Boden, drück das Tier mit dem Fuss oder einem Brett fest und schlag es mit dem Knüppel auf den Kopf. Dann Halsschnitt.',
+          'Aus der Kastenfalle: Greif nie hinein, und schlag nicht, solange das Tier im Tunnel sitzt. Heb zuerst den Hebel aus der Gabel und leg ihn nach vorn, der Stein bleibt an der Tür. Stülp einen festen Sack (Jute, dicker Stoff) über das Türende samt Leisten und bind ihn hinter der Tür straff um die Kiste. Fass die Tür durch den Stoff und zieh sie hoch. Treib das Tier mit einem Stock von hinten durchs Gitter in den Sack. Dreh den Sack hinter dem Tier zu, zieh ihn ab, leg ihn auf den Boden, drück das Tier mit dem Fuss oder einem Brett fest und schlag es mit dem Knüppel auf den Kopf. Dann Halsschnitt.',
           'Kleine Säugetiere (Ratte, Hase): ein harter, entschlossener Schlag mit dem Knüppel auf den Hinterkopf, gleich hinter den Ohren. Danach sofort die Halsadern durchschneiden und ausbluten lassen.',
           'Vögel: Schlag auf den Hinterkopf, dann Kopf abtrennen oder Hals durchschneiden.',
           'Fische: kräftiger Schlag auf den Kopf knapp hinter den Augen, dann die Kiemen durchschneiden und ausbluten lassen. Die Handgriffe mit Bild stehen in «Fischen».',
@@ -439,7 +439,7 @@ export default {
           'Schnur: Angelschnur findest du in Kellern, Garagen und Bootshäusern. Sonst Zahnseide, starker Nähfaden, einzelne Fäden aus einer aufgedrehten Schnur. Wie du aus Brennnesseln Schnur drehst, steht in «Schnur, Seil und Körbe». Zwei bis fünf Meter an einer Rute aus Hasel reichen.',
           'Haken aus Nadel oder Draht: Sicherheitsnadel und Draht biegst du kalt. Bieg die Spitze um einen Nagel zu einem engen U, das andere Ende zu einer kleinen Öse. Für Forelle und Egli ist der Bogen so weit wie dein kleiner Fingernagel breit.',
           'Nähnadel: Sie ist hart und bricht beim Biegen. Halt sie in die Flamme, bis sie rot glüht, lass sie langsam abkühlen und bieg sie dann. So bleibt sie aber weich und biegt sich am ersten rechten Fisch auf. Darum härten: den fertigen Haken nochmals rot glühend machen und sofort ins Wasser tauchen.',
-          'Probe für jeden Haken: Häng ihn an einen Ast und zieh kräftig an der Schnur. Biegt er sich auf, härte ihn nochmals. Bricht er, war er zu spröd: Den nächsten ziehst du nach dem Härten noch einmal kurz durch die Flamme, ohne dass er glüht.',
+          'Probe für jeden Haken: Häng ihn an einen Ast und zieh kräftig an der Schnur. Biegt er sich auf, härte ihn nochmals. Bricht er, war er zu spröd: Den nächsten ziehst du nach dem Härten noch einmal kurz durch die Flamme, ohne dass er glüht. Härten lässt sich nur harter Stahl: Nähnadel, Federdraht, Velospeiche. Weicher Draht bleibt weich. Biegt sich ein Drahthaken auf, nimm dickeren Draht oder eine Sicherheitsnadel, und die glühst du nicht aus.',
           'Knoten an der Öse: Schnurende durch die Öse stecken, fünfmal um die Schnur wickeln, das Ende zurück durch die kleine Schlaufe direkt an der Öse führen, mit Spucke nass machen und langsam festziehen. Kurz abschneiden.',
           'Dornhaken: Schneid von Weissdorn oder Schwarzdorn ein Zweigstück, zwei Finger breit, an dem ein starker Dorn schräg absteht. Kerb das Zweigstück oben rundum ein, wickle die Schnur dreimal straff in die Kerbe und sichere sie mit zwei halben Schlägen (siehe «Seile und Bindungen»).',
           'Knebelhaken: ein beidseitig spitzes Stäbchen aus Hartholz oder Knochen, kürzer als ein Streichholz, in der Mitte angebunden (Bild in «Jagd ohne Gewehr»). Der Fisch muss ihn schlucken, also warte nach dem Biss, bis du langsam auf zehn gezählt hast.',
@@ -462,13 +462,13 @@ export default {
       },
       {
         titel: 'Reuse aus Weidenruten',
-        text: 'Die Reuse ist ein langer Korb mit einem Trichter im Eingang. Einmal gebaut, fängt sie jede Nacht. Du brauchst rund 30 gerade, frisch geschnittene Ruten von Weide oder Hasel, bleistiftdick und so lang wie dein Arm mit einer Handlänge dazu, nochmals rund 30 dünnere, unterarmlange für den Trichter, vier dickere für die Reifen und Schnur, Bast oder Draht zum Binden. Die Masse sind bewährte Richtwerte.',
+        text: 'Die Reuse ist ein langer Korb mit einem Trichter im Eingang. Einmal gebaut, fängt sie jede Nacht. Du brauchst rund 30 gerade, frisch geschnittene Ruten von Weide oder Hasel, bleistiftdick und so lang wie dein Arm mit einer Handlänge dazu, nochmals rund 30 dünnere, unterarmlange für den Trichter (bei sehr dünnen Ruten 35 bis 40), vier dickere für die Reifen und Schnur, Bast oder Draht zum Binden. Die Masse sind bewährte Richtwerte.',
         schritte: [
           'Bieg vier Reifen und bind die Enden überlappt zusammen: zwei grosse (30 cm, vom Ellbogen bis zum Handgelenk), einen mittleren (20 cm, eine gespreizte Hand) und einen kleinen (10 cm, eine Faust breit).',
           'Bind die 30 langen Ruten rundum aussen an einen grossen Reifen, das dicke Ende vorn, eine Fingerbreite Abstand. Durch die Lücken entwischen die ganz Kleinen, und das ist gut so.',
           'Schieb den mittleren Reifen bis zur halben Länge hinein und bind jede Rute daran fest. Den kleinen Reifen bindest du zwei Handbreit vor den Spitzen ein. Der Korb wird nach hinten enger.',
           'Fass die Spitzen hinten zusammen und bind sie mit einer Schnur zu, die du wieder lösen kannst. Hier leerst du die Reuse.',
-          'Trichter: Bind die 30 dünnen Ruten mit dem dicken Ende rundum an den zweiten grossen Reifen, eine Fingerbreite Abstand wie beim Korb. Mit weniger Ruten klaffen am Reifen Lücken, durch die ein handlanger Fisch wieder hinausschwimmt. Hast du zu wenige, flicht vom Reifen bis zur halben Trichterlänge Schnur oder ganz dünne Ruten rundum ein, abwechselnd vor und hinter den Ruten durch, Runde um Runde mit einer Fingerbreite Abstand. Nirgends darf mehr als ein Finger breit offen bleiben. Zieh die Spitzen mit einer Schnur zusammen, bis ein Loch bleibt, durch das deine Faust knapp passt. Die Spitzen bleiben frei und federn: Hinein drückt der Fisch sie auseinander, zurück stechen sie ihm entgegen.',
+          'Trichter: Bind die dünnen Ruten (rund 30, bei sehr dünnen Ruten 35 bis 40) mit dem dicken Ende rundum an den zweiten grossen Reifen, eine Fingerbreite Abstand wie beim Korb. Mit weniger Ruten klaffen am Reifen Lücken, durch die ein handlanger Fisch wieder hinausschwimmt. Hast du zu wenige, flicht vom Reifen bis zur halben Trichterlänge Schnur oder ganz dünne Ruten rundum ein, abwechselnd vor und hinter den Ruten durch, Runde um Runde mit einer Fingerbreite Abstand. Nirgends darf mehr als ein Finger breit offen bleiben. Zieh die Spitzen mit einer Schnur zusammen, bis ein Loch bleibt, durch das deine Faust knapp passt. Die Spitzen bleiben frei und federn: Hinein drückt der Fisch sie auseinander, zurück stechen sie ihm entgegen.',
           'Steck den Trichter mit den Spitzen voran in den Korb und bind Reifen an Reifen.',
           'Leg einen Stein und den Köder hinein: zerdrückte Schnecken, Würmer, Fischinnereien, in einen Lappen gebunden, damit sie nicht wegschwimmen.',
           'Leg die Reuse an den Grund, wo Fische durchmüssen: in eine Rinne zwischen Steinen, unter ein unterspültes Ufer, vor den Schilfrand. Im Bach zeigt die Öffnung bachabwärts, der Geruch des Köders zieht die Fische von unten heran. Bind sie am Ufer an und leg links und rechts Steine als Leitwand.',
@@ -571,6 +571,6 @@ export default {
       'Fisch, der riecht oder dessen Fleisch weich ist, rettet auch Kochen nicht. Im Zweifel ist er Köder.',
     ],
     tipp: 'Der Anfänger fischt dort, wo es schön ist. Der Fisch steht dort, wo es mühsam ist: unter dem Brombeergestrüpp, hinter dem glitschigen Stein, im Schatten der Brücke. Geh dahin.',
-    stichworte: ['angeln', 'Fisch fangen', 'Angel', 'Forelle', 'Egli', 'Hecht', 'Fisch ausnehmen', 'Fischfalle', 'Netz', 'Hunger'],
+    stichworte: ['angeln', 'Fisch fangen', 'Angelhaken', 'Fischhaken', 'Forelle', 'Egli', 'Fisch ausnehmen', 'Fischfalle', 'Netz', 'Hunger'],
   },
 };

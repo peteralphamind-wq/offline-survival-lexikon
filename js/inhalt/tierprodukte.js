@@ -47,7 +47,7 @@ export default {
         ['rund 32 Grad', 'Tropfen am Handgelenk: weder warm noch kalt, du spürst sie kaum', 'Lab einrühren'],
         ['38 bis 40 Grad', 'angenehm warm wie Badewasser, die Hand bleibt gern drin', 'Bruch nachwärmen, Quark'],
         ['42 bis 45 Grad', 'deutlich wärmer als ein Bad: den Finger hältst du gut zehn Sekunden drin, gern bleibt er nicht', 'Joghurt ansetzen'],
-        ['10 bis 15 Grad', 'kühler Erdkeller: Butter bleibt fest, den Atem siehst du noch nicht', 'Käse reifen'],
+        ['10 bis 15 Grad', 'kühler Erdkeller: Butter bleibt fest und brüchig, die Flasche von dort fühlt sich etwa gleich an wie frisches Quellwasser', 'Käse reifen'],
       ] } },
       { titel: 'Joghurt', schritte: [
         'Milch aufkochen und ein paar Minuten heiss halten. So wird der Joghurt fester und fremde Keime sind weg.',
@@ -175,7 +175,7 @@ export default {
       { titel: 'Schaf, Ziege, Schwein, Rind', text: 'Grössere Tiere folgen demselben Grundsatz, brauchen aber einen schweren Schlag an einer genau bestimmten Stelle, eine Aufhängung und mehr Hände. Der ganze Ablauf mit Schlagstelle, Halsschnitt, Aufhängen, Abziehen, Ausweiden und Brühen steht in «Schaf, Ziege und Schwein schlachten». Dort steht auch, wie du ein krankes oder verletztes Tier erlöst. Schaf und Ziege schafft ihr zu zweit, das Schwein zu dritt, ans Rind geht ihr nicht ohne Geübte. Üb an Huhn und Kaninchen, bevor du dich an ein Schaf wagst.' },
       { titel: 'Kühlen und prüfen', punkte: [
         'Fleisch sofort in den Schatten und so schnell wie möglich auf höchstens 7 Grad bringen, Geflügel und Kaninchen auf höchstens 4 Grad, Innereien auf höchstens 3 Grad. Hängend und mit Luft rundherum kühlt es am besten.',
-        'Ohne Thermometer: Unter 7 Grad sind Butter oder Talg steinhart, und draussen lag am Morgen Reif oder Eis. Der sichtbare Atem beweist nichts. Bei 3 bis 4 Grad gefriert das Wasser im Eimer über Nacht gerade noch nicht oder bekommt nur einen dünnen Eisrand. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
+        'Ohne Thermometer: Unter 7 Grad fühlt sich eine Flasche Wasser, die einen Tag am Platz stand, am Handgelenk deutlich kälter an als frisches Quellwasser, Butter oder Talg sind dabei steinhart (das allein beweist nichts, hart sind sie auch bei 10 Grad), und draussen lag am Morgen Reif oder Eis. Der sichtbare Atem beweist nichts. Bei 3 bis 4 Grad gefriert das Wasser im Eimer über Nacht gerade noch nicht oder bekommt nur einen dünnen Eisrand. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
         'Ohne Kühlung nur bei kaltem Wetter schlachten (Spätherbst, Winter) oder das Fleisch am gleichen Tag verarbeiten, siehe «Lagern ohne Strom».',
         'Geflügel und Kaninchen einen Tag kühl ruhen lassen, dann sind sie zarter.',
         'Nicht essen: Tiere, die krank waren, abgemagert sind oder tot gefunden wurden. Ebenso bei Eiter, Geschwüren, üblem Geruch, gelb verfärbtem Fett oder Fleisch oder stark vergrösserten Organen.',
@@ -266,7 +266,7 @@ export default {
       { titel: 'Spalten und Auskühlen', punkte: [
         'Schaf und Ziege kühlen auch ungespalten aus. Wichtig ist, dass Luft hineinkommt: Bauch und Brustkorb mit einem sauberen Holzstäbchen aufspreizen.',
         'Hängen lassen an einem schattigen, luftigen Ort, in ein sauberes, dünnes Tuch gehüllt gegen Fliegen, ausser Reichweite von Katzen, Hunden und Füchsen. Nicht in die Sonne, nicht in den geheizten Raum.',
-        'Kalt genug ist es unter etwa 7 Grad: Butter oder Talg bleiben steinhart, und draussen lag am Morgen Reif oder Eis (der sichtbare Atem beweist nichts). Nach einer kalten Nacht fühlt sich das Fleisch bis an den Knochen kalt und fest an. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
+        'Kalt genug ist es unter etwa 7 Grad: Eine Flasche Wasser, die einen Tag neben dem Fleisch stand, fühlt sich am Handgelenk deutlich kälter an als frisches Quellwasser, Butter oder Talg sind dabei steinhart (das allein beweist nichts, hart sind sie auch bei 10 Grad), und draussen lag am Morgen Reif oder Eis (der sichtbare Atem beweist nichts). Nach einer kalten Nacht fühlt sich das Fleisch bis an den Knochen kalt und fest an. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
         'Spalten nach dem Auskühlen, wenn die Hälften einzeln getragen oder gelagert werden: von der Schwanzseite her mit Säge oder Beil genau der Mitte der Wirbelsäule entlang. Das Rückenmark (der weisse Strang im Wirbelkanal) herausnehmen und wegwerfen.',
         'In der Kälte zwei bis vier Tage hängen lassen macht das Fleisch zarter. Ist es wärmer, am nächsten Tag zerlegen und verarbeiten: «Zerlegung und Fleischteile», «Wurst und Pökeln», «Trockenfleisch und Biltong».',
       ] },
@@ -367,7 +367,7 @@ export default {
         'Brustfleisch links und rechts dem Brustbein entlang vom Knochen lösen.',
         'Gerippe, Hals und Flügelspitzen für die Suppe aufheben.',
       ] },
-      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch: Lass gross, was du nicht heute brauchst. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad). Ohne Thermometer heisst das: Butter oder Talg bleiben steinhart, und draussen lag am Morgen Reif oder Eis. Ist es wärmer, muss das Fleisch im Sommer am selben Tag verarbeitet sein, sonst in höchstens ein bis zwei Tagen. Hackfleisch und Innereien immer am selben Tag. Mehr Proben: «Temperatur schätzen ohne Thermometer».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch: Lass gross, was du nicht heute brauchst. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad). Ohne Thermometer heisst das: Eine Flasche Wasser, die einen Tag am Lagerplatz stand, fühlt sich am Handgelenk deutlich kälter an als frisches Quellwasser, Butter oder Talg sind dabei steinhart (das allein beweist nichts, hart sind sie auch bei 10 Grad), und draussen lag am Morgen Reif oder Eis. Ist es wärmer, muss das Fleisch im Sommer am selben Tag verarbeitet sein, sonst in höchstens ein bis zwei Tagen. Hackfleisch und Innereien immer am selben Tag. Mehr Proben: «Temperatur schätzen ohne Thermometer».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Grosse Stücke am Knochen', 'frei hängend, luftig, Fliegennetz oder Tuch darum', '3 bis 5 Tage'],
         ['Kleine Stücke, Geschnetzeltes', 'flach in einer Schüssel, zugedeckt, kalt', '1 bis 2 Tage'],
         ['Hackfleisch, Wurstmasse', 'nicht lagern, gleich verarbeiten und durchgaren', 'am selben Tag'],
@@ -440,7 +440,7 @@ export default {
       'Nitritpökelsalz, falls du noch welches hast, schützt vor Botulismus, ist aber nur fertig gemischt zu verwenden und genau wie normales Salz zu dosieren. Reines Nitrit oder Salpeter nie nach Gefühl beigeben, das ist giftig.',
       'Salz, Rauch und Trocknen töten Trichinen nicht sicher. Rohschinken, Speck und Rohwurst von Schwein oder Wildschwein nur durchgegart essen.',
       'Trockener, weisser, mehliger Belag aussen ist meist harmlos und lässt sich mit Essigwasser oder Salzwasser abreiben. Grüner, schwarzer oder pelziger Schimmel, schmierige Stellen, graugrünes Fleisch am Knochen oder süsslich-fauler Geruch: wegwerfen.',
-      'Gepökelt wird in der Kälte, am besten 2 bis 5 Grad: Draussen liegt am Morgen Reif oder Eis, Butter ist steinhart, auf dem Wassereimer im Raum liegt aber kein Eis (Proben in «Temperatur schätzen ohne Thermometer»). Ein Kühlschrank läuft nur mit selbst erzeugtem Strom (Kapitel «Energie»), sonst bleibt der Winter. Nahe am Gefrierpunkt dringt das Salz kaum ein, und je wärmer es über 5 Grad wird, desto eher verdirbt das Fleisch, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter, und nie in einem Raum, der über 7 Grad warm wird.',
+      'Gepökelt wird in der Kälte, am besten 2 bis 5 Grad: Draussen liegt am Morgen Reif oder Eis, eine Flasche Wasser vom Pökelplatz fühlt sich deutlich kälter an als frisches Quellwasser (steinharte Butter allein beweist nichts), auf dem Wassereimer im Raum liegt aber kein Eis (Proben in «Temperatur schätzen ohne Thermometer»). Ein Kühlschrank läuft nur mit selbst erzeugtem Strom (Kapitel «Energie»), sonst bleibt der Winter. Nahe am Gefrierpunkt dringt das Salz kaum ein, und je wärmer es über 5 Grad wird, desto eher verdirbt das Fleisch, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter, und nie in einem Raum, der über 7 Grad warm wird.',
     ],
     tipp: 'Schreib dir bei jedem Stück Gewicht, Salzmenge und Datum auf einen Zettel und häng ihn dran. In sechs Wochen weisst du sonst garantiert nicht mehr, welcher Speck der gute war.',
     stichworte: ['Speck', 'Schinken', 'Bratwurst', 'einsalzen', 'Fleisch haltbar machen', 'wiegen', 'Balkenwaage', 'Därme', 'Lake', 'wursten'],
@@ -451,7 +451,7 @@ export default {
     brauchst: ['Mageres Fleisch von Rind, Hirsch, Reh, Gämse, Schaf oder Ziege', 'Scharfes Messer', 'Salz', 'Für Biltong: Essig (siehe «Essig und Most»), Koriander', 'Schnur, Haken oder Gitter', 'Feines Netz oder Tuch gegen Fliegen'],
     schritte: [
       'Frisches Fleisch aus Keule oder Rücken nehmen. Alles Fett und alle Sehnen wegschneiden: Fett trocknet nicht und wird ranzig.',
-      'In Streifen schneiden, höchstens einen halben Zentimeter dick (so dick wie ein Bleistift oder dünner). Gut durchgekühlt, im Winter leicht angefroren, geht das am besten.',
+      'In Streifen schneiden, höchstens einen halben Zentimeter dick (dünner als ein Bleistift). Gut durchgekühlt, im Winter leicht angefroren, geht das am besten.',
       'Salzen: 20 bis 30 g Salz pro Kilo Fleisch (anderthalb bis zwei gestrichene Esslöffel; Wiegen ohne Waage steht in «Wurst und Pökeln») gut einmassieren, dazu nach Wunsch Pfeffer und Kräuter. Ein paar Stunden bis über Nacht kühl ziehen lassen.',
       'Der sichere Weg: Streifen vor dem Trocknen kurz durchgaren, im Dampf, im Ofen oder ein bis zwei Minuten in kochender Salzlake, bis sie durch und durch grau sind (das entspricht 71 Grad im Kern). Trocknen allein wird dafür nicht heiss genug.',
       'Streifen einzeln aufhängen oder auf ein Gitter legen. Sie dürfen sich nicht berühren.',

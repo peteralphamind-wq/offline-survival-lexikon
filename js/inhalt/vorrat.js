@@ -162,7 +162,7 @@ export default {
       { titel: 'Heissräucherofen bauen', text: 'Beim Heissräuchern sitzt die Glut direkt unter dem Fisch. Der Ofen ist nur ein Mantel, der Hitze und Rauch zusammenhält.', schritte: [
         'Mantel: ein Blechfass ohne Boden und Deckel, ein grosser Blecheimer ohne Boden oder eine Holzkiste ohne Boden, etwa hüfthoch. Kein Fass, in dem Öl, Farbe oder Gift war, und kein verzinktes Blech. Ein altes Fass brennst du vorher einmal leer aus.',
         'Stell den Mantel draussen auf drei faustgrosse Steine. Durch den Spalt unten zieht Luft, und dort schiebst du Holz und Späne nach.',
-        'Darunter kommt ein kleines Glutbett aus Hartholz, zwei Handflächen gross. Keine hohen Flammen: Sie verbrennen die Schwänze und, bei der Kiste, den Ofen.',
+        'Darunter kommt ein kleines Glutbett aus Hartholz, zwei Handflächen gross. Keine hohen Flammen: Sie verbrennen die Schwänze und, bei der Kiste, den Ofen. Zischt der Wassertropfen auf Fischhöhe nicht, leg fingerdickes Hartholz nach; kleine Flammen bis Kniehöhe sind zum Garen in Ordnung.',
         'Die Fische hängen an Stäben quer über dem oberen Rand, Kopf nach oben, eine gute Armlänge über der Glut, und berühren sich nicht. Spiess sie durch die Augen auf oder häng sie mit Drahthaken hinter dem Kopf ein.',
         'Obenauf kommt ein Deckel oder ein nasser Sack, mit einem daumenbreiten Spalt als Abzug. Trocknet der Sack, mach ihn wieder nass. Die Späne kommen erst nach dem Garen auf die Glut (siehe unten).',
       ] },
@@ -202,7 +202,7 @@ export default {
       'Schmierige Oberfläche, saurer oder fauliger Geruch oder grüner und schwarzer Schimmel: wegwerfen.',
     ],
     tipp: 'Ein Räucherofen muss nicht schön sein: Ein alter Kleiderschrank aus unbehandeltem Holz hinter dem Stall, mit einem Ofenrohr im Boden, tut es auch. Dem Speck sieht man den Schrank nicht an.',
-    stichworte: ['Speck', 'Schinken', 'Rauch', 'Fisch haltbar', 'Räucherofen', 'Räucherkammer', 'selchen', 'Forelle', 'Buchenholz'],
+    stichworte: ['Speck', 'Schinken', 'Räuchertonne', 'Räucherfass', 'Fisch haltbar', 'Räucherofen', 'Räucherkammer', 'selchen', 'Forelle', 'Buchenholz'],
   },
 
   'salzen': {
@@ -647,7 +647,7 @@ export default {
     abschnitte: [
       { titel: 'Feste Punkte von kalt bis heiss', tabelle: { kopf: ['Grad', 'Woran du es erkennst'], zeilen: [
         ['0', 'Eishaut auf dem Wassereimer, Pfützen sind gefroren.'],
-        ['2 bis 5', 'Kein Eis im Raum, aber draussen lag am Morgen Reif oder Eis. Die Kellerflasche ist deutlich kälter als frisches Quellwasser.'],
+        ['2 bis 5', 'Kein Eis im Raum, aber draussen lag am Morgen Reif oder Eis. Die Kellerflasche ist deutlich kälter als frisches Quellwasser. Reif allein genügt nicht: Ein tiefer Erdkeller bleibt auch dann bei 8 bis 10 Grad.'],
         ['8 bis 10', 'Kalt wie Wasser frisch aus der Quelle. Die Hand darin wird nach einer Minute unangenehm kalt.'],
         ['15 bis 18', 'Butter lässt sich knapp streichen.'],
         ['20 bis 22', 'Zimmerwärme: Butter ist weich, der Finger drückt leicht eine Delle.'],
@@ -672,7 +672,7 @@ export default {
       { titel: 'Keller und Kälte', punkte: [
         'Wassereimer auf Lagerhöhe: Eishaut heisst 0 Grad und Gefahr für die Kartoffeln. Wasser warnt dich, bevor das Lagergut leidet.',
         'Atem: Im trockenen Raum dampft er deutlich ab etwa 7 Grad abwärts, im feuchten Keller aber schon bei 10 bis 12 Grad. Für Fleisch beweist er darum nichts.',
-        'Fleischprobe für 7 Grad: Stell eine Flasche Wasser einen Tag dorthin, wo das Fleisch hängen soll. Hol dann frisches Wasser direkt von der Quelle oder von einem Brunnen, der ständig läuft, und halt beide nacheinander innen ans Handgelenk. Fühlt sich die Kellerflasche deutlich kälter an, bist du unter etwa 7 Grad. Fühlen sich beide gleich an oder zweifelst du, ist es zu warm.',
+        'Fleischprobe für 7 Grad: Stell eine Flasche Wasser einen Tag dorthin, wo das Fleisch hängen soll. Prüf am Nachmittag, zur wärmsten Zeit. Hol dann frisches Wasser direkt von der Quelle oder von einem Brunnen, der ständig läuft, und halt beide nacheinander innen ans Handgelenk. Fühlt sich die Kellerflasche deutlich kälter an, bist du unter etwa 7 Grad. Fühlen sich beide gleich an oder zweifelst du, ist es zu warm.',
         'Feste Regel für 4 Grad und fürs Pökeln (2 bis 5 Grad): Fleisch mehrere Tage hängen lassen und pökeln nur in den Wochen, in denen draussen am Morgen Reif oder Eis liegt, und nur an einem Platz, den diese Kälte erreicht: Schopf, Nordseite, Keller mit nachts offenem Fenster. Der Wassereimer dort bleibt eisfrei oder hat höchstens eine dünne Haut. In allen anderen Wochen wird Fleisch in ein bis zwei Tagen gegessen oder haltbar gemacht, Kleinwild und Geflügel am selben oder nächsten Tag.',
         'Butter oder Schmalz als Zeiger: unter 10 Grad hart und brüchig, ab 15 Grad streichfähig, über 25 Grad glänzend und schmierig.',
         'Quellwasser als Vergleich: Wasser, das frisch aus dem Boden kommt, hat im Mittelland das ganze Jahr 8 bis 10 Grad, auf 1500 m etwa 5. Darum taugt es als Massstab für die Fleischprobe, und ein Keller, der kälter ist als Quellwasser, ist auch kühl genug für Gemüse.',
