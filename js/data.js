@@ -7,6 +7,7 @@ import tierprodukte from './inhalt/tierprodukte.js';
 import vorrat from './inhalt/vorrat.js';
 import feuer from './inhalt/feuer.js';
 import jagd from './inhalt/jagd.js';
+import wild from './inhalt/wild.js';
 import unterschlupf from './inhalt/unterschlupf.js';
 import medizin from './inhalt/medizin.js';
 import werkzeug from './inhalt/werkzeug.js';
@@ -100,6 +101,7 @@ const roh = [
     themen: [
       'Fallenarten nach Tier', 'Schlingen und Drückfallen', 'Köder und Duftstoffe', 'Fallenstellen und Tarnung',
       'Fallen kontrollieren', 'Jagd ohne Gewehr', 'Fallenrecht und Ethik',
+      'Reh, Hirsch und Gämse', 'Wildschwein', 'Hase, Murmeltier und Kleinwild', 'Wild aufbrechen und verwerten',
     ],
   },
   {
@@ -172,7 +174,7 @@ export const KATEGORIEN = roh.map((k) => ({
 }));
 
 // Die Artikel liegen pro Kapitel in js/inhalt/<kapitel-id>.js. Aufbau siehe INHALT.md.
-const INHALT = { wasser, anbau, tiere, tierprodukte, vorrat, feuer, jagd, unterschlupf, medizin, werkzeug, orientierung, psyche, signale, wetter, seele, recht, kalender, nachbarn };
+const INHALT = { wasser, anbau, tiere, tierprodukte, vorrat, feuer, jagd: { ...jagd, ...wild }, unterschlupf, medizin, werkzeug, orientierung, psyche, signale, wetter, seele, recht, kalender, nachbarn };
 export const ARTIKEL = {};
 for (const [kat, artikel] of Object.entries(INHALT)) {
   for (const [slug, a] of Object.entries(artikel)) ARTIKEL[`${kat}/${slug}`] = a;

@@ -78,6 +78,10 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Fallen kontrollieren
 - Jagd ohne Gewehr
 - Fallenrecht und Ethik
+- Reh, Hirsch und Gämse
+- Wildschwein
+- Hase, Murmeltier und Kleinwild
+- Wild aufbrechen und verwerten
 
 ## 08 — Unterschlupf bauen
 - Standortwahl
