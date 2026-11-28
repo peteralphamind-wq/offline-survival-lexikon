@@ -169,8 +169,8 @@ const roh = [
   },
   {
     id: 'recht', nr: '16', gruppe: 'g4', icon: 'recht',
-    name: 'Recht', titel: 'Rechtliche Grauzonen',
-    hinweis: 'Keine Anleitung für Illegales – hier stehen nur Warnungen und was erlaubt ist.',
+    name: 'Früheres Recht', titel: 'Früheres Recht und was davon bleibt',
+    hinweis: 'So war es in der Schweiz geregelt, solange es Behörden gab. Der Sinn dahinter gilt weiter: Wild, Wald und Tiere schonen. Im Ernstfall zählt, was in den anderen Kapiteln steht.',
     themen: ['Schweiz: Jagdrecht und Fallen', 'Feuer im Wald – Verbote und Ausnahmen', 'Wildpflanzen sammeln – was ist erlaubt', 'Tierschutzgesetze bei Schlachtung'],
   },
   {
@@ -215,13 +215,29 @@ for (const nachtrag of [nachtragGrund, nachtragMedizin, nachtragDauer]) Object.a
 // Zeichnungen: Liste aus { wo: 'kapitel/slug', nach: 'Abschnittstitel', titel, alt, svg }. Aufbau siehe BILDER.md.
 export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander, ...bilderEnergie, ...bilderFotos, ...bilderNAnbau, ...bilderNWild, ...bilderNTiere, ...bilderNFleisch, ...bilderNVorrat, ...bilderNJagd, ...bilderNErste, ...bilderNDauer, ...bilderNMedizin, ...bilderNGrund];
 
-// Schnellzugriff für den Ernstfall: [Kategorie-ID, Thema, Beschriftung]
+// Notfall-Seite. kat/thema = Artikel, ab = Abschnittstitel (springt direkt dorthin), tun = das Wichtigste in einem Satz.
+const notfallEintrag = ([kat, thema, ab, label, tun]) => ({ kat, slug: slug(thema), ab, label, tun });
 export const NOTFALL = [
-  ['medizin', 'Wunden und Blutungen', 'Blutung stoppen'],
-  ['seele', 'Schock erkennen und behandeln', 'Schock erkennen'],
-  ['wasser', 'Kochen', 'Wasser trinkbar machen'],
-  ['unterschlupf', 'Notunterschlupf', 'Notunterschlupf bauen'],
-  ['feuer', 'Zunder und Anzündhilfen', 'Feuer machen'],
-  ['orientierung', 'Notfall-Signale', 'Andere Menschen erreichen'],
-  ['seele', 'Panikattacken beruhigen', 'Panik beruhigen'],
-].map(([kat, thema, label]) => ({ kat, slug: slug(thema), label }));
+  ['medizin', 'Erste Hilfe ohne Werkzeug', 'Schritt für Schritt', 'Reagiert nicht, atmet nicht', 'Auf harten Boden legen. Mitte der Brust drücken: 5 bis 6 cm tief, knapp zweimal pro Sekunde. Nicht aufhören.'],
+  ['medizin', 'Erste Hilfe ohne Werkzeug', 'Verschluckt, bekommt keine Luft', 'Verschluckt, bekommt keine Luft', '5 kräftige Schläge zwischen die Schulterblätter, dann 5 Stösse in den Oberbauch. Abwechseln.'],
+  ['medizin', 'Wunden und Blutungen', 'Schritt für Schritt', 'Blutet stark', 'Mit Stoff fest draufdrücken, mindestens 10 Minuten, nicht nachschauen.'],
+  ['medizin', 'Erste Hilfe ohne Werkzeug', 'Stabile Seitenlage', 'Bewusstlos, atmet aber', 'Auf die Seite drehen, Kopf nach hinten, Mund nach unten. Dabeibleiben.'],
+  ['medizin', 'Kälte, Hitze und Bisse', null, 'Unterkühlt', 'Aus Wind und Nässe, trocken einpacken, wärmen. Wer nicht mehr zittert: kaum bewegen.'],
+  ['medizin', 'Giftpflanzen erkennen', 'Bei Verdacht auf Vergiftung', 'Etwas Giftiges gegessen', 'Reste aus dem Mund, Pflanze aufheben, nicht zum Erbrechen bringen.'],
+  ['medizin', 'Erste Hilfe ohne Werkzeug', 'Verbrennung', 'Verbrannt', '10 bis 15 Minuten mit kühlem Wasser übergiessen, kein Eis. Blasen nicht öffnen.'],
+  ['medizin', 'Erste Hilfe ohne Werkzeug', 'Schienen und Verbände', 'Knochen gebrochen', 'Ruhig stellen und schienen, über beide Gelenke. Finger und Zehen prüfen: warm, rosa, Gefühl?'],
+  ['feuer', 'Heizen in Unterkünften', 'Bei Verdacht sofort', 'Kopfweh und Schwindel am Ofen', 'Sofort alle an die frische Luft. Das ist Kohlenmonoxid.'],
+  ['seele', 'Schock erkennen und behandeln', null, 'Blass, kalt, schwacher Puls', 'Hinlegen, warm halten, Blutung suchen und stoppen.'],
+  ['seele', 'Panikattacken beruhigen', 'Schritt für Schritt', 'Panik', 'Länger ausatmen als einatmen: 4 ein, 6 aus.'],
+  ['seele', 'Trauma nach Unfällen', 'Wenn jemand nicht mehr leben will', 'Will nicht mehr leben', 'Direkt fragen, dableiben, nicht allein lassen. Auch nachts.'],
+].map(notfallEintrag);
+
+export const ERSTE_STUNDEN = [
+  ['unterschlupf', 'Die ersten 24 Stunden', null, 'Wo fange ich an?', 'Die Reihenfolge für den ersten Tag'],
+  ['unterschlupf', 'Notunterschlupf', null, 'Schutz für die Nacht', 'Zuerst Wärme, dann alles andere'],
+  ['feuer', 'Zunder und Anzündhilfen', null, 'Feuer machen', 'Vom Zunder bis zum armdicken Holz'],
+  ['wasser', 'Kochen', null, 'Wasser trinkbar machen', 'Sprudelnd aufkochen genügt'],
+  ['orientierung', 'Verirrt: was jetzt', null, 'Verirrt', 'Stehen bleiben, überlegen, markieren'],
+  ['orientierung', 'Notfall-Signale', null, 'Andere Menschen erreichen', '6 Zeichen pro Minute, 1 Minute Pause'],
+].map(notfallEintrag);
+

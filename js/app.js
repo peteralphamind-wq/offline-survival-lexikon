@@ -1,4 +1,4 @@
-import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL } from './data.js';
+import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL, ERSTE_STUNDEN, slug } from './data.js';
 import { icon } from './icons.js';
 
 const view = document.getElementById('view');
@@ -84,6 +84,12 @@ function start() {
     ${icon('weiter', 'pfeil')}
   </a>
 
+  <nav class="einstiege" aria-label="Wo anfangen">
+    <a href="#/k/unterschlupf/die-ersten-24-stunden"><b>Wo fange ich an?</b><small>Die ersten 24 Stunden</small></a>
+    <a href="#/k/kalender/was-wann-gesammelt-und-geerntet-wird"><b>Was kann ich jetzt essen?</b><small>Nach Jahreszeit</small></a>
+    <a href="#/k/kalender/fruehling-sommer-herbst-winter"><b>Was ist jetzt zu tun?</b><small>Arbeit im Jahreslauf</small></a>
+  </nav>
+
   ${z ? `<a class="weiter" href="#/k/${zustand.zuletzt}">
     <span class="wappen" style="${farbe(z.kat)}">${icon(z.kat.icon)}</span>
     <div><small>Weiterlesen</small><b>${esc(z.thema.name)}</b></div>
@@ -95,7 +101,7 @@ function start() {
     <h2>${esc(g.name)}</h2>
     <p>${esc(g.text)}</p>
     <div class="kacheln">
-      ${KATEGORIEN.filter((k) => k.gruppe === g.id).map((k) => `
+      ${KATEGORIEN.filter((k) => k.gruppe === g.id).sort((x, y) => (x.id === 'recht') - (y.id === 'recht')).map((k) => `
       <a class="kachel" href="#/k/${k.id}" style="${farbe(k)}">
         <span class="nr">${k.nr}</span>
         <span class="wappen">${icon(k.icon)}</span>
@@ -104,7 +110,7 @@ function start() {
     </div>
   </section>`).join('')}
 
-  <p class="fuss">Kein Konto. Kein Netz nötig.<br>Alles bleibt auf deinem Gerät.</p>`;
+  <p class="fuss">Kein Konto. Kein Netz nötig.<br>Alles bleibt auf deinem Gerät.<br><a class="verweis" href="#/k/energie/dieses-handy-am-leben-halten">Dieses Handy am Leben halten</a></p>`;
 }
 
 function kategorie(kat) {
@@ -126,12 +132,23 @@ function kategorie(kat) {
   </ul>`;
 }
 
-const schritte = (liste) => `<ol class="schritte">${liste.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}</ol>`;
+// Verweise: «Titel eines Themas» wird zum Link auf diesen Artikel.
+const THEMA_NACH_NAME = new Map(KATEGORIEN.flatMap((k) => k.themen.map((t) => [t.name, `${k.id}/${t.slug}`])));
+for (const k of KATEGORIEN) for (const n of [k.titel, k.name]) if (!THEMA_NACH_NAME.has(n)) THEMA_NACH_NAME.set(n, k.id);
+function txt(s) {
+  return esc(s).replace(/«([^«»]{2,70})»/g, (alles, name) => {
+    const ziel = THEMA_NACH_NAME.get(name.replace(/&amp;/g, '&'));
+    return ziel ? `<a class="verweis" href="#/k/${ziel}">«${name}»</a>` : alles;
+  });
+}
+const anker = (titel) => 'ab-' + slug(titel);
+
+const schritte = (liste) => `<ol class="schritte">${liste.map((s) => `<li><span>${txt(s)}</span></li>`).join('')}</ol>`;
 
 // Kurzes Stichwort vor einem Doppelpunkt («Faustregel: …») fett setzen: so lassen sich lange Listen überfliegen.
 function punkt(text) {
   const m = /^([^:.!?]{2,60}):\s/.exec(text);
-  return m ? `<b>${esc(m[1])}:</b> ${esc(text.slice(m[0].length))}` : esc(text);
+  return m ? `<b>${esc(m[1])}:</b> ${txt(text.slice(m[0].length))}` : txt(text);
 }
 const punkte = (liste) => `<ul class="punkte">${liste.map((p) => `<li>${punkt(p)}</li>`).join('')}</ul>`;
 
@@ -142,7 +159,7 @@ function tabelle(t) {
   const laengste = Math.max(0, ...t.zeilen.flat().map((z) => String(z).length));
   const stapel = n >= 4 || (n === 3 && laengste > 28);
   return `<div class="tabelle t${n} ${stapel ? 'stapel' : ''}"><table><thead><tr>${t.kopf.map((z) => `<th scope="col">${esc(z)}</th>`).join('')}</tr></thead>
-    <tbody>${t.zeilen.map((r) => `<tr>${r.map((z, i) => `<td data-kopf="${esc(t.kopf[i] || '')}">${esc(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    <tbody>${t.zeilen.map((r) => `<tr>${r.map((z, i) => `<td data-kopf="${esc(t.kopf[i] || '')}">${txt(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
 const fotoQuelle = (b) => `Foto: ${esc(b.autor)}, ${esc(b.lizenz)}, Wikimedia Commons`;
@@ -151,8 +168,8 @@ const bild = (b) => b.foto
   : `<figure class="bild">${b.svg.replace('<svg ', `<svg role="img" aria-label="${esc(b.alt)}" `)}<figcaption>${esc(b.titel)}</figcaption></figure>`;
 
 function abschnitt(ab, bilder = []) {
-  let h = `<h2 class="titel">${esc(ab.titel)}</h2>`;
-  if (ab.text) h += `<p class="text">${esc(ab.text)}</p>`;
+  let h = `<h2 class="titel" id="${anker(ab.titel)}">${esc(ab.titel)}</h2>`;
+  if (ab.text) h += `<p class="text">${txt(ab.text)}</p>`;
   if (ab.punkte) h += punkte(ab.punkte);
   if (ab.schritte) h += schritte(ab.schritte);
   if (ab.tabelle) h += tabelle(ab.tabelle);
@@ -172,9 +189,12 @@ function artikel(kat, thema) {
 
   let inhalt = '';
   if (a) {
-    inhalt += `<p class="kurz">${esc(a.kurz)}</p>`;
+    inhalt += `<p class="kurz">${txt(a.kurz)}</p>`;
+    // Sprungmarken: in langen Artikeln direkt zum Abschnitt.
+    const marken = [...(a.schritte ? ['Schritt für Schritt'] : []), ...(a.abschnitte || []).map((ab) => ab.titel), ...(a.achtung ? ['Achtung'] : [])];
+    if (marken.length >= 4) inhalt += `<nav class="marken" aria-label="Inhalt dieses Artikels">${marken.map((m) => `<button data-springe="${anker(m)}">${esc(m)}</button>`).join('')}</nav>`;
     if (a.brauchst) inhalt += `<h2 class="label">Das brauchst du</h2><ul class="chips">${a.brauchst.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
-    if (a.schritte) inhalt += `<h2 class="titel">Schritt für Schritt</h2>${schritte(a.schritte)}`;
+    if (a.schritte) inhalt += `<h2 class="titel" id="${anker('Schritt für Schritt')}">Schritt für Schritt</h2>${schritte(a.schritte)}`;
     // Zeichnungen stehen beim Abschnitt mit passendem Titel, «Schritt für Schritt» bei den Schritten, alle übrigen am Schluss.
     const bilder = BILDER.filter((b) => b.wo === key);
     const titel = (a.abschnitte || []).map((ab) => ab.titel);
@@ -182,8 +202,8 @@ function artikel(kat, thema) {
     for (const ab of a.abschnitte || []) inhalt += abschnitt(ab, bilder.filter((b) => b.nach === ab.titel));
     const rest = bilder.filter((b) => !titel.includes(b.nach) && !(a.schritte && b.nach === 'Schritt für Schritt'));
     if (rest.length) inhalt += `<h2 class="titel">Zeichnungen</h2>${rest.map(bild).join('')}`;
-    if (a.achtung) inhalt += `<aside class="hinweis achtung"><h2>${icon('notfall')}Achtung</h2><ul>${a.achtung.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></aside>`;
-    if (a.tipp) inhalt += `<aside class="hinweis tipp"><h2>${icon('lampe')}Tipp</h2><p>${esc(a.tipp)}</p></aside>`;
+    if (a.achtung) inhalt += `<aside class="hinweis achtung" id="${anker('Achtung')}"><h2>${icon('notfall')}Achtung</h2><ul>${a.achtung.map((s) => `<li>${txt(s)}</li>`).join('')}</ul></aside>`;
+    if (a.tipp) inhalt += `<aside class="hinweis tipp"><h2>${icon('lampe')}Tipp</h2><p>${txt(a.tipp)}</p></aside>`;
   } else {
     if (thema.punkte) inhalt += `<h2 class="label">Darum geht es</h2>${punkte(thema.punkte)}`;
     inhalt += `<div class="leer">${leerBild('stift')}<b>Dieser Eintrag wird noch geschrieben</b>
@@ -206,43 +226,85 @@ function artikel(kat, thema) {
   <a class="zum-kapitel" href="#/k/${kat.id}" style="${farbe(kat)}">${icon(kat.icon)}Alle Themen in «${esc(kat.name)}»</a>`;
 }
 
+// Suche: Titel und Stichworte zählen am meisten, dann «Kurz gesagt», Abschnittstitel, zuletzt der Fliesstext.
+// Wortanfänge schlagen Wortmitten, damit «Ei» nicht «weiter» trifft.
+const worte = (s) => ' ' + flach(s).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
 const SUCH_INDEX = KATEGORIEN.flatMap((kat) =>
   kat.themen.map((thema) => {
     const a = ARTIKEL[`${kat.id}/${thema.slug}`];
-    const text = a ? [a.kurz, ...(a.schritte || []), ...(a.achtung || []), a.tipp || '', ...(a.brauchst || []),
-      ...(a.abschnitte || []).flatMap((ab) => [ab.titel, ab.text || '', ...(ab.punkte || []), ...(ab.schritte || []), ...(ab.tabelle ? ab.tabelle.zeilen.flat() : [])])].join(' ') : '';
+    const rest = a ? [...(a.schritte || []), ...(a.achtung || []), a.tipp || '', ...(a.brauchst || []),
+      ...(a.abschnitte || []).flatMap((ab) => [ab.text || '', ...(ab.punkte || []), ...(ab.schritte || []), ...(ab.tabelle ? ab.tabelle.zeilen.flat() : [])])].join(' ') : '';
     return {
       kat, thema,
-      titel: flach(thema.name),
-      rest: flach([kat.titel, kat.name, ...(thema.punkte || []), text].join(' ')),
+      titel: worte(thema.name),
+      stich: worte([...(a && a.stichworte ? a.stichworte : []), kat.name, kat.titel].join(' , ')),
+      kurz: worte(a ? a.kurz : (thema.punkte || []).join(' ')),
+      abschnitte: (a && a.abschnitte ? a.abschnitte : []).map((ab) => ({ titel: ab.titel, w: worte(ab.titel) })),
+      rest: worte(rest),
+      gewicht: kat.id === 'recht' ? 0.3 : 1,
     };
   })
 );
 
+function bewerte(e, ws, phrase) {
+  let punkte = 0;
+  let abschnitt = null;
+  for (const w of ws) {
+    const anfang = ' ' + w;
+    let p = 0;
+    if (e.titel.includes(anfang + ' ')) p = 100;
+    else if (e.titel.includes(anfang)) p = 70;
+    else if (e.stich.includes(anfang)) p = 60;
+    else if (w.length >= 4 && e.titel.includes(w)) p = 35;
+    else {
+      const ab = e.abschnitte.find((x) => x.w.includes(anfang));
+      if (ab) { p = 30; abschnitt = abschnitt || ab.titel; }
+      else if (e.kurz.includes(anfang)) p = 22;
+      else if (e.rest.includes(anfang)) p = 6;
+      else if (w.length >= 4 && (e.kurz.includes(w) || e.stich.includes(w))) p = 5;
+      else if (w.length >= 5 && e.rest.includes(w)) p = 2;
+      else return null;
+    }
+    punkte += p;
+  }
+  if (ws.length > 1) {
+    if (e.titel.includes(phrase) || e.stich.includes(phrase)) punkte += 150;
+    else {
+      const ab = e.abschnitte.find((x) => x.w.includes(phrase));
+      if (ab) { punkte += 90; abschnitt = ab.titel; }
+      else if (e.kurz.includes(phrase)) punkte += 40;
+      else if (e.rest.includes(phrase)) punkte += 15;
+    }
+  }
+  return { ...e, punkte: punkte * e.gewicht, abschnitt };
+}
+
 function treffer(frage) {
-  const worte = flach(frage).split(/\s+/).filter(Boolean);
-  if (!worte.length) return [];
-  return SUCH_INDEX
-    .map((e) => {
-      let punkte = 0;
-      for (const w of worte) {
-        if (e.titel.startsWith(w)) punkte += 5;
-        else if (e.titel.includes(w)) punkte += 3;
-        else if (e.rest.includes(w)) punkte += 1;
-        else return null;
-      }
-      return { ...e, punkte };
-    })
-    .filter(Boolean)
-    .sort((a, b) => b.punkte - a.punkte)
-    .slice(0, 40);
+  const ws = worte(frage).trim().split(' ').filter(Boolean);
+  if (!ws.length) return [];
+  const suche = (liste) => SUCH_INDEX.map((e) => bewerte(e, liste, ' ' + liste.join(' '))).filter(Boolean)
+    .sort((a, b) => b.punkte - a.punkte).slice(0, 30);
+  let liste = suche(ws);
+  // Nichts gefunden: mit gekürzten Wörtern nochmals (fängt Endungen und viele Tippfehler am Wortende auf).
+  if (!liste.length) liste = suche(ws.map((w) => (w.length >= 6 ? w.slice(0, Math.max(4, w.length - 2)) : w)));
+  return liste;
+}
+
+function trefferZeile(e) {
+  const key = `${e.kat.id}/${e.thema.slug}`;
+  const ziel = e.abschnitt ? `${key}/${slug(e.abschnitt)}` : key;
+  return `<li><a class="zeile" href="#/k/${ziel}">
+    <span class="wappen" style="${farbe(e.kat)}">${icon(e.kat.icon)}</span>
+    <span class="txt"><b>${esc(e.thema.name)}</b><small>${e.abschnitt ? 'Abschnitt: ' + esc(e.abschnitt) : esc(e.kat.titel)}</small></span>
+    ${icon('weiter', 'pfeil')}
+  </a></li>`;
 }
 
 function suchErgebnis() {
   const q = zustand.suche.trim();
   if (!q) {
     return `<h2 class="label">Oft gebraucht</h2>
-    <div class="vorschlaege">${['Wasser', 'Feuer', 'Wunden', 'Winter', 'Signale', 'Pilze'].map((w) => `<button data-vorschlag="${w}">${w}</button>`).join('')}</div>`;
+    <div class="vorschlaege">${['Durst', 'Hunger', 'kalt', 'Blut', 'Fieber', 'verirrt', 'essen', 'Feuer'].map((w) => `<button data-vorschlag="${w}">${w}</button>`).join('')}</div>`;
   }
   const liste = treffer(q);
   if (!liste.length) {
@@ -250,7 +312,7 @@ function suchErgebnis() {
       <p>Probier ein kürzeres Wort, zum Beispiel nur «Feuer» statt «Feuer machen».</p></div>`;
   }
   return `<h2 class="label">${liste.length === 1 ? '1 Treffer' : liste.length + ' Treffer'}</h2>
-  <ul class="liste">${liste.map((e) => themaZeile(e.kat, e.thema, { mitKat: true })).join('')}</ul>`;
+  <ul class="liste">${liste.map(trefferZeile).join('')}</ul>`;
 }
 
 function suche() {
@@ -279,23 +341,29 @@ function gemerkt() {
         <a class="knopf leise" href="#/">${icon('buch')}Im Lexikon stöbern</a></div>`}`;
 }
 
+function notfallListe(liste, rot) {
+  return `<ul class="liste">${liste.map((n, i) => {
+    const e = themaVon(`${n.kat}/${n.slug}`);
+    if (!e) return '';
+    const ziel = n.ab ? `${n.kat}/${n.slug}/${slug(n.ab)}` : `${n.kat}/${n.slug}`;
+    return `<li><a class="zeile ${rot ? 'rot' : ''}" href="#/k/${ziel}" aria-label="${i + 1}. ${esc(n.label)}">
+      <span class="zahl">${i + 1}</span>
+      <span class="txt"><b>${esc(n.label)}</b><small>${esc(n.tun || e.thema.name)}</small></span>
+      ${icon('weiter', 'pfeil')}
+    </a></li>`;
+  }).join('')}</ul>`;
+}
+
 function notfall() {
   return `
   <div class="kopf oben">
     <h1>Notfall</h1>
     <p class="sub">Erst durchatmen. Dann einen Schritt nach dem anderen. Niemand kommt, aber du kannst mehr, als du denkst.</p>
   </div>
-  <h2 class="label">Du bist die Hilfe: das Wichtigste zuerst</h2>
-  <ul class="liste">
-    ${NOTFALL.map((n, i) => {
-      const e = themaVon(`${n.kat}/${n.slug}`);
-      return `<li><a class="zeile rot" href="#/k/${n.kat}/${n.slug}" aria-label="${i + 1}. ${esc(n.label)}">
-        <span class="zahl">${i + 1}</span>
-        <span class="txt"><b>${esc(n.label)}</b><small>${esc(e.kat.titel)}</small></span>
-        ${icon('weiter', 'pfeil')}
-      </a></li>`;
-    }).join('')}
-  </ul>`;
+  <h2 class="label">Jemand ist in Gefahr</h2>
+  ${notfallListe(NOTFALL, true)}
+  <h2 class="label">Die ersten Stunden draussen</h2>
+  ${notfallListe(ERSTE_STUNDEN, false)}`;
 }
 
 function wahl(name, optionen) {
@@ -380,7 +448,7 @@ function route() {
     const kat = katVon(teile[1]);
     html = kategorie(kat);
     titel = kat.titel;
-  } else if (teile[0] === 'k' && teile.length === 3 && themaVon(`${teile[1]}/${teile[2]}`)) {
+  } else if (teile[0] === 'k' && (teile.length === 3 || teile.length === 4) && themaVon(`${teile[1]}/${teile[2]}`)) {
     const { kat, thema } = themaVon(`${teile[1]}/${teile[2]}`);
     html = artikel(kat, thema);
     titel = thema.name;
@@ -419,6 +487,10 @@ function route() {
   zeichneTabs(tab);
   document.title = titel === 'Survival-Lexikon' ? titel : `${titel} · Survival-Lexikon`;
   window.scrollTo(0, y);
+  if (teile[0] === 'k' && teile.length === 4 && !gleich) {
+    const ziel = document.getElementById('ab-' + teile[3]);
+    if (ziel) ziel.scrollIntoView();
+  }
   beimScrollen();
   letzterPfad = pfad;
 
@@ -440,6 +512,24 @@ function wendeEinstellungenAn() {
 }
 
 document.addEventListener('click', (e) => {
+  const sprung = e.target.closest('[data-springe]');
+  if (sprung) {
+    const ziel = document.getElementById(sprung.dataset.springe);
+    if (ziel) ziel.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    return;
+  }
+  const gross = e.target.closest('.lupe');
+  if (gross) { gross.remove(); return; }
+  const fig = e.target.closest('figure.bild');
+  if (fig && !e.target.closest('a')) {
+    const lupe = document.createElement('div');
+    lupe.className = 'lupe';
+    lupe.setAttribute('role', 'dialog');
+    lupe.setAttribute('aria-label', 'Bild vergrössert. Antippen zum Schliessen.');
+    lupe.innerHTML = `<div class="lupe-innen">${fig.outerHTML}</div><p>Antippen zum Schliessen</p>`;
+    document.body.appendChild(lupe);
+    return;
+  }
   const merk = e.target.closest('[data-merken]');
   if (merk) {
     const key = merk.dataset.merken;
