@@ -27,7 +27,8 @@ const raster = (y1, y2, x0 = 20, b = 25) => li(Array.from({ length: 13 }, (_, i)
 // Station eines Ablaufs: Nummer, Bildzeichen (um den Ursprung gezeichnet, 50 hoch), Zeilen (erste fett)
 const st = (cx, y, n, bild, z) => `<circle cx="${cx - 36}" cy="${y + 8}" r="9" stroke="var(--accent)" stroke-width="1.5"/>${t(cx - 36, y + 12.5, n, { f: 12, b: 1 })}<g transform="translate(${cx} ${y})">${bild}</g>${z.map((x, i) => t(cx, y + 70 + i * 16, x, i ? { m: 1 } : { b: 1 })).join('')}`;
 const weiter = (cx, y, d = 110) => pf(cx + 30, y + 28, cx + d - 52, y + 28);
-const fl = (d, c = 'currentColor', o = 0.8) => `<path d="${d}" fill="${c}" fill-opacity="${o}" stroke="none"/>`;
+// Milch und Käsemasse: currentColor mit wenig Deckkraft, damit sie hell wie dunkel als helle Fläche lesbar bleibt
+const fl = (d, c = 'currentColor', o = 0.32) => `<path d="${d}" fill="${c}" fill-opacity="${o}" stroke="none"/>`;
 const topf = (inhalt = '') => `${inhalt}<path d="M-18 16L-18 38Q-18 42 -14 42L14 42Q18 42 18 38L18 16ZM-18 22L-24 22M18 22L24 22"/>`;
 const imTopf = (y, c, o) => fl(`M-17 ${y}L-17 38Q-17 41 -14 41L14 41Q17 41 17 38L17 ${y}Z`, c, o);
 const flamme = '<path d="M-12 53L-8 47L-4 53L0 47L4 53L8 47L12 53" stroke="var(--g1)" stroke-width="2"/>';
@@ -151,7 +152,7 @@ export default [
       + li('M229 88Q236 98 233 120', { sw: 2.5 })
       + pf(240, 100, 256, 100)
       + t(292, 66, 'Milch', { b: 1 })
-      + li('M268 78L271 95L281 95L284 78Z', { sw: 1.5, f: 'currentColor', fo: 0.75 }) + li('M296 78L299 95L309 95L312 78Z', { sw: 1.5 }) + li('M297.5 87L310.5 87L309 95L299 95Z', { sw: 1, f: 'currentColor', fo: 0.75 })
+      + li('M268 78L271 95L281 95L284 78Z', { sw: 1.5, f: 'currentColor', fo: 0.32 }) + li('M296 78L299 95L309 95L312 78Z', { sw: 1.5 }) + li('M297.5 87L310.5 87L309 95L299 95Z', { sw: 1, f: 'currentColor', fo: 0.32 })
       + t(292, 116, '10–15 l') + t(292, 132, 'nur mit Gras', { m: 1 }) + t(292, 148, 'und Heu', { m: 1 })
       + t(20, 200, 'Winter: 3–4 t Heu pro Kuh. Land: rund 1 ha.', { a: 'start' })),
   },
@@ -311,10 +312,10 @@ export default [
       + weiter(60, 10)
       + st(170, 10, 2, topf(imTopf(22)) + uhr(16, 8), ['30–45 Minuten', 'stehen lassen,', 'bis schnittfest'])
       + weiter(170, 10)
-      + st(280, 10, 3, topf(imTopf(22)) + '<path d="M-9 22L-9 41M0 22L0 41M9 22L9 41M-17 31L17 31" stroke="var(--surface)" stroke-width="2"/><path d="M6 2L10 16" stroke-width="3"/>', ['Schneiden', 'Würfel wie', 'Haselnüsse'])
+      + st(280, 10, 3, topf(imTopf(22)) + '<path d="M-9 22L-9 41M0 22L0 41M9 22L9 41M-17 31L17 31" stroke-width="1.5"/><path d="M6 2L10 16" stroke-width="3"/>', ['Schneiden', 'Würfel wie', 'Haselnüsse'])
       + st(60, 130, 4, topf(imTopf(22, G2, 0.3)) + '<g fill="currentColor" stroke="none"><circle cx="-10" cy="30" r="2.5"/><circle cx="-3" cy="36" r="2.5"/><circle cx="5" cy="29" r="2.5"/><circle cx="11" cy="36" r="2.5"/><circle cx="-9" cy="37" r="2.5"/><circle cx="0" cy="28" r="2.5"/></g><path d="M12 26L22 2" stroke-width="2"/>' + flamme, ['38–40 °C', '20–30 Minuten', 'sanft rühren'])
       + weiter(60, 130)
-      + st(170, 130, 5, fl('M-15 24L15 24L15 45L-15 45Z', 'currentColor', 0.75) + '<path d="M-16 20L-16 46L16 46L16 20"/><ellipse cx="0" cy="15" rx="12" ry="8" fill="var(--muted)" stroke="none"/><path d="M-20 38L-25 44M20 38L25 44" stroke="var(--g3)" stroke-width="2"/>', ['Formen', 'beschweren,', 'oft wenden'])
+      + st(170, 130, 5, fl('M-15 24L15 24L15 45L-15 45Z') + '<path d="M-16 20L-16 46L16 46L16 20"/><ellipse cx="0" cy="15" rx="12" ry="8" fill="var(--muted)" stroke="none"/><path d="M-20 38L-25 44M20 38L25 44" stroke="var(--g3)" stroke-width="2"/>', ['Formen', 'beschweren,', 'oft wenden'])
       + weiter(170, 130)
       + st(280, 130, 6, '<rect x="-19" y="22" width="38" height="20" rx="7" fill="var(--accent)" fill-opacity="0.5" stroke="var(--accent)" stroke-width="2"/><path d="M-26 46L26 46" stroke-width="3"/>', ['Salzen, reifen', 'im Keller bei', '10–15 °C'])),
   },
@@ -329,7 +330,7 @@ export default [
       + st(170, 10, 2, schale(inSchale(24)) + '<ellipse cx="2" cy="20" rx="9" ry="4" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.5"/><path d="M9 17L24 0" stroke="var(--accent)" stroke-width="2.5"/>', ['Abschöpfen', 'Rahm auf', '12–15 °C bringen'])
       + weiter(170, 10)
       + st(280, 10, 3, '<g transform="rotate(-18 0 28)">' + glas(imGlas(29, A, 0.6)) + '</g><path d="M-24 14Q-30 27 -24 40M26 12Q32 25 26 38" stroke="var(--muted)" stroke-width="1.5"/>', ['Schütteln', 'Glas halb voll,', '10–30 Minuten'])
-      + st(100, 130, 4, glas(imGlas(30, 'currentColor', 0.3)) + '<g fill="var(--accent)" stroke="none"><circle cx="-4" cy="27" r="4"/><circle cx="4" cy="30" r="4"/><circle cx="-2" cy="34" r="4"/></g>', ['Buttermilch', 'abgiessen und', 'aufheben'])
+      + st(100, 130, 4, glas(imGlas(30, 'currentColor', 0.2)) + '<g fill="var(--accent)" stroke="none"><circle cx="-4" cy="27" r="4"/><circle cx="4" cy="30" r="4"/><circle cx="-2" cy="34" r="4"/></g>', ['Buttermilch', 'abgiessen und', 'aufheben'])
       + pf(136, 158, 196, 158)
       + st(250, 130, 5, schale(inSchale(26, G3, 0.35)) + '<rect x="-11" y="22" width="22" height="14" rx="4" fill="var(--accent)" stroke="none"/>', ['Waschen, kneten', 'kaltes Wasser, bis', 'es klar bleibt'])),
   },
