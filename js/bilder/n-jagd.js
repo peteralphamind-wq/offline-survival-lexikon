@@ -18,7 +18,7 @@ const F = (x, y, l = 30, r = 1, extra = '') => {
   return `<path d="M${x + r * a} ${y}Q${x} ${y - h * 2} ${x - r * a * 0.55} ${y}Q${x} ${y + h * 2} ${x + r * a} ${y}ZM${x - r * a * 0.55} ${y}L${x - r * a} ${y - h}L${x - r * a} ${y + h}Z" stroke-width="2" ${extra}/><circle cx="${x + r * a * 0.6}" cy="${y - 1}" r="1.2" fill="currentColor" stroke="none"/>`;
 };
 // Grosser Fisch von der Seite, Kopf links (für Töten und Ausnehmen)
-const FISCH = '<path d="M30 100C60 62 150 56 220 84L262 92L300 66L292 100L300 134L262 108L220 116C150 144 60 138 30 100Z" fill="currentColor" fill-opacity="0.08"/><path d="M130 66L150 46L178 70M140 133L150 150L162 131M206 121L214 140L228 114M100 112L118 124L112 108" stroke-width="2"/><circle cx="62" cy="90" r="5" stroke-width="2"/><circle cx="62" cy="90" r="1.6" fill="currentColor" stroke="none"/><path d="M40 106L52 104" stroke-width="2"/>';
+const FISCH = '<path d="M30 100C60 62 150 56 220 84L262 92L300 66L292 100L300 134L262 108L220 116C150 144 60 138 30 100Z" fill="currentColor" fill-opacity="0.08"/><path d="M130 66L150 54L178 70M140 133L150 150L162 131M206 121L214 140L228 114M100 112L118 124L112 108" stroke-width="2"/><circle cx="62" cy="90" r="5" stroke-width="2"/><circle cx="62" cy="90" r="1.6" fill="currentColor" stroke="none"/><path d="M40 106L52 104" stroke-width="2"/>';
 const reihe = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 
 export default [
@@ -77,6 +77,7 @@ export default [
       + reihe(5, (i) => `<circle cx="${226 + i * 6}" cy="${157 - (i % 2) * 2}" r="1.8" fill="var(--g1)" stroke="none"/>`)
       + reihe(3, (i) => `<circle cx="${160 + i * 14}" cy="158" r="1.8" fill="var(--g1)" stroke="none"/>`)
       + T(300, 30, 'Stein') + L(288, 34, 248, 56)
+      + T(96, 40, 'umgedrehter') + T(96, 56, 'Korb') + L(122, 52, 170, 62)
       + T(66, 106, 'Stütze,') + T(66, 122, 'unterarmlang') + L(112, 116, 138, 124)
       + T(254, 182, 'Körner ganz hinten') + L(240, 170, 238, 161)
       + T(10, 182, 'Schnur zum Versteck,', 'start') + T(10, 198, '15 bis 20 Schritte', 'start')),
@@ -138,7 +139,7 @@ export default [
       + T(206, 46, 'Luftröhre: hart, geriffelt')
       + T(140, 112, 'Speiseröhre: weich, dahinter', 'start', 'var(--g1)')
       + T(98, 112, 'Schnitt', 'middle', 'var(--danger)', true)
-      + T(8, 72, 'Kinn', 'start', 'var(--muted)') + T(334, 100, 'Brust', 'end', 'var(--muted)')
+      + T(8, 72, 'Kinn', 'start', 'var(--muted)') + T(334, 69, 'Brust', 'end', 'var(--muted)')
       + '<path d="M6 126L334 126" stroke="var(--line)" stroke-width="1"/>'
       + T(8, 146, '2  Speiseröhre lösen und verknoten', 'start', 'currentColor', true)
       + '<rect x="150" y="166" width="142" height="16" rx="4" fill="var(--surface-2)" stroke-width="2"/>'
@@ -174,16 +175,16 @@ export default [
   {
     wo: 'jagd/wild-aufbrechen-und-verwerten',
     nach: 'Organe prüfen',
-    titel: 'Leber im Vergleich. Links gesund: glatt, glänzend, braunrot, mit scharfem Rand. Rechts krank: geschwollen, mit vielen hellen Knoten. Schema, kein Foto: Im Zweifel gilt die Tabelle.',
-    alt: 'Zwei Lebern nebeneinander. Die linke ist glatt mit einem Glanzstreifen und scharfem Rand, beschriftet mit gesund. Die rechte ist dicker und rundlicher und mit vielen hellen Punkten übersät, beschriftet mit nicht essen.',
+    titel: 'Leber im Vergleich. Links gesund: glatt, glänzend, braunrot, mit scharfem Rand. Rechts krank: geschwollen, mit vielen weissen oder gelben Knoten. Schema, kein Foto: Im Zweifel gilt die Tabelle.',
+    alt: 'Zwei Lebern nebeneinander. Die linke ist glatt mit einem Glanzstreifen und scharfem Rand, beschriftet mit gesund. Die rechte ist dicker und rundlicher und mit vielen gelblichen Punkten übersät, beschriftet mit nicht essen.',
     svg: S(186,
       T(90, 22, 'gesund', 'middle', 'var(--g2)', true) + T(262, 22, 'nicht essen', 'middle', 'var(--danger)', true)
       + '<path d="M26 74C36 44 108 36 150 54C162 60 158 80 142 94C112 114 60 118 34 102C24 94 20 86 26 74Z" fill="var(--danger)" fill-opacity="0.35"/>'
-      + '<path d="M48 64C68 52 98 50 122 56" stroke="var(--surface)" stroke-width="3" opacity="0.8"/><path d="M92 46L96 78" stroke-width="1.5" opacity="0.6"/>'
+      + '<path d="M92 46L96 78" stroke-width="1.5" opacity="0.6"/>'
       + '<path d="M196 72C204 36 284 28 326 54C338 64 334 88 316 102C284 124 228 126 204 108C192 98 190 86 196 72Z" fill="var(--danger)" fill-opacity="0.35"/>'
-      + [[220, 70, 4], [240, 56, 3], [262, 66, 4.5], [286, 54, 3], [306, 72, 4], [230, 92, 3.5], [254, 100, 4], [280, 88, 3], [300, 98, 3.5], [246, 78, 2.5], [272, 108, 3], [214, 100, 2.5], [318, 86, 2.5]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--surface)" stroke-width="1.2"/>`).join('')
+      + [[220, 70, 4], [240, 56, 3], [262, 66, 4.5], [286, 54, 3], [306, 72, 4], [230, 92, 3.5], [254, 100, 4], [280, 88, 3], [300, 98, 3.5], [246, 78, 2.5], [272, 108, 3], [214, 100, 2.5], [318, 86, 2.5]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--accent)" stroke="none"/>`).join('')
       + T(90, 140, 'glatt, glänzend,') + T(90, 156, 'braunrot, Rand scharf')
-      + T(262, 140, 'viele helle Knoten,') + T(262, 156, 'geschwollen, Eiter')
+      + T(262, 140, 'viele gelbe Knoten,') + T(262, 156, 'geschwollen, Eiter')
       + T(170, 180, 'Schema, kein Foto', 'middle', 'var(--muted)')),
   },
   {
@@ -191,19 +192,19 @@ export default [
     nach: 'Welcher Fisch wo',
     titel: 'Wo der Fisch im Bach steht, von oben gesehen: im ruhigen Wasser hinter dem Stein, unter dem unterspülten Ufer und im tiefen Becken unter einem Absturz. Immer mit dem Kopf gegen die Strömung.',
     alt: 'Ein Bach von oben, die Strömung läuft von links nach rechts. Hinter einem grossen Stein steht ein Fisch im Strömungsschatten. Am unteren Ufer steht ein Fisch unter einer überhängenden Uferkante. Rechts fällt das Wasser über eine Stufe in ein tiefes Becken, darin steht ein weiterer Fisch. Alle Fische schauen bachaufwärts.',
-    svg: S(232,
+    svg: S(244,
       '<path d="M0 44Q90 34 170 44T340 42L340 176Q250 186 170 176T0 178Z" fill="var(--g3)" fill-opacity="0.12" stroke="none"/>'
-      + '<path d="M0 44Q90 34 170 44T340 42M0 178Q90 170 150 176M230 178Q290 184 340 176" stroke="var(--muted)" stroke-width="2"/>'
-      + '<path d="M150 176Q190 150 230 178" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4"/>'
+      + '<path d="M0 44Q90 34 170 44T340 42M0 178Q90 170 170 176T340 176" stroke="var(--muted)" stroke-width="2"/><path d="M146 176Q190 212 234 178Z" fill="var(--g3)" fill-opacity="0.12" stroke="none"/>'
+      + '<path d="M146 176Q190 212 234 178" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4"/>'
       + A(12, 64, 50, 64, 'var(--g3)') + T(58, 68, 'Strömung', 'start', 'var(--g3)', true)
       + '<ellipse cx="108" cy="112" rx="18" ry="15" fill="var(--muted)" fill-opacity="0.5"/>'
-      + F(150, 112, 34, -1) + F(190, 168, 30, -1)
+      + F(150, 112, 34, -1) + F(190, 180, 30, -1)
       + '<path d="M246 48Q252 80 246 110T248 174M254 60L262 60M254 100L262 100M254 150L262 150" stroke="var(--g3)" stroke-width="2"/>'
       + '<ellipse cx="296" cy="110" rx="32" ry="46" fill="var(--g3)" fill-opacity="0.25" stroke="none"/>' + F(296, 112, 34, -1)
       + T(140, 24, 'hinter dem Stein') + L(146, 28, 150, 102)
       + T(288, 24, 'tiefes Becken') + L(292, 28, 296, 100)
-      + T(190, 204, 'unter dem unterspülten Ufer') + L(190, 192, 190, 176)
-      + T(170, 224, 'Kopf immer gegen die Strömung', 'middle', 'var(--muted)')),
+      + T(190, 216, 'unter dem unterspülten Ufer') + L(190, 204, 190, 188)
+      + T(170, 236, 'Kopf immer gegen die Strömung', 'middle', 'var(--muted)')),
   },
   {
     wo: 'jagd/fischen',
@@ -229,7 +230,7 @@ export default [
     nach: 'Legeleine',
     titel: 'Legeleine im Schnitt: Die Hauptschnur liegt vom Pflock am Ufer bis zum Stein gestreckt am Grund. Alle Armlängen hängt eine kurze Seitenschnur mit beködertem Haken.',
     alt: 'Schnitt durch ein Gewässer: Links am Ufer steckt ein Pflock, daran ist die Hauptschnur gebunden. Sie läuft die Uferböschung hinunter und am Grund entlang bis zu einem Stein rechts. Von der Hauptschnur gehen drei kurze Seitenschnüre mit je einem Haken und Köder ab, eine Armlänge auseinander und je zwei Handbreit lang.',
-    svg: S(222,
+    svg: S(226,
       '<path d="M72 52L340 52L340 180L134 180Z" fill="var(--g3)" fill-opacity="0.1" stroke="none"/><path d="M76 52L338 52" stroke="var(--g3)" stroke-width="2"/>'
       + '<path d="M0 42L68 42L134 180L340 180L340 192L0 192Z" fill="var(--muted)" fill-opacity="0.18" stroke="none"/><path d="M4 42L68 42L134 180L336 180" stroke="var(--muted)" stroke-width="2"/>'
       + '<path d="M54 18L54 46" stroke-width="5"/>'
@@ -237,10 +238,10 @@ export default [
       + '<ellipse cx="304" cy="170" rx="12" ry="9" fill="var(--muted)" fill-opacity="0.6"/>'
       + [170, 215, 260].map((x) => `<path d="M${x} 172L${x + 16} 150" stroke="var(--accent)" stroke-width="1.5"/><path d="M${x + 16} 150L${x + 16} 142A4 4 0 0 1 ${x + 24} 142L${x + 24} 146" stroke-width="2"/><circle cx="${x + 20}" cy="139" r="3" fill="var(--g1)" stroke="none"/>`).join('')
       + '<path d="M170 200L215 200M170 195L170 205M215 195L215 205" stroke="var(--muted)" stroke-width="1.5"/>'
-      + T(228, 205, 'Abstand: eine Armlänge', 'start')
+      + T(192, 220, 'Abstand: eine Armlänge')
       + T(24, 30, 'Pflock')
-      + T(118, 100, 'Hauptschnur', 'start')
-      + T(222, 96, 'Seitenschnur,') + T(222, 112, 'zwei Handbreit') + L(226, 118, 238, 152)
+      + T(112, 78, 'Hauptschnur', 'start')
+      + T(268, 100, 'Seitenschnur,') + T(268, 116, 'zwei Handbreit') + L(270, 122, 270, 156)
       + T(306, 148, 'Stein')),
   },
   {
@@ -271,7 +272,7 @@ export default [
     alt: 'Ein Bach von oben, die Strömung läuft von links nach rechts. Von beiden Ufern laufen zwei Reihen Steine schräg bachabwärts aufeinander zu. An der Spitze des V bleibt eine Lücke, darin liegt eine Reuse mit der Öffnung nach links. Drei Fische schwimmen nach rechts auf die Lücke zu, ein Pfeil von links zeigt, woher getrieben wird.',
     svg: S(216,
       '<rect x="0" y="40" width="340" height="130" fill="var(--g3)" fill-opacity="0.12" stroke="none"/><path d="M0 40L340 40M0 170L340 170" stroke="var(--muted)" stroke-width="2"/>'
-      + A(12, 58, 48, 58, 'var(--g3)') + T(56, 62, 'Strömung', 'start', 'var(--g3)', true)
+      + A(8, 58, 34, 58, 'var(--g3)') + T(40, 62, 'Strömung', 'start', 'var(--g3)', true)
       + reihe(10, (i) => `<circle cx="${120 + i * 12.6}" cy="${47 + i * 5.2}" r="6.5" fill="var(--muted)" fill-opacity="0.55" stroke-width="1.8"/><circle cx="${120 + i * 12.6}" cy="${163 - i * 5.2}" r="6.5" fill="var(--muted)" fill-opacity="0.55" stroke-width="1.8"/>`)
       + '<path d="M240 94L240 116M240 94L296 105L240 116M258 98L258 112M276 101L276 109" stroke="var(--accent)" stroke-width="2"/>'
       + F(150, 100, 26, 1) + F(184, 112, 26, 1) + F(196, 92, 24, 1)
@@ -284,25 +285,25 @@ export default [
     wo: 'jagd/fischen',
     nach: 'Fischspeer',
     titel: 'Fischspeer: links die Spitze mit vier gespreizten Zinken. Rechts, warum du tiefer zielst: Das Wasser knickt den Blick, der Fisch steht tiefer und näher, als er aussieht.',
-    alt: 'Links eine Speerspitze: Das Stangenende ist in vier Zinken gespalten, darüber eine feste Wicklung, zwei kleine Hölzchen spreizen die Zinken. Rechts ein Schnitt durchs Wasser: Vom Auge führt eine gerade gestrichelte Linie zu einem gestrichelt gezeichneten Fisch, so wie man ihn sieht. Der wirkliche Fisch steht tiefer und näher. Ein Pfeil zeigt den Stoss unter den scheinbaren Fisch.',
-    svg: S(226,
+    alt: 'Links eine Speerspitze: Das Stangenende ist in vier Zinken gespalten, darüber eine feste Wicklung, zwei kleine Hölzchen spreizen die Zinken. Rechts ein Schnitt durchs Wasser: Vom Auge führt eine gerade gestrichelte Linie zu einem gestrichelt gezeichneten Fisch, beschriftet mit scheinbar: so sieht man ihn. Der wirkliche Fisch steht tiefer und näher. Ein Pfeil zeigt den Stoss unter den scheinbaren Fisch.',
+    svg: S(232,
       '<path d="M60 14L60 108" stroke-width="6" opacity="0.6"/>'
       + '<path d="M54 104L66 104M54 109L66 109M54 114L66 114" stroke="var(--accent)" stroke-width="2.5"/>'
       + '<path d="M58 116L38 190M59 116L53 196M61 116L67 196M62 116L82 190" stroke-width="3"/>'
       + '<path d="M48 144L72 144" stroke="var(--g1)" stroke-width="3.5"/><circle cx="60" cy="154" r="3" fill="var(--g1)" stroke="none"/>'
       + T(76, 108, 'Wicklung', 'start')
       + T(88, 144, 'Spreiz-', 'start') + T(88, 160, 'hölzchen', 'start')
-      + T(64, 216, 'vier Zinken, handlang')
-      + '<path d="M150 10L150 216" stroke="var(--line)" stroke-width="1"/>'
+      + T(62, 210, 'vier Zinken,') + T(62, 226, 'handlang')
+      + '<path d="M150 10L150 222" stroke="var(--line)" stroke-width="1"/>'
       + '<rect x="160" y="88" width="176" height="100" fill="var(--g3)" fill-opacity="0.12" stroke="none"/><path d="M160 88L336 88" stroke="var(--g3)" stroke-width="2"/><path d="M160 188L336 188" stroke="var(--muted)" stroke-width="1.5"/>'
       + '<circle cx="172" cy="34" r="5" stroke-width="2"/><circle cx="173" cy="35" r="1.6" fill="currentColor" stroke="none"/>' + T(182, 26, 'Auge', 'start')
       + '<path d="M176 38L282 136" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 4"/>'
       + F(288, 138, 34, -1, 'stroke="var(--muted)" stroke-dasharray="3 3"')
       + F(262, 166, 34, -1, 'fill="currentColor" fill-opacity="0.2"')
       + A(196, 42, 252, 156, 'var(--accent)')
-      + T(336, 118, 'so siehst du ihn', 'end', 'var(--muted)')
-      + T(336, 182, 'da ist er', 'end')
-      + T(248, 212, 'Ziel unter den Fisch', 'middle', 'var(--accent)', true)),
+      + T(336, 110, 'scheinbar', 'end', 'var(--muted)')
+      + T(336, 171, 'wirklich', 'end')
+      + T(248, 214, 'Ziel unter den Fisch', 'middle', 'var(--accent)', true)),
   },
   {
     wo: 'jagd/fischen',
@@ -335,28 +336,28 @@ export default [
     svg: S(196,
       FISCH
       + '<path d="M92 72Q106 100 92 128" stroke-width="2.5"/>'
-      + '<path d="M82 80Q90 100 82 120M76 84Q83 100 76 116" stroke="var(--danger)" stroke-width="1.5" opacity="0.7"/>'
-      + '<path d="M100 74Q112 100 100 128" stroke="var(--danger)" stroke-width="3" stroke-dasharray="6 5"/>'
+      + '<path d="M80 82Q88 100 80 118M74 86Q80 100 74 114" stroke="var(--danger)" stroke-width="1.5" opacity="0.7"/>'
+      + '<path d="M87 76Q99 100 87 124" stroke="var(--danger)" stroke-width="3" stroke-dasharray="6 5"/>'
       + A(78, 32, 78, 68, 'var(--danger)', 3)
       + T(8, 22, '1  Schlag knapp hinter den Augen', 'start', 'var(--danger)', true)
-      + A(104, 164, 102, 136, 'var(--danger)', 2)
+      + A(92, 164, 90, 134, 'var(--danger)', 2)
       + T(8, 184, '2  Kiemen unter dem Deckel durchschneiden', 'start', 'var(--danger)', true)
-      + T(196, 44, 'Kiemendeckel', 'start', 'var(--muted)') + L(192, 42, 98, 82)),
+      + T(196, 44, 'Kiemendeckel', 'start', 'var(--muted)') + L(192, 42, 99, 84)),
   },
   {
     wo: 'jagd/fischen',
     nach: 'Töten und ausnehmen',
     titel: 'Ausnehmen: Der Schnitt läuft vom After flach nach vorn bis zwischen die Kiemen. Die Eingeweide ziehst du nach hinten heraus, die grüne Galle bleibt ganz. Zuletzt den dunklen Blutstreifen am Rückgrat auskratzen. Schema.',
     alt: 'Zwei Fische untereinander, Kopf links. Oben zeigt eine rot gestrichelte Linie mit Pfeil den Bauchschnitt vom After vor der hintersten Bauchflosse nach vorn zum Kopf. Unten ist die Bauchhöhle offen, die Eingeweide mit Leber und grüner Gallenblase hängen darunter heraus, oben in der Bauchhöhle liegt am Rückgrat ein dunkelroter Streifen.',
-    svg: S(292,
-      T(8, 20, '3  Vom After flach nach vorn schneiden', 'start', 'currentColor', true)
-      + `<g transform="translate(0 -26)">${FISCH}<path d="M92 72Q106 100 92 128" stroke-width="2"/><path d="M200 118C160 130 122 132 98 124" stroke="var(--danger)" stroke-width="3" stroke-dasharray="6 5"/><path d="M106 121L98 124L105 129" stroke="var(--danger)" stroke-width="3"/><circle cx="203" cy="118" r="4" fill="var(--danger)" stroke="none"/></g>`
-      + T(204, 132, 'After') + L(204, 118, 203, 98)
-      + '<path d="M6 142L334 142" stroke="var(--line)" stroke-width="1"/>'
-      + T(8, 162, '4  Eingeweide nach hinten herausziehen', 'start', 'currentColor', true)
-      + `<g transform="translate(0 92)">${FISCH}<path d="M92 72Q106 100 92 128" stroke-width="2"/><path d="M100 118C130 98 180 98 204 114C180 134 128 136 100 118Z" fill="var(--surface)" stroke-width="2"/><path d="M110 112C140 102 174 102 196 111" stroke="var(--danger)" stroke-width="4"/></g>`
-      + '<path d="M120 232C104 246 108 268 130 268C150 270 176 262 178 250C180 240 168 232 160 228" fill="var(--muted)" fill-opacity="0.3" stroke-width="2"/><ellipse cx="146" cy="250" rx="16" ry="8" fill="var(--danger)" fill-opacity="0.35" stroke-width="1.5"/><circle cx="126" cy="256" r="5.5" fill="var(--g2)" stroke="var(--g2)" stroke-width="1.5"/>'
-      + T(8, 284, 'Galle (grün) nicht zerdrücken', 'start') + L(110, 272, 123, 260)
-      + T(336, 250, '5  Blutstreifen am', 'end') + T(336, 266, 'Rückgrat auskratzen', 'end') + L(236, 238, 186, 201)),
+    svg: S(294,
+      T(8, 18, '3  Vom After flach nach vorn schneiden', 'start', 'currentColor', true)
+      + `<g transform="translate(20 -8) scale(0.85)">${FISCH}<path d="M92 72Q106 100 92 128" stroke-width="2"/><path d="M200 118C160 130 122 132 98 124" stroke="var(--danger)" stroke-width="3.5" stroke-dasharray="6 5"/><path d="M106 120L98 124L105 130" stroke="var(--danger)" stroke-width="3.5"/><circle cx="203" cy="118" r="4.5" fill="var(--danger)" stroke="none"/></g>`
+      + T(232, 128, 'After') + L(222, 118, 195, 95)
+      + '<path d="M6 138L334 138" stroke="var(--line)" stroke-width="1"/>'
+      + T(8, 156, '4  Eingeweide nach hinten herausziehen', 'start', 'currentColor', true)
+      + `<g transform="translate(20 122) scale(0.85)">${FISCH}<path d="M92 72Q106 100 92 128" stroke-width="2"/><path d="M100 118C130 98 180 98 204 114C180 134 128 136 100 118Z" fill="var(--surface)" stroke-width="2"/><path d="M110 112C140 102 174 102 196 111" stroke="var(--danger)" stroke-width="4.5"/></g>`
+      + '<g transform="translate(40 16)"><path d="M120 232C104 246 108 268 130 268C150 270 176 262 178 250C180 240 168 232 160 228" fill="var(--muted)" fill-opacity="0.3" stroke-width="2"/><ellipse cx="146" cy="250" rx="16" ry="8" fill="var(--danger)" fill-opacity="0.35" stroke-width="1.5"/><circle cx="126" cy="256" r="5.5" fill="var(--g2)" stroke="var(--g2)" stroke-width="1.5"/></g>'
+      + T(8, 268, 'Galle (grün)', 'start') + T(8, 284, 'nicht zerdrücken', 'start') + L(128, 274, 160, 272)
+      + T(336, 258, '5  Blutstreifen', 'end') + T(336, 274, 'auskratzen', 'end') + L(250, 246, 190, 217)),
   },
 ];
