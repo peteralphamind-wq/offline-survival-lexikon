@@ -318,7 +318,7 @@ export default {
         punkte: [
           'Zuerst Räder suchen: Velo, Kinderwagen, Veloanhänger, Schubkarre, Handwagen, Rasenmäher. Ein gefundenes Rad mit Lager ist besser als jedes selbst gebaute.',
           'Velorad: Es will auf beiden Seiten gehalten sein. Bau für jedes Rad eine Gabel aus zwei Latten mit einer Kerbe für die Achsenden und zieh die Muttern fest.',
-          'Rad selber machen: eine Scheibe aus zwei Lagen dicker Bretter, die Fasern übers Kreuz, vernagelt oder verdübelt, zwei Handspannen im Durchmesser oder mehr. Genau in der Mitte ein rundes Loch, zwei Fingerbreit weit. Eine Stammscheibe als Rad reisst beim Trocknen von der Mitte her auf und hält nur kurz.',
+          'Rad selber machen: eine Scheibe aus zwei Lagen dicker Bretter, die Fasern übers Kreuz, vernagelt oder verdübelt, zwei Handspannen im Durchmesser oder mehr. Genau in der Mitte ein rundes Loch, zwei Fingerbreit weit. Eine Stammscheibe als Rad reisst beim Trocknen sternförmig auf und hält nur kurz.',
           'Achse: ein gerades Stück Esche oder Eiche, handgelenkdick. An beiden Enden rund zuschnitzen, bis das Rad mit wenig Spiel daraufläuft. Aussen ein Loch durch den Zapfen bohren oder brennen und einen Holznagel durchstecken, dazwischen eine Scheibe aus Leder oder Blech.',
           'Die Achse wird fest unter den Rahmen gebunden oder gedübelt, nur die Räder drehen. Zapfen dick mit Talg oder ungesalzenem Fett schmieren und nachschmieren, sobald es quietscht.',
           'Rahmen: zwei lange Stangen als Holme, die vorne zur Deichsel werden, Querhölzer als Ladefläche. Die Last liegt knapp vor der Achse, sodass die Deichsel leicht nach unten drückt. Liegt sie dahinter, reisst es dir die Deichsel hoch.',
