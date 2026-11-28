@@ -223,7 +223,7 @@ export default {
           'Seuchen melden: Bei Verdacht sofort den Tierarzt rufen, bei Bienen den Bieneninspektor (Faulbrut, Sauerbrut). Schafhaltungen, auch kleine, werden seit Oktober 2024 jeden Winter auf Moderhinke untersucht.',
           'Eingriffe: Enthornen und Kastrieren sind nur unter Schmerzausschaltung erlaubt. Halter dürfen das nur bei ganz jungen Tieren und nur mit Kurs und Sachkundenachweis selbst tun, sonst macht es der Tierarzt. Federn am lebenden Tier rupfen ist verboten.',
           'Futter: Küchen- und Speisereste dürfen seit 2011 nicht mehr an Schweine und andere Nutztiere verfüttert werden.',
-          'Haltung: Gesellige Tiere dürfen nicht allein gehalten werden. Die verbindlichen Mindestmasse für Stall und Auslauf stehen in der Tierschutzverordnung, die Zahlen im Kapitel «Tiere» sind Faustwerte. Das Bundesamt für Veterinärwesen hat pro Tierart ein Merkblatt, und ab einer gewissen Tierzahl brauchst du einen Sachkundenachweis.',
+          'Haltung: Gesellige Tiere dürfen nicht allein gehalten werden. Die verbindlichen Mindestmasse für Stall und Auslauf stehen in der Tierschutzverordnung, die Zahlen im Kapitel «Tiere» sind Faustwerte. Der Bund (Bundesamt für Lebensmittelsicherheit und Veterinärwesen) hat pro Tierart ein Merkblatt, und ab einer gewissen Tierzahl brauchst du einen Sachkundenachweis.',
         ],
       },
       {
