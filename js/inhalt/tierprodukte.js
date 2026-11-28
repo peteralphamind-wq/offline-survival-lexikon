@@ -82,7 +82,7 @@ export default {
         'Nach einem Tag rundum mit Salz einreiben oder einige Stunden in starke Salzlake legen (rund 200 g Salz pro Liter Wasser, das sind 13 gestrichene Esslöffel).',
         'Im kühlen, feuchten Keller bei 10 bis 15 Grad auf einem Holzbrett reifen lassen. Anfangs täglich, später zweimal pro Woche wenden und mit Salzwasser abreiben.',
       ] },
-      { titel: 'Lab selber gewinnen', text: 'Lab stammt aus dem Labmagen (dem vierten und letzten Magen, direkt vor dem Darm) eines Kalbes, Zickleins oder Lamms, das noch nur Milch getrunken hat. Magen leeren, nicht auswaschen, innen und aussen einsalzen, aufgespannt an der Luft trocknen. So hält er ein Jahr und länger. Zum Käsen am Vorabend einen Streifen, fingerbreit und fingerlang, in einer Tasse lauwarmer, leicht gesalzener Molke oder Wasser einlegen. Am Morgen ist die Flüssigkeit dein Lab. Die Stärke schwankt von Magen zu Magen, darum zuerst die Probe: ein kleines Glas Milch (ein Deziliter, eine halbe Tasse) handgelenkwarm machen, einen Teelöffel Auszug einrühren, stehen lassen und langsam zählen. Ist die Milch bei etwa 300 (fünf Minuten) dick, stimmt der Startwert von 2 Esslöffeln auf 5 Liter. Dauert es doppelt so lang, nimm das Doppelte, geht es doppelt so schnell, die Hälfte (Erfahrungswert).' },
+      { titel: 'Lab selber gewinnen', text: 'Lab stammt aus dem Labmagen (dem vierten und letzten Magen, direkt vor dem Darm) eines Kalbes, Gitzis oder Lamms, das noch nur Milch getrunken hat, also in den ersten zwei bis vier Lebenswochen. Meist ist es ein Böcklein, das du ohnehin nicht aufziehst. Bei einem so jungen Tier ist der Labmagen der grösste der vier Mägen: ein länglicher Sack, gefüllt mit geronnener Milch wie mit weissem Quark, und an seinem Ende beginnt der dünne Darm. Die drei Vormägen davor sind noch klein und leer. Solange du kein Jungtier schlachtest, machst du Quark aus Sauermilch und Frischkäse ohne Lab. Magen am Eingang und am Ausgang abschneiden, leeren, nicht auswaschen, innen und aussen einsalzen, aufgespannt an der Luft trocknen. So hält er ein Jahr und länger. Zum Käsen am Vorabend einen Streifen, fingerbreit und fingerlang, in einer Tasse lauwarmer, leicht gesalzener Molke oder Wasser einlegen. Am Morgen ist die Flüssigkeit dein Lab. Die Stärke schwankt von Magen zu Magen, darum zuerst die Probe: ein kleines Glas Milch (ein Deziliter, eine halbe Tasse) handgelenkwarm machen, einen Teelöffel Auszug einrühren, stehen lassen und langsam zählen. Ist die Milch bei etwa 300 (fünf Minuten) dick, stimmt der Startwert von 2 Esslöffeln auf 5 Liter. Dauert es doppelt so lang, nimm das Doppelte, geht es doppelt so schnell, die Hälfte (Erfahrungswert).' },
       { titel: 'Lagern ohne Strom', text: 'Je trockener, salziger und älter ein Käse, desto länger hält er. Joghurt und Frischkäse brauchen Kälte (Brunnentrog, Bach), gereifter Käse einen gleichmässig kühlen, eher feuchten Keller.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Joghurt, Sauermilch', 'zugedeckt kalt stellen, mit sauberem Löffel schöpfen', '1 bis 2 Wochen, im warmen Raum nur Tage'],
         ['Quark, Frischkäse', 'gesalzen, zugedeckt, kalt', '2 bis 3 Tage'],
@@ -148,7 +148,7 @@ export default {
       { titel: 'Huhn', schritte: [
         'Am Vorabend das Futter wegnehmen, Wasser lassen. So sind Kropf und Darm leer.',
         'Huhn ruhig greifen, am einfachsten abends von der Sitzstange: beide Hände von oben über die Flügel legen und sie an den Körper drücken. Einen Moment halten, bis es still ist, dann unter den Arm klemmen und mit dieser Hand beide Beine fassen.',
-        'Betäuben: an den Beinen halten, den Kopf auf den Hackstock legen und mit dem Rundholz einmal kräftig und gezielt auf den Hinterkopf schlagen. Das Huhn wird schlaff und blinzelt nicht mehr.',
+        'Betäuben: an den Beinen halten, den Kopf auf den Hackstock legen und mit dem Rundholz einmal kräftig und gezielt auf den Hinterkopf schlagen. Das Huhn wird schlaff und blinzelt nicht mehr. Hebt es den Kopf immer wieder vom Stock, nimm die Art mit den zwei Nägeln (nächster Abschnitt).',
         'Sofort den Kopf abtrennen: Hals auf den Hackstock und mit dem Beil in einem Hieb durchschlagen, oder mit dem Messer den Hals direkt unter dem Kiefer beidseitig tief durchschneiden.',
         'Kopfüber halten oder aufhängen und 2 bis 3 Minuten ausbluten lassen (langsam bis 150 zählen). Das Flattern sind Nervenreflexe, das Tier spürt nichts mehr.',
         'Brühen: etwa eine Minute in 60 bis 65 Grad heisses Wasser tauchen und bewegen. Ohne Thermometer: drei Teile kochendes Wasser auf zwei Teile kaltes; du kannst den Finger zwei-, dreimal rasch durchziehen, drinlassen kannst du ihn nicht. Lassen sich die Flügelfedern leicht ziehen, ist es gut.',
@@ -183,7 +183,7 @@ export default {
       { titel: 'Lagern ohne Strom', text: 'Der beste Vorrat ist das lebende Tier: Schlachte erst, wenn du das Fleisch essen oder verarbeiten kannst. Zuerst weg müssen Blut, Innereien, Hackfleisch und Geflügel. Schmieriges, graugrünes oder süsslich-faulig riechendes Fleisch wirfst du weg, Kochen rettet es nicht.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Frisch, kalt gehängt', 'luftig, schattig, vor Fliegen geschützt, höchstens 7 Grad', 'grosse Stücke 3 bis 5 Tage'],
         ['Geflügel, Kaninchen, Kleinwild', 'höchstens 4 Grad', '1 bis 2 Tage'],
-        ['Wärmer als 7 Grad', 'am Schlachttag garen oder verarbeiten', 'nur Stunden'],
+        ['Wärmer als 7 Grad', 'im Sommer am selben Tag verarbeiten oder durchgaren. Innereien, Hackfleisch und Geflügel immer am selben Tag', 'grosse Stücke sonst höchstens 1 bis 2 Tage'],
         ['Brunnen, Bach, Tontopf-Kühler', 'dichtes Gefäss im Schatten, bringt selten unter 7 Grad', 'höchstens bis zum nächsten Tag'],
         ['Durchgegart, als Eintopf', 'zugedeckt kühl, morgens und abends aufkochen', '2 bis 3 Tage'],
         ['Dauerfrost', 'feste Kiste draussen auf der Nordseite', 'solange es gefroren bleibt'],
@@ -207,7 +207,7 @@ export default {
     brauchst: ['Sehr scharfes Messer, Klinge mindestens handlang', 'Schwerer Hammer (1 bis 2 Kilo) oder Axt für den Schlag mit dem Rücken', 'Halfter oder Strick, kniehoher Holzklotz', 'Starkes Seil, Balken oder Ast', 'Spreizholz: armlang, gut daumendick, hartes Holz', 'Schüssel fürs Blut, Wanne für die Eingeweide, Schnur', 'Sauberes Wasser, saubere Tücher', 'Säge oder Beil'],
     abschnitte: [
       { titel: 'Vorbereiten', punkte: [
-        'Zeitpunkt: ein kalter Tag, am besten gegen Abend vor einer kalten Nacht (Spätherbst, Winter). Dann kühlt das Fleisch von selbst. Im Sommer nur, wenn ihr in zwei Tagen alles esst oder verarbeitet.',
+        'Zeitpunkt: ein kalter Tag, am besten gegen Abend vor einer kalten Nacht (Spätherbst, Winter). Dann kühlt das Fleisch von selbst. Im Sommer nur, wenn ihr das Fleisch am selben Tag zerlegt und verarbeitet oder esst.',
         'Das Tier bekommt 12 bis 24 Stunden kein Futter, aber Wasser. Mit leerem Pansen (dem grossen Vormagen) geht das Ausweiden viel sauberer.',
         'Alles liegt bereit, bevor das Tier kommt: Messer so scharf, dass es Haare vom Unterarm rasiert, Hammer, Schüssel, Seil über dem Balken, Spreizholz, Wasser.',
         'Rollen verteilen: Eine Person schlägt und schneidet, die andere hält das Tier und fängt das Blut auf. Geht den Ablauf einmal ohne Tier durch.',
@@ -253,12 +253,14 @@ export default {
       ] },
       { titel: 'Ausweiden im Hängen', schritte: [
         'Rund um den After schneiden (bei weiblichen Tieren After und Scham zusammen), den Enddarm zwei Fingerbreit herausziehen und mit Schnur fest zubinden. So kommt kein Kot aufs Fleisch.',
+        'Bei Bock und Widder zuerst die Rute freilegen: Sie liegt als fingerdicker Strang in der Mittellinie unter dem Bauch. Fass sie vorn an der Öffnung, schneid sie flach von der Bauchwand los und leg sie nach hinten frei bis zum After, ohne sie durchzuschneiden, denn darin ist Harn. Sie kommt nachher zusammen mit dem Enddarm heraus. Den Hodensack schneidest du ab.',
         'Die Bauchwand oben zwischen den Hinterbeinen mit einem kleinen Schnitt öffnen. Zwei Finger der freien Hand hineinschieben, die Klinge mit der Schneide nach aussen dazwischen, und so nach unten bis zum Brustbein auftrennen. Die Finger halten Darm und Pansen von der Klinge weg.',
-        'Die Wanne steht darunter. Den zugebundenen Enddarm nach innen durchziehen und Därme und Mägen nach vorn herausrollen lassen. Was sie hält, sind dünne Häute: mit den Fingern lösen, wenig schneiden.',
+        'Die Wanne steht darunter. Den zugebundenen Enddarm nach innen durchziehen und Därme und Mägen nach vorn herausrollen lassen. Was sie hält, sind dünne Häute: mit den Fingern lösen, wenig schneiden. Die Harnblase ist ein heller, praller Beutel im Becken: am Hals mit zwei Fingern zudrücken, dahinter abschneiden und wegtragen. Nicht anstechen.',
         'Der Pansen hängt noch an der Speiseröhre. Sie dicht am Pansen mit Schnur zubinden und auf der Brustseite der Schnur durchschneiden.',
         'Leber abtrennen und die Gallenblase sofort wegschneiden, ohne sie anzustechen. Die Nieren mit ihrem Fett dürfen drinbleiben.',
         'Das Zwerchfell (die dünne Muskelwand zwischen Bauch und Brust) rundum an den Rippen durchschneiden. Brustbein der Länge nach öffnen, bei jungen Tieren mit dem Messer, sonst mit der Säge. Die Luftröhre fassen und Herz und Lunge in einem Stück herausziehen.',
         'Blutreste mit wenig sauberem Wasser abspülen oder mit einem sauberen Tuch abtupfen. Verschmutzte Stellen wegschneiden, nicht verreiben.',
+        'Was niemand isst (Darminhalt, Galle, Blase, verworfene Organe), kommt in ein Loch, zwei Spaten tief und mindestens 60 grosse Schritte von Wasser, Stall und Haus, gleich weit wie die Latrine.',
       ] },
       { titel: 'Organe prüfen', text: 'Schau jedes Organ an, bevor ihr etwas esst. Was gesund und was krank aussieht, zeigt die Tabelle in «Wild aufbrechen und verwerten», die Zubereitung steht in «Innereien verwerten». Bei Schaf und Ziege kommt häufig vor: flache, blattförmige Würmer in den Gallengängen der Leber (Leberegel) oder wassergefüllte Blasen an Leber, Lunge und Bauchfell. Dann kommt das befallene Organ weg, verbrannt oder tief vergraben und nie roh vor die Hunde. Das Fleisch ist durchgegart essbar. Käsige Eiterknoten unter der Haut oder im Fleisch grosszügig herausschneiden, ohne sie anzustechen. Sind mehrere Organe verändert, das Tier mager und das Fleisch wässrig oder gelb: nicht essen.' },
       { titel: 'Spalten und Auskühlen', punkte: [
@@ -285,8 +287,8 @@ export default {
       ] },
       { titel: 'Schwein brühen und schaben', schritte: [
         'Brühwasser: 60 bis 65 Grad, nicht kochend. Ohne Thermometer: drei Teile sprudelnd kochendes Wasser mit zwei Teilen kaltem mischen. Fingerprobe: Du kannst den Finger zwei-, dreimal rasch durchziehen, drinlassen kannst du ihn nicht.',
-        'Zu heisses Wasser verbrüht die Haut, und die Borsten sitzen dann fest wie eingebrannt. Lieber etwas zu kühl beginnen und heisser nachgiessen.',
-        'Schwein auf Tisch, Leiter oder Bretter legen. Ohne Brühtrog: einen Körperteil mit Säcken oder Tüchern bedecken, das heisse Wasser langsam darübergiessen, zwei bis drei Minuten wirken lassen und nachgiessen.',
+        'Zu heisses Wasser verbrüht die Haut, und die Borsten sitzen dann fest wie eingebrannt. In Trog oder Wanne lieber etwas zu kühl beginnen und heisser nachgiessen.',
+        'Schwein auf Tisch, Leiter oder Bretter legen. Ohne Brühtrog: einen Körperteil mit Säcken oder Tüchern bedecken, das heisse Wasser langsam darübergiessen, zwei bis drei Minuten wirken lassen und nachgiessen. Beim Übergiessen darf das Wasser heisser sein, vier Teile kochend auf einen Teil kalt, weil es auf dem kalten Tier und in den Säcken sofort abkühlt. Massgebend ist die Zupfprobe.',
         'Probe: an den Borsten zupfen. Gehen sie leicht aus, sofort schaben, gegen den Strich: mit einem Blechdeckel, dem Rand einer Konservendose, einem Löffel oder dem Messerrücken. Die dünne Oberhaut geht mit ab, die Schwarte wird hell.',
         'Stück um Stück weiter. Kopf und Füsse zuerst, sie kühlen am schnellsten aus. Die Hornschuhe der Klauen heiss mit einem Haken abziehen.',
         'Restliche Haare mit dem scharfen Messer rasieren oder mit einem brennenden Strohwisch absengen. Kalt abspülen.',
@@ -314,7 +316,7 @@ export default {
         'Unfall bei einem sonst gesunden Tier (Beinbruch, Sturz, Biss): sofort entbluten, innert einer halben Stunde ausweiden, Organe prüfen. Dann ist das Fleisch gut. Blutunterlaufene Stellen um die Verletzung wegschneiden.',
         'Das Tier war krank, hatte Durchfall, Eiter, heisse Ohren und schnellen Atem (Fieber), lag tagelang fest oder ist stark abgemagert: nicht essen.',
         'Tot gefundene Tiere nie essen, auch wenn sie frisch aussehen.',
-        'Den Körper mindestens hüfttief vergraben, 50 Schritte weg von Wasser, Stall und Weide, oder verbrennen. Danach Hände gründlich waschen, siehe «Seife und Lauge».',
+        'Den Körper mindestens hüfttief vergraben, 60 grosse Schritte weg von Wasser, Stall und Weide, oder verbrennen. Danach Hände gründlich waschen, siehe «Seife und Lauge».',
         'Aufgeblähter Bauch oder eine stockende Geburt sind kein Grund, sofort zu töten: Erst die Hilfen in «Schafe», «Ziegen» und «Geburt und Klauenpflege» versuchen.',
       ] },
     ],
@@ -365,7 +367,7 @@ export default {
         'Brustfleisch links und rechts dem Brustbein entlang vom Knochen lösen.',
         'Gerippe, Hals und Flügelspitzen für die Suppe aufheben.',
       ] },
-      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch: Lass gross, was du nicht heute brauchst. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad). Ohne Thermometer heisst das: Du siehst deinen Atem, und Butter oder Talg bleiben steinhart. Ist es wärmer, zählt alles in Stunden. Mehr Proben: «Temperatur schätzen ohne Thermometer».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch: Lass gross, was du nicht heute brauchst. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad). Ohne Thermometer heisst das: Du siehst deinen Atem, und Butter oder Talg bleiben steinhart. Ist es wärmer, muss das Fleisch im Sommer am selben Tag verarbeitet sein, sonst in höchstens ein bis zwei Tagen. Hackfleisch und Innereien immer am selben Tag. Mehr Proben: «Temperatur schätzen ohne Thermometer».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Grosse Stücke am Knochen', 'frei hängend, luftig, Fliegennetz oder Tuch darum', '3 bis 5 Tage'],
         ['Kleine Stücke, Geschnetzeltes', 'flach in einer Schüssel, zugedeckt, kalt', '1 bis 2 Tage'],
         ['Hackfleisch, Wurstmasse', 'nicht lagern, gleich verarbeiten und durchgaren', 'am selben Tag'],
@@ -654,7 +656,7 @@ export default {
         'Das Fett um Nieren und Darm klein schneiden und mit einem Schluck Wasser bei kleiner Hitze auslassen, bis die Grieben goldbraun schwimmen. Durch ein Tuch in trockene Töpfe giessen.',
       ] },
       { titel: 'Lagern ohne Strom', text: 'Innereien und Blut sind kein Vorrat: Roh halten sie nur bei höchstens 3 Grad ein bis zwei Tage, und so kalt wird es ohne Strom nur im Winter, wenn sich auf dem Wassereimer über Nacht fast Eis bildet. Sonst am Schlachttag durchgaren.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
-        ['Leber, Nieren, Herz, Lunge, Milz', 'flach in einer Schüssel, zugedeckt, höchstens 3 Grad', '1 bis 2 Tage, sonst nur Stunden'],
+        ['Leber, Nieren, Herz, Lunge, Milz', 'flach in einer Schüssel, zugedeckt, höchstens 3 Grad', '1 bis 2 Tage, sonst am selben Tag durchgaren'],
         ['Blut', 'gerührt, kalt stellen, am Schlachttag verarbeiten und garen', 'Stunden'],
         ['Gekocht (Kutteln, Zunge, Ragout)', 'zugedeckt kalt, morgens und abends aufkochen', '2 bis 3 Tage'],
         ['Zunge in Pökellake', 'siehe «Wurst und Pökeln», 2 bis 5 Grad', '1 bis 3 Wochen, dann kochen'],

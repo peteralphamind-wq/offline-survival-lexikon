@@ -1,6 +1,5 @@
 // Artikel für das Kapitel «jagd». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
-// Rechtssatz: steht in jedem Artikel als letzter Punkt von `achtung`.
-const NOT = 'Früher waren Jagen, Fischen und Fallenstellen nur mit Berechtigung erlaubt (siehe «Früheres Recht»); dieser Text ist für die Zeit, in der du dich selbst versorgen musst.';
+// Der Rechtshinweis steht einmal im Kapitelkopf der App und in «Fallenrecht und Ethik», nicht in jedem Artikel.
 
 export default {
   'fallenarten-nach-tier': {
@@ -19,37 +18,38 @@ export default {
             ['Fische', 'Reuse, Legeleine (siehe «Fischen»)', 'Bach, Seeufer', 'gut'],
             ['Krebse', 'Reuse mit Köder (siehe «Fischen»)', 'Bach, Weiher, nachts', 'gut, wo es sie hat'],
             ['Hase', 'Schlinge am Wechsel', 'Hecken, Waldrand, Feld', 'mittel bis schwach'],
-            ['Tauben, Krähen', 'Kastenfalle, Stülpkorb', 'Felder, Höfe, Plätze', 'mittel'],
-            ['Marder, Fuchs', 'Kastenfalle', 'Scheunen, Bachläufe', 'schwach, sehr schlau'],
+            ['Tauben, Krähen', 'Stülpkorb', 'Felder, Höfe, Plätze', 'mittel'],
+            ['Ratte, Marder, Fuchs', 'Kastenfalle', 'Scheunen, Bachläufe', 'Ratte gut; Marder und Fuchs schwach, sehr schlau'],
             ['Reh, Hirsch, Wildschwein', 'keine Falle', 'siehe eigene Artikel', 'schwer'],
           ],
         },
       },
       {
         titel: 'Die Kastenfalle zuerst',
-        text: 'Eine Kastenfalle ist eine Kiste oder ein Drahtkäfig mit Falltür: Das Tier geht zum Köder, tritt auf ein Brettchen oder zieht an einer Schnur, die Tür fällt zu. Sie fängt lebend und unverletzt. Das ist ihr grosser Vorteil: Eine Katze, einen Igel, ein Eichhörnchen oder ein anderes Tier von der Liste unten lässt du einfach wieder laufen. Wenn du Bretter, Draht oder eine alte Kiste hast, bau immer zuerst diese.',
+        text: 'Eine Kastenfalle ist eine Kiste oder ein Drahtkäfig mit Falltür: Das Tier geht zum Köder und zieht daran, die Tür fällt zu. Sie fängt lebend und unverletzt. Das ist ihr grosser Vorteil: Eine Katze, einen Igel, ein Eichhörnchen oder ein anderes Tier von der Liste unten lässt du einfach wieder laufen. Wenn du Bretter, Draht oder eine alte Kiste hast, bau immer zuerst diese.',
       },
       {
         titel: 'Kastenfalle bauen',
         text: 'Du brauchst Bretter, etwa so dick wie dein Daumen breit (aus Kisten, Paletten, Schranktüren), Nägel oder Draht, eine Schnur, zwei Stäbe und ein Stück Gitter. Die Masse sind Richtwerte: Das Tier soll ganz hineinpassen, sich aber nicht umdrehen und Anlauf nehmen können.',
         schritte: [
-          'Tunnel: Nagle Boden, zwei Seiten und Dach zu einer langen Röhre zusammen (Masse in der Tabelle). Innen bleibt alles glatt, kein Nagel steht vor.',
+          'Tunnel: Nagle Boden, zwei Seiten und Dach zu einer langen Röhre zusammen (Masse in der Tabelle). Das Dach ist vorne vier Finger breit kürzer als Boden und Seiten: In dieser Lücke läuft später die Tür. Innen bleibt alles glatt, kein Nagel steht vor.',
           'Rückwand: Verschliess das hintere Ende mit Drahtgitter oder mit Stäben, einen Finger breit auseinander. Das Tier sieht hindurch, hält die Kiste für einen Durchgang und geht eher hinein als in ein dunkles Loch.',
-          'Führung: Nagle vorne an beide Seitenwände je zwei senkrechte Leisten, mit einem Spalt dazwischen, der etwas breiter ist als ein Brett dick. Die Leisten ragen eine Türhöhe über das Dach hinaus.',
-          'Falltür: ein Brett, zwei Finger breiter als die Öffnung. Es läuft im Spalt und muss von selbst hinunterfallen, ohne zu klemmen. Schleif die Kanten ab, bis es das zehnmal hintereinander tut.',
+          'Führung: Du brauchst vier fingerdicke Leisten, jede so lang wie die Kiste hoch ist und eine Türhöhe dazu. Nagle sie senkrecht innen an die Seitenwände, zwei links, zwei rechts: die vordere bündig mit der Vorderkante, die hintere dicht vor der Dachkante. Dazwischen bleibt ein Spalt, etwas breiter als ein Brett dick. Die Leisten stehen unten auf dem Boden und ragen oben über die Kiste hinaus (Vorderansicht im Bild).',
+          'Falltür: ein Brett, knapp so breit wie die Kiste innen und eine Handbreit höher. Es steckt von oben im Spalt zwischen den Leisten, links und rechts bleibt Luft wie ein Messerrücken dick. Unten steht es auf dem Boden und verschliesst die ganze Öffnung. Es muss von selbst hinunterfallen, ohne zu klemmen. Schleif die Kanten ab, bis es das zehnmal hintereinander tut.',
           'Loch: Schneid oder bohr eine Handbreit vor der Rückwand ein Loch ins Dach, so weit wie zwei Finger nebeneinander.',
           'Stütze und Hebel: Befestige in der Mitte auf dem Dach eine handhohe Astgabel oder einen Klotz mit Kerbe. Leg einen geraden Stab hinein, der von der Tür bis über das Loch reicht. Er wippt wie eine Schaukel.',
           'Tür anhängen: Bind die Tür mit einer kurzen Schnur ans vordere Hebelende. Liegt der Hebel waagrecht, steht die Öffnung ganz frei.',
           'Stellholz: Schnitz in einen fingerdicken, gut handlangen Stab zwei Finger breit unter dem oberen Ende eine Kerbe. Bind das obere Ende mit einer Schnur ans hintere Hebelende und steck den Stab von oben durchs Loch. Die Kerbe hakt unter der Dachkante ein, das Gewicht der Tür zieht sie fest. Unten ans Stellholz bindest du den Köder.',
           'Probe: Tipp das Stellholz von vorne mit einem langen Stock an. Die Kerbe muss bei leichtem Druck abrutschen, das Stellholz schnellt nach oben, die Tür fällt. Hält es zu fest, mach die Kerbe flacher.',
           'Beschwer die Tür oben mit einem angebundenen Stein, sonst hebt ein Marder sie mit der Nase wieder hoch. Stell die Falle eben hin, mit der Öffnung zum Wechsel oder längs an eine Mauer, und deck sie mit ein paar Ästen ab.',
+          'Vor dem ersten Fang lesen: Wie du das Tier aus der Kiste holst und tötest, ohne gebissen zu werden, steht in «Fallen kontrollieren» unter «Schnell und sicher töten».',
         ],
         tabelle: {
           kopf: ['Tier', 'Länge innen', 'Breite und Höhe'],
           zeilen: [
             ['Ratte', '50 cm (vom Ellbogen bis zu den Fingerspitzen)', '12 × 12 cm (eine Faust mit Daumen breit)'],
             ['Marder', '80 bis 100 cm (ein grosser Schritt)', '20 × 20 cm (eine gespreizte Hand)'],
-            ['Taube, Krähe', '80 cm', '30 × 30 cm, statt Brettern geht ein Rahmen mit Gitter'],
+            ['Tauben, Krähen', 'keine Kastenfalle', 'Vögel picken am Boden und ziehen nicht am Köder: Nimm den Stülpkorb'],
           ],
         },
       },
@@ -81,7 +81,6 @@ export default {
     achtung: [
       'Bau nichts, was einen Menschen, ein Kind oder einen Hund verletzen kann: keine Gruben, keine Spiesse, keine schweren Schlagfallen, nichts auf Wegen.',
       'Stell nur so viele Fallen, wie du morgens und abends sicher kontrollieren kannst.',
-      NOT,
     ],
     tipp: 'Die beste Falle im Notfall ist oft die langweiligste: ein Eimer im Vorratsraum. Mäuse kommen von selbst zu dir, dem Hasen musst du nachlaufen.',
     stichworte: ['Tiere fangen', 'Lebendfalle', 'Kistenfalle', 'Falle bauen', 'Marder', 'Ratten', 'Tauben fangen', 'Vogelfalle', 'Fleisch', 'Hunger'],
@@ -89,7 +88,7 @@ export default {
 
   'schlingen-und-drueckfallen': {
     kurz: 'Schlinge und Drückfalle sind die zwei einfachsten Fallen aus dem Survival-Handbuch. Beide funktionieren nur sauber gebaut, und beide können Tiere quälen, wenn du pfuschst.',
-    brauchst: ['Dünner Draht (Blumendraht, Litze aus einem Kabel) oder feste Schnur', 'Messer', 'Flacher, schwerer Stein', 'Drei gerade Stöcke, fingerdick', 'Köder'],
+    brauchst: ['Dünner Draht (Blumendraht, Litze aus einem Kabel), eine gute Armlänge pro Schlinge, doppelt genommen', 'Messer', 'Flacher, schwerer Stein', 'Drei gerade Stöcke, fingerdick', 'Köder'],
     abschnitte: [
       {
         titel: 'Was sie tun',
@@ -99,8 +98,10 @@ export default {
         titel: 'Schlinge für Hasen',
         schritte: [
           'Such einen Wechsel: einen schmalen, ausgetretenen Pfad durch Gras oder unter einer Hecke, mit frischen Kotkugeln.',
+          'Draht: Dünner Draht reisst, wenn ein Hase daran zerrt. Nimm ihn doppelt und verdrill die zwei Stränge fest miteinander, etwa eine gute Armlänge.',
           'Dreh am Drahtende eine kleine Öse, so gross wie ein Bleistift dick ist. Zieh das andere Ende durch. Die Schlaufe muss von selbst leicht zugehen.',
-          'Mach die Schlaufe etwa faustgross. Die Unterkante hängt vier Finger breit über dem Boden.',
+          'Feldhase: Mach die Schlaufe so weit, wie deine Hand lang ist (15 bis 18 cm). Die Unterkante hängt eine Faust mit aufgestelltem Daumen über dem Boden (rund 15 cm). Der Hase trägt den Kopf hoch: Eine kleinere, tiefere Schlaufe stösst er weg, oder sie fasst nur einen Lauf, und das Tier quält sich.',
+          'Wildkaninchen (kleiner, graubraun, lebt in Erdbauen, bei uns nur stellenweise): Schlaufe faustgross, Unterkante vier Finger breit über dem Boden.',
           'Binde das freie Ende an einen festen Pflock oder einen Stamm, mindestens daumendick. Ein gefangenes Tier zieht mit aller Kraft.',
           'Stütz die Schlaufe mit einem kleinen, gegabelten Zweig, damit sie offen und quer zum Pfad steht.',
           'Steck links und rechts ein paar Zweige, damit das Tier nicht daneben vorbeiläuft.',
@@ -120,7 +121,7 @@ export default {
       },
       {
         titel: 'Einfacher: die Eimerfalle',
-        text: 'Für Mäuse und Ratten brauchst du nichts zu schnitzen. Stell einen glatten Eimer hin, leg ein Brett als Rampe an den Rand und spann einen Draht quer über die Öffnung, auf dem eine leere Dose oder Flasche frei dreht. Der Eimer soll mindestens knietief sein, sonst springt eine Ratte wieder hinaus. Köder auf die Dose schmieren (Fett, Nussmus, zerdrückte Körner). Das Tier läuft über das Brett hinaus auf die Dose, die Dose dreht, es fällt hinein. Kontrollier auch diese Falle morgens und abends und füll kein Wasser ein: Ertrinken ist ein langsamer Tod. Stülp zum Töten einen Sack über den Eimer, kipp das Tier hinein und schlag es im Sack mit dem Knüppel auf den Kopf (siehe «Fallen kontrollieren»). Ratten nie mit der blossen Hand greifen.',
+        text: 'Für Mäuse und Ratten brauchst du nichts zu schnitzen. Stell einen glatten Eimer hin, leg ein Brett als Rampe an den Rand und spann einen Draht quer über die Öffnung, auf dem eine leere Dose oder Flasche frei dreht. Der Eimer soll mindestens knietief sein, sonst springt eine Ratte wieder hinaus. Köder auf die Dose schmieren (Fett, Nussmus, zerdrückte Körner). Das Tier läuft über das Brett hinaus auf die Dose, die Dose dreht, es fällt hinein. Kontrollier auch diese Falle morgens und abends und füll kein Wasser ein: Ertrinken ist ein langsamer Tod. Stülp zum Töten einen Sack über den Eimer, kipp das Tier hinein und schlag es im Sack mit dem Knüppel auf den Kopf (siehe «Fallen kontrollieren»). Ratten nie mit der blossen Hand greifen: Sie beissen, und ihr Urin überträgt Krankheiten. Wasch dir nach dem Leeren die Hände und spül den Eimer aus.',
       },
     ],
     achtung: [
@@ -128,7 +129,6 @@ export default {
       'Eine Schlinge ohne Kontrolle morgens und abends ist Tierquälerei. Wenn du nicht hingehen kannst, bau sie ab.',
       'Finger und Kopf nie unter den Stein. Stell die Drückfalle immer von der Seite und halt den Stein mit einer Hand, bis alles steht.',
       'Keine grossen Schlagfallen und keine Schlingen auf Kopfhöhe oder an federnden Bäumen, wo Menschen durchgehen.',
-      NOT,
     ],
     tipp: 'Die Vierer-Stütze sieht einfach aus und fällt dir beim ersten Mal zwanzigmal zusammen. Üb sie zu Hause mit einem Brett statt einem Stein. Das ist harmlos und ziemlich gut gegen Hochmut.',
     stichworte: ['Drahtschlinge', 'Hasen fangen', 'Mäuse fangen', 'Mausefalle', 'Rattenfalle', 'Steinfalle', 'Falle bauen', 'Kabel', 'Mäuse im Vorrat'],
@@ -181,7 +181,6 @@ export default {
       'Fleisch- und Fischköder locken auch Katzen, Hunde und Füchse an. In der Nähe von Häusern nur Körner oder Nüsse nehmen, und nur in einer Kastenfalle.',
       'Verbrauch keinen Köder, den du selbst dringender brauchst. Eine Handvoll Nüsse im Magen ist sicher, die Beute nicht.',
       'Nie Gift als Köder. Du vergiftest das Fleisch, andere Tiere und am Ende vielleicht dich.',
-      NOT,
     ],
     tipp: 'Innereien von deinem ersten Fisch sind der Köder für die Krebsreuse, und die Krebsschalen der Köder für die nächste. Wer nichts wegwirft, muss weniger suchen.',
     stichworte: ['Lockmittel', 'anlocken', 'Köder für Mäuse', 'Köder für Fische', 'Würmer', 'Geruch', 'Witterung', 'was fressen Tiere'],
@@ -231,7 +230,6 @@ export default {
       'Tarnung gilt für Tiere, nicht für Menschen. Stell nie an Wegen, Brunnen, Höfen oder dort, wo Leute Holz und Beeren holen. Sag allen in deiner Gruppe, wo die Fallen stehen.',
       'Eine Falle, die du nicht wiederfindest, fängt weiter. Darum zählen, markieren und beim Weggehen alle abbauen.',
       'Keine Fallen in der Nähe von Häusern, wo Katzen und Hunde unterwegs sind, ausser Kastenfallen.',
-      NOT,
     ],
     tipp: 'Setz dich vor dem Stellen eine Stunde in der Dämmerung still an den Waldrand. Was du dabei über die Wege der Tiere lernst, ersetzt drei Tage Herumprobieren.',
     stichworte: ['Wildwechsel', 'Tierspuren', 'Kot', 'Losung', 'wo Falle hinstellen', 'Standort', 'verstecken', 'Fährte'],
@@ -247,12 +245,13 @@ export default {
       'Lebt das Tier, töte es sofort. Nicht erst die anderen Fallen ansehen.',
       'Prüf, ob es wirklich tot ist (siehe unten).',
       'Stell die Falle neu oder bau sie ab, wenn du genug hast.',
-      'Nimm das Tier noch am Platz oder gleich im Lager aus und kühl das Fleisch.',
+      'Nimm das Tier noch am Platz oder gleich im Lager aus und kühl das Fleisch. Hase wie Kaninchen, Vögel wie Huhn: siehe «Schlachtung Schritt für Schritt». Beim Hasen muss die Gallenblase weg, das grüne Bläschen an der Leber: unverletzt abschneiden.',
     ],
     abschnitte: [
       {
         titel: 'Schnell und sicher töten',
         punkte: [
+          'Aus der Kastenfalle: Greif nie hinein, und schlag nicht, solange das Tier im Tunnel sitzt. Stülp einen festen Sack (Jute, dicker Stoff) über das Türende samt Leisten und bind ihn hinter der Tür straff um die Kiste. Fass die Tür durch den Stoff und zieh sie hoch. Treib das Tier mit einem Stock von hinten durchs Gitter in den Sack. Dreh den Sack hinter dem Tier zu, zieh ihn ab, leg ihn auf den Boden, drück das Tier mit dem Fuss oder einem Brett fest und schlag es mit dem Knüppel auf den Kopf. Dann Halsschnitt.',
           'Kleine Säugetiere (Ratte, Hase): ein harter, entschlossener Schlag mit dem Knüppel auf den Hinterkopf, gleich hinter den Ohren. Danach sofort die Halsadern durchschneiden und ausbluten lassen.',
           'Vögel: Schlag auf den Hinterkopf, dann Kopf abtrennen oder Hals durchschneiden.',
           'Fische: kräftiger Schlag auf den Kopf knapp hinter den Augen, dann die Kiemen durchschneiden und ausbluten lassen. Die Handgriffe mit Bild stehen in «Fischen».',
@@ -276,18 +275,18 @@ export default {
           'Nimm nichts, was schon tot und aufgebläht in der Falle lag, stinkt oder von Maden besetzt ist.',
           'Schau die Leber an: Sie soll glatt und gleichmässig dunkelrot sein. Weisse oder gelbe Punkte und Knoten, vergrösserte Milz oder Eiter heissen: nicht essen, vergraben.',
           'Ein Tier, das sich schon vor dem Fang krank, zahm oder torkelnd verhalten hat, nicht essen.',
-          'Fass Wild mit Handschuhen oder einem Tuch an, vor allem Hasen und Nager (Hasenpest) und den Fuchs, an dessen Fell Eier des Fuchsbandwurms kleben können. Wasch danach Hände und Messer.',
+          'Fass Wild mit Handschuhen oder einem Tuch an, vor allem Hasen und Nager (Hasenpest), Ratten (ihr Urin überträgt Krankheiten, die durch kleinste Hautrisse eindringen) und den Fuchs, an dessen Fell Eier des Fuchsbandwurms kleben können. Wasch danach Hände und Messer.',
           'Alles Fleisch ganz durchgaren, bis es innen nirgends mehr rosa ist. Das gilt besonders für Ratten, Fuchs, Dachs und Wildschwein, die Trichinen (winzige Würmer im Muskel) tragen können.',
         ],
       },
       {
         titel: 'Lagern ohne Strom',
-        text: 'Wild sofort ausnehmen und im Schatten hängend auskühlen lassen, ein warmer Tierkörper im Rucksack verdirbt in Stunden. Fang nur, was du in ein, zwei Tagen isst oder haltbar machen kannst. Wie es geht, steht in «Trockenfleisch und Biltong», «Salzen» und «Räuchern». Wie du 4 und 7 Grad ohne Thermometer erkennst, steht in «Temperatur schätzen ohne Thermometer»: Unter 4 Grad siehst du deinen Atem deutlich und die Finger werden nach kurzer Zeit klamm.',
+        text: 'Wild sofort ausnehmen und im Schatten hängend auskühlen lassen, ein warmer Tierkörper im Rucksack verdirbt in Stunden. Fang nur, was du in ein, zwei Tagen isst oder haltbar machen kannst. Wie es geht, steht in «Trockenfleisch und Biltong», «Salzen» und «Räuchern». So kalt wie 4 Grad ist es ohne Kühlschrank nur, wenn draussen am Morgen Reif oder Eis liegt. In allen anderen Wochen gilt die Zeile «Wärmer als 7 Grad». Die Probe mit der Kellerflasche steht in «Temperatur schätzen ohne Thermometer».',
         tabelle: {
           kopf: ['Methode', 'So geht es', 'Hält etwa'],
           zeilen: [
             ['Lebend in der Kastenfalle', 'erst töten, wenn du das Fleisch brauchst, höchstens bis zur nächsten Runde', 'Stunden'],
-            ['Frisch, ausgenommen', 'hängend, luftig, vor Fliegen geschützt, Kleinwild und Vögel höchstens 4 Grad', '1 bis 2 Tage'],
+            ['Frisch, ausgenommen', 'hängend, luftig, vor Fliegen geschützt, Kleinwild und Vögel höchstens 4 Grad: nur wenn morgens Reif oder Eis liegt', '1 bis 2 Tage'],
             ['Wärmer als 7 Grad', 'am gleichen Tag durchgaren', 'nur Stunden'],
             ['Durchgegart, als Eintopf', 'zugedeckt am kühlsten Platz, morgens und abends aufkochen', '2 bis 3 Tage'],
             ['Getrocknet', 'nur mageres Fleisch von Pflanzenfressern (Hase, Reh), vorher durchgaren', '1 bis 2 Monate, wenn knochentrocken'],
@@ -304,7 +303,6 @@ export default {
       'Ein gefangenes Tier beisst und kratzt aus Todesangst. Nie mit blosser Hand greifen. Bisswunden sofort gründlich auswaschen und offen lassen, sie entzünden sich leicht (siehe «Wunden und Blutungen»). Was du bei Rötung, Schwellung oder Fieber tust, steht in «Fieber und Entzündung».',
       'Kannst du die Runde nicht mehr zweimal täglich gehen, bau die Fallen ab. Kein Tier soll in einer vergessenen Falle sterben.',
       'Nur von magerem Fleisch (Hase, Kaninchen) kannst du nicht leben. Ohne Fett oder Kohlenhydrate dazu wirst du nach Tagen krank: Durchfall, Übelkeit, Schwäche. Iss Hirn, Leber und Fett mit und such Pflanzenkost dazu.',
-      NOT,
     ],
     tipp: 'Leg die Fallenrunde so, dass sie am Wasser und an deinen Sammelplätzen vorbeiführt. Dann kommst du nie mit leeren Händen heim, auch wenn alle Fallen leer sind.',
     stichworte: ['Tier töten', 'erlösen', 'Fang', 'Fallenrunde', 'Fleisch essbar', 'krankes Tier', 'ausnehmen', 'Biss', 'wie lange haltbar'],
@@ -359,7 +357,6 @@ export default {
       'Süsswasserfisch und Krebse immer ganz durchgaren, nie roh essen. Sie können Bandwürmer und andere Parasiten tragen.',
       'Schau, was hinter deinem Ziel ist. Ein Stein aus der Schleuder fliegt weit über hundert Schritte.',
       'Ins Wasser nur dort, wo du stehen kannst und die Strömung dich nicht mitnimmt. Kaltes Wasser nimmt dir in Minuten die Kraft.',
-      NOT,
     ],
     tipp: 'Fische beissen, wenn du gerade etwas anderes machst. Leg die Reuse, bevor du Holz sammelst, und schau nach, wenn das Feuer brennt.',
     stichworte: ['ohne Waffe', 'Steinschleuder', 'Zwille', 'Fleisch beschaffen', 'jagen', 'Vögel', 'Pirsch', 'angeln', 'Hunger'],
@@ -370,7 +367,7 @@ export default {
     abschnitte: [
       {
         titel: 'Was gilt',
-        text: 'Was früher rechtlich galt, steht in «Schweiz: Jagdrecht und Fallen». Hier geht es um das, was auch dann gilt, wenn niemand mehr kontrolliert: kein unnötiges Leiden, nichts verschwenden, den Bestand schonen und nichts bauen, was Menschen gefährdet. Niemand setzt das durch ausser dir und deiner Gruppe.',
+        text: 'Früher waren Jagen, Fischen und Fallenstellen nur mit Berechtigung erlaubt. Was damals galt, steht im Kapitel «Früheres Recht» unter «Schweiz: Jagdrecht und Fallen». Dieses Kapitel ist für die Zeit, in der du dich selbst versorgen musst. Hier geht es um das, was auch dann gilt, wenn niemand mehr kontrolliert: kein unnötiges Leiden, nichts verschwenden, den Bestand schonen und nichts bauen, was Menschen gefährdet. Niemand setzt das durch ausser dir und deiner Gruppe.',
       },
       {
         titel: 'Vorher ehrlich fragen',
@@ -401,7 +398,6 @@ export default {
     achtung: [
       'Wer mehr fängt, als nachwächst, hat nächstes Jahr nichts mehr. Sprecht mit den Nachbargruppen ab, wer wo Fallen stellt, und lasst ein Gebiet ruhen, wenn die Fänge zurückgehen.',
       'Findest du ein schwer verletztes Wildtier, das nicht mehr fliehen kann: Erlöse es rasch (siehe «Fallen kontrollieren») und prüf das Fleisch wie dort beschrieben.',
-      NOT,
     ],
     tipp: 'Alte Jäger sagen: Das Tier hat dir nichts geschuldet. Wer das im Kopf hat, baut sorgfältiger, kontrolliert pünktlicher und wirft nichts weg.',
     stichworte: ['Tierschutz', 'Tier leiden', 'Schonzeit', 'Muttertiere', 'darf ich', 'Gewissen', 'Regeln', 'überjagen'],
@@ -441,8 +437,11 @@ export default {
         titel: 'Schnur und Haken selber machen',
         punkte: [
           'Schnur: Angelschnur findest du in Kellern, Garagen und Bootshäusern. Sonst Zahnseide, starker Nähfaden, einzelne Fäden aus einer aufgedrehten Schnur. Wie du aus Brennnesseln Schnur drehst, steht in «Schnur, Seil und Körbe». Zwei bis fünf Meter an einer Rute aus Hasel reichen.',
-          'Haken aus Nadel oder Draht: Halt eine Sicherheitsnadel, Nähnadel oder ein Stück Stahldraht in die Flamme, bis sie rot glüht, sonst bricht sie. Bieg die Spitze um einen Nagel zu einem engen U. Das andere Ende biegst du zu einer kleinen Öse. Für Forelle und Egli ist der Bogen so weit wie dein kleiner Fingernagel breit.',
-          'Dornhaken: Schneid von Weissdorn oder Schwarzdorn ein Zweigstück, zwei Finger breit, an dem ein starker Dorn schräg absteht. Kerb das Zweigstück oben ein und bind die Schnur dort fest.',
+          'Haken aus Nadel oder Draht: Sicherheitsnadel und Draht biegst du kalt. Bieg die Spitze um einen Nagel zu einem engen U, das andere Ende zu einer kleinen Öse. Für Forelle und Egli ist der Bogen so weit wie dein kleiner Fingernagel breit.',
+          'Nähnadel: Sie ist hart und bricht beim Biegen. Halt sie in die Flamme, bis sie rot glüht, lass sie langsam abkühlen und bieg sie dann. So bleibt sie aber weich und biegt sich am ersten rechten Fisch auf. Darum härten: den fertigen Haken nochmals rot glühend machen und sofort ins Wasser tauchen.',
+          'Probe für jeden Haken: Häng ihn an einen Ast und zieh kräftig an der Schnur. Biegt er sich auf, härte ihn nochmals. Bricht er, war er zu spröd: Den nächsten ziehst du nach dem Härten noch einmal kurz durch die Flamme, ohne dass er glüht.',
+          'Knoten an der Öse: Schnurende durch die Öse stecken, fünfmal um die Schnur wickeln, das Ende zurück durch die kleine Schlaufe direkt an der Öse führen, mit Spucke nass machen und langsam festziehen. Kurz abschneiden.',
+          'Dornhaken: Schneid von Weissdorn oder Schwarzdorn ein Zweigstück, zwei Finger breit, an dem ein starker Dorn schräg absteht. Kerb das Zweigstück oben rundum ein, wickle die Schnur dreimal straff in die Kerbe und sichere sie mit zwei halben Schlägen (siehe «Seile und Bindungen»).',
           'Knebelhaken: ein beidseitig spitzes Stäbchen aus Hartholz oder Knochen, kürzer als ein Streichholz, in der Mitte angebunden (Bild in «Jagd ohne Gewehr»). Der Fisch muss ihn schlucken, also warte nach dem Biss, bis du langsam auf zehn gezählt hast.',
           'Selbst gemachte Haken haben keinen Widerhaken. Halt die Schnur nach dem Biss immer straff und zieh den Fisch in einem Zug ans Ufer.',
           'Gewicht und Schwimmer: Ein kleiner Stein oder eine Schraubenmutter, eine Handbreit über dem Haken angebunden, bringt den Köder zum Grund. Ein Stück Kork, Rinde oder ein trockenes Hölzchen an der Schnur zeigt dir den Biss: Es zuckt und taucht ab.',
@@ -463,13 +462,13 @@ export default {
       },
       {
         titel: 'Reuse aus Weidenruten',
-        text: 'Die Reuse ist ein langer Korb mit einem Trichter im Eingang. Einmal gebaut, fängt sie jede Nacht. Du brauchst rund 30 gerade, frisch geschnittene Ruten von Weide oder Hasel, bleistiftdick und so lang wie dein Arm mit einer Handlänge dazu, 15 dünnere, unterarmlange für den Trichter, vier dickere für die Reifen und Schnur, Bast oder Draht zum Binden. Die Masse sind bewährte Richtwerte.',
+        text: 'Die Reuse ist ein langer Korb mit einem Trichter im Eingang. Einmal gebaut, fängt sie jede Nacht. Du brauchst rund 30 gerade, frisch geschnittene Ruten von Weide oder Hasel, bleistiftdick und so lang wie dein Arm mit einer Handlänge dazu, nochmals rund 30 dünnere, unterarmlange für den Trichter, vier dickere für die Reifen und Schnur, Bast oder Draht zum Binden. Die Masse sind bewährte Richtwerte.',
         schritte: [
           'Bieg vier Reifen und bind die Enden überlappt zusammen: zwei grosse (30 cm, vom Ellbogen bis zum Handgelenk), einen mittleren (20 cm, eine gespreizte Hand) und einen kleinen (10 cm, eine Faust breit).',
           'Bind die 30 langen Ruten rundum aussen an einen grossen Reifen, das dicke Ende vorn, eine Fingerbreite Abstand. Durch die Lücken entwischen die ganz Kleinen, und das ist gut so.',
           'Schieb den mittleren Reifen bis zur halben Länge hinein und bind jede Rute daran fest. Den kleinen Reifen bindest du zwei Handbreit vor den Spitzen ein. Der Korb wird nach hinten enger.',
           'Fass die Spitzen hinten zusammen und bind sie mit einer Schnur zu, die du wieder lösen kannst. Hier leerst du die Reuse.',
-          'Trichter: Bind die 15 dünnen Ruten mit dem dicken Ende rundum an den zweiten grossen Reifen. Zieh die Spitzen mit einer Schnur zusammen, bis ein Loch bleibt, durch das deine Faust knapp passt. Die Spitzen bleiben frei und federn: Hinein drückt der Fisch sie auseinander, zurück stechen sie ihm entgegen.',
+          'Trichter: Bind die 30 dünnen Ruten mit dem dicken Ende rundum an den zweiten grossen Reifen, eine Fingerbreite Abstand wie beim Korb. Mit weniger Ruten klaffen am Reifen Lücken, durch die ein handlanger Fisch wieder hinausschwimmt. Hast du zu wenige, flicht vom Reifen bis zur halben Trichterlänge Schnur oder ganz dünne Ruten rundum ein, abwechselnd vor und hinter den Ruten durch, Runde um Runde mit einer Fingerbreite Abstand. Nirgends darf mehr als ein Finger breit offen bleiben. Zieh die Spitzen mit einer Schnur zusammen, bis ein Loch bleibt, durch das deine Faust knapp passt. Die Spitzen bleiben frei und federn: Hinein drückt der Fisch sie auseinander, zurück stechen sie ihm entgegen.',
           'Steck den Trichter mit den Spitzen voran in den Korb und bind Reifen an Reifen.',
           'Leg einen Stein und den Köder hinein: zerdrückte Schnecken, Würmer, Fischinnereien, in einen Lappen gebunden, damit sie nicht wegschwimmen.',
           'Leg die Reuse an den Grund, wo Fische durchmüssen: in eine Rinne zwischen Steinen, unter ein unterspültes Ufer, vor den Schilfrand. Im Bach zeigt die Öffnung bachabwärts, der Geruch des Köders zieht die Fische von unten heran. Bind sie am Ufer an und leg links und rechts Steine als Leitwand.',
@@ -505,7 +504,8 @@ export default {
           'Meide Einläufe und Ausläufe, Schilf, Stege, Stellen über Quellen und dunkle, nasse Flecken. Dort ist das Eis dünn. Bei Tauwetter und im Frühling gehst du nicht mehr drauf, auch wenn es dick aussieht.',
           'Trag eine drei Schritte lange Stange quer vor dem Bauch und zwei grosse Nägel an einer Schnur um den Hals. Brichst du ein, bleibt die Stange auf dem Eis liegen, und mit den Nägeln ziehst du dich heraus.',
           'Knackt es oder läuft Wasser aufs Eis: sofort flach hinlegen und auf dem Bauch in der eigenen Spur zurückkriechen.',
-          'Eingebrochen: Dreh dich zu der Seite, von der du gekommen bist, dort hat das Eis getragen. Arme weit aufs Eis, mit den Beinen kräftig strampeln, bis du waagrecht liegst, dann bäuchlings hinausziehen und wegrollen, nicht aufstehen. Am Ufer sofort ans Feuer und in trockene Kleider (siehe «Lawinen, Eis und Wasser» und «Kälte, Hitze und Bisse»).',
+          'Eingebrochen: Dreh dich zu der Seite, von der du gekommen bist, dort hat das Eis getragen. Arme weit aufs Eis, mit den Beinen kräftig strampeln, bis du waagrecht liegst, dann bäuchlings hinausziehen und wegrollen, nicht aufstehen (siehe «Lawinen, Eis und Wasser»).',
+          'Aufwärmen danach: Zittert die Person und ist klar im Kopf, dann nasse Kleider aus, trocken einpacken, ans Feuer, warm und süss trinken. Zittert sie nicht mehr und ist benommen: flach lagern, kaum bewegen, nicht ans heisse Feuer, einpacken und langsam am Rumpf wärmen (siehe «Kälte, Hitze und Bisse»).',
           'Fischen: Schlag mit dem Beil ein Loch, höchstens zwei Hände breit. Lass einen kleinen Haken mit Wurm oder Made bis zum Grund, heb ihn eine Handbreit an und zupf alle paar Atemzüge leicht daran. Egli stehen im Winter im Schwarm: Beisst nach einer Viertelstunde nichts, hack zwanzig Schritte weiter ein neues Loch.',
           'Steck beim Weggehen einen Ast ins Loch, damit niemand hineintritt.',
         ],
@@ -569,7 +569,6 @@ export default {
       'Aufs Eis nie allein, nie auf Flüssen und nie unter 15 cm klarem Eis. Wer einbricht und nicht in wenigen Minuten herauskommt, ertrinkt.',
       'Stacheln von Egli und die Zähne des Hechts machen tiefe, schmutzige Stiche. Fass den Egli von vorn nach hinten über den Rücken, so legen sich die Stacheln an, und greif dem Hecht nie ins Maul. Stiche auswaschen (siehe «Wunden und Blutungen»).',
       'Fisch, der riecht oder dessen Fleisch weich ist, rettet auch Kochen nicht. Im Zweifel ist er Köder.',
-      NOT,
     ],
     tipp: 'Der Anfänger fischt dort, wo es schön ist. Der Fisch steht dort, wo es mühsam ist: unter dem Brombeergestrüpp, hinter dem glitschigen Stein, im Schatten der Brücke. Geh dahin.',
     stichworte: ['angeln', 'Fisch fangen', 'Angel', 'Forelle', 'Egli', 'Hecht', 'Fisch ausnehmen', 'Fischfalle', 'Netz', 'Hunger'],

@@ -35,6 +35,7 @@ export default {
         punkte: [
           "Grundfutter sind Körner (Weizen, Gerste, Mais, siehe «Getreide») plus Eiweiss: Würmer, Insekten, Schnecken, Molke, Quark, gekochte Erbsen. Nur Körner gibt wenig Eier.",
           "Dazu Grünes, Rüstabfälle vom Gemüse, gekochte Kartoffeln. Im Auslauf holen sie sich im Sommer einen guten Teil selber.",
+          "Erster Winter ohne eigenes Korn: Such in Höfen, Mühlen und Futterkammern nach Säcken mit Hühnerfutter, Weizen, Gerste oder Mais und lagere sie trocken und mäusesicher (siehe «Das erste Jahr: Essen vor der ersten Ernte»). Ein Huhn braucht 40 bis 45 kg Korn im Jahr, mit grossem Auslauf etwa halb so viel. Ein Sack von 25 kg trägt also ein Huhn durch den Winter. Gekochte Kartoffeln, Rüstabfälle, Molke und Quark strecken das Korn. Hennen, die der Vorrat nicht trägt, schlachtest du im Spätherbst, die ältesten zuerst.",
           "Kalk frei anbieten, sonst werden die Schalen dünn. Eigene Eierschalen trocknen und fein zerdrücken, damit sie nicht mehr nach Ei aussehen. Dazu zerstossene Schneckenhäuser, Muschelschalen oder Gartenkalk aus einem alten Sack.",
           "Hühner brauchen kleine Steinchen zum Mahlen im Magen. Im Auslauf finden sie die selber, im Stall gibst du groben Sand.",
           "Wasser jeden Tag frisch. Im Winter zweimal täglich lauwarmes Wasser bringen, weil es gefriert.",
@@ -76,7 +77,7 @@ export default {
             ["Eier in Sommerwärme", "schattigster Platz, täglich einsammeln", "1 bis 2 Wochen (Erfahrungswert)"],
             ["Eier mit Riss oder viel Kot", "nicht lagern, durchgaren", "am gleichen Tag"],
             ["Eier in Kalkwasser", "im Frühling für den Winter einlegen, Rezept im nächsten Abschnitt", "6 bis 8 Monate (Erfahrungswert), nur durchgegart essen"],
-            ["Fleisch", "Huhn leben lassen, bis du es brauchst. Geschlachtet bei höchstens 4 Grad", "1 bis 2 Tage, wärmer nur Stunden"],
+            ["Fleisch", "Huhn leben lassen, bis du es brauchst. Geschlachtet bei höchstens 4 Grad", "1 bis 2 Tage, wärmer am selben Tag durchgaren"],
           ],
         },
       },
@@ -105,7 +106,7 @@ export default {
       "Keine verschimmelten Reste füttern und nichts mit rohem Fleisch. Grüne oder rohe Kartoffelschalen und Kartoffelkeime sind für Hühner giftig.",
     ],
     tipp: "Gewöhn sie von Anfang an an ein Geräusch beim Füttern, zum Beispiel Körner in einer Blechdose schütteln. Dann kommen sie abends von selbst angerannt und du musst nie ein Huhn durchs Gebüsch jagen.",
-    stichworte: ["Eier","Huhn","Henne","Hahn","Küken","Hühnerstall","Eier lagern","Eier haltbar machen","Kalkwasser","legt nicht"],
+    stichworte: ["Eier","Huhn","Henne","Hahn","Küken","Hühnerstall","Eier lagern","Eier haltbar machen","Kalkwasser","legt nicht","Ei","Hühnerfutter","Güggel"],
   },
 
   "enten-und-gaense": {
@@ -215,7 +216,7 @@ export default {
         titel: "Weide und Stall",
         punkte: [
           "Nie ein Schaf allein. Mindestens drei, ein einzelnes Schaf leidet und schreit. Hast du nur eines gefunden: Stell es zu den Ziegen oder Rindern. Das ist viel besser als allein. Such ihm bald Artgenossen, und behalt jedes weibliche Lamm, bis die Herde steht.",
-          "Zaun: vier bis fünf Drähte oder ein Netz, rund 90 cm hoch. Ein Elektrozaun läuft nur mit selbst erzeugtem Strom (Kapitel «Energie») und muss kräftig sein, weil die Wolle isoliert. Sonst hält ein dichter Holz- oder Flechtzaun, eine Hecke oder jemand, der hütet. Netze täglich kontrollieren, Tiere können sich darin verfangen.",
+          "Zaun: vier bis fünf Drähte oder ein Netz, rund 90 cm hoch. Ein Elektrozaun läuft nur mit selbst erzeugtem Strom (Kapitel «Energie») und muss kräftig sein, weil die Wolle isoliert. Sonst hält ein dichter Holz- oder Flechtzaun, eine Hecke oder jemand, der hütet. Wie du Pfosten setzt, Draht spannst und flichtst, steht mit Bild unter «Ziegen» im Abschnitt «Zaun bauen und flicken». Netze täglich kontrollieren, Tiere können sich darin verfangen.",
           "Weide in Stücke teilen und alle ein bis zwei Wochen wechseln. Dann wächst das Gras nach und die Tiere nehmen weniger Würmer auf.",
           "Ein Unterstand mit drei Wänden und trockenem Boden reicht. Rechne mit 1,5 bis 2 m² pro Schaf. Im Sommer brauchen sie Schatten.",
           "Wo Wolf, Luchs oder streunende Hunde sind: nachts in einen Pferch oder Stall nahe beim Haus.",
@@ -225,8 +226,8 @@ export default {
         titel: "Futter, Wasser, Winter",
         punkte: [
           "Im Sommer genügt gute Weide. Dazu immer Wasser und Salz.",
-          "Im Winter Heu so viel sie fressen, etwa 1,5 bis 2 kg am Tag. Für fünf bis sechs Monate Winter sind das 300 bis 400 kg pro Schaf. Diese Menge muss im Sommer unter Dach. Wie viel Wiese das braucht und wie es geht, steht unter «Heu machen».",
-          "Hochtragende und säugende Mütter brauchen das beste Heu und, wenn vorhanden, eine Handvoll Getreide oder Rüben dazu.",
+          "Im Winter Heu so viel sie fressen, etwa 1,5 bis 2 kg am Tag. Für fünf bis sechs Monate Winter sind das 300 bis 400 kg pro Schaf. Diese Menge muss im Sommer unter Dach. Wie viel Wiese das braucht und wie es geht, steht unter «Heu machen». Ist es schon Herbst und kein Heu da: dort der Abschnitt «Spät dran: Heu im Herbst».",
+          "Hochtragende und säugende Mütter brauchen das beste Heu und, wenn vorhanden, eine Handvoll Getreide oder Rüben dazu. Frisst eine Hochtragende nicht mehr oder taumelt sie, lies «Geburt und Klauenpflege».",
           "Futter nur langsam wechseln, über eine Woche. Im Frühling vor dem ersten Weidegang Heu füttern, sonst blähen sie auf dem jungen Klee.",
           "Kälte ertragen Schafe in voller Wolle gut. Nässe von unten und Durchzug nicht. Dick einstreuen: mit Stroh oder, wenn es keines gibt, mit trockenem Laub, Farn oder Altheu.",
         ],
@@ -234,10 +235,10 @@ export default {
       {
         titel: "Pflege durchs Jahr",
         punkte: [
-          "Scheren: einmal im Jahr im Frühling, wenn die Nächte nicht mehr frieren. Ungeschorene Schafe überhitzen im Sommer und bekommen Maden in der Wolle.",
+          "Scheren: einmal im Jahr im Frühling, wenn die Nächte nicht mehr frieren. Ungeschorene Schafe überhitzen im Sommer und bekommen Maden in der Wolle. Wie du das Schaf hältst und die Schere führst: «Wolle scheren und verarbeiten».",
           "Klauen: zwei- bis dreimal im Jahr das überstehende Horn zurückschneiden, bis die Sohle eben ist. Haltegriff, Schnittlinie und Bild: «Geburt und Klauenpflege».",
           "Hintern sauber halten. Verkotete Wolle wegschneiden, sonst legen Fliegen im Sommer Eier hinein und die Maden fressen sich in die Haut.",
-          "Würmer: untere Augenlider herunterziehen. Kräftig rosa bis rot ist gut, blass bis weiss heisst starker Wurmbefall.",
+          "Würmer: untere Augenlider herunterziehen. Kräftig rosa bis rot ist gut, blass bis weiss heisst starker Wurmbefall. Dann sofort auf eine frische Weide, auf der seit dem Frühling kein Schaf stand, und bestes Futter geben. Tiere, die trotzdem mager und blass bleiben, schlachtest du im Herbst als Erste und nimmst sie nicht zur Zucht. So wird die Herde mit den Jahren widerstandsfähiger. Ihr Fleisch ist durchgegart essbar.",
         ],
       },
       {
@@ -258,13 +259,25 @@ export default {
         ],
       },
       {
+        titel: "Maden, Durchfall, Wunden: was du tust",
+        punkte: [
+          "Fliegenmaden erkennen (Mai bis Oktober, bei feuchtwarmem Wetter): Das Schaf stampft, schlägt mit dem Schwanz, beisst nach hinten und steht abseits. In der Wolle ist ein dunkler, feuchter, stinkender Fleck, meist am Hintern, am Rücken oder an einer Wunde. Zieh dort die Wolle auseinander: Du siehst weisse Maden auf wunder Haut.",
+          "Maden behandeln, noch am gleichen Tag: Scher die Wolle um die Stelle grossflächig weg, eine Handbreit weiter, als die Haut nass und rot ist. Lies die Maden ab und wasch die Haut mit lauwarmem Salz- oder Seifenwasser, bis keine mehr da ist. Die Maden kommen ins Feuer. Lass die Stelle offen trocknen und stell das Tier in den luftigen Schatten. Sieh zwei Mal am Tag nach, bis die Haut trocken verkrustet ist, denn aus übersehenen Eiern schlüpfen neue. Ohne Behandlung stirbt das Schaf in wenigen Tagen.",
+          "Durchfall: Tier absondern und die verschmierte Wolle am Hintern wegschneiden, sonst kommen Maden. Zwei bis drei Tage nur Heu und Wasser, kein junges Gras, kein Getreide, keine Rüben, kein Obst. Dazu lauwarmes Wasser mit einer Prise Salz und einem Löffel Honig pro Tasse hinstellen oder schluckweise eingeben. Ein Sud aus Eichenrinde oder Brombeerblättern, abgekühlt, ist das alte Hausmittel (Erfahrungswert).",
+          "Lamm oder Gitzi mit Durchfall: weiter trinken lassen, aber kleinere Portionen und öfter, dazwischen das Salz-Honig-Wasser. Eingefallene Augen und eine Hautfalte am Hals, die stehen bleibt, heissen: Es trocknet aus. Dann jede Stunde eine halbe Tasse eingeben.",
+          "Haben im Sommer mehrere Jungtiere wochenlang Durchfall und magern ab, sind es meist Würmer oder andere Darmparasiten: Weide wechseln, Stall ausmisten, trocken einstreuen.",
+          "Wunden und Bisse: Wolle oder Haar rund um die Wunde wegscheren. Mit abgekochtem, handwarmem Salzwasser (ein gestrichener Teelöffel auf einen halben Liter) gründlich ausspülen, Schmutz und Wollreste herausholen. Blutet es stark, drückst du ein sauberes Tuch darauf, bis es steht. Bisswunden nicht zunähen, sie müssen offen abfliessen. Tier trocken und sauber stellen und im Sommer täglich auf Maden nachsehen. Mehr unter «Wunden und Blutungen», es gilt für Tiere wie für Menschen.",
+          "Wird die Wunde heiss, dick und stinkend und frisst das Tier nicht mehr, hat es Fieber. Dann gilt, was oben zum kranken Tier steht.",
+        ],
+      },
+      {
         titel: "Lagern ohne Strom",
         text: "Ein Schaf ist lebend der sicherste Vorrat. Schlachte im Spätherbst oder Winter, oder wenn genug Leute da sind, um ein ganzes Tier in wenigen Tagen zu essen. Wie Pökeln, Trocknen und Käsen gehen, steht im Kapitel «Tierische Produkte».",
         tabelle: {
           kopf: ["Methode", "So geht es", "Hält etwa"],
           zeilen: [
             ["Milch", "abkochen, kalt stellen oder gleich verkäsen", "abgekocht unter 5 Grad 3 bis 5 Tage"],
-            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage. Wärmer höchstens 1 bis 2 Tage, im Sommer am selben Tag verarbeiten"],
             ["Fleisch, gepökelt oder getrocknet", "siehe «Wurst und Pökeln», «Trockenfleisch und Biltong»", "Wochen bis Monate"],
             ["Talg", "ausgelassen, in trockenen Töpfen, kühl und dunkel", "mehrere Monate"],
           ],
@@ -279,7 +292,7 @@ export default {
       "Giftig für Schafe: Eibe (schon eine Handvoll tötet), Rhododendron, Thuja, Kirschlorbeer, Herbstzeitlose, Jakobskreuzkraut. Gartenschnitt gehört nie auf die Weide.",
     ],
     tipp: "Mach einen Kessel mit etwas Getreide zu deinem Zeichen. Schafe, die dem Kessel nachlaufen, zügelst du allein. Schafe, die du treiben musst, zügeln dich.",
-    stichworte: ["Schaf","Lamm","lammen","Wolle","Aue","Widder","Moderhinke","lahmt","Blähung","Würmer"],
+    stichworte: ["Schaf","Lamm","lammen","Wolle","Aue","Widder","Moderhinke","lahmt","Blähung","Würmer beim Schaf","Schaf halten","Maden in der Wolle","Schaf krank"],
   },
 
   "ziegen": {
@@ -309,9 +322,25 @@ export default {
           "Nie allein halten. Mindestens zwei Ziegen. Ein Schaf als Gefährte ist besser als nichts, ersetzt die zweite Ziege aber nicht.",
           "Ziegen haben wenig Fett unter der Haut und hassen Regen. Sie brauchen jederzeit einen trockenen, zugfreien Unterstand mit trockener Einstreu, auch auf der Sommerweide. Ohne Stroh nimmst du Laub, Farn oder Altheu (siehe «Heu machen»).",
           "Erhöhte Liegeplätze (Podeste, Kisten, ein Baumstrunk) nutzen sie gern. Rangniedere Tiere können so ausweichen.",
-          "Zaun mindestens 1,2 m hoch und straff. Ziegen klettern, springen, kriechen unten durch und öffnen einfache Riegel. Nichts in Zaunnähe stehen lassen, was als Treppe dient.",
+          "Zaun mindestens 1,2 m hoch und straff. Ziegen klettern, springen, kriechen unten durch und öffnen einfache Riegel. Nichts in Zaunnähe stehen lassen, was als Treppe dient. Wie du ihn baust, steht im nächsten Abschnitt.",
           "Anbinden am Pflock ist keine Lösung. Ziegen erdrosseln sich dabei oder sind Hunden ausgeliefert.",
           "Futterraufe so bauen, dass sie nicht hineinsteigen. Heu, auf dem sie gestanden sind, fressen sie nicht mehr.",
+        ],
+      },
+      {
+        titel: "Zaun bauen und flicken",
+        schritte: [
+          "Zuerst bergen, was da ist: An alten Weiden stehen Pfähle, Rollen mit Knotengitter (Drahtgeflecht mit Maschen), glatter Draht und Krampen (U-förmige Nägel). Roll Draht und Gitter auf und nimm Zange, Hammer und Krampen aus den Scheunen mit. Ein Pfahl, der unten morsch ist, wird abgesägt und kürzer wieder gesetzt.",
+          "Pfähle: armdick und so lang wie der Zaun hoch ist plus die Hälfte. Eiche, Kastanie, Lärche und Robinie halten zehn Jahre und länger, Fichte und Hasel nur wenige. Spitz das untere Ende an. Kohlst du es im Feuer schwarz an, bis eine Handbreit über den späteren Boden, fault es langsamer (Erfahrungswert).",
+          "Setzen: alle zwei bis drei Schritte ein Pfahl, 60 cm tief, das ist bis zu deinem Knie. Stoss das Loch mit einer Eisenstange vor und schlag den Pfahl mit dem schweren Hammer oder einem Holzschlegel ein. Wer hält, hält tief unten und nie die Hand obendrauf. Probe: Rüttle mit aller Kraft. Er darf sich nicht bewegen.",
+          "Eck- und Torpfähle tragen den ganzen Zug. Nimm die dicksten, setz sie 80 cm tief und stütz jeden mit einer schrägen Strebe ab: oben auf zwei Dritteln der Höhe in eine Kerbe gestellt, unten in Zaunrichtung gegen einen Stein oder einen eingeschlagenen Pflock.",
+          "Draht oder Stangen: für Schafe fünf Lagen bis 90 cm, für Ziegen sechs bis sieben bis 1,2 m. Unten eng, oben weiter: die unterste Lage eine Handbreit über dem Boden, die nächsten zwei je eine gute Handbreit höher (10 bis 15 cm), darüber je eine Handspanne (20 bis 25 cm). Lämmer und Gitzi schlüpfen unten durch, nicht oben.",
+          "Draht spannen: am Eckpfahl zweimal herumführen und um sich selbst verdrillen. Am anderen Ende straff ziehen und festmachen. Hängt er durch, steckst du einen Stock zwischen zwei Drähte oder in eine Schlaufe und drehst ihn wie einen Knebel, bis der Draht singt. An den Zwischenpfählen hält ihn eine Krampe, die du nicht ganz einschlägst: Der Draht soll darin gleiten.",
+          "Knotengitter: mit den engen Maschen nach unten auf die Seite der Tiere an die Pfähle nageln. Unten mit Steinen, einer angebundenen Stange oder kurzen Pflöcken am Boden halten, dort kriechen Ziegen und Schweine durch. Über 90 cm Gitter kommen für Ziegen noch ein bis zwei Drähte oder Stangen.",
+          "Stangenzaun ohne Draht: armdicke Stangen auf der Tierseite an die Pfähle binden, mit Draht, Schnur oder frischen, gedrehten Weidenruten, oder in Kerben legen und nageln.",
+          "Flechtzaun ohne Draht und Nägel: Pfähle im Abstand von einem kurzen Schritt setzen. Daumendicke, frisch geschnittene Ruten von Hasel oder Weide abwechselnd vor und hinter den Pfählen durchziehen, jede Lage versetzt zur unteren, und fest nach unten drücken. Er ist dicht bis zum Boden, braucht aber viel Ruten und hält drei bis fünf Jahre.",
+          "Tor: zwei Stangen in Drahtschlaufen oder ein Gatter an Draht- oder Lederschlaufen. Verschluss mit Kette und Haken oder einer Schlaufe über beide Pfähle. Einen einfachen Riegel schiebt die Ziege mit dem Maul auf.",
+          "Flicken: Geh den Zaun jede Woche ab und nach jedem Sturm. Schlaffe Drähte mit dem Knebel nachspannen, gerissene mit einer Schlaufe an jedem Ende ineinanderhaken und verdrillen, Löcher im Gitter mit Draht zunähen, lose Pfähle neu einschlagen, unterwühlte Stellen mit Steinen füllen.",
         ],
       },
       {
@@ -319,7 +348,7 @@ export default {
         punkte: [
           "Ziegen sind Laubfresser. Am liebsten Blätter, Zweige, Rinde, Brombeeren, Kräuter, dann erst Gras. Sie putzen dir verbuschte Flächen.",
           "Im Winter gutes Heu, 1,5 bis 2,5 kg am Tag, dazu Äste zum Schälen (Hasel, Weide, Esche, Obstbaum) und getrocknete Laubbündel, die du im Sommer schneidest.",
-          "Rechnung: Über fünf bis sechs Monate Winter sind das 350 bis 500 kg Heu pro Ziege. Für zwei Ziegen muss also fast eine Tonne unter Dach, das ist ein Heustock von etwa 3 auf 2 auf 2 Meter. Wiese, Sense, Trocknen und Laubheu: «Heu machen».",
+          "Rechnung: Über fünf bis sechs Monate Winter sind das 350 bis 500 kg Heu pro Ziege. Für zwei Ziegen muss also fast eine Tonne unter Dach, das ist ein Heustock von etwa 3 auf 2 auf 2 Meter. Wiese, Sense, Trocknen und Laubheu: «Heu machen». Dort steht auch, was du tust, wenn es schon Herbst ist und kein Heu da ist.",
           "Wer viel Milch will, gibt zum Melken eine bis zwei Handvoll Getreide oder Rüben. Getreide nur in kleinen Mengen, zu viel auf einmal übersäuert den Magen und kann töten.",
           "Wasser muss sauber sein. Aus einem verkoteten Eimer trinken Ziegen lieber gar nicht, und dann fällt die Milch. Im Winter lauwarm anbieten.",
           "Salz immer frei zugänglich. Einen Mineralleckstein nur, falls du noch einen hast. Laub, Äste und Kräuter von verschiedenen Plätzen liefern vieles davon.",
@@ -347,7 +376,8 @@ export default {
           "Gesund: neugierig, frech, glänzendes Fell, käut wieder, Kot in festen Kügelchen, Ohren warm, Atmung ruhig. Falls du ein Thermometer hast: im After 38,5 bis 40 Grad.",
           "Fieber ohne Thermometer: Ohren und Maul fühlen sich heiss an (bei schwerem Verlauf eiskalt), das Tier atmet in Ruhe deutlich schneller als die anderen, zittert, steht mit hängendem Kopf, frisst nicht und käut nicht wieder. Vergleich immer mit einem gesunden Tier daneben.",
           "Krank: steht mit gekrümmtem Rücken und hängendem Schwanz abseits, struppiges Fell, frisst nicht, knirscht mit den Zähnen, Durchfall.",
-          "Würmer sind das häufigste Problem: Tier magert ab trotz Futter, Augenlider innen blass statt rosa, Schwellung unter dem Kiefer. Weide wechseln und nicht zu kurz abfressen lassen.",
+          "Würmer sind das häufigste Problem: Tier magert ab trotz Futter, Augenlider innen blass statt rosa, Schwellung unter dem Kiefer. Weide wechseln und nicht zu kurz abfressen lassen. Was mager und blass bleibt, schlachtest du im Herbst zuerst und nimmst es nicht zur Zucht.",
+          "Fliegenmaden, Durchfall, offene Wunden und Bisse: Was die Hände tun, steht unter «Schafe» im Abschnitt «Maden, Durchfall, Wunden: was du tust». Es gilt für Ziegen genauso, nur wird bei ihnen Haar statt Wolle weggeschnitten.",
           "Heisses, hartes Euter oder flockige Milch: Euterentzündung. Mehrmals täglich ganz ausmelken, Milch wegschütten.",
           "Pralle linke Flanke: Blähung, Notfall. Vorgehen wie beim Schaf: vorne hoch stellen, bewegen, Holzstück quer ins Maul, etwas Speiseöl langsam und schluckweise eingeben.",
           "Beulen an Hals, Schulter oder vor dem Euter können ansteckende Abszesse sein. Nicht im Stall aufstechen, Tier absondern und nicht weitergeben.",
@@ -374,7 +404,7 @@ export default {
             ["Milch", "abkochen, im Brunnen oder Bach kalt stellen", "abgekocht unter 5 Grad 3 bis 5 Tage, im Keller 1 bis 2"],
             ["Joghurt, Sauermilch", "aus abgekochter Milch, kalt stellen", "1 bis 2 Wochen"],
             ["Käse", "Frischkäse kalt, gereifter Käse im Keller", "Frischkäse 2 bis 3 Tage, Hartkäse Monate"],
-            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage. Wärmer höchstens 1 bis 2 Tage, im Sommer am selben Tag verarbeiten"],
             ["Fleisch, getrocknet", "mager, durchgegart, dann trocknen", "1 bis 2 Monate"],
           ],
         },
@@ -389,7 +419,7 @@ export default {
       "Enthornen ist ein schwerer, schmerzhafter Eingriff. Ohne Betäubung lässt du es bleiben: Lass die Hörner dran und gib den Tieren dafür mehr Platz und Ausweichmöglichkeiten.",
     ],
     tipp: "Bau den Zaun und spritz dann einen Eimer Wasser dagegen. Wo Wasser durchkommt, kommt auch eine Ziege durch. Fast kein Witz.",
-    stichworte: ["Ziege","Geiss","Gitzi","Ziegenmilch","Bock","durchmelken","gibt keine Milch","brünstig","Zaun","Laub füttern"],
+    stichworte: ["Ziege","Geiss","Gitzi","Ziegenmilch","Bock","durchmelken","gibt keine Milch","brünstig","Zaun bauen","Laub füttern","Ziege halten","Pfosten","Hag","Ziege krank"],
   },
 
   "rinder": {
@@ -464,7 +494,7 @@ export default {
             ["Milch", "abkochen, im Brunnentrog kalt stellen", "abgekocht unter 5 Grad 3 bis 5 Tage"],
             ["Butter, eingesotten", "als Butterschmalz in dichten Töpfen, kühl und dunkel", "6 bis 12 Monate"],
             ["Hartkäse", "im Keller reifen und pflegen", "viele Monate"],
-            ["Fleisch, frisch", "in Vierteln hängend, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Fleisch, frisch", "in Vierteln hängend, höchstens 7 Grad", "3 bis 5 Tage. Wärmer höchstens 1 bis 2 Tage, im Sommer am selben Tag verarbeiten"],
             ["Fleisch, gepökelt oder getrocknet", "bei 2 bis 5 Grad pökeln, mageres Fleisch trocknen", "Wochen bis Monate"],
           ],
         },
@@ -511,7 +541,7 @@ export default {
         punkte: [
           "Eine niedrige, zugfreie Hütte mit trockenem Boden und einem dicken Nest aus Stroh oder trockenem Laub genügt. Schweine wärmen sich gegenseitig und graben sich ein.",
           "Schweine sind sauber. Sie koten in eine Ecke weit weg vom Liegeplatz, wenn sie genug Platz haben.",
-          "Zaun: stabil und bodennah. Sie heben Zäune mit dem Rüssel an. Zwei Stromdrähte auf Knöchel- und Kniehöhe halten sie am besten, wenn du den Strom selbst erzeugst (Kapitel «Energie»). Sonst Bretter oder Stangen, unten eingegraben oder mit Steinen beschwert.",
+          "Zaun: stabil und bodennah. Sie heben Zäune mit dem Rüssel an. Zwei Stromdrähte auf Knöchel- und Kniehöhe halten sie am besten, wenn du den Strom selbst erzeugst (Kapitel «Energie»). Sonst Bretter oder Stangen, unten eingegraben oder mit Steinen beschwert. Pfähle setzen und Zaun flicken: «Ziegen», Abschnitt «Zaun bauen und flicken».",
           "Sie pflügen den Boden gründlich um. Nutze das: Schweine auf das abgeerntete Feld oder das künftige Beet, dann weiterziehen.",
           "Schweine können nicht schwitzen. Ab etwa 25 Grad brauchen sie Schatten und eine Schlammsuhle. Der Schlamm schützt auch vor Sonnenbrand, helle Schweine verbrennen rasch.",
           "Im Winter mehr Einstreu und den Eingang mit einem Sack verhängen. Ferkel brauchen es deutlich wärmer als grosse Tiere.",
@@ -551,7 +581,7 @@ export default {
         tabelle: {
           kopf: ["Methode", "So geht es", "Hält etwa"],
           zeilen: [
-            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage. Wärmer höchstens 1 bis 2 Tage, im Sommer am selben Tag verarbeiten"],
             ["Hackfleisch, Bratwurst, Innereien", "nicht lagern, gleich durchgaren", "am Schlachttag, kalt 1 bis 2 Tage"],
             ["Speck, gepökelt und geräuchert", "frei hängend, kühl, luftig", "3 bis 6 Monate"],
             ["Rohschinken", "gepökelt, getrocknet, frei hängend", "6 bis 12 Monate"],
@@ -562,13 +592,13 @@ export default {
     ],
     achtung: [
       "Schweinefleisch immer ganz durchgaren, bis innen nichts mehr rosa ist. So tötest du Trichinen und Bandwurmfinnen, kleine Würmer im Muskel, die du nicht siehst. Bei Wildschwein gilt das doppelt. Pökeln, Räuchern und Trocknen töten sie nicht sicher.",
-      "Küchen- und Speisereste mit Fleisch nie an Schweine füttern. So verbreiten sich Schweinepest und Maul- und Klauenseuche von Hof zu Hof.",
+      "Küchenreste, in denen Fleisch, Knochen oder Schlachtabfälle sind, nie roh an Schweine füttern. So wandern Schweinepest, Maul- und Klauenseuche und Trichinen von Hof zu Hof und von Tier zu Tier. Wenn überhaupt, dann nur eine Stunde sprudelnd gekocht. Reste von kranken oder tot gefundenen Tieren und von Wildschweinen gar nie.",
       "Kontakt zu Wildschweinen verhindern (doppelter Zaun). Sie bringen die Afrikanische Schweinepest. Sterben Schweine plötzlich mit hohem Fieber und blauroten Ohren und Bäuchen: nichts davon essen oder verfüttern, Kadaver tief vergraben oder verbrennen. Stall, Stiefel und Geräte reinigen, keine Tiere, kein Fleisch und kein Futter weitergeben und die Nachbarhöfe warnen, damit die Seuche bei dir endet.",
       "Rotlauf geht über kleine Wunden an den Händen auf den Menschen. Kranke Tiere und ihr Fleisch nur mit Handschuhen anfassen. Ein Tier mit Fieber wird nicht geschlachtet.",
       "Grosse Schweine beissen kräftig. Kinder gehen nicht allein in den Auslauf, und wer stürzt, steht sofort wieder auf.",
     ],
     tipp: "Ein Schwein treibt man nicht, man lenkt es: ein Brett in der Hand als wandernde Wand und ein Eimer vor der Nase. Wer am Schwanz zieht, lernt nur, wie laut 100 kg schreien können.",
-    stichworte: ["Schwein","Sau","Ferkel","Eber","Speck","Schmalz","Mast","Fett","Resteverwerter","Suhle"],
+    stichworte: ["Schwein","Sau","Ferkel","Eber","Speck","Schmalz","Mast","Fett","Resteverwerter","Suhle","Schwein halten","Küchenreste füttern"],
   },
 
   "kaninchen": {
@@ -647,7 +677,7 @@ export default {
           kopf: ["Methode", "So geht es", "Hält etwa"],
           zeilen: [
             ["Lebend im Stall", "erst am Tag vor dem Essen schlachten", "bis du es brauchst"],
-            ["Fleisch, frisch", "abgetrocknet, zugedeckt, höchstens 4 Grad", "1 bis 2 Tage, wärmer nur Stunden"],
+            ["Fleisch, frisch", "abgetrocknet, zugedeckt, höchstens 4 Grad", "1 bis 2 Tage, wärmer am selben Tag durchgaren"],
             ["Durchgegart, als Eintopf", "zugedeckt kühl, morgens und abends aufkochen", "2 bis 3 Tage"],
             ["Leber, Herz, Nieren", "am Schlachttag durchgaren", "Stunden"],
           ],
@@ -662,12 +692,12 @@ export default {
       "Giftig für Kaninchen: Eibe, Thuja, Kirschlorbeer, Goldregen, Herbstzeitlose, Maiglöckchen, rohe Bohnen, Kartoffelkraut.",
     ],
     tipp: "Schreib mit Kreide ans Abteil, wann die Häsin beim Bock war. Du meinst, du behältst das Datum im Kopf. Nach 31 Tagen weiss es nur noch die Häsin.",
-    stichworte: ["Hase","Chüngel","Karnickel","Stallhase","Häsin","Rammler","Fleisch auf wenig Platz","frisst nicht","Durchfall"],
+    stichworte: ["Hase","Chüngel","Karnickel","Stallhase","Häsin","Rammler","Fleisch auf wenig Platz","frisst nicht","Kaninchen halten","Trommelsucht"],
   },
 
   "bienen": {
     kurz: "Bienen liefern Honig, Wachs und bestäuben deine Obstbäume. Ein Volk gibt in guten Jahren 10 bis 20 kg Honig, in schlechten nichts. Ohne Kampf gegen die Varroamilbe überlebt es kaum drei Jahre.",
-    brauchst: ["Bienenkasten mit Rahmen", "Schleier und Handschuhe", "Rauchgerät (Smoker)", "Stockmeissel oder altes Messer", "Leere Kästen für Ableger und Schwärme"],
+    brauchst: ["Bienenkasten mit Rahmen", "Schleier und Handschuhe, sonst Hut mit Vorhangstoff", "Rauchgerät (Smoker), sonst Blechdose mit Löchern", "Stockmeissel oder altes Messer", "Leere Kästen für Ableger und Schwärme"],
     abschnitte: [
       {
         titel: "Kennzahlen",
@@ -696,6 +726,23 @@ export default {
         ],
       },
       {
+        titel: "Ein Volk übernehmen und erstmals öffnen",
+        schritte: [
+          "Zuerst ein paar Tage nur zuschauen. Fliegen an warmen Tagen Bienen mit farbigen Klümpchen an den Hinterbeinen ein (Pollen), lebt das Volk und zieht Brut auf. Lass den Kasten stehen, wo er ist: Schon wenige Schritte daneben finden die Bienen nicht mehr heim.",
+          "Wähl einen warmen, windstillen, sonnigen Tag und die Zeit um Mittag. Dann sind die meisten Flugbienen draussen. Nie bei Gewitterluft, Regen oder Kälte und nie am Abend.",
+          "Schutz ohne Imkerkleid: ein Hut mit breiter Krempe, darüber ein Stück Vorhangstoff, Tüll oder Mückennetz, unten in den Kragen gesteckt, so dass der Stoff das Gesicht nirgends berührt. Helle, glatte Kleider mit langen Ärmeln, nichts aus Wolle. Hosenbeine und Ärmel zubinden, Handschuhe aus Leder oder Gummi.",
+          "Rauch ohne Smoker: Schlag mit einem Nagel einige Löcher unten in die Seite einer Blechdose. Leg ein Stück Glut hinein und füll morsches, trockenes Holz, trockenes Gras, Tannzapfen oder ein Stück alten Jutesack darauf. Es soll dick und weiss rauchen und nicht brennen. Bläst du bei den Löchern hinein, kommt der Rauch oben heraus. Probe am Handrücken: Der Rauch muss kühl sein.",
+          "Stell dich neben oder hinter den Kasten, nie vor das Flugloch. Gib zwei, drei Stösse Rauch ins Flugloch und zähl langsam auf 60. Die Bienen saugen sich mit Honig voll und werden ruhig.",
+          "Öffnen: Beim Magazin (Kisten übereinander im Freien) hebst du den Deckel ab und arbeitest von oben. Im Bienenhaus (Schweizerkasten) öffnest du hinten die Türe, nimmst das Fenster weg und ziehst die Waben einzeln nach hinten heraus. Gib einen Stoss Rauch über die Rahmen.",
+          "Rahmen lösen: Die Bienen kleben alles mit Harz fest. Hebel mit Stockmeissel, altem Messer oder Schraubenzieher zwischen den Rahmen, bis es knackt. Zieh zuerst die äusserste Wabe, dann hast du Platz. Langsam und gerade heben, keine Biene quetschen. Halt die Wabe senkrecht und über dem Kasten.",
+          "Wabe lesen (Bild): Oben und an den Rändern ist Honig, die Deckel sind flach, hell und wächsern. Darunter liegt ein Band Pollen: matte, gelbe, orange oder braune Füllung in offenen Zellen. In der Mitte ist die Brut. Offene Brut sind weisse, glänzende Würmchen, die krumm am Zellenboden liegen. Verdeckelte Brut hat bräunliche, matte, leicht gewölbte Deckel. Bucklig vorstehende Deckel wie Kugeln sind Drohnenbrut. Ein erdnussgrosser Zapfen, der am Wabenrand nach unten hängt, ist eine Schwarmzelle.",
+          "Die Königin musst du nicht finden. Siehst du Eier (winzige weisse Stifte, einer pro Zelle) oder ganz kleine Würmchen, war sie in den letzten Tagen da. Eine geschlossene Brutfläche fast ohne Lücken ist ein gutes Zeichen.",
+          "Schliessen: Waben in gleicher Reihenfolge und Richtung zurück, zusammenschieben, zudecken. Länger als eine Viertelstunde bleibt der Kasten nicht offen. Werden die Bienen laut und fliegen dir ans Gesicht: Rauch geben, zumachen und ruhig durch Büsche weggehen. Nicht um dich schlagen.",
+          "Übernimmst du das Volk erst im Herbst: nichts ernten und die Waben nicht mehr auseinandernehmen. Prüf nur den Vorrat. Heb das Magazin hinten zwei Fingerbreit an und vergleich mit einem leeren Kasten gleicher Art: Der volle muss sich so viel schwerer anfühlen wie ein voller Wassereimer. Lässt er sich mit einer Hand leicht kippen, reicht das Futter nicht. Im Bienenhaus schaust du an einem warmen Tag kurz von hinten: Die hintersten Waben sollen schwer und zum grössten Teil verdeckelt sein (Erfahrungswert).",
+          "Zu leicht und kein Zucker da: zwei schwache Völker vom gleichen Stand vereinigen. Dann das Flugloch gegen Mäuse verengen, bis nur noch ein Bleistift knapp hindurchpasst, oder ein Gitter davornageln, durch dessen Maschen gerade ein Bleistift geht. Danach Ruhe bis zum Frühling.",
+        ],
+      },
+      {
         titel: "Das Bienenjahr",
         punkte: [
           "Februar bis März: erster Reinigungsflug an warmen Tagen. Nur von aussen beobachten und Kasten anheben. Ist er leicht, Honigwaben vom selben Stand geben.",
@@ -703,7 +750,7 @@ export default {
           "Mai bis Juni: Schwarmzeit. Alle sieben bis neun Tage auf Schwarmzellen kontrollieren: fingerdicke, nach unten hängende Zapfen am Wabenrand. Dann Ableger bilden, sonst fliegt das halbe Volk mit der alten Königin davon.",
           "Juni bis Juli: Honig ernten. Nur Waben, die mindestens zu zwei Dritteln verdeckelt sind. Spritzt beim ruckartigen Schütteln Nektar heraus, ist der Honig zu nass und gärt später.",
           "Ende Juli bis August: nach der letzten Ernte sofort gegen die Varroa vorgehen (siehe «Krankheiten und Anfängerfehler») und den Wintervorrat sichern. Jetzt entstehen die Winterbienen.",
-          "September: falls du noch Ameisensäure hast, zweite Varroa-Behandlung, spätestens Mitte Monat beginnen. Schwache Völker vereinigen. Vorrat prüfen, Flugloch verkleinern und Mäusegitter anbringen.",
+          "September: falls du noch Ameisensäure hast, zweite Varroa-Behandlung, spätestens Mitte Monat beginnen. Schwache Völker vereinigen. Vorrat prüfen durch Anheben, Flugloch verkleinern und Mäusegitter anbringen (wie, steht am Schluss von «Ein Volk übernehmen und erstmals öffnen»).",
           "November bis Dezember: in der brutfreien Zeit Winterbehandlung mit Oxalsäure, falls du noch welche hast. Danach in Ruhe lassen.",
         ],
       },
@@ -782,7 +829,7 @@ export default {
       "Nie fremden Honig oder fremde Waben an Bienen füttern. Darin können Faulbrutsporen stecken. Befallene Waben und Kästen nicht weitergeben. Bei Verdacht nichts mehr vom Stand wegbringen.",
     ],
     tipp: "Die meisten Stiche holst du dir, wenn du es eilig hast. Bienen merken Hektik schneller als jede Schwiegermutter. Atme durch, puste nie in den Kasten und arbeite, als hättest du den ganzen Tag Zeit.",
-    stichworte: ["Honig","Imker","Wachs","Bienenvolk","Schwarm fangen","Honig schleudern","Kerzen","Varroa","Süsses","Zucker Ersatz"],
+    stichworte: ["Honig","Imker","Wachs","Bienenvolk","Schwarm fangen","Honig schleudern","Kerzen","Varroa","Süsses","Zucker Ersatz","Bienenkasten öffnen","Wabe","Smoker","Bienenstich"],
   },
 
   "heu-machen": {
@@ -791,7 +838,7 @@ export default {
     abschnitte: [
       {
         titel: "Wie viel Heu, wie viel Wiese",
-        text: "Eine Are ist ein Stück Wiese von 10 mal 10 Metern, das sind etwa 13 normale Schritte im Quadrat. Sie gibt im Jahr 20 bis 30 kg Heu auf einer mageren Bergwiese und 50 bis 70 kg auf einer guten Talwiese mit zwei Schnitten. Die Tabelle rechnet mit 40 kg. Zum Schätzen im Stall: Ein Würfel gesetztes Heu, so lang, breit und hoch wie ein grosser Schritt, wiegt rund 70 kg. Mit der Sense schaffst du als Anfänger an einem Morgen 3 bis 5 Aren, mit Übung das Mehrfache (Erfahrungswerte). Für zwei Ziegen und ein Schaf sind das acht bis zehn Mähmorgen, verteilt auf zwei Schnitte.",
+        text: "Eine Are ist ein Stück Wiese von 10 mal 10 Metern, das sind etwa 13 normale Schritte im Quadrat. Sie gibt im Jahr 20 bis 30 kg Heu auf einer mageren Bergwiese und 50 bis 70 kg auf einer guten Talwiese mit zwei Schnitten. Die Tabelle rechnet mit 40 kg. Zum Schätzen im Stall: Ein Würfel gesetztes Heu, so lang, breit und hoch wie ein grosser Schritt, wiegt rund 70 kg. Mit der Sense schaffst du als Anfänger an einem Morgen 3 bis 5 Aren, mit Übung das Mehrfache (Erfahrungswerte). Für zwei Ziegen und ein Schaf (26 bis 36 Aren) rechne mit zwei bis drei Wochen Arbeit im Sommer, verteilt auf zwei Schnitte: mähen, wenden, einbringen.",
         tabelle: {
           kopf: ["Tier", "Heu pro Winter", "Wiese dafür"],
           zeilen: [
@@ -811,6 +858,19 @@ export default {
           "Du brauchst drei trockene, sonnige Tage am Stück. Wie du das Wetter einschätzt, steht unter «Wolkenformen lesen».",
           "Mäh frühmorgens im Tau. Nasses Gras schneidet sich leichter, und die Sonne hat danach den ganzen Tag zum Trocknen.",
           "Vor dem Mähen die Wiese abgehen: Steine, Äste und Maulwurfshügel weg, Giftpflanzen ausreissen (siehe Achtung).",
+        ],
+      },
+      {
+        titel: "Spät dran: Heu im Herbst",
+        punkte: [
+          "Es ist September oder Oktober, die Tiere sind da und kein Heu: Zuerst suchen. Geh alle Scheunen, Ställe und Heubühnen der Umgebung ab. Altes Heu, das trocken lag, noch grünlich oder hellbraun ist und nach Heu riecht, ist gutes Futter, auch wenn es zwei Jahre alt ist. Graues, staubiges oder schimmliges taugt nur als Streu.",
+          "Ballen in Folie (Silage) sind nur gut, wenn die Folie ganz ist und der Inhalt säuerlich riecht wie Sauerkraut. Riecht er faulig oder ist er schimmlig: nicht füttern, an Schafe und Ziegen schon gar nicht. Ein offener Ballen muss in wenigen Tagen gefressen sein.",
+          "Mäh jetzt noch, was grün steht. Gras wächst bis in den Oktober. Auch altes, gelbes Gras, das nie gemäht wurde, nimmst du mit: Es nährt wenig, füllt aber den Bauch und streckt das gute Heu.",
+          "Im Herbst sind die Tage kurz und der Tau liegt bis Mittag. Am Boden wird Heu kaum mehr trocken. Lass das Gras einen Tag anwelken und häng es dann auf Gestelle (Abschnitt unten). Dort braucht es zwei bis drei Wochen.",
+          "Schneid Laub, solange es grün am Baum hängt, und trockne es wie unter «Laubheu Schritt für Schritt».",
+          "Lass die Tiere weiden, bis Schnee liegt, und brich den Heuvorrat erst dann an. Schafe scharren sich durch eine dünne Schneedecke zum Gras.",
+          "Strecken im Winter: Äste zum Schälen (Hasel, Weide, Esche, Obstbaum), Rüben, Fallobst und Rüstabfälle in kleinen Mengen, eine Handvoll pro Tier und Tag. Viel Obst oder Getreide auf einmal macht Wiederkäuer krank.",
+          "Rechne im November ehrlich: Miss den Vorrat mit dem 70-Kilo-Würfel von oben und teil ihn durch den Tagesbedarf (2 kg pro Schaf oder Ziege). Das gibt die Tage, die er reicht. Der Winter dauert 150 bis 180 Tage. Reicht es nicht, schlachtest du jetzt die überzähligen Tiere: zuerst Böcke, alte und magere. Zwei gut gefütterte Muttertiere im Frühling sind mehr wert als fünf verhungerte.",
         ],
       },
       {
@@ -834,6 +894,7 @@ export default {
           "Der Stein muss nass sein. Trag ihn in einer Büchse oder einem Kuhhorn mit Wasser am Gürtel. Ohne Wetzstein geht ein länglicher, feiner Sandstein aus dem Bach (Erfahrungswert).",
           "Dengeln: Hilft Wetzen nicht mehr, meist nach einem Tag Mähen, wird die Schneide kalt dünn gehämmert. Leg sie auf ein glattes Eisen, das fest in einem Holzklotz steckt (Dengelstock, zur Not der Kopf eines grossen Hammers oder ein Axtnacken).",
           "Schlag mit dem Hammer leicht und dicht an dicht einen Streifen so breit wie ein Strohhalm entlang der Schneide dünn, vom breiten Ende zur Spitze, in zwei bis drei Durchgängen. Die Schneide soll gerade bleiben, ohne Wellen und Risse. Danach wetzen.",
+          "Fürs erste Jahr: Mit einer guten alten Sense kommst du zur Not die erste Saison mit Wetzen allein durch. Sie schneidet mit der Zeit nur schwerer. Üb das Dengeln zuerst an einem alten, schartigen Blatt.",
           "Ohne Sense: Mit der Sichel fasst du mit der linken Hand ein Büschel und ziehst die Sichel dicht am Boden zu dir. Das reicht für Kaninchen, für grössere Tiere ist es sehr mühsam.",
         ],
       },
@@ -910,7 +971,7 @@ export default {
       "Herbstzeitlose und Jakobskreuzkraut bleiben auch getrocknet im Heu giftig. Die breiten, tulpenartigen Blätter der Herbstzeitlose stehen im Frühling in der Wiese: vor dem Mähen ausreissen. Mehr unter «Giftpflanzen erkennen».",
     ],
     tipp: "Mäh nur so viel, wie du am gleichen Tag wenden kannst. Und hau nicht drauflos: Wer mit Wut mäht, ist nach zehn Minuten fertig und die Wiese nicht. Langsam im Takt und oft wetzen, dann singt die Sense.",
-    stichworte: ["Sense", "mähen", "Winterfutter", "Gras trocknen", "wetzen", "dengeln", "Heinze", "Laubheu", "Einstreu", "Stroh Ersatz"],
+    stichworte: ["Sense", "mähen", "Winterfutter", "Gras trocknen", "wetzen", "dengeln", "Heinze", "Laubheu", "Einstreu", "Stroh Ersatz", "heuen", "kein Heu", "Futter für den Winter"],
   },
 
   "melken-von-hand": {
@@ -951,7 +1012,7 @@ export default {
         titel: "Wie lange, wie oft",
         punkte: [
           "Mit Übung brauchst du für eine Ziege etwa fünf Minuten, für eine Kuh zehn bis fünfzehn. Am Anfang dauert es drei- bis viermal so lang. Gib dem Tier dann mehr Futter in den Trog, oder wechselt euch zu zweit ab.",
-          "Hände und Unterarme schmerzen in der ersten Woche. Nach zwei Wochen ist die Kraft da.",
+          "Hände und Unterarme tun in der ersten Woche weh. Nach zwei Wochen ist die Kraft da.",
           "Teilen mit dem Jungen: Trenn es über Nacht ab, in Sicht- und Hörweite. Am Morgen melkst du, tagsüber trinkt das Junge. So melkst du nur einmal am Tag, und fällst du einmal aus, übernimmt das Junge.",
           "Wie viel Milch zu erwarten ist, steht bei «Ziegen», «Schafe» und «Rinder».",
         ],
@@ -997,6 +1058,8 @@ export default {
           "Stunden vorher: Das Tier sondert sich ab, scharrt, legt sich hin und steht wieder auf, schaut zur Flanke und frisst nicht. Aus der Scham hängt Schleim.",
           "Jetzt richtest du eine trockene Ecke mit frischer Einstreu, stellst Wasser hin, wäschst dir die Hände und schaust aus einigen Schritten Abstand zu.",
           "Dann erscheint die Fruchtblase, eine mit Wasser gefüllte Blase, und das Tier presst kräftig.",
+          "Warnzeichen in den letzten Wochen: Eine hochtragende Aue oder Ziege frisst nicht mehr, steht abseits, knirscht mit den Zähnen, taumelt, läuft gegen Dinge oder liegt fest. Ihr geht die Kraft aus, weil die Jungen mehr brauchen, als sie fressen kann (Trächtigkeitsvergiftung). Es trifft vor allem Tiere mit Zwillingen und sehr magere oder sehr fette. Handle, solange sie noch steht: drei- bis viermal am Tag eine Tasse lauwarmes Wasser mit zwei Esslöffeln Honig schluckweise eingeben, dazu das beste Heu, Laub, Rüben und eine Handvoll Getreide, was immer sie nimmt. Liegt sie schon fest, überleben nur wenige. Kommt die Geburt in Gang, erholt sie sich oft.",
+          "Festliegen mit kalten Ohren kurz vor oder nach der Geburt kann auch Milchfieber sein: warm zudecken, auf die Brust lagern, mehrmals am Tag umlagern, siehe «Rinder».",
         ],
       },
       {
@@ -1091,6 +1154,6 @@ export default {
       "Das hier gilt für Tiere. Für Menschen steht alles unter «Geburt und Neugeborenes».",
     ],
     tipp: "Die meisten Fehler bei der Geburt entstehen aus Ungeduld. Setz dich mit etwas Abstand hin und schau zu. Die Auen machen das seit ein paar tausend Jahren, die meisten ohne Publikum.",
-    stichworte: ["lammen", "Lamm kommt nicht", "Gitzi", "kalben", "Fehllage", "Biestmilch", "Nachgeburt", "trinkt nicht", "Flaschenlamm", "lahmt"],
+    stichworte: ["lammen", "Lamm kommt nicht", "Gitzi", "kalben", "Fehllage", "Biestmilch", "Nachgeburt", "trinkt nicht", "Flaschenlamm", "lahmt", "trächtig frisst nicht", "liegt fest"],
   },
 };

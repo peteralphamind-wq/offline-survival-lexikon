@@ -319,7 +319,7 @@ export default {
         ["In Öl", "nichts für den Vorrat: Kräuter und Knoblauch in Öl können Botulismus machen", "nur zum baldigen Verbrauch"],
       ] } },
       { titel: "Probleme und Gewürze", punkte: [
-        "Kümmel wächst wild auf Bergwiesen. Im Garten säst du ihn im Frühling und erntest im zweiten Sommer, wenn die Dolden braun werden. Dolden schneiden und in einem Tuch nachtrocknen.",
+        "Kümmel säen statt sammeln: Er wächst zwar wild auf Bergwiesen, hat aber tödliche Doppelgänger. Kümmel aus dem Küchenschrank keimt oft noch. Im Frühling säen, im zweiten Sommer ernten, wenn die Dolden braun werden. Dolden schneiden und in einem Tuch nachtrocknen.",
         "Knoblauch im Oktober 5 cm tief und 15 cm weit stecken, im Juli ernten, wenn das Laub zu zwei Dritteln gelb ist. Zöpfe flechten, luftig aufhängen.",
         "Senfkörner, Koriander und Dillsamen kannst du selber ziehen: blühen lassen, Samenstände braun schneiden.",
         "Minze und Meerrettich überwuchern alles. In einen eingegrabenen Kübel ohne Boden setzen.",
@@ -328,7 +328,7 @@ export default {
       ] },
     ],
     achtung: [
-      "Wilden Kümmel und andere Doldenblütler nur sammeln, wenn du sie sicher kennst. Schierling und Hundspetersilie sehen ähnlich aus und sind tödlich giftig. Kümmelsamen riechen beim Zerreiben unverkennbar nach Kümmel; riecht es muffig oder nach Mäusen: Finger weg.",
+      "Wilde Doldenblütler sammelst du nicht, auch nicht wilden Kümmel: Schierling und Hundspetersilie sehen ähnlich aus und sind tödlich giftig. Einzige Ausnahme ist der Giersch, siehe «Essbare Wildpflanzen erkennen». Kümmel, Dill, Fenchel und Koriander kommen aus dem eigenen Beet.",
       "Glatte Petersilie im eigenen Beet kann mit eingeschleppter Hundspetersilie verwechselt werden. Petersilie riecht würzig, Hundspetersilie unangenehm und glänzt auf der Blattunterseite. Krause Sorten sind unverwechselbar.",
       "Salbei, Thymian und andere starke Kräuter sind Würze, keine Hauptmahlzeit. In grossen Mengen über Wochen (literweise Tee) tun sie nicht gut, besonders in der Schwangerschaft.",
     ],
@@ -483,7 +483,7 @@ export default {
       { titel: "Zurückgeben, was du nimmst", punkte: [
         "Kompost: Grünes (Küchenabfall, Gras, Unkraut ohne Samen) und Braunes (Laub, Stroh, gehäckselte Äste) etwa halb und halb mischen. Feucht wie ein ausgedrückter Schwamm, luftig aufgeschichtet, mindestens 1 Meter breit und hoch. Nach 6 bis 12 Monaten ist er dunkel, krümelig und riecht nach Walderde. 2 bis 5 Liter pro Quadratmeter und Jahr.",
         "Mist: von Rind, Pferd, Schaf, Ziege, Kaninchen, Huhn. Ein halbes Jahr gelagert auf das Beet, oder frisch im Herbst einarbeiten. Hühnermist ist scharf, sparsam verwenden.",
-        "Urin: von gesunden Menschen aus dem eigenen Haushalt, mit Wasser verdünnt (mindestens 1 zu 3, für junge Pflanzen 1 zu 10), an den Boden giessen, nicht auf Blätter. Guter Stickstoffdünger für Kohl, Kürbis, Mais. Spätestens einen Monat vor der Ernte aufhören.",
+        "Urin: von gesunden Menschen aus dem eigenen Haushalt, mit Wasser verdünnt 1 zu 10, also ein Becher Urin auf eine Giesskanne. Für Kohl, Kürbis und Mais auf feuchtem Boden bis 1 zu 5, für Setzlinge und bei Trockenheit noch dünner. An den Boden giessen, nicht auf Blätter. Guter Stickstoffdünger für alles, was viel Blatt macht. Spätestens einen Monat vor der Ernte aufhören.",
         "Holzasche: bringt Kalium und Kalk und hebt den pH. Nur von unbehandeltem Holz, höchstens 1 bis 2 Handvoll pro Quadratmeter und Jahr.",
         "Brennnessel- oder Beinwelljauche: 1 Kilo Kraut auf 10 Liter Wasser, 2 Wochen gären lassen und täglich rühren, 1 zu 10 verdünnt giessen. Stinkt, wirkt.",
         "Mulch: 3 bis 5 cm angewelktes Gras, Laub oder Stroh zwischen den Pflanzen. Hält feucht, füttert die Würmer und unterdrückt Unkraut. Bei Schneckenplage dünner.",
@@ -602,7 +602,29 @@ export default {
         ["Salat, Kräuter, Sommergemüse", "30 m²", "laufend frisch", "wenig"],
         ["Zusammen", "900 m²", "", "rund 890 000"],
       ] } },
-      { titel: "Familie mit vier Personen", text: "Zwei Erwachsene und zwei Kinder essen etwa so viel wie drei Erwachsene. Gerechnet ist trotzdem für vier: Der Überschuss ist deine Reserve für ein schlechtes Jahr. Das gibt 3600 Quadratmeter, mit Wegen 4000: gut ein halbes Fussballfeld, oder 60 auf 65 lange Schritte. Die Arbeitstage sind Erfahrungswerte für einen geübten Erwachsenen, vom Umstechen bis zum Einlagern. Als Neuling rechne im ersten Jahr mit dem Doppelten. Zusammen sind es 130 bis 160 Tage, und die meisten davon fallen auf April bis Juni und August bis Oktober.", tabelle: { kopf: ["Kultur", "Fläche", "Saatgut", "Arbeit"], zeilen: [
+      { titel: "Fett: die Lücke im Plan", text: "Der Plan deckt die Kalorien, aber nicht das Fett. 5 Kilo Ölsaat geben rund 2 Kilo Fett, mit dem wenigen aus Korn und Bohnen sind es knapp 4. Du brauchst im Jahr 25 bis 30 Kilo, siehe «Öl und Fett aus Pflanzen». Es fehlen also gut 20 Kilo pro Person. Die Tabelle unten zeigt, woher sie kommen können; die Mengen sind vorsichtige Erfahrungswerte.", tabelle: { kopf: ["Quelle", "Bringt im Jahr", "Fett darin"], zeilen: [
+        ["1 grosser Nussbaum", "20 bis 50 Kilo Nüsse, knapp die Hälfte davon ist Kern", "5 bis 12 Kilo"],
+        ["1 Ziege", "rund 500 Liter Milch, getrunken, als Butter oder Käse", "15 bis 20 Kilo"],
+        ["1 Schwein von 100 Kilo", "Schmalz und Speck", "10 bis 15 Kilo"],
+        ["100 m² Mohn, Lein oder Sonnenblumen", "rund 10 Kilo Saat", "rund 4 Kilo"],
+      ] }, punkte: [
+        "Der beste Weg führt über Bäume und Tiere: Such im ersten Herbst Nussbäume und Haselhecken und lies alles auf. Wie du zu Milch und Schlachtfett kommst, steht in «Ziegen», «Butter und Sahne» und «Knochen und Mark nutzen».",
+        "Ganz ohne Baum und Tier müsste die Ölsaat auf 500 bis 600 Quadratmeter pro Person wachsen. Das ist mehr Land, als die Kartoffeln brauchen. Vergrössere sie darum wenigstens auf 150 bis 200 Quadratmeter und iss die Saat ganz und gequetscht, statt Öl zu pressen.",
+        "Fett spart dafür Acker: Ein Kilo Fett hat so viele Kalorien wie 12 Kilo Kartoffeln. Wer 20 Kilo Fett von Baum und Tier hat, braucht gut 100 Quadratmeter Kartoffeln weniger.",
+      ] },
+      { titel: "Auf 1200 m: der Plan für Berglagen", text: "In Berglagen rechnest du mit den unteren Erträgen, und Körnermais, Kürbis, Sonnenblumen und Stangenbohnen fallen weg: Der Sommer ist zu kurz. Für eine Person gibt das rund 1300 Quadratmeter, mit Wegen und Reserve 1500, also 36 auf 36 bis 39 auf 39 lange Schritte. Pflanzgut, Saatgut und Lagerverlust sind abgezogen.", tabelle: { kopf: ["Kultur", "Fläche", "Zum Essen bleibt", "kcal"], zeilen: [
+        ["Kartoffeln", "450 m²", "670 Kilo", "500 000"],
+        ["Winterroggen, Sommergerste", "400 m²", "65 Kilo Korn", "220 000"],
+        ["Ackerbohnen, Erbsen trocken", "150 m²", "18 Kilo", "60 000"],
+        ["Kabis, Rüebli, Randen, Herbstrüben", "180 m²", "350 Kilo", "100 000"],
+        ["Mohn, Lein", "80 m²", "5 Kilo", "25 000"],
+        ["Salat, Spinat, Kräuter", "30 m²", "laufend frisch", "wenig"],
+        ["Zusammen", "rund 1300 m²", "", "rund 900 000"],
+      ] }, punkte: [
+        "Für eine Familie mit vier Personen sind das 5000 bis 6000 Quadratmeter Acker. Von Hand ist das kaum zu schaffen. Darum lebte man in den Bergen immer zu einem guten Teil von Heu, Milch und Käse: Wiese mähen statt Acker graben. Siehe «Frühling, Sommer, Herbst, Winter», «Heu machen» und «Ziegen».",
+        "Leg den Acker an den sonnigsten Hang, der früh schneefrei wird. Wann du auf dieser Höhe säst, steht in «Alpenraum: Anbau- und Erntezeiten».",
+      ] },
+      { titel: "Familie mit vier Personen", text: "Zwei Erwachsene und zwei Kinder essen etwa so viel wie drei Erwachsene. Gerechnet ist trotzdem für vier: Der Überschuss ist deine Reserve für ein schlechtes Jahr. Das gibt 3600 Quadratmeter, mit Wegen 4000: gut ein halbes Fussballfeld, oder 60 auf 65 lange Schritte. Die Arbeitstage sind Erfahrungswerte für einen geübten Erwachsenen, vom Umstechen bis zum Einlagern. Als Neuling rechne im ersten Jahr mit dem Doppelten. Zusammen sind es 120 bis 160 Tage, und die meisten davon fallen auf April bis Juni und August bis Oktober.", tabelle: { kopf: ["Kultur", "Fläche", "Saatgut", "Arbeit"], zeilen: [
         ["Kartoffeln", "1200 m²", "300 bis 350 Kilo Knollen (45 bis 50 Eimer)", "35 bis 45 Tage"],
         ["Getreide", "1200 m²", "25 Kilo Korn (gut 3 Eimer)", "25 bis 30 Tage"],
         ["Bohnen, Erbsen", "400 m²", "5 bis 6 Kilo Kerne", "12 bis 15 Tage"],
@@ -631,7 +653,7 @@ export default {
       "Wer monatelang nur von einer Sache lebt, wird krank, auch wenn die Kalorien stimmen. Zu Kartoffeln und Getreide gehören Bohnen oder Milch, etwas Fett und jeden Tag etwas Grünes oder Sauerkraut.",
     ],
     tipp: "Steck die Fläche mit vier Pflöcken ab, bevor du den ersten Spatenstich machst, und stell dich in die Mitte. Kommt sie dir lächerlich gross vor, stimmt sie wahrscheinlich.",
-    stichworte: ["Fläche", "Ackergrösse", "Kalorien", "Hunger", "Selbstversorgung", "Anbauplan", "wie viel anbauen", "Ertrag", "reicht der Garten", "Quadratmeter"],
+    stichworte: ["Fläche", "Ackergrösse", "Kalorien", "Hunger", "Selbstversorgung", "Anbauplan", "wie viel anbauen", "Ertrag", "reicht der Garten", "Quadratmeter", "Berglage", "Fettbedarf"],
   },
 
   "neues-beet-und-setzlinge": {
@@ -655,6 +677,15 @@ export default {
         "Erste Kultur auf frischem Umbruch sind Kartoffeln: Sie kommen mit grobem Boden zurecht, und das Anhäufeln hält das nachwachsende Gras klein. Auch Kürbis, Kabis und Stangenbohnen gehen. Feine Saaten wie Rüebli und Zwiebeln erst im zweiten Jahr.",
         "In den ersten zwei Jahren hausen im alten Wiesenboden Drahtwürmer (dünn, hart, gelb) und Engerlinge (weiss, dick, gekrümmt). Beim Graben auflesen; Hühner fressen sie gern. Und vom Wiesenrand her kommen Schnecken: einen Schritt breit kahl halten.",
         "Schau zuerst, ob es nicht schon offenen Boden gibt: ein verwilderter Garten, ein Acker, ein Maisfeld vom Vorjahr. Dort ist die Arbeit ein Viertel.",
+      ] },
+      { titel: "Zaun und Wildschutz", text: "Ohne Zaun erntest du am Waldrand für Rehe, Hasen und Wildschweine. Der Zaun steht, bevor die Saat aufgeht. Die Masse sind Erfahrungswerte.", punkte: [
+        "Rehe springen: Der Zaun muss mindestens 1,5 Meter hoch sein, das ist bis zu deinem Kinn. Wo Hirsche sind, 2 Meter: so hoch, wie du mit gestrecktem Arm reichst.",
+        "Wildschweine springen kaum, sie heben und wühlen. Der Zaun muss unten halten: das Geflecht eine Handspanne tief eingraben oder am Boden nach aussen umlegen und alle zwei Schritte mit einem Astgabel-Haken festnageln. Pfähle armdick, alle drei Schritte, ein Drittel der Länge im Boden.",
+        "Hasen und Kaninchen: unten enges Geflecht bis Kniehöhe, in das keine Faust passt, ebenfalls eingegraben.",
+        "Material: Knotengitter, Maschendraht, Pfähle und Draht holst du von verlassenen Weiden, Gärten und Baustellen.",
+        "Ohne Draht: zwei Reihen Pfähle, eine Armlänge auseinander, dazwischen Äste und Dornengestrüpp (Schwarzdorn, Weissdorn, Brombeere) brusthoch und dicht aufschichten und jedes Jahr nachlegen. Rehe springen ungern über etwas Breites, hinter das sie nicht sehen. Gegen Wildschweine hält so ein Wall nur, wenn unten dicke Stämme liegen.",
+        "Was nicht reicht: Haare, Lappen, Geruch und Geklapper wirken ein paar Tage, dann gewöhnen sich die Tiere daran. Ein Hund beim Acker hilft mehr, ebenso ein Acker nahe am Haus.",
+        "Geh jede Woche einmal dem Zaun entlang und flick Löcher sofort. Was trotzdem jede Nacht kommt, kannst du dort auch erlegen: siehe «Wildschwein» und «Reh, Hirsch und Gämse».",
       ] },
       { titel: "Wenig Kraft: abdecken statt graben", punkte: [
         "Gras stirbt ohne Licht. Deck die Fläche lückenlos zu: mit Karton, alten Teppichen, Blachen, Brettern, oder kniehoch mit Heu, Laub oder Mist. Mit Steinen beschweren. Nach 3 bis 6 Monaten ist die Narbe mürb und lässt sich mit der Grabgabel lockern statt umstechen.",
@@ -688,7 +719,7 @@ export default {
       "Wurzelunkräuter wie Quecke und Winde nicht kompostieren und nicht zerhacken: Aus jedem Stück wird eine neue Pflanze.",
     ],
     tipp: "Die beste Anzuchterde hat schon jemand für dich gesiebt: Maulwurfshügel. Feinkrümelig, fast ohne Unkrautsamen, und der Maulwurf liefert im Februar frei Haus.",
-    stichworte: ["umgraben", "umstechen", "Wiese umbrechen", "Garten anlegen", "Acker anlegen", "Grasnarbe", "vorziehen", "pikieren", "Jungpflanzen", "Frühbeet"],
+    stichworte: ["umgraben", "umstechen", "Wiese umbrechen", "Garten anlegen", "Acker anlegen", "Grasnarbe", "vorziehen", "pikieren", "Jungpflanzen", "Frühbeet", "Zaun", "Wildschaden", "Rehe im Garten"],
   },
 
   "getreide": {
@@ -706,7 +737,7 @@ export default {
         "Bereite den Acker wie ein grobes Beet vor: Unkraut und Gras weg, lockern, mit dem Rechen ebnen. Am besten wächst Getreide nach Kartoffeln. Kein frischer Mist: Davon werden die Halme lang und weich und legen sich im Gewitter flach.",
         "Menge: 2 Kilo Korn auf 100 Quadratmeter, bei Hafer und Dinkel im Spelz 2,5 Kilo. Ohne Waage: Eine volle, geschlossene Hand fasst rund 40 Gramm. Das reicht für 2 Quadratmeter, einen Streifen von zwei langen Schritten Länge und einem Schritt Breite.",
         "Breit säen: Trag das Korn in einem Eimer oder einer umgebundenen Schürze. Geh in gerader Linie und wirf bei jedem zweiten Schritt eine Handvoll in weitem, flachem Bogen vor dir aus, etwa zwei Schritte breit. Gleichmässiger wird es, wenn du die Menge teilst und einmal längs und einmal quer über den Acker gehst.",
-        "Prüfen: Leg die flache Hand auf den Boden. Darunter sollten 4 bis 6 Körner liegen.",
+        "Prüfen: Leg die flache Hand auf den Boden. Darunter sollten 6 bis 9 Körner liegen. Sind es deutlich mehr, wirf weiter aus; sind es weniger, geh ein zweites Mal dünn darüber.",
         "Sofort einrechen, kreuz und quer, bis die Körner zwei Fingerbreit (2 bis 4 cm) unter der Erde sind. Was oben liegen bleibt, holen die Vögel. Bei trockenem Wetter danach mit den Füssen oder einem Brett andrücken.",
         "Mit wenig Saatgut säst du in Reihen: mit der Hackenecke alle Handspanne (20 cm) eine Rille ziehen, alle 2 bis 3 cm ein Korn hineinlegen, zurechen. Das braucht nur die Hälfte, und du kannst zwischen den Reihen hacken.",
         "Hast du nur eine Handvoll: Leg in Reihen alle 10 cm ein einzelnes Korn. Jede Pflanze treibt dann 5 bis 15 Halme, und aus einer Handvoll werden 2 bis 3 Kilo Saatgut fürs nächste Jahr.",
@@ -715,12 +746,12 @@ export default {
         "Getreide macht von allen Kulturen am wenigsten Arbeit. Du giesst nicht und düngst nicht nach.",
         "Wintergetreide sieht bis im März aus wie dünner Rasen und ist nach dem Schnee oft gelb. Das ist normal, es wächst im April los.",
         "Solange es knöchelhoch ist: Disteln, Blacken und anderes grobes Unkraut ausstechen. Ab kniehoch nicht mehr hineingehen.",
-        "Gegen Rehe und Wildschweine hilft nur ein Zaun, gegen Spatzen kurz vor der Ernte nur rechtzeitiges Schneiden.",
+        "Gegen Rehe und Wildschweine hilft nur ein Zaun: Wie er aussehen muss, steht in «Neues Beet und Setzlinge» unter «Zaun und Wildschutz». Gegen Spatzen kurz vor der Ernte hilft nur rechtzeitiges Schneiden.",
         "Liegt das Feld nach einem Gewitter flach, richtet es sich oft halb wieder auf. Schneid es ein paar Tage früher, bevor die Ähren am Boden keimen.",
         "Nicht öfter als zwei Jahre hintereinander Getreide auf dem gleichen Stück, dann Kartoffeln oder Bohnen. Siehe «Fruchtbarkeit des Bodens».",
       ] },
       { titel: "Ernten: Sichel, Garbe, Puppe", schritte: [
-        "Reif ist das Feld, wenn Halme und Ähren goldgelb sind und kein Grün mehr zeigen. Nagelprobe: Drück den Daumennagel in ein Korn. Es soll fest sein wie harter Käse, eine Delle bekommen, aber keinen milchigen Saft mehr geben. Auf 600 m ist das bei Gerste Anfang bis Mitte Juli, bei Roggen Ende Juli, bei Dinkel und Weizen Anfang August, bei Hafer im August. Auf 1200 m 3 bis 5 Wochen später.",
+        "Reif ist das Feld, wenn Halme und Ähren goldgelb sind und kein Grün mehr zeigen. Nagelprobe: Drück den Daumennagel in ein Korn. Es soll fest sein wie harter Käse, eine Delle bekommen, aber keinen milchigen Saft mehr geben. Auf 600 m ist das bei Roggen und Sommergerste Ende Juli, bei Dinkel und Weizen Anfang August, bei Hafer im August. Nur Wintergerste, im September gesät, ist schon Anfang bis Mitte Juli reif. Auf 1200 m 3 bis 5 Wochen später.",
         "Lieber drei Tage zu früh als zu spät: Aus überreifen Ähren fällt das Korn beim Schneiden auf den Boden.",
         "Sichel: Fass mit der freien Hand ein Büschel Halme auf halber Höhe, Daumen nach oben. Leg die Sichel eine Handbreit über dem Boden um das Büschel und zieh sie zu dir, mit einem langen Schnitt, nicht hackend. Die haltende Hand ist immer über der Klinge.",
         "Leg die Büschel hinter dir ab, alle Ähren auf die gleiche Seite.",

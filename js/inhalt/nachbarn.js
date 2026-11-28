@@ -46,22 +46,16 @@ export default {
       },
       {
         titel: 'Wenn Fremde nehmen oder drohen',
-        punkte: [
-          'Die meisten Fremden wollen nichts Böses. Für die wenigen anderen gilt: nie allein hinausgehen, eine Person bleibt im Hintergrund und kann Alarm geben.',
-          'Macht mit den Nachbarhöfen ein Alarmzeichen ab, bei dem alle kommen: Glocke oder Horn, lang und anhaltend. Probiert es einmal aus, damit jeder weiss, wie es klingt und wie lange der Weg ist.',
-          'Vorrat und Saatgut liegen verteilt, das Vieh steht nachts beim Haus. Wer gibt und ausweicht, statt zu kämpfen, lebt am nächsten Tag noch.',
-          'Nach jedem Vorfall trifft sich die Dorfrunde noch am selben Tag, und ein Bote warnt die Nachbardörfer.',
-          'Die ganze Abmachung samt Nachtwache steht in «Gruppenbildung».',
-        ],
+        text: 'Die meisten Fremden wollen nichts Böses. Für die wenigen anderen macht ihr mit den Nachbarhöfen ein Alarmzeichen ab, bei dem alle kommen: Glocke oder Horn, lang und anhaltend. Probiert es einmal aus, damit jeder weiss, wie es klingt und wie lange der Weg ist. Alles Weitere (Vorrat verteilt lagern, nie allein hinaus, geben und ausweichen, die Dorfrunde danach, Nachtwache) steht einmal ausführlich in «Gruppenbildung», Abschnitt «Wenn jemand nimmt oder droht».',
       },
     ],
     achtung: [
       'Was dir Nachbarn anvertrauen (Krankheit, Sorgen, Vorräte), bleibt bei dir. Ein Dorf, in dem alles herumerzählt wird, erzählt sich bald nichts mehr.',
-      'Wenn du bei einem Besuch merkst, dass jemand verwirrt ist, nicht mehr isst, verwahrlost oder davon spricht, nicht mehr leben zu wollen: nicht wegschauen. Bleib da, sprich es an und sorg dafür, dass ab jetzt jeden Tag jemand vorbeikommt. Wie du fragst und was du tust, steht in «Trauma nach Unfällen».',
+      'Wenn du bei einem Besuch merkst, dass jemand verwirrt ist, nicht mehr isst, verwahrlost oder davon spricht, nicht mehr leben zu wollen: nicht wegschauen. Bleib da und sorg dafür, dass ab jetzt jeden Tag jemand vorbeikommt. Wie du es ansprichst, steht in «Trauma nach Unfällen».',
       'Siehst du bei jemandem, der sonst immer da ist, einen Tag lang keinen Rauch, kein Licht und keine Spur vor der Tür: hingehen, klopfen, rufen, und wenn niemand antwortet, zu zweit hineingehen. Lieber einmal zu viel.',
     ],
     tipp: 'Leih dir etwas aus, das du eigentlich selbst hast. Klingt verkehrt, funktioniert aber: Zurückbringen ist ein zweiter Besuch, und beim zweiten Besuch bleibt man meistens sitzen.',
-    stichworte: ['Nachbar', 'Fremde', 'kennenlernen', 'misstrauisch', 'Dorf', 'Besuch', 'Reisende', 'Fremde am Hof', 'Alarm', 'wem trauen'],
+    stichworte: ['Nachbar', 'Fremde', 'kennenlernen', 'misstrauisch', 'Dorf', 'Besuch', 'Reisende', 'Fremde am Hof', 'Alarm', 'Alarmzeichen', 'wem trauen'],
   },
 
   'austausch-ohne-geheimnisverrat': {

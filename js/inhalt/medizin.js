@@ -61,7 +61,17 @@ export default {
           'Warme, feuchte Umschläge mit abgekochtem Wasser, je 15 bis 20 Minuten, drei- bis viermal am Tag. Dazwischen locker feucht abdecken.',
           'Glied ruhigstellen und hochlagern, die Person liegt, trinkt viel und isst, was sie mag.',
           'Besser: Die Rötung zieht sich innert ein bis zwei Tagen hinter den Kohlestrich zurück, der Schmerz lässt nach.',
-          'Schlechter: roter Streifen Richtung Herz, geschwollene Knoten in Achsel oder Leiste, Fieber, Schüttelfrost, schneller Puls, Verwirrtheit. Das ist eine Blutvergiftung, und die kann nur ein Antibiotikum aufhalten. Hat die Gruppe noch welches: Dafür ist es da. Welches Mittel wofür taugt und wie lange man es nimmt, steht in «Hausapotheke aus alten Beständen». Sonst: weiter spülen und Umschläge machen, Fieber pflegen, zu trinken geben, dabeibleiben. Manche schaffen es, nicht alle.',
+          'Schlechter: roter Streifen Richtung Herz, geschwollene Knoten in Achsel oder Leiste, Fieber, Schüttelfrost, schneller Puls, Verwirrtheit. Das ist eine Blutvergiftung, und die kann nur ein Antibiotikum aufhalten. Hat die Gruppe noch welches: Dafür ist es da. In «Hausapotheke aus alten Beständen» steht eine Tabelle der häufigsten Wirkstoffe mit der üblichen Menge für Erwachsene und der Dauer; für alles andere und für Kinder gilt der Beipackzettel. Sonst: weiter spülen und Umschläge machen, Fieber pflegen, zu trinken geben, dabeibleiben. Manche schaffen es, nicht alle.',
+        ],
+      },
+      {
+        titel: 'Nasenbluten',
+        punkte: [
+          'Aufrecht hinsetzen, Kopf leicht nach vorn. Nicht hinlegen und den Kopf nicht in den Nacken: Sonst läuft das Blut in den Hals und macht Brechreiz.',
+          'Den weichen Teil der Nase direkt unter dem Knochen mit Daumen und Zeigefinger fest zudrücken und 10 Minuten halten, ohne nachzusehen. Zähl langsam bis 600. Durch den Mund atmen.',
+          'Blut, das in den Mund läuft, ausspucken, nicht schlucken. Ein kaltes, nasses Tuch in den Nacken tut gut.',
+          'Blutet es danach noch: nochmals 10 Minuten drücken. Steht es: ein paar Stunden nicht schnäuzen, nicht in der Nase bohren, nichts Heisses trinken, nicht schwer heben.',
+          'Ernst ist es, wenn es nach dreimal 10 Minuten Drücken weiterläuft, wenn es nach einem Schlag auf den Kopf kommt oder wenn die Person Blutverdünner nimmt und blass und schwindlig wird: weiter drücken, hinsetzen lassen, zu trinken geben, dabeibleiben.',
         ],
       },
       {
@@ -92,7 +102,7 @@ export default {
       'Wer Blutverdünner nimmt, blutet länger: deutlich länger drücken und den Verband länger kontrollieren. Schafgarbe, Kamille und Ringelblume nicht bei Allergie auf Korbblütler; Schafgarbe für Kinder unter 12 Jahren und in der Schwangerschaft lieber weglassen.',
     ],
     tipp: 'Zehn Minuten drücken fühlt sich an wie eine halbe Stunde. Zähl langsam bis 600 oder sing ein Lied dreimal durch, aber lass nicht los, um nachzuschauen.',
-    stichworte: ['blutet stark', 'Schnitt', 'Schnittwunde', 'abbinden', 'Druckverband', 'Eiter', 'Blutvergiftung', 'Biss', 'Starrkrampf', 'verletzt'],
+    stichworte: ['blutet stark', 'Blut spritzt', 'spritzt', 'Schnitt', 'Schnittwunde', 'abbinden', 'Druckverband', 'Eiter', 'Blutvergiftung', 'roter Streifen', 'Biss', 'Starrkrampf', 'verletzt', 'Nasenbluten', 'Nase blutet'],
   },
 
   'fieber-und-entzuendung': {
@@ -170,6 +180,26 @@ export default {
         text: 'Rot, warm, geschwollen, schmerzhaft: Das ist eine Entzündung. Stell die Stelle ruhig und lagere sie hoch. Nach Prellung, Stich oder Überlastung kühlst du mit feuchten Tüchern, je 15 bis 20 Minuten. Auf gereizter Haut helfen kühle Kamillenumschläge. Sitzt dagegen Eiter darunter (entzündete Wunde, Eiterbeule, Nagelbett), nimmst du warme, feuchte Umschläge, ebenso lang und mehrmals am Tag: Sie lassen die Beule reifen und von selbst aufgehen. Dann spülen und offen lassen. Eiterbeulen nicht ausdrücken und nicht aufschneiden, das treibt die Keime tiefer. Bei Entzündungen in Mund und Hals gurgelst du mit Salbeitee: 1 gehäufter Teelöffel getrocknete Blätter pro Tasse, 10 Minuten ziehen lassen, lauwarm mehrmals täglich gurgeln und ausspucken.',
       },
       {
+        titel: 'Blasenentzündung',
+        text: 'Brennen beim Wasserlösen, ständiger Drang und jedes Mal nur ein paar Tropfen, Ziehen über dem Schambein: Das ist eine Blasenentzündung, bei Frauen häufig. Viel trinken, mindestens 2 bis 3 Liter am Tag, damit die Blase gespült wird; der Urin soll fast farblos sein. Wärme auf den Unterbauch und an die Füsse, nicht auf kaltem Boden sitzen, die Blase immer ganz leeren, auch nach dem Beischlaf. Nach dem Stuhlgang von vorn nach hinten wischen. So heilt es meist in drei bis fünf Tagen von selbst. Der Fall fürs Antibiotikum ist die Entzündung, die ins Nierenbecken steigt: Fieber oder Schüttelfrost mit Schmerz in der Flanke (seitlich am Rücken unter den Rippen, tut beim Klopfen weh), oft mit Erbrechen. Ebenso bei Schwangeren, bei Männern und wenn es nach drei Tagen Trinken nicht besser wird. Mittel und Menge stehen in «Hausapotheke aus alten Beständen».',
+      },
+      {
+        titel: 'Kinderkrankheiten mit Ausschlag',
+        punkte: [
+          'Zuerst die Glasprobe, bei jedem Ausschlag mit Fieber: Drück ein Trinkglas oder den Boden einer Flasche fest auf die Flecken. Verblassen sie unter dem Glas, ist es einer der Ausschläge hier. Bleiben rot-violette Pünktchen durch das Glas sichtbar: Lebensgefahr, siehe Achtung.',
+          'Masern: drei, vier Tage hohes Fieber, Husten, Schnupfen und rote, lichtscheue Augen. Dann kommt ein grobfleckiger roter Ausschlag, zuerst hinter den Ohren und im Gesicht, in drei Tagen bis zu den Füssen, die Flecken fliessen zusammen. Ansteckend über die Luft, von vier Tagen vor bis vier Tage nach Beginn des Ausschlags.',
+          'Windpocken: wenig Fieber, dann stark juckende rote Flecken, die zu Bläschen wie Wassertropfen und dann zu Krusten werden. Sie kommen in Schüben, auch auf dem behaarten Kopf und im Mund: Flecken, Bläschen und Krusten stehen nebeneinander. Ansteckend von einem bis zwei Tagen vor dem Ausschlag, bis alle Bläschen verkrustet sind, etwa eine Woche.',
+          'Scharlach: plötzlich Halsweh und Fieber, oft Erbrechen. Nach ein bis zwei Tagen ein feiner, dichter Ausschlag, der sich anfühlt wie Gänsehaut oder Schleifpapier, zuerst in Leisten und Achseln. Die Wangen sind rot, um den Mund bleibt es blass, die Zunge wird himbeerrot. Später schält sich die Haut an Fingern und Zehen. Ansteckend, solange Halsweh und Fieber dauern, und oft noch zwei bis drei Wochen danach.',
+          'Absondern, sobald du es erkennst: eigenes Lager, eine Pflegeperson, die die Krankheit schon hatte oder dagegen geimpft ist, eigenes Geschirr. Wer Masern oder Windpocken einmal hatte, bekommt sie nicht wieder. Schwangere, Säuglinge und alle, die sie nie hatten, bleiben weg; Erwachsene erwischt es härter als Kinder.',
+          'Pflegen: Ruhe, halbdunkler Raum, viel zu trinken, leicht essen. Bei Masern tun Rüebli, Eigelb und etwas Leber gut. Bei Windpocken Nägel kurz schneiden, nicht kratzen lassen, kühle Umschläge, täglich mit klarem Wasser abwaschen und trocken tupfen. Gegen Fieber nur Paracetamol: Aspirin ist für fiebernde Kinder verboten, Ibuprofen bei Windpocken auch.',
+          'Warnzeichen bei allen dreien: schnelle, mühsame Atmung. Kind trinkt nicht mehr, ist benommen, krampft oder geht plötzlich unsicher. Ohrenweh, das bleibt. Windpocken-Bläschen, die gross, heiss, rot und eitrig werden. Nach Scharlach, ein bis drei Wochen später: brauner Urin, geschwollenes Gesicht oder dicke, schmerzende Gelenke. Dann strenge Bettruhe und eng pflegen; bei Lungenentzündung, eitrigen Bläschen mit Fieber und schwerem Scharlach ist ein Antibiotikum berechtigt (siehe «Hausapotheke aus alten Beständen»).',
+        ],
+      },
+      {
+        titel: 'Wenn es in der Gruppe umgeht',
+        text: 'Fieber, Durchfall oder Ausschlag bei mehr als einer Person heisst: Es ist ansteckend. Dann gilt für jede Krankheit dasselbe: Kranke sofort an einen eigenen Platz, eine einzige Pflegeperson, eigenes Geschirr und eigener Eimer, Hände waschen nach jedem Kontakt, zurück zu den anderen erst nach zwei Tagen ohne Fieber und Durchfall. Wie ihr das einrichtet, steht in «Gruppenbildung» im Abschnitt «Wenn es ansteckend ist», das Saubere dazu in «Hygiene im Lager», und was nach einem Todesfall gilt, in «Abschied und Bestattung».',
+      },
+      {
         titel: 'Kranke über Tage pflegen',
         punkte: [
           'Trinken: jede Stunde, in der die Person wach ist, einen Becher anbieten, bei Schwäche löffelweise. Mass ist der Urin: mehrmals am Tag und hell.',
@@ -195,7 +225,7 @@ export default {
       'Weidenrinde gegen Fieber nicht für Kinder und Jugendliche unter 18 und nicht für Schwangere (siehe «Schmerzmittel aus der Natur»). Holunderblütentee ist für Kinder unter 12 nicht geprüft, Lindenblütentee nicht unter 4 Jahren. Keine Wickel mit Alkohol oder Essigessenz, kein kaltes Bad.',
     ],
     tipp: 'Schreib dir dreimal am Tag Uhrzeit, Temperatur und Trinkmenge auf, notfalls mit Kohle auf ein Brett. Nach zwei Tagen weisst du selber nicht mehr, ob es besser oder schlechter wird, der Zettel schon.',
-    stichworte: ['heiss', 'krank', 'Temperatur messen', 'Schüttelfrost', 'Grippe', 'Fieberkrampf', 'Hirnhautentzündung', 'Kranke pflegen', 'wundliegen', 'sterben'],
+    stichworte: ['heiss', 'krank', 'Temperatur messen', 'Schüttelfrost', 'Grippe', 'Fieberkrampf', 'Hirnhautentzündung', 'Kranke pflegen', 'wundliegen', 'sterben', 'stirbt', 'Sterbende', 'Masern', 'Windpocken', 'Scharlach', 'Ausschlag', 'Kinderkrankheiten', 'ansteckend', 'Quarantäne', 'absondern', 'Blasenentzündung', 'Brennen beim Wasserlösen'],
   },
 
   'verdauung-und-magen': {
@@ -209,6 +239,7 @@ export default {
           '6 gestrichene Teelöffel Zucker und einen halben gestrichenen Teelöffel Salz darin auflösen.',
           'Probieren: Es darf nicht salziger schmecken als Tränen. Sonst mit Wasser verdünnen.',
           'In kleinen Schlucken trinken, über den Tag verteilt. Als Erwachsener nach jedem dünnen Stuhl etwa eine grosse Tasse nachtrinken.',
+          'Kinder, nach jedem dünnen Stuhl, löffelweise oder in kleinen Schlucken: unter 2 Jahren etwa eine halbe Tasse (50 bis 100 ml, das sind 5 bis 10 Esslöffel), von 2 bis 10 Jahren eine halbe bis ganze Tasse (100 bis 200 ml). Ältere Kinder so viel, wie sie mögen. Gestillte Kinder trinken dazwischen weiter an der Brust.',
           'Bei Erbrechen: alle 2 bis 3 Minuten einen Teelöffel oder kleinen Schluck. Das bleibt eher drin als ein ganzes Glas.',
           'Jeden Tag frisch ansetzen.',
         ],
@@ -437,12 +468,12 @@ export default {
       'Arnika nur äusserlich und nur auf heile Haut. Nie trinken, nie auf offene Wunden, nicht an Augen und Mund. Nicht für Kinder unter 12 Jahren und nicht in der Schwangerschaft. Nicht bei Allergie auf Korbblütler; bei Ausschlag sofort absetzen. Arnika ist in vielen Kantonen geschützt (siehe Kapitel «Recht»), nimm sie aus dem Garten oder Vorrat.',
       'Johanniskrautöl macht die Haut lichtempfindlich: eingeriebene Stellen nicht in die Sonne. Für Kinder unter 12 Jahren ist es nicht geprüft. Johanniskraut als Tee oder Kapseln schwächt viele Medikamente ab (Pille, Blutverdünner, Mittel gegen Epilepsie, HIV und Abstossung, Antidepressiva). Hier geht es nur ums Öl auf der Haut.',
       'Dann ist es ernst: schlagartiger, heftigster Kopfschmerz, Kopfweh mit Fieber und Nackensteife, mit Lähmung, Sprach- oder Sehstörung oder nach einem Sturz auf den Kopf. Das kommt aus dem Kopf selbst (Blutung, Schlag, Hirnhaut), und kein Tee erreicht es. Gibt es noch ärztliche Hilfe: sofort holen. Du kannst: mit leicht erhöhtem Oberkörper lagern, Ruhe und Halbdunkel, keine Weidenrinde, bei Erbrechen oder Schläfrigkeit Seitenlage, dabeibleiben und stündlich prüfen, ob die Person dich erkennt.',
-      'Druck oder Schmerz in der Brust länger als ein paar Minuten, besonders mit Atemnot, kaltem Schweiss oder Ausstrahlung in Arm, Kiefer oder Rücken, ist wahrscheinlich das Herz. Sofort halb sitzend lagern, enge Kleider öffnen, warm halten, beruhigen, keinen Schritt gehen lassen. Wer die ersten Stunden übersteht, bleibt mehrere Tage liegen und fängt danach ganz langsam wieder an. Heftigste Bauchschmerzen mit hartem Bauch: siehe «Verdauung und Magen».',
+      'Druck oder Schmerz in der Brust länger als ein paar Minuten, besonders mit Atemnot, kaltem Schweiss oder Ausstrahlung in Arm, Kiefer oder Rücken, ist wahrscheinlich das Herz. Sofort halb sitzend lagern, enge Kleider öffnen, warm halten, beruhigen, keinen Schritt gehen lassen. Habt ihr Aspirin (ASS): einmal 150 bis 300 mg zerkauen lassen; für wen das nicht gilt, steht in «Erste Hilfe ohne Werkzeug» unter Achtung. Wer die ersten Stunden übersteht, bleibt mehrere Tage liegen und fängt danach ganz langsam wieder an. Heftigste Bauchschmerzen mit hartem Bauch: siehe «Verdauung und Magen».',
       'Zahn ziehen: Wer Blutverdünner nimmt, blutet danach lange nach und beisst entsprechend länger auf den Stoff. Bricht die Krone ab und die Wurzel bleibt stecken, hör auf: weiter mit warmem Salzwasser spülen und abwarten, oft stösst der Körper den Rest über Wochen ab oder der Eiter findet seinen Weg. Wird der Schmerz zwei bis vier Tage nach dem Ziehen stärker und riecht es faulig, fehlt das Gerinnsel in der Lücke: sanft spülen, es heilt in ein bis zwei Wochen.',
       'Rückenschmerz mit tauben Beinen, taubem Gesäss oder Problemen beim Wasserlösen: Ein Nerv ist eingeklemmt, lösen kann das nur eine Operation. Flach und bequem lagern, nichts heben, abwarten; es kann eine Schwäche bleiben. Schmerz nach Unfall mit Fehlstellung oder wenn du nicht belasten kannst: als Bruch behandeln und schienen. Jeder Schmerz, der von Tag zu Tag stärker wird, sagt dir: Ruhe geben, Ursache suchen, nicht übertönen.',
     ],
     tipp: 'Schmerz ist ein Bote. Wenn du ihn mit Tee zum Schweigen bringst, hast du die Nachricht noch nicht gelesen. Frag zuerst, was er dir sagen will, dann darf er leiser werden.',
-    stichworte: ['Kopfweh', 'Zahnweh', 'Zahnschmerzen', 'Zahn ziehen', 'geschwollene Backe', 'verstaucht', 'Rückenschmerzen', 'Brustschmerz', 'Regelschmerzen', 'Aspirin'],
+    stichworte: ['Schmerzen', 'Kopfweh', 'Zahnweh', 'Zahnschmerzen', 'Zahn ziehen', 'Abszess', 'Eiterzahn', 'Zahn eitert', 'geschwollene Backe', 'verstaucht', 'Rückenschmerzen', 'Brustschmerz', 'Regelschmerzen', 'Aspirin'],
   },
 
   'salben-und-umschlaege': {
@@ -538,7 +569,7 @@ export default {
       'Laut ansprechen, an den Schultern rütteln. Keine Reaktion: laut um Hilfe rufen, bis jemand aus der Gruppe kommt.',
       'Auf den Rücken drehen, Kopf sanft nach hinten neigen, Kinn anheben. Höchstens 10 Sekunden prüfen (zähl ruhig bis zehn): Hebt sich die Brust, spürst du Atem an deiner Wange?',
       'Atmet normal: Seitenlage (Abschnitt unten), zudecken, Atmung jede Minute prüfen.',
-      'Atmet nicht oder schnappt nur vereinzelt nach Luft: sofort drücken. Harter Boden, du kniest daneben.',
+      'Atmet nicht oder schnappt nur vereinzelt nach Luft: sofort drücken. Harter Boden, du kniest daneben. Kind oder aus dem Wasser gezogen: zuerst 5 Mal beatmen, siehe Abschnitt «Kinder und Ertrunkene».',
       'Handballen mitten auf die Brust, zweite Hand darauf, Arme gestreckt. 5 bis 6 cm tief, das sind etwa drei Fingerbreit, dann ganz entlasten. 100 bis 120 Mal pro Minute: knapp zweimal pro Sekunde, so schnell wie die Schritte bei einem strammen Marsch.',
       'Wenn du es kannst: nach 30 Mal Drücken 2 Mal beatmen (Nase zuhalten, 1 Sekunde blasen, bis sich die Brust hebt). Sonst ohne Pause weiterdrücken.',
       'Weitermachen, bis die Person normal atmet. Zu zweit etwa alle 2 Minuten wechseln, das ist nach rund 200 Mal Drücken. Gibt es noch einen Defibrillator (AED) mit Strom: holen lassen, einschalten, Ansagen folgen.',
@@ -677,14 +708,15 @@ export default {
       'Bewusstlose nie auf dem Rücken liegen lassen und ihnen nichts einflössen.',
       'Schwere Verbrennung: mit Blasen und grösser als die Handfläche der betroffenen Person, im Gesicht, an Händen, Füssen, Gelenken oder im Schritt, oder weiss, ledrig und schmerzlos. Bei Kindern schon kleinere Flächen. Gibt es noch ärztliche Hilfe: sofort holen. Sonst pflegst du wie im Abschnitt «Verbrennung», gibst viel zu trinken und hältst warm. Tiefe, grosse Verbrennungen übersteigen, was Pflege leisten kann. Dann zählen Wärme, Trinken, Schmerzlinderung und dass jemand da ist. Russ um Mund und Nase, Heiserkeit oder Husten nach einem Brand: Die Atemwege sind verbrannt. Aufrecht sitzen lassen, frische Luft, nicht allein lassen.',
       'Geraderichten gilt nur für den beschriebenen Fall: Bruch zwischen zwei Gelenken, deutlich schief oder Hand oder Fuss ohne Blut und Gefühl. Einmal, langsam, in Längsrichtung. Ein Arm, der gut durchblutet ist und fast gerade steht, wird nicht gerichtet. Wird ein Glied trotz allem nicht wieder warm, hast du getan, was möglich war: locker schienen, hochlagern, warm halten.',
-      'Druck oder Schmerz in der Brust länger als ein paar Minuten, mit Atemnot, kaltem Schweiss oder Ausstrahlung in Arm, Kiefer oder Rücken, ist wahrscheinlich das Herz: halb sitzend lagern, enge Kleider öffnen, warm halten, keinen Schritt mehr gehen lassen (siehe «Schmerzmittel aus der Natur»).',
+      'Druck oder Schmerz in der Brust länger als ein paar Minuten, mit Atemnot, kaltem Schweiss oder Ausstrahlung in Arm, Kiefer oder Rücken, ist wahrscheinlich das Herz: halb sitzend lagern, enge Kleider öffnen, warm halten, keinen Schritt mehr gehen lassen. Habt ihr Aspirin (Acetylsalicylsäure, ASS): sofort einmal 150 bis 300 mg zerkauen und schlucken lassen, das ist eine halbe Tablette zu 500 mg oder drei Tabletten zu 100 mg. Kein Aspirin bei bekannter Allergie darauf (auch Atemnot oder Ausschlag nach Schmerzmitteln), bei frischer Blutung, bei Magengeschwür oder schwarzem Stuhl und wenn der Brustschmerz von einem Sturz oder Schlag kommt. Paracetamol und Ibuprofen ersetzen es nicht. Wie es weitergeht: «Schmerzmittel aus der Natur».',
+      'Unterzucker bei Zuckerkranken, die Insulin spritzen oder Zuckertabletten nehmen: zittrig, blass, schweissnass, Heisshunger, plötzlich gereizt oder wie betrunken, dann benommen. Sofort Zucker, solange die Person schlucken kann: 3 bis 4 Teelöffel Zucker oder Honig in etwas Wasser, süssen Most oder Sirup. Nach einer Viertelstunde nicht besser: nochmals dasselbe. Danach Brot oder Brei essen. Kann sie nicht mehr sicher schlucken: Seitenlage, nichts einflössen, wenig Honig oder angefeuchteten Zucker innen an die untere Backe streichen und wiederholen, bis sie wach wird. Im Zweifel Zucker geben: Er schadet in diesem Moment nie.',
       'Schlaganfall (Gesicht hängt einseitig, ein Arm sinkt ab, Sprache verwaschen): Rückgängig machen kannst du ihn nicht. Oberkörper leicht erhöht lagern, gelähmte Seite polstern, Essen und Trinken erst, wenn ein Teelöffel Wasser ohne Husten hinuntergeht. Danach pflegen wie in «Fieber und Entzündung»; manches kommt in Wochen zurück.',
       'Krampfanfall: Hartes wegräumen, Kopf polstern, nicht festhalten, nichts in den Mund. Danach Seitenlage.',
       'Kopfverletzung mit Bewusstlosigkeit, Erbrechen oder Schläfrigkeit: einen Tag und eine Nacht dabeibleiben, nachts alle paar Stunden wecken. Wird die Person immer schläfriger, erbricht sie wiederholt oder wird eine Pupille weiter, blutet es im Schädel. Das kann nur eine Operation lösen. Du kannst: Oberkörper leicht erhöht, Ruhe, Seitenlage, dabeibleiben.',
       'Drücken, Seitenlage und Schienen lernt man mit den Händen. Übt alle drei in der Gruppe, bevor ihr sie braucht.',
     ],
     tipp: 'Für den Takt beim Drücken: knapp zweimal pro Sekunde. Zähl laut mit, so schnell wie beim strammen Marschieren. Wer «Stayin Alive» von den Bee Gees noch im Ohr hat: Das Lied hat genau das richtige Tempo. Es ist niemandem peinlich, der damit ein Leben rettet.',
-    stichworte: ['atmet nicht', 'bewusstlos', 'ohnmächtig', 'Wiederbelebung', 'Reanimation', 'Herzdruckmassage', 'erstickt', 'keine Luft', 'Arm oder Bein gebrochen', 'verbrannt', 'Herzinfarkt', 'ertrunken'],
+    stichworte: ['atmet nicht', 'bewusstlos', 'ohnmächtig', 'leblos', 'Wiederbelebung', 'Reanimation', 'Herzdruckmassage', 'erstickt', 'keine Luft', 'Arm oder Bein gebrochen', 'Hand kalt', 'Hand taub', 'verbrannt', 'Verbrennung', 'Verbrühung', 'Herzinfarkt', 'ertrunken', 'Unterzucker', 'Krampfanfall'],
   },
 
   'giftpflanzen-erkennen': {

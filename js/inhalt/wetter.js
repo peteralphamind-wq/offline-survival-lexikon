@@ -60,7 +60,7 @@ export default {
       'Im Gebirge kann es auch ohne Vorwarnung gewittern, weil der Berg dir die Sicht auf die Wolken dahinter nimmt.',
     ],
     tipp: 'Schau beim Frühstück an den Himmel und dann wieder beim Znüni. Nicht die Wolke ist die Nachricht, sondern der Unterschied zwischen den zwei Blicken.',
-    stichworte: ['Regen kommt', 'Gewitter', 'Blitz', 'Donner', 'Himmel', 'Wetter vorhersagen', 'Sturm', 'schlechtes Wetter', 'Unwetter'],
+    stichworte: ['Regen kommt', 'Gewitter', 'Blitz', 'Donner', 'Blitzschlag', 'Grat', 'Gewitter am Grat', 'Gewitter in den Bergen', 'Himmel', 'Wetter vorhersagen', 'Sturm', 'schlechtes Wetter', 'Unwetter'],
   },
 
   'windrichtung-und-luftdruck': {

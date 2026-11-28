@@ -4,8 +4,8 @@ export default {
     kurz: 'Die Reihenfolge für den ersten Tag: Gefahr und Verletzte, dann Wärme, dann Feuer, dann Wasser, dann Zeichen. Ohne Wärme übersteht man eine nasse, kalte Nacht nicht sicher, ohne Wasser etwa drei Tage, ohne Essen Wochen.',
     schritte: [
       'Gefahr und Verletzte (sofort, die ersten Minuten): Halt an, atme zehnmal ruhig durch und schau dich um. Weg von Feuer, Rauch, Wasser, Steinschlag, einsturzgefährdeten Mauern. Dann die Menschen: Blutet jemand stark, atmet jemand nicht? Das geht allem anderen vor, siehe «Erste Hilfe ohne Werkzeug» und «Wunden und Blutungen». Danach zählen: Wer ist da, was habt ihr dabei (Kleider, Feuerzeug, Messer, Gefäss, Plane, Essen)?',
-      'Wärme (muss stehen, bevor es dunkel wird): Miss das Tageslicht mit der ausgestreckten Hand zwischen Sonne und Horizont, jede Fingerbreite ist etwa eine Viertelstunde. Schau zuerst, ob ein Haus, ein Stall, eine Hütte oder ein Auto in etwa einer halben Stunde erreichbar ist: Jedes Dach schlägt die beste Laubhütte. Sonst bau jetzt den «Notunterschlupf», das braucht ungeübt 2 bis 4 Stunden. Nasse Kleider ausziehen oder trockene darunter, Mütze auf, weg vom nackten Boden. Mehr unter «Kleidung für Kälte und Nässe».',
-      'Feuer (eine halbe bis ganze Stunde, solange du noch siehst): Sammle zuerst Holz für die ganze Nacht, dann zünde an, wie es unter «Zunder und Anzündhilfen» steht. Wohin das Feuer gehört und was nachts gilt, steht unter «Feuerstellen bauen». Hast du weder Feuerzeug noch Zündhölzer: Verlier am ersten Tag keine Zeit mit dem Feuerbogen, steck sie in einen dichteren Unterschlupf.',
+      'Wärme (muss stehen, bevor es dunkel wird): Miss das Tageslicht mit der ausgestreckten Hand zwischen Sonne und Horizont, jede Fingerbreite ist etwa eine Viertelstunde. Schau zuerst, ob ein Haus, ein Stall, eine Hütte oder ein Auto in etwa einer halben Stunde erreichbar ist: Jedes Dach schlägt die beste Laubhütte. Sonst bau jetzt den «Notunterschlupf», das braucht ungeübt 2 bis 4 Stunden. Welchen Bau? Allein, ohne Wache, oder Feuer unsicher (Feuerzeug fast leer, Holz nass): Laubhütte, sie wärmt ohne Feuer. Zu mehreren mit Wache, sicheres Feuer und viel Holz: Schrägdach mit Feuer davor. Nasse Kleider ausziehen oder trockene darunter, Mütze auf, weg vom nackten Boden. Mehr unter «Kleidung für Kälte und Nässe».',
+      'Feuer (eine halbe bis ganze Stunde, solange du noch siehst): Reicht das Licht nicht für beides: zuerst die Hütte fertig, Feuer nur, wenn Zeit bleibt. Sammle zuerst das Holz für die Nacht, dann zünde an, wie es unter «Zunder und Anzündhilfen» steht. Wohin das Feuer gehört und was nachts gilt, steht unter «Feuerstellen bauen». Hast du weder Feuerzeug noch Zündhölzer: Verlier am ersten Tag keine Zeit mit dem Feuerbogen, steck sie in einen dichteren Unterschlupf.',
       'Wasser (noch am ersten Tag, spätestens am Morgen des zweiten): Such es nach «Auffinden und Sammeln». In einem Haus sind Boiler und Spülkasten die schnellste Reserve. Koch es ab, siehe «Kochen», zur Not in einer ausgebrannten Konservendose. Hast du kein Feuer und grossen Durst: Trink das sauberste Wasser, das du findest. Verdursten ist gefährlicher als ein Durchfall.',
       'Zeichen und Zusammenbleiben (vor dem Schlafen): Niemand geht allein weg, niemand geht im Dunkeln. Macht einen Treffpunkt und ein Pfeifzeichen ab. Überlegt, wer euch suchen könnte, und macht euch sichtbar und hörbar, siehe «Notfall-Signale». Weisst du nicht, wo du bist: «Verirrt: was jetzt».',
     ],
@@ -59,7 +59,7 @@ export default {
       'Teil dir die Kraft ein. Wer am ersten Nachmittag rennt und schwitzt, friert in der Nacht in nassen Kleidern.',
     ],
     tipp: 'Sag die fünf Wörter laut vor dich hin: Gefahr, Wärme, Feuer, Wasser, Zeichen. Wenn der Kopf vor Aufregung leer ist, weiss wenigstens der Mund, was als Nächstes kommt.',
-    stichworte: ['anfangen', 'was zuerst', 'erster Tag', 'Tag 1', 'Reihenfolge', 'Plan', 'Überleben', 'Notfall', 'was tun', 'wo anfangen'],
+    stichworte: ['anfangen', 'was zuerst', 'erster Tag', 'Tag 1', 'Reihenfolge', 'Plan', 'Überleben', 'Notfall', 'was tun', 'wo anfangen', 'wo fange ich an', 'womit beginnen'],
   },
 
   'unterschlupf/seife-und-lauge': {
@@ -193,7 +193,7 @@ export default {
           'Bleib, wo du bist. Nachts siehst du weder Abgründe noch lose Steine, und ein verstauchter Fuss macht aus Verirren einen Notfall.',
           'Such den Schlafplatz, solange du noch zwei Hände Sonne über dem Horizont hast: windgeschützt, trocken, nichts Totes über dir.',
           'Siehst du nachts ein Licht oder Feuer im Tal: Leg einen Stock in dieser Richtung auf den Boden und beschwer ihn. Am Morgen weisst du noch, wohin.',
-          'Ein Feuer wärmt, beruhigt und zeigt anderen, wo du bist.',
+          'Ein Feuer wärmt, beruhigt und zeigt anderen, wo du bist. Flammen nur, solange du wach bist, siehe «Feuerstellen bauen».',
         ],
       },
       {
@@ -215,7 +215,7 @@ export default {
           'Zuerst das Wahrscheinliche abgehen: den geplanten Weg, jede Abzweigung ein Stück weit, Bäche, Hütten, Ställe, Unterstände, Aussichtspunkte. Dann die Stellen, an denen man stürzt: unterhalb des Wegs an steilen Stücken, Bachgräben, Felsstufen.',
           'Alle paar Minuten stehen bleiben, rufen oder pfeifen, dann langsam bis 60 zählen und still horchen. Wer verletzt ist, antwortet leise.',
           'Abgesuchte Strecken markieren (Pfeil, Band am Ast). An Kreuzungen und Hütten einen Zettel hinterlassen: «Bleib hier. Wir suchen dich und kommen wieder», mit Tag, Tageszeit und der Richtung zum Lager.',
-          'Bei Dunkelheit abbrechen und ins Lager zurück. In der Nacht brennen Feuer und Licht weiter, bei Tagesanbruch geht es weiter. Wer im Dunkeln sucht und selbst stürzt, verdoppelt das Unglück.',
+          'Bei Dunkelheit abbrechen und ins Lager zurück. In der Nacht brennen Feuer und Licht im Lager weiter, mit Wache, siehe «Feuerstellen bauen». Bei Tagesanbruch geht die Suche weiter. Wer im Dunkeln sucht und selbst stürzt, verdoppelt das Unglück.',
           'Gefunden: Zuerst wärmen und nach Verletzungen schauen, zu trinken geben, dann das Zeichen geben. Siehe «Kälte, Hitze und Bisse» und «Erste Hilfe ohne Werkzeug».',
         ],
       },
@@ -280,6 +280,20 @@ export default {
         ],
       },
       {
+        titel: 'Gehen im tiefen Schnee',
+        punkte: [
+          'Knietiefer Schnee halbiert dein Tempo, hüfttiefer lässt dich als Erfahrungswert in einer Stunde nur wenige hundert Schritte weit kommen. Rechne mit der dreifachen Zeit, kehr früh um und geh auf der eigenen Spur zurück: Sie trägt besser.',
+          'Schnellster Behelf: Bind unter jeden Schuh einen dichten, frischen Tannenast, gut armlang, das dicke Ende nach vorn. Das hält einen Tag.',
+          'Schneeschuh aus Ästen: Eine frische, daumendicke Rute von Hasel oder Weide, so lang wie du gross bist, langsam zu einer Schlaufe biegen und die Enden hinten fest zusammenbinden. Der Rahmen wird etwa so lang wie dein Arm und so breit, wie dein Fuss lang ist.',
+          'Zwei fingerdicke Querstäbe festbinden: einen dort, wo der Fussballen steht, einen unter der Ferse. Den Rest mit Schnur, Draht oder dünnen Ruten so eng verflechten, dass keine Faust durchpasst.',
+          'Den Schuh nur vorn am Ballen auf den vorderen Querstab binden, mit einer Schnur über die Zehen und hinter der Ferse herum. Die Ferse muss sich frei heben. Der Fuss steht etwas vor der Mitte, dann kippt die Spitze beim Gehen von selbst hoch.',
+          'Gehen: etwas breitbeinig, die Füsse heben statt schleifen, in jeder Hand einen Stock. Für steile Hänge taugt der Behelf nicht.',
+          'Spuren ist die schwerste Arbeit: Der Vorderste tritt nach etwa hundert Schritten zur Seite und reiht sich hinten ein. Geht so langsam, dass niemand schwitzt, und öffnet vorher die Jacke: Nasse Kleider frieren in der Pause.',
+          'Hosenbeine über den Schuhen zubinden, damit kein Schnee hineinfällt. Im Frühling früh am Morgen gehen: Der gefrorene Schnee trägt, am Nachmittag brichst du bis zur Hüfte ein.',
+          'Um Baumstämme und Felsblöcke und über Bächen ist der Schnee hohl. Halt Abstand, und wo du Wasser unter dem Schnee hörst, stocher vor jedem Schritt mit dem Stock. Bei Sonne die Augen schützen, siehe «Kälte, Hitze und Bisse».',
+        ],
+      },
+      {
         titel: 'Eis betreten',
         punkte: [
           'Eis trägt erst nach vielen Tagen Dauerfrost. Als vorsichtiges Faustmass: Klares, dunkles Eis muss für einen einzelnen Menschen mindestens 15 cm dick sein, so hoch wie deine Faust mit abgespreiztem Daumen, für mehrere Leute oder einen Schlitten das Doppelte. Weisses, milchiges Eis und Eis mit Schneematsch tragen höchstens halb so viel.',
@@ -301,7 +315,7 @@ export default {
           'Bist du draussen, steh nicht auf. Roll oder robb vom Loch weg bis ans Ufer.',
           'Du hast etwa zehn Minuten, bis Hände und Arme nicht mehr gehorchen. Kommst du nicht hinaus: Arme weit auf das Eis legen und still halten, bis die nassen Ärmel anfrieren. So bleibt der Kopf oben, auch wenn dir die Kraft ausgeht. Rufen.',
           'Jemand anders ist eingebrochen: nicht hinrennen. Ruf ihm zu: «Dreh dich zu mir, Arme aufs Eis, strampeln!» Reich vom Ufer aus etwas Langes hin: Ast, Stange, Leiter, Seil mit Schlaufe, zusammengeknotete Jacken. Musst du aufs Eis: nur liegend, am besten auf einem Brett oder einer Leiter, und jemand hält dich an den Füssen. Streck nie die blosse Hand hin, er zieht dich hinein.',
-          'Danach zählt jede Minute: aus dem Wind, nasse Kleider aus, trocken einpacken, Feuer. Weiter unter «Kälte, Hitze und Bisse».',
+          'Danach zählt jede Minute: aus dem Wind, nasse Kleider aus, trocken einpacken. Zittert die Person und ist klar: ans Feuer, warm und süss trinken. Zittert sie nicht mehr, ist benommen: flach lagern, nicht ans Feuer, einpacken, am Rumpf langsam wärmen. Weiter unter «Kälte, Hitze und Bisse».',
         ],
       },
       {
@@ -335,10 +349,10 @@ export default {
     achtung: [
       'Bei einer Lawine kommt niemand von aussen. Die Menschen, die danebenstehen, sind die ganze Rettung, und sie haben eine Viertelstunde. Trotzdem gilt: Wer in den nächsten Hang rennt und selbst verschüttet wird, rettet niemanden.',
       'Kaltes Wasser lähmt auch gute Schwimmer in Minuten. Unter 15 Grad (kälter als ein Bergsee im Sommer) schwimmt niemand weit.',
-      'Wer aus Eiswasser oder einer Lawine kommt, ist unterkühlt, auch wenn er redet: flach hinlegen, wenig bewegen, nicht reiben, nicht ans heisse Feuer setzen, einpacken und langsam wärmen.',
+      'Wer aus Eiswasser oder einer Lawine kommt, ist unterkühlt. Zittert er und ist klar: nasse Kleider aus, trocken einpacken, ans Feuer, warm und süss trinken. Zittert er nicht mehr, ist benommen: flach lagern, kaum bewegen, nicht reiben, nicht ans Feuer, einpacken und am Rumpf langsam wärmen (lauwarme Flaschen im Tuch an Brust und Achseln).',
       'Kinder gehen nie selbst durch einen Bach, der ihnen über die Knie reicht. Sie werden getragen oder ihr sucht eine andere Stelle.',
     ],
     tipp: 'Im Zweifel gilt bei Schnee, Eis und Wasser dieselbe Regel wie beim Pilzesammeln: Wer nicht sicher ist, lässt es. Der Berg ist morgen auch noch da, und der See trägt nächste Woche besser.',
-    stichworte: ['Lawine', 'verschüttet', 'Schneebrett', 'Neuschnee', 'eingebrochen', 'zugefrorener See', 'ertrinken', 'ins Wasser gefallen', 'Fluss überqueren', 'Bach durchwaten'],
+    stichworte: ['Lawinenhang', 'Hang queren', 'verschüttet', 'Schneebrett', 'Tiefschnee', 'Schneeschuhe', 'Eisdicke', 'trägt das Eis', 'eingebrochen', 'zugefrorener See', 'ertrinken', 'ins Wasser gefallen', 'Bach durchqueren', 'Fluss überqueren', 'durchwaten'],
   },
 };

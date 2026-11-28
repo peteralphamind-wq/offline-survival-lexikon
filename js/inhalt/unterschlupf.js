@@ -58,6 +58,7 @@ export default {
     schritte: [
       'Zuerst schauen, ob schon etwas steht: Haus, Stall, Heuschober, Hütte, Unterstand, Auto. Ist so etwas in etwa einer halben Stunde sicher zu erreichen, geh dorthin. Jedes Dach ist besser als die beste Laubhütte.',
       'Zeit prüfen: Eine Laubhütte braucht ungeübt 2 bis 4 Stunden. Streck den Arm aus und halt die Hand quer zwischen Sonne und Horizont: Jede Fingerbreite ist etwa eine Viertelstunde, eine Hand eine Stunde. Passen weniger als zwei Hände dazwischen, bau keine Hütte mehr, sondern mach, was unter «Wenn es schnell gehen muss» steht.',
+      'Bau wählen: Allein, ohne Wache, oder Feuer unsicher (Feuerzeug fast leer, Holz nass): Laubhütte nach den folgenden Schritten, sie wärmt ohne Feuer. Zu mehreren mit Wache, sicheres Feuer und viel Holz: Schrägdach, siehe unten «Schrägdach mit Feuer davor».',
       'Platz wählen: trocken, windgeschützt, nichts Totes über dir. Siehe «Standortwahl».',
       'Zuerst das Bett: eine Schicht Laub, Reisig oder Tannenäste, zusammengedrückt noch so dick wie deine Hand lang ist, etwas länger und breiter als du.',
       'Firststange auflegen: ein Ende auf eine Astgabel, einen Baumstrunk oder zwei gekreuzte Stöcke in Hüfthöhe, das andere Ende auf den Boden, mit der Seite zum Wind oder dem Fussende in den Wind.',
@@ -104,12 +105,12 @@ export default {
       {
         titel: 'Schrägdach mit Feuer davor',
         schritte: [
-          'Das ist der Bau für kalte Nächte, wenn du Feuer machen kannst. Mit Plane steht er in einer Stunde, aus Ästen und Laub in drei bis vier. Zuerst das Brennholz für die Nacht sammeln, dann bauen.',
+          'Das ist der Bau für kalte Nächte, wenn ihr zu mehreren seid, jemand wacht und das Feuer sicher brennt. Allein taugt es nur, wenn du wach bleibst; sonst Laubhütte. Mit Plane steht er in einer Stunde, aus Ästen und Laub in drei bis vier. Zuerst das Brennholz für die Nacht sammeln, dann bauen.',
           'Zwei Bäume suchen, die gut eine Körperlänge auseinanderstehen, so dass die Rückseite des Dachs zum Wind zeigt. Dazwischen auf Hüft- bis Brusthöhe eine armdicke Querstange binden oder in Astgabeln legen.',
-          'Dach: Plane an die Querstange binden und hinten am Boden beschweren. Ohne Plane: alle Handbreit eine Stange schräg an die Querstange lehnen, etwa so schräg wie eine steile Treppe, darauf quer dünne Äste, dann Tannäste von unten nach oben wie Schuppen und zuletzt armdick Laub.',
+          'Dach: Plane an die Querstange binden und hinten am Boden beschweren. Ohne Plane: alle Handbreit eine Stange schräg an die Querstange lehnen, etwa so schräg wie eine steile Treppe, darauf quer dünne Äste, dann Tannäste von unten nach oben wie Schuppen und zuletzt armdick Laub. An der Vorderkante kein loses Laub, nur frische Tannäste: Dort fliegen die Funken hin.',
           'Die beiden Seiten mit Ästen und Laub schliessen, sonst zieht es durch.',
           'Bett unter dem Dach bauen, längs zur offenen Seite, handlang dick. Vorne einen armdicken Stamm als Bettkante hinlegen: Er hält Laub und Schlafsack vom Feuer fern.',
-          'Feuerstelle anlegen: zwei grosse Schritte vor der Dachkante, Boden bis auf die Erde freigekratzt. Mach das Feuer lang statt rund, so lang wie dein Körper, dann wärmt es dich von Kopf bis Fuss.',
+          'Feuerstelle anlegen: zwei grosse Schritte vor der Dachkante, Boden bis auf die Erde freigekratzt. Mach das Feuer lang statt rund, so lang wie dein Körper, dann wärmt es dich von Kopf bis Fuss. Verbrenn Laubholz, kein Funkenholz wie Fichte und Lärche.',
           'Reflektorwand: einen Schritt hinter dem Feuer vier Pfähle einschlagen, je zwei mit einer Handbreit Abstand, und dazwischen grüne, armdicke Stämme knie- bis hüfthoch aufstapeln. Sie wirft die Wärme unter dein Dach.',
           'Für die Nacht gilt die Regel aus «Feuerstellen bauen»: Flammen nur, solange jemand wacht. Sonst herunterbrennen lassen und die Glut mit Asche decken, nur bei Windstille und nie bei Trockenheit.',
         ],
@@ -127,14 +128,14 @@ export default {
       },
     ],
     achtung: [
-      'Zeichen der Unterkühlung: starkes Zittern, lallende Sprache, Stolpern, Gleichgültigkeit. Wer noch zittert und klar ist: vor Wind schützen, trocken einpacken, warm und süss trinken lassen. Wer aufhört zu zittern, schläfrig oder verwirrt wird, ist in Lebensgefahr: flach lagern, so wenig wie möglich bewegen, nicht reiben, dick einpacken, trinken nur, wenn er wach ist und sicher schluckt. Jemand bleibt bei ihm und achtet auf die Atmung. Mehr im Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
+      'Zeichen der Unterkühlung: starkes Zittern, lallende Sprache, Stolpern, Gleichgültigkeit. Wer noch zittert und klar ist: vor Wind schützen, trocken einpacken, warm und süss trinken lassen. Wer aufhört zu zittern, schläfrig oder verwirrt wird, ist in Lebensgefahr: flach lagern, so wenig wie möglich bewegen, nicht reiben, dick einpacken, trinken nur, wenn er wach ist und sicher schluckt. Jemand bleibt bei ihm und achtet auf die Atmung. Mehr unter «Kälte, Hitze und Bisse».',
       'Kein Feuer in oder vor einer Laubhütte: Sie brennt wie Zunder. Abstand zum Feuer mindestens 3 grosse Schritte, auch für Zelt, Schlafsack und alles aus Kunstfaser. Nur vor dem offenen Schrägdach aus Stangen oder Plane sind es 2 grosse Schritte bis zur Dachkante, das Bett liegt dahinter.',
       'Eine Plane über einem Feuer schmilzt oder brennt in Sekunden. Funkenwerfer wie Fichte und Lärche brennen Löcher hinein: vor der Plane Laubholz verbrennen.',
       'In Schneehöhle und Schneegraben nie einen Kocher zum Heizen laufen lassen und das Lüftungsloch offen halten: Gefahr durch Kohlenmonoxid und Sauerstoffmangel. Siehe Kapitel «Feuer» unter «Heizen in Unterkünften».',
       'Schneehöhlen nicht in Lawinenhänge und nicht unter Wächten (überhängende Schneekanten am Grat) graben.',
     ],
     tipp: 'Wenn du denkst, die Laubschicht sei dick genug, hol noch einmal so viel. Eine Laubhütte ist ein Schlafsack aus Wald, und niemand hat sich je über einen zu dicken Schlafsack beklagt.',
-    stichworte: ['Nacht draussen', 'Biwak', 'Laubhütte', 'Plane', 'Blache', 'Rettungsdecke', 'frieren', 'kalt', 'im Auto schlafen', 'Schneehöhle'],
+    stichworte: ['Nacht draussen', 'Biwak', 'Laubhütte', 'Plane', 'Blache', 'Rettungsdecke', 'Zelt', 'frieren', 'kalt', 'im Auto schlafen', 'Schneehöhle', 'Laubhütte oder Schrägdach'],
   },
 
   'langzeitunterkunft': {
@@ -143,6 +144,19 @@ export default {
       {
         titel: 'Zuerst: Was steht schon?',
         text: 'Eine Alphütte, ein Stall, ein Heuschober, eine Jagdhütte oder ein Geräteschuppen hat schon Dach, Wände und oft einen Ofen. Sie zu flicken kostet Tage, ein Neubau aus Rundholz kostet Wochen und viel Kraft, die du fürs Essen und Holzen brauchst. Bau nur neu, wenn wirklich nichts da ist, und dann so klein wie möglich: Ein Raum, in dem du gerade stehen und alle liegen können, lässt sich warm halten. Was niemand mehr herstellt, birgst du aus eingestürzten und aufgegebenen Bauten: Nägel, Draht, Blech, Fensterglas, Ofenrohr, Blachen.',
+      },
+      {
+        titel: 'Bestehendes Haus dicht machen',
+        punkte: [
+          'Zuerst das Dach. Geh bei Regen oder an einem hellen Tag auf den Dachboden: Wo es tropft oder Licht durchscheint, ist das Loch. Markier die Stelle innen. Stich mit dem Messer in die Balken: Dringt es leicht fingertief ein, ist das Holz faul und trägt dich nicht.',
+          'Ziegel ersetzen: Ziegel liegen meist lose und hängen mit einer Nase an der Dachlatte. Schieb die Ziegel über dem kaputten mit Holzkeilen zwei Fingerbreit hoch, zieh die Scherben heraus, schieb einen ganzen Ziegel hinein, bis seine Nase hinter der Latte einhängt, und nimm die Keile weg. Sind die Ziegel von innen sichtbar, geht das vom Dachboden aus.',
+          'Ersatzziegel liegen oft gestapelt hinter dem Haus oder im Schopf. Sonst nimmst du Ziegel der gleichen Form von einem Nebengebäude.',
+          'Kein passender Ziegel: ein Stück Blech, Dachpappe oder dicke Blache oben unter die höhere Ziegelreihe schieben und unten über die tiefere legen. Immer gilt: Das Obere liegt über dem Unteren, siehe «Dach und Isolierung».',
+          'Blechdach: Ein Loch deckst du mit einem Blechstück, das rundum eine Handbreit übersteht und oben unter die höhere Bahn geschoben wird. Bei Wellblech nur auf den Wellenbergen nageln, nie im Tal, mit einer Scheibe aus Veloschlauch oder Leder unter jedem Nagelkopf. Kleine Löcher mit warmem Harz oder Teer zustreichen.',
+          'Dachrinne und Ablaufrohr von Laub befreien. Läuft das Wasser an der Mauer herunter, wird die Wand innen nass und schimmelt.',
+          'Zerbrochene Scheibe: Glas aus einem unbenutzten Fenster oder Bilderrahmen einsetzen und mit kleinen Nägeln und Lehm halten. Sonst klare Plastikfolie innen und aussen mit Leisten auf den Rahmen nageln, die Luft dazwischen wärmt. Fenster, die du nicht brauchst, mit Brettern ganz schliessen. Mehr unter «Türen und Fenster».',
+          'Wand: Spalten in Holzwänden mit Moos oder Stoffstreifen stopfen und mit einem Holzkeil festklopfen. Löcher in Mauern und abgefallenen Putz mit Lehm schliessen, in den du gehacktes Stroh oder Gras knetest. Ein neues Brett überlappt das untere.',
+        ],
       },
       {
         titel: 'Bauweisen im Vergleich',
@@ -194,12 +208,13 @@ export default {
     ],
     achtung: [
       'Heizen ist die grösste Gefahr im festen Bau: Brand und Kohlenmonoxid. Lies «Heizen in Unterkünften» im Kapitel «Feuer», bevor du einen Ofen einbaust.',
+      'Aufs Dach nur, wenn es trocken, eisfrei und windstill ist, und nie allein. Leg eine Leiter flach auf die Dachfläche und binde sie mit einem Seil über den First an einen Baum oder Balken auf der anderen Seite. Graue, gewellte Platten (alter Faserzement) gar nicht betreten, sie brechen ohne Vorwarnung durch. Zersäg und zerschlag sie auch nicht: Der Staub kann Asbest enthalten und macht die Lunge krank.',
       'Erdhütten und Gruben können einstürzen. Wände abstützen, Decke kräftig bauen, nie in losen Sand oder Kies graben.',
       'Frisch geschlagenes Holz schwindet beim Trocknen. Fugen öffnen sich, Verbindungen lockern sich: nach den ersten Monaten alles nachprüfen.',
       'Eine leere Hütte gehört trotzdem jemandem, oder jemand zählt auf sie. Such Schutz, wenn du ihn brauchst, aber frag im nächsten Hof oder Dorf nach, hinterlass sie ordentlich und ersetz, was du verbraucht hast.',
     ],
     tipp: 'Bau klein und verbessere jeden Tag eine Sache: heute eine Fuge, morgen ein Haken, übermorgen ein Tablar. Eine Hütte wird nie fertig, aber jede Woche gemütlicher.',
-    stichworte: ['Hütte bauen', 'Haus', 'Alphütte', 'Stall', 'Blockhaus', 'wohnen', 'überwintern', 'Winterquartier', 'verlassenes Haus'],
+    stichworte: ['Hütte bauen', 'Haus', 'Alphütte', 'Stall', 'Blockhaus', 'wohnen', 'überwintern', 'Winterquartier', 'verlassenes Haus', 'Dach flicken', 'Ziegel', 'Fenster kaputt', 'Haus reparieren'],
   },
 
   'dach-und-isolierung': {
@@ -378,7 +393,7 @@ export default {
       'Zecken können Borreliose und Hirnhautentzündung (FSME) übertragen. Zecke so bald wie möglich hautnah fassen und gerade herausziehen, Stelle einige Wochen beobachten: Wächst dort ein roter Ring oder kommt Fieber, hat die Zecke etwas übertragen. Ohne Antibiotikum kannst du nur schonen, viel trinken und das Fieber begleiten, siehe Kapitel «Medizin» unter «Fieber und Entzündung». Darum zählt das tägliche Absuchen.',
     ],
     tipp: 'Faustregel der alten Hasen: doppelt so viel unter dir wie über dir. Wenn du frierst, greif zuerst nach mehr Laub fürs Bett, nicht nach der zweiten Decke.',
-    stichworte: ['Bett', 'Matratze', 'schlafen', 'frieren in der Nacht', 'kalte Füsse', 'Schlafsack', 'Unterlage', 'Zecken', 'Bettflasche'],
+    stichworte: ['Bett', 'Matratze', 'schlafen', 'frieren in der Nacht', 'kalte Füsse', 'Schlafsack', 'Unterlage', 'Bettflasche'],
   },
 
   'hygiene-im-lager': {

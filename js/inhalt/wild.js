@@ -1,6 +1,5 @@
 // Weitere Artikel für das Kapitel «jagd»: Grosswild, Kleinwild, Aufbrechen. Schlüssel = Slug des Themas.
-// Rechtssatz: steht in jedem Artikel als letzter Punkt von `achtung`.
-const RECHT = 'Früher war das Jagen nur mit Jagdberechtigung erlaubt (siehe «Früheres Recht»); dieser Text ist für die Zeit, in der du dich selbst versorgen musst.';
+// Der Rechtshinweis steht einmal im Kapitelkopf der App und in «Fallenrecht und Ethik», nicht in jedem Artikel.
 
 export default {
   'reh-hirsch-und-gaemse': {
@@ -55,7 +54,7 @@ export default {
           'Ziel ist die Kammer mit Herz und Lunge: dicht hinter dem Schulterblatt im unteren Drittel des Rumpfs. Beim Reh ist das eine Fläche wie dein Handteller, beim Hirsch wie ein Teller.',
           'Nur schiessen oder stechen, wenn das Tier ruhig und breit zu dir steht. Nie auf laufendes Wild, nie spitz von vorn oder hinten, nie auf Kopf, Hals oder Keule. Bei Zweifel verzichtest du. Das gilt genauso, wenn du ein Gewehr hast.',
           'Auch mit dem Pfeil in der Kammer läuft das Tier noch 50 bis 150 Meter und liegt nach Sekunden. Merk dir, wo es stand und wohin es flüchtete, markier die Stelle mit einem Ast und warte eine halbe Stunde, bevor du folgst. Aufgescheucht läuft es kilometerweit.',
-          'Blut lesen: hellrot und schaumig heisst Lunge, das Tier liegt nah. Dunkelrot heisst Leber oder Muskel. Grünlich, mit Futterresten und üblem Geruch heisst Bauch: dann vier bis sechs Stunden warten, das Tier legt sich bald hin und steht nicht mehr auf.',
+          'Blut lesen: hellrot und schaumig heisst Lunge, das Tier liegt nah. Dunkelrot heisst Leber oder Muskel: zwei bis drei Stunden warten. Grünlich, mit Futterresten und üblem Geruch heisst Bauch: dann vier bis sechs Stunden warten, das Tier legt sich bald hin und steht nicht mehr auf.',
           'Ein verletztes Tier gibst du nicht auf. Such in Bögen um den letzten Blutstropfen, bis du es hast.',
           'Lebt es noch, wenn du es findest: Komm von der Rückenseite, weg von Läufen und Geweih, auch der kleine Rehbock sticht tief. Beim Reh stichst du eine handlange Klinge dicht hinter dem Ellbogen zwischen den Rippen schräg nach vorn ins Herz. Bei Hirsch und Gämse gibst du aus wenigen Schritten einen zweiten Pfeil in die Kammer.',
           'Schone Muttertiere: Von Mai bis in den Winter führen Geiss und Hirschkuh ihr Junges. Ohne Mutter verhungert es, und der Bestand ist dein Vorrat für nächstes Jahr. Nimm Böcke, einjährige Tiere oder notfalls das Junge, nie die Mutter.',
@@ -72,15 +71,16 @@ export default {
       },
       {
         titel: 'Lagern ohne Strom',
+        text: 'Höchstens 7 Grad heisst ohne Thermometer: Eine Wasserflasche, die einen Tag am Hängeplatz stand, fühlt sich deutlich kälter an als frisches Quellwasser. Mehrere Tage hängen und pökeln darfst du erst, wenn draussen am Morgen Reif oder Eis liegt. In allen anderen Wochen gilt die Zeile «Hängen, 7 bis 12 Grad». Mehr in «Temperatur schätzen ohne Thermometer».',
         tabelle: {
           kopf: ['Methode', 'So geht es', 'Hält etwa'],
           zeilen: [
-            ['Hängen, kühl', 'aufgebrochen im Fell, Schatten oder Keller, höchstens 7 Grad', '3 bis 5 Tage, nahe 0 Grad eine Woche'],
+            ['Hängen, kühl', 'aufgebrochen im Fell, Schatten oder Keller, höchstens 7 Grad (Flaschenprobe, Reif am Morgen)', '3 bis 5 Tage, nahe 0 Grad eine Woche'],
             ['Hängen, 7 bis 12 Grad', 'luftig, Schatten, Fliegennetz. Ist es wärmer: sofort verarbeiten', '1 bis 2 Tage, im Sommer nur bis zum Abend'],
             ['Kalter Bach', 'Stücke im dichten Sack, beschwert, im Schatten', '1 bis 2 Tage'],
-            ['Pökeln und trocknen', '40 g Salz pro Kilo, bei 2 bis 5 Grad, dann lufttrocknen oder kalt räuchern', '3 bis 6 Monate'],
+            ['Pökeln und trocknen', '40 g Salz pro Kilo, bei 2 bis 5 Grad (nur wenn morgens Reif oder Eis liegt), dann lufttrocknen oder kalt räuchern', '3 bis 6 Monate'],
             ['Trockenfleisch', 'dünne Streifen salzen, durchgaren, knochentrocken trocknen', '1 bis 2 Monate'],
-            ['In Fett eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Fett decken, unter 8 Grad', '2 bis 4 Wochen'],
+            ['In Fett eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Fett decken, höchstens 7 Grad', '2 bis 4 Wochen'],
             ['Frost', 'Portionen in fester Kiste, Nordseite, nur bei Dauerfrost', 'solange es durchgehend friert'],
           ],
         },
@@ -90,8 +90,7 @@ export default {
       'Bei der Gämsjagd ist der Absturz die grösste Gefahr. Schiess nie auf ein Tier, das in eine Wand flüchten oder stürzen kann, aus der du es nicht holen kannst. Geh nicht allein, und birg nichts in der Dämmerung oder bei Nässe.',
       'Ein Hirschstier in der Brunft (September, Oktober) hat kaum Scheu und kann angreifen. Halt 100 Meter Abstand und stell dich nie zwischen ihn und die Kühe.',
       'Fallgruben, Schlingen und Schlagfallen für grosses Wild baust du nie. Sie gefährden Menschen, und das Tier verendet qualvoll.',
-      'Ohne Kühlung unter 7 Grad (kühler Keller, in dem du deinen Atem gerade siehst; siehe «Temperatur schätzen ohne Thermometer») muss das Fleisch in ein bis zwei Tagen verarbeitet sein, im Sommer am selben Tag. Erleg einen Hirsch nur, wenn Leute, Salz und Holz für 30 bis 70 Kilo Fleisch bereitstehen. Im Winter leben die Tiere von ihren Reserven: Jag sie dann nicht herum, wenn du keine echte Aussicht hast.',
-      RECHT,
+      'Ohne Kühlung unter 7 Grad (Probe im Abschnitt «Lagern ohne Strom») muss das Fleisch in ein bis zwei Tagen verarbeitet sein, im Sommer am selben Tag. Erleg einen Hirsch nur, wenn Leute, Salz und Holz für 30 bis 70 Kilo Fleisch bereitstehen. Im Winter leben die Tiere von ihren Reserven: Jag sie dann nicht herum, wenn du keine echte Aussicht hast.',
     ],
     tipp: 'Geh zuerst eine Woche lang ohne Bogen an den Waldrand. Wenn du weisst, um welche Zeit die Geiss mit dem krummen Ohr aus welcher Lücke tritt, ist die halbe Jagd gemacht.',
     stichworte: ['Rehbock', 'Grosswild', 'Rotwild', 'Gams', 'Bogen', 'Pfeil', 'Armbrust', 'Hufabdruck', 'Fährte', 'viel Fleisch'],
@@ -169,16 +168,17 @@ export default {
       },
       {
         titel: 'Lagern ohne Strom',
+        text: 'Höchstens 7 Grad heisst ohne Thermometer: Eine Wasserflasche, die einen Tag am Hängeplatz stand, fühlt sich deutlich kälter an als frisches Quellwasser. Mehrere Tage hängen und pökeln darfst du erst, wenn draussen am Morgen Reif oder Eis liegt. In allen anderen Wochen gilt die Zeile «Hängen, 7 bis 12 Grad». Mehr in «Temperatur schätzen ohne Thermometer».',
         tabelle: {
           kopf: ['Methode', 'So geht es', 'Hält etwa'],
           zeilen: [
-            ['Hängen, kühl', 'aufgebrochen, weit gespreizt, Schatten oder Keller, höchstens 7 Grad', '3 bis 5 Tage'],
+            ['Hängen, kühl', 'aufgebrochen, weit gespreizt, Schatten oder Keller, höchstens 7 Grad (Flaschenprobe, Reif am Morgen)', '3 bis 5 Tage'],
             ['Hängen, 7 bis 12 Grad', 'sofort Haut ab und zerlegen, luftig, Fliegennetz', '1 Tag, im Sommer nur bis zum Abend'],
             ['Kalter Bach', 'Stücke im dichten Sack, beschwert, im Schatten', '1 bis 2 Tage'],
-            ['Pökeln, kalt räuchern', '40 g Salz pro Kilo, bei 2 bis 5 Grad, dann Rauch. Vor dem Essen durchgaren', '3 bis 6 Monate'],
+            ['Pökeln, kalt räuchern', '40 g Salz pro Kilo, bei 2 bis 5 Grad (nur wenn morgens Reif oder Eis liegt), dann Rauch. Vor dem Essen durchgaren', '3 bis 6 Monate'],
             ['Trockenfleisch', 'mager, dünn, salzen, zuerst durchgaren, dann trocknen', '1 bis 2 Monate'],
             ['Schmalz', 'Fett klein schneiden, auslassen, in saubere Töpfe sieben', 'kühl viele Monate'],
-            ['In Schmalz eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Schmalz decken, unter 8 Grad', '2 bis 4 Wochen'],
+            ['In Schmalz eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Schmalz decken, höchstens 7 Grad', '2 bis 4 Wochen'],
             ['Frost', 'Portionen in fester Kiste, nur bei Dauerfrost. Trichinen überleben', 'solange es durchgehend friert'],
           ],
         },
@@ -189,7 +189,6 @@ export default {
       'Nie rosa, nie roh, nie nur geräuchert oder getrocknet essen. Das gilt auch für Würste und Speck.',
       'Ein Wildschwein verhitzt schneller als jedes andere Wild, weil Schwarte und Fett die Wärme halten. Brich es sofort auf, spreiz es weit auf und häng es in den Schatten (siehe «Wild aufbrechen und verwerten»).',
       'Erleg keine Bache, hinter der Frischlinge laufen. Die Jungen verhungern, die Rotte verliert ihre Führung, und du hast nächstes Jahr weniger zu essen.',
-      RECHT,
     ],
     tipp: 'Das Beste am Wildschwein ist im Notfall nicht der Braten, sondern das Fett. Ein Topf Schmalz liefert mehr Kalorien als die doppelte Menge Fleisch, hält bis zum Frühling und macht aus jedem mageren Hasen eine richtige Mahlzeit.',
     stichworte: ['Sau', 'Wildsau', 'Keiler', 'Bache', 'Frischlinge', 'Angriff', 'Trichinen', 'Schmalz', 'Fett', 'umgewühlte Wiese'],
@@ -222,7 +221,7 @@ export default {
           'Kot: runde, trockene, faserige Kugeln, erbsen- bis haselnussgross. Verbiss: Triebe schräg und glatt abgeschnitten wie mit dem Messer, im Winter benagte Rinde an jungen Bäumen.',
           'Tagsüber liegt der Hase in einer flachen Mulde im Gras, im Acker oder unter einem Busch. Er verlässt sich auf seine Tarnung und springt oft erst auf, wenn du zwei, drei Schritte neben ihm stehst. Dann rennt er Haken und ist weg. Unterwegs ist er in der Dämmerung und nachts, immer auf denselben schmalen Wechseln.',
           'Junge gibt es von Februar bis September. Sie liegen allein und reglos im Gras, die Mutter kommt nur zum Säugen. Lass sie liegen.',
-          'Hasenpest (Tularämie): Nimm keinen Hasen, der zahm wirkt, torkelt oder sich greifen lässt, und keinen tot gefundenen. Aufbrechen mit Handschuhen oder mit Säcken über den Händen, danach die Hände gründlich mit Seife oder Aschenlauge waschen (siehe «Seife und Lauge»). Ist die Milz dick geschwollen oder sind Milz und Leber mit vielen weissen Pünktchen übersät: Tier nicht essen, vergraben.',
+          'Hasenpest (Tularämie): Nimm keinen Hasen, der zahm wirkt, torkelt oder sich greifen lässt, und keinen tot gefundenen. Abziehen und Ausnehmen gehen wie beim Kaninchen (siehe «Schlachtung Schritt für Schritt»), aber mit Handschuhen oder mit Säcken über den Händen. Die Gallenblase, das grüne Bläschen an der Leber, schneidest du unverletzt weg. Danach die Hände gründlich mit Seife oder Aschenlauge waschen (siehe «Seife und Lauge»). Ist die Milz dick geschwollen oder sind Milz und Leber mit vielen weissen Pünktchen übersät: Tier nicht essen, vergraben.',
         ],
       },
       {
@@ -253,7 +252,7 @@ export default {
           'Ringeltaube: gross, grau, mit weissem Fleck am Hals und weissem Band im Flügel. Im Herbst in Schwärmen auf Stoppelfeldern und unter Eichen und Buchen, im Winter ziehen viele weg. Krähen sind das ganze Jahr auf Feldern und an Höfen, sehr misstrauisch und zäh: Sie gehören in die Suppe.',
           'Stockente: an jedem Weiher, See und ruhigen Fluss. Das Männchen hat einen grünen Kopf, das braune Weibchen ein blaues Feld im Flügel. Nimm nur Enten, die du sicher erkennst.',
           'Von April bis Juli brüten alle drei. Dann lässt du sie in Ruhe: Am Nest hängen Junge, und ein Altvogel bringt wenig Fleisch.',
-          'Fangen: mit Körnern angefüttert unter dem Stülpkorb oder in der Kastenfalle (siehe «Fallenarten nach Tier»), mit viel Übung mit der Schleuder (siehe «Jagd ohne Gewehr»).',
+          'Fangen: mit Körnern angefüttert unter dem Stülpkorb (siehe «Fallenarten nach Tier»), mit viel Übung mit der Schleuder (siehe «Jagd ohne Gewehr»). Rupfen und Ausnehmen wie beim Huhn: siehe «Schlachtung Schritt für Schritt».',
           'Tot gefundene oder kranke Wasservögel nicht anfassen. Alle Vögel ganz durchgaren, bis sich das Fleisch vom Knochen löst.',
           'Kein Jagdziel, weil selten oder nützlich: fast alle anderen Vögel, dazu Eichhörnchen, Igel, Biber, Luchs, Wolf, Bär und Wildkatze (siehe «Fallenarten nach Tier»). Der Steinbock steht in Wänden, aus denen du ihn nicht bergen kannst: Lass ihn.',
         ],
@@ -271,16 +270,16 @@ export default {
       },
       {
         titel: 'Lagern ohne Strom',
-        text: 'Kleinwild verdirbt schneller als ein Reh. Frisch hält es höchstens 1 bis 2 Tage, und nur wirklich kalt. Wie du die Gradzahlen ohne Thermometer erkennst, steht in «Temperatur schätzen ohne Thermometer».',
+        text: 'Kleinwild verdirbt schneller als ein Reh. Frisch hält es höchstens 1 bis 2 Tage, und nur wirklich kalt: So kalt wie 4 Grad ist es ohne Kühlschrank nur, wenn draussen am Morgen Reif oder Eis liegt und eine Wasserflasche vom Hängeplatz sich deutlich kälter anfühlt als frisches Quellwasser. In allen anderen Wochen gilt die Zeile «Hängen, 4 bis 10 Grad». Mehr in «Temperatur schätzen ohne Thermometer».',
         tabelle: {
           kopf: ['Methode', 'So geht es', 'Hält etwa'],
           zeilen: [
-            ['Hängen, kühl', 'ausgenommen, in Fell oder Federn, Schatten oder Keller, höchstens 4 Grad (dein Atem ist deutlich sichtbar)', '1 bis 2 Tage'],
+            ['Hängen, kühl', 'ausgenommen, in Fell oder Federn, Schatten oder Keller, höchstens 4 Grad (nur wenn morgens Reif oder Eis liegt)', '1 bis 2 Tage'],
             ['Hängen, 4 bis 10 Grad', 'Fell ab, luftig, Fliegennetz', 'bis zum nächsten Tag, im Sommer nur bis zum Abend'],
             ['Kalter Bach', 'im dichten Sack oder Gefäss, beschwert, im Schatten', '1 Tag'],
             ['Kochen, täglich aufkochen', 'als Eintopf, morgens und abends einige Minuten sprudelnd kochen', '2 bis 3 Tage'],
             ['Trockenfleisch', 'nur Hase und Murmeltier: Streifen salzen, durchgaren, trocknen', '1 bis 2 Monate'],
-            ['In Fett eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Fett decken, unter 8 Grad', '2 bis 4 Wochen'],
+            ['In Fett eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Fett decken, höchstens 7 Grad', '2 bis 4 Wochen'],
             ['Frost', 'ganz oder in Portionen, feste Kiste, nur bei Dauerfrost', 'solange es durchgehend friert'],
           ],
         },
@@ -291,7 +290,6 @@ export default {
       'Fuchs, Dachs und jedes Tier, das Fleisch frisst, immer ganz durchgaren und nie roh trocknen oder nur räuchern.',
       'Von Hase allein kannst du nicht leben. Das Fleisch hat fast kein Fett, und wer tagelang nur davon isst, bekommt Durchfall und wird schwach. Iss Leber, Herz und Hirn mit und gib Fett, Nüsse oder Getreide dazu.',
       'Der Feldhase ist selten geworden und der Schneehase noch mehr. Nimm nur, was du wirklich brauchst.',
-      RECHT,
     ],
     tipp: 'Wer Murmeltiere beobachten will, legt sich einfach hin. Ein liegender Mensch ist für sie halb so schlimm wie ein stehender, und nach einer Viertelstunde bist du für die ganze Kolonie nur noch ein komischer Stein.',
     stichworte: ['Kaninchen', 'Mungg', 'Vögel essen', 'Ente', 'Hasenpest', 'Fuchsbandwurm', 'kleine Tiere', 'Hasenspur', 'Fleisch'],
@@ -310,7 +308,7 @@ export default {
       'Schneid das Zwerchfell, die dünne Muskelwand zwischen Bauch und Brust, rundum an den Rippen ab. Greif in die Brust, fass Luftröhre und Speiseröhre und zieh alles in einem Zug nach hinten heraus: Lunge, Herz, Leber, Magen, Darm. Was festhängt, mit der Messerspitze an der Wirbelsäule lösen.',
       'Heb das Tier an den Vorderläufen an oder dreh es kurz auf den Bauch, damit das Blut ausläuft. Blutklumpen herausnehmen. Sauberes Fleisch nicht waschen. Schmutz mit wenig Trinkwasser abspülen und trocken tupfen, kein Bachwasser.',
       'Prüf die Organe (Tabelle unten) und leg Herz, Leber und Nieren getrennt in den Sack. Schneid die Gallenblase unverletzt von der Leber. Reh und Hirsch haben keine, Gämse, Wildschwein und Hase schon.',
-      'Häng das Tier in den Schatten, am besten an den Hinterläufen, spreiz die Bauchhöhle mit dem Stock weit auf und halt Fliegen mit einem Tuch, Netz oder etwas Rauch fern. Es muss so schnell wie möglich auf höchstens 7 Grad kommen: so kühl wie ein Keller, in dem du deinen Atem gerade siehst (siehe «Temperatur schätzen ohne Thermometer»).',
+      'Häng das Tier in den Schatten, am besten an den Hinterläufen, spreiz die Bauchhöhle mit dem Stock weit auf und halt Fliegen mit einem Tuch, Netz oder etwas Rauch fern. Es muss so schnell wie möglich auf höchstens 7 Grad kommen (Probe unten bei «Lagern ohne Strom»).',
     ],
     abschnitte: [
       {
@@ -370,16 +368,17 @@ export default {
       },
       {
         titel: 'Lagern ohne Strom',
+        text: 'Höchstens 7 Grad heisst ohne Thermometer: Eine Wasserflasche, die einen Tag am Hängeplatz stand, fühlt sich deutlich kälter an als frisches Quellwasser. Mehrere Tage hängen und pökeln darfst du erst, wenn draussen am Morgen Reif oder Eis liegt. In allen anderen Wochen gilt die Zeile «Hängen, 7 bis 12 Grad». Mehr in «Temperatur schätzen ohne Thermometer».',
         tabelle: {
           kopf: ['Methode', 'So geht es', 'Hält etwa'],
           zeilen: [
-            ['Hängen, kühl', 'im Fell, Bauch gespreizt, Schatten oder Keller, höchstens 7 Grad', '3 bis 5 Tage, nahe 0 Grad eine Woche'],
+            ['Hängen, kühl', 'im Fell, Bauch gespreizt, Schatten oder Keller, höchstens 7 Grad (Flaschenprobe, Reif am Morgen)', '3 bis 5 Tage, nahe 0 Grad eine Woche'],
             ['Hängen, 7 bis 12 Grad', 'Fell ab, luftig, Schatten, Fliegennetz. Ist es wärmer: sofort verarbeiten', '1 bis 2 Tage, im Sommer nur bis zum Abend'],
             ['Kalter Bach', 'Stücke im dichten Sack, beschwert, im Schatten', '1 bis 2 Tage'],
-            ['Innereien', 'kühl und luftig, höchstens 3 Grad', '1 bis 2 Tage, ohne Kühle am selben Tag'],
-            ['Pökeln und trocknen', '40 g Salz pro Kilo, bei 2 bis 5 Grad, dann lufttrocknen oder kalt räuchern', '3 bis 6 Monate'],
+            ['Innereien', 'kühl und luftig, höchstens 3 Grad: nur bei Frostwetter', '1 bis 2 Tage, sonst am selben Tag'],
+            ['Pökeln und trocknen', '40 g Salz pro Kilo, bei 2 bis 5 Grad (nur wenn morgens Reif oder Eis liegt), dann lufttrocknen oder kalt räuchern', '3 bis 6 Monate'],
             ['Trockenfleisch', 'dünne Streifen salzen, durchgaren, knochentrocken trocknen', '1 bis 2 Monate'],
-            ['In Fett eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Fett decken, unter 8 Grad', '2 bis 4 Wochen'],
+            ['In Fett eingiessen', 'gar schmoren, heiss in den Topf, ganz mit Fett decken, höchstens 7 Grad', '2 bis 4 Wochen'],
             ['Frost', 'Portionen in fester Kiste, Nordseite, nur bei Dauerfrost', 'solange es durchgehend friert'],
           ],
         },
@@ -392,7 +391,6 @@ export default {
       'Wildschwein, Fuchs und Dachs wegen Trichinen immer durchgaren: schmoren oder sieden, bis das Fleisch an der dicksten Stelle grau ist und der Saft klar. Salz, Rauch und Trocknen töten Trichinen nicht.',
       'Fleisch unter Fett ist luftdicht und säurearm. Stell es wirklich kalt, nimm mit sauberem Löffel heraus und koch es vor dem Essen zehn Minuten sprudelnd durch. Wird der Keller wärmer, iss es auf.',
       'Schnitt in die eigene Hand beim Aufbrechen: gründlich auswaschen und verbinden. Wird die Stelle in den Tagen danach rot, heiss und dick, bekommst du Fieber oder läuft ein roter Strich den Arm hinauf, ist das eine ernste Entzündung: Was du dann tust, steht in «Fieber und Entzündung» und «Hausapotheke aus alten Beständen».',
-      RECHT,
     ],
     tipp: 'Schärf das Messer, bevor du losgehst, und nimm eine Schnur mehr mit, als du zu brauchen glaubst. Am Berg fehlt dir nie das dritte Messer, aber immer die Hand, die einen Lauf zur Seite hält. Die Schnur am nächsten Ast ist diese Hand.',
     stichworte: ['ausnehmen', 'ausweiden', 'Eingeweide', 'Gedärme', 'Fell abziehen', 'häuten', 'Fleisch verdorben', 'kranke Leber', 'Wild zerlegen', 'totes Tier'],

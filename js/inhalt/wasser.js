@@ -44,6 +44,20 @@ export default {
         ],
       },
       {
+        titel: 'Sodbrunnen und Handpumpe',
+        punkte: [
+          'Sodbrunnen: ein gemauerter Schacht bis ins Grundwasser, im Flachland bei alten Höfen, in Gärten und auf Dorfplätzen, oft unter einem Deckel aus Stein, Beton oder Holz. Deckel zu zweit anheben und nie hineinsteigen.',
+          'Schöpfen: Kübel ans Seil, an eine Seite des Henkels einen faustgrossen Stein binden. So kippt der Kübel unten um und füllt sich. Das Seilende oben festbinden, bevor du ihn hinunterlässt.',
+          'Stand der Brunnen lange still: die ersten zwanzig bis dreissig Kübel in den Garten schütten, bis das Wasser klar kommt und nicht riecht. Liegt ein totes Tier darin: herausfischen und den Schacht an mehreren Tagen so weit leerschöpfen, wie es geht.',
+          'Handpumpe mit Schwengel: Ihr Kolben dichtet mit einer Scheibe aus Leder. Steht die Pumpe lange, trocknet das Leder aus, und sie zieht nur Luft. Angiessen: einen bis zwei Liter Wasser oben in die Pumpe giessen, eine Viertelstunde quellen lassen, dann mit raschen, vollen Zügen pumpen. Spürst du Widerstand am Schwengel, kommt das Wasser.',
+          'Kommt nach drei Versuchen nichts: Deckel abschrauben, Kolben herausziehen, das Leder ansehen. Ist es rissig oder hart, schneid aus altem, weichem Leder (Gürtel, Schuhschaft) eine gleiche Scheibe, weich sie über Nacht ein und reib sie mit Talg ein. Auch die Lederklappe unten im Zylinder muss dicht aufliegen.',
+          'Eine Handpumpe saugt Wasser höchstens etwa 7 Meter hoch, das sind vier Körperlängen. Steht das Wasser tiefer, hilft kein Pumpen: Dann schöpfst du mit Kübel und Seil. Die Tiefe misst du mit einer Schnur, an der ein Stein hängt.',
+          'Neben der Pumpe immer eine volle Kanne fürs nächste Angiessen stehen lassen. Vor Frost das Wasser aus der Pumpe ablassen, sonst sprengt das Eis den Guss: Bei vielen Pumpen genügt es, den Schwengel ganz hochzuheben, andere haben unten eine Ablassschraube.',
+          'Schacht und Pumpe zudecken, Regenwasser vom Rand wegleiten, Latrine und Mist 60 grosse Schritte entfernt und nie hangaufwärts. Brunnenwasser abkochen, siehe «Kochen».',
+          'Einen neuen Schacht gräbst du als Neuling nicht, die Wände stürzen ein. Was geht, ist ein Sickerloch: zwei bis drei Schritte neben Bach, Weiher oder See ein hüfttiefes Loch graben. Das Wasser sickert durch den Boden nach und ist klarer als im Gewässer. Abkochen musst du es trotzdem.',
+        ],
+      },
+      {
         titel: 'Was du stehen lässt',
         punkte: [
           'Wasser unterhalb von Siedlungen, Strassen, Feldern, Fabriken und Deponien.',
@@ -55,12 +69,13 @@ export default {
     ],
     achtung: [
       'Auch glasklares Bergwasser kann krank machen: Oberhalb weiden Kühe, Schafe und Wild. Behandle alles Wasser aus Bächen, Seen und Schnee, am einfachsten durch Kochen.',
+      'In Brunnenschächte, Zisternen und Gruben nie hinuntersteigen, auch nicht, um jemanden zu holen, der unten liegt: Dort kann schwere, erstickende Luft stehen, die du nicht riechst, und der Zweite stirbt wie der Erste. Erlischt eine Kerze, die du am Draht hinunterlässt, ist die Gefahr sicher da. Brennt sie weiter, ist das keine Garantie.',
       'Schnee essen kühlt dich von innen aus und macht noch durstiger. Erst schmelzen, wenn möglich anwärmen.',
       'Trüber Gletscherbach («Gletschermilch») enthält feinen Steinstaub, der den Magen reizt. Ein paar Stunden stehen lassen und das Klare oben abgiessen.',
       'Wer Durst hat und nur fragliches Wasser findet: Behandeln, so gut es geht, und trinken. Verdursten ist schneller gefährlich als ein Durchfall.',
     ],
     tipp: 'Trink dich an jeder guten Wasserstelle satt, bevor du die Flaschen füllst. Der beste Wassertank ist der eigene Bauch, und der drückt nicht auf die Schultern.',
-    stichworte: ['Durst', 'trinken', 'Wasser suchen', 'Quelle', 'Bach', 'Brunnen', 'Boiler', 'Spülkasten', 'Schnee schmelzen', 'kein Trinkwasser'],
+    stichworte: ['Wasser', 'Durst', 'trinken', 'Wasser suchen', 'Wasser finden', 'Quelle', 'Bach', 'Brunnen', 'Sodbrunnen', 'Pumpe', 'Grundwasser', 'Boiler', 'Spülkasten', 'Schnee schmelzen', 'kein Trinkwasser'],
   },
 
   'filtern-und-reinigen': {
@@ -175,7 +190,7 @@ export default {
       'Abgekochtes Wasser bleibt nur sauber, wenn Gefäss, Deckel und Hände sauber sind. Am besten innert ein bis zwei Tagen trinken.',
     ],
     tipp: 'Schmeckt das Wasser fad? Giess es ein paarmal zwischen zwei sauberen Gefässen hin und her, dann kommt wieder Luft hinein.',
-    stichworte: ['abkochen', 'Wasser sauber machen', 'trinkbar', 'kein Topf', 'Konservendose', 'Büchse', 'Pfanne', 'wie lange kochen', 'Durst'],
+    stichworte: ['Wasser', 'abkochen', 'Wasser sauber machen', 'trinkbar', 'kein Topf', 'Wasser ohne Topf', 'Konservendose', 'Büchse', 'Pfanne', 'wie lange kochen', 'Durst'],
   },
 
   'solar-destillation': {

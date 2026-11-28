@@ -61,7 +61,7 @@ export default {
         punkte: [
           'Gibt es dort, wo du bist, noch Ämter, Wildhüter und Polizei, dann gelten ihre Regeln, und du hältst dich daran.',
           'Auskunft gab das kantonale Amt für Jagd und Fischerei, der Wildhüter oder Jagdaufseher der Region (die Gemeinde hatte die Nummer) und der kantonale Jagdverband für Ausbildung und Prüfung.',
-          'Ein Wildunfall und verletztes Wild waren der Polizei zu melden, Telefon 117.',
+          'Ein Wildunfall und verletztes Wild waren der Polizei zu melden.',
           FRUEHER,
         ],
       },
@@ -123,7 +123,7 @@ export default {
         punkte: [
           'Gibt es dort, wo du bist, noch Gemeinde, Förster und Feuerwehr, dann gelten ihre Verbote, und du hältst dich daran.',
           'Die aktuelle Stufe stand auf der Waldbrandgefahr-Karte des Bundes und in der Wetter-App von MeteoSchweiz, vor Ort auf Tafeln am Waldeingang, an Parkplätzen und Feuerstellen.',
-          'Auskunft gaben die Gemeindekanzlei, der Revierförster und das kantonale Forstamt. Wenn es brannte: Feuerwehr, Telefon 118.',
+          'Auskunft gaben die Gemeindekanzlei, der Revierförster und das kantonale Forstamt. Wenn es brannte, rief man die Feuerwehr.',
           FRUEHER,
         ],
       },
@@ -235,7 +235,7 @@ export default {
           'Kaninchen: Der Kopfschlag war nur bei Jungtieren bis 1,5 kg zugelassen, für schlachtreife Tiere war ein Bolzenschussgerät für Kleintiere vorgeschrieben. Ohne dieses Gerät bleibt nur der Schlag: wie er sicher sitzt, steht in «Schlachtung Schritt für Schritt».',
           'Grosse Tiere wurden mit Bolzen- oder Kugelschuss betäubt, Schweine auch mit Strom. Was ohne diese Geräte bleibt, steht in «Schaf, Ziege und Schwein schlachten».',
           'Ohne Fleischkontrolle untersucht niemand ein Schwein auf Trichinen. Darum Schweine- und Wildschweinfleisch immer ganz durchgaren.',
-          'Schlachtabfälle gehörten in die Sammelstelle der Gemeinde. Heute: was ihr nicht verwertet, tief vergraben, weit weg von Wasser, Haus und Stall.',
+          'Schlachtabfälle gehörten in die Sammelstelle der Gemeinde. Heute: was ihr nicht verwertet, tief vergraben, mindestens 60 grosse Schritte von Wasser, Haus und Stall.',
         ],
       },
       {
@@ -252,6 +252,7 @@ export default {
         punkte: [
           'Seuchen erkennen und absondern: Früher wurde jeder Verdacht dem Tierarzt gemeldet. Heute heisst das: Ein Tier, das nicht frisst, hinkt, hustet, Durchfall hat oder abseits steht, kommt sofort weg von der Herde, und die Nachbarhöfe werden gewarnt. Zugekaufte und getauschte Tiere stehen zwei bis drei Wochen getrennt.',
           'Eingriffe nur mit Schmerzausschaltung: Enthornen und Kastrieren waren nur mit Betäubung erlaubt. Ohne Tierarzt und Mittel: Enthornen lassen, kastrieren nur bei ganz jungen Tieren und nur durch jemanden, der es kann. Federn am lebenden Tier zu rupfen, war verboten und bleibt Quälerei.',
+          'Küchenreste: Früher durften sie gar nicht an Nutztiere verfüttert werden, weil rohe Fleisch- und Wurstreste Seuchen und Trichinen in den Stall tragen. Was bleibt: Reste, in denen Fleisch, Knochen oder Blut ist, gehen nur an Schweine und Hühner und nur gründlich durchgekocht (so lange sprudelnd, bis du langsam bis 600 gezählt hast), nie an Kühe, Schafe und Ziegen.',
           'Gesellige Tiere nicht allein halten: Ein einzelnes Schaf, eine einzelne Ziege, ein einzelnes Huhn oder Kaninchen kümmert. Mindestens zwei.',
           'Platz, Wasser, Schatten und ein trockener Liegeplatz für jedes Tier. Faustwerte stehen bei jeder Tierart im Kapitel «Tiere halten».',
         ],
@@ -264,7 +265,7 @@ export default {
         titel: 'Solange es Behörden gibt',
         punkte: [
           'Gibt es dort, wo du bist, noch Tierarzt, Metzger und Veterinäramt, dann gelten ihre Regeln: Bring das Tier zum Metzger, wenn du das Schlachten nie gelernt hast, und ruf bei Seuchenverdacht den Tierarzt.',
-          'Auskunft, Bewilligungen (Hof- und Weidetötung) und Meldungen bei Tierquälerei liefen über das kantonale Veterinäramt. Tierhaltungen mussten beim Kanton angemeldet, Klauentiere mit Ohrmarken gekennzeichnet und in der Tierverkehrsdatenbank gemeldet werden. Küchenreste durften nicht an Nutztiere verfüttert werden.',
+          'Auskunft, Bewilligungen (Hof- und Weidetötung) und Meldungen bei Tierquälerei liefen über das kantonale Veterinäramt. Tierhaltungen mussten beim Kanton angemeldet, Klauentiere mit Ohrmarken gekennzeichnet und in der Tierverkehrsdatenbank gemeldet werden.',
           'Lernen konnte man das Schlachten beim Kleintierzüchterverein, im Geflügelkurs oder beim Metzger.',
           FRUEHER,
         ],

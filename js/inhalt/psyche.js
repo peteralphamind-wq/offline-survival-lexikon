@@ -45,7 +45,7 @@ export default {
     ],
     achtung: [
       'Such Menschen, sobald es möglich ist, wenn du mehrere Nächte kaum schläfst, nicht mehr isst, Stimmen hörst oder Dinge siehst, bei denen du unsicher bist, ob sie da sind, oder wenn dir alles sinnlos vorkommt. Das ist kein Versagen, sondern das Zeichen, dass es allein nicht mehr geht.',
-      'Bei Gedanken, nicht mehr leben zu wollen: Geh zu Menschen, egal zu wem, und sag es laut. Bleib damit nicht allein, auch nicht über Nacht. Mehr in «Trauma nach Unfällen».',
+      'Bei Gedanken, nicht mehr leben zu wollen: Geh zu Menschen, egal zu wem, und sag es laut. Mehr in «Trauma nach Unfällen».',
       'Ältere und alleinstehende Nachbarn trifft Isolation am härtesten. Wenn du kannst, schau täglich kurz vorbei.',
     ],
     tipp: 'Gib deinem Kochtopf, dem Rucksack oder dem Rotkehlchen vor der Tür ruhig einen Namen und red mit ihnen. Solange sie nicht antworten, ist alles in bester Ordnung.',
@@ -93,7 +93,7 @@ export default {
       {
         titel: 'Vorräte gerecht verwalten',
         punkte: [
-          'Was allen gehört, liegt an einem Ort, und alle wissen, wie viel da ist. Zwei Personen führen das Vorratsheft, nie eine allein.',
+          'Was allen gehört, steht in einem Heft, und alle wissen, wie viel wo liegt. Gelagert wird an zwei, drei Orten (warum, steht unten bei «Wenn jemand nimmt oder droht»). Zwei Personen führen das Vorratsheft, nie eine allein.',
           'Ausgegeben wird offen und zur festen Zeit. Heimliche Extraportionen zerstören mehr Vertrauen, als sie satt machen.',
           'Die Portion richtet sich nach dem Bedarf: Wer schwer arbeitet, schwanger ist, stillt oder wächst, bekommt mehr. Das wird einmal besprochen und gilt dann.',
           'Rechnet gemeinsam, wie weit es reicht, und kürzt früh und für alle statt spät und für die Schwächsten. Siehe «Vorrat für den Winter stapeln».',
@@ -142,7 +142,7 @@ export default {
           'Durchfall, Erbrechen, Fieber mit Husten oder ein Ausschlag bei mehr als einer Person heisst: Es geht um. Dann wird sofort abgesondert, nicht erst, wenn die halbe Stube liegt.',
           'Ein eigener Platz: eine Kammer, eine abgehängte Ecke oder ein Bett am anderen Ende des Raums, mindestens zwei grosse Schritte von den anderen Schlafplätzen, warm und mit Luft.',
           'Eine einzige Person pflegt, am besten eine, die die Krankheit schon hatte. Sie kocht in dieser Zeit nicht für die anderen und wäscht sich nach jedem Kontakt die Hände mit Seife oder Asche und Wasser.',
-          'Eigenes Geschirr, eigener Becher, eigenes Tuch, eigener Eimer. Geschirr und Wäsche der Kranken werden ausgekocht, der Eimer weit weg von Wasser und Küche geleert und vergraben.',
+          'Eigenes Geschirr, eigener Becher, eigenes Tuch, eigener Eimer. Geschirr und Wäsche der Kranken werden ausgekocht, der Eimer mindestens 60 grosse Schritte von Wasser und Küche geleert und vergraben.',
           'Kranke bleiben abgesondert, bis sie zwei Tage ohne Durchfall und Fieber sind. Sie bekommen trotzdem jeden Tag Besuch an der Tür, eine Aufgabe für die Hände und ihren Platz in der Abendrunde, und sei es durch die offene Tür.',
           'Wie ihr Latrine, Wasser und Küche sauber haltet, steht in «Hygiene im Lager». Was gegen Durchfall und Fieber hilft, in «Verdauung und Magen» und «Fieber und Entzündung».',
         ],
@@ -172,7 +172,7 @@ export default {
           'Ausweichen vor kämpfen: Sind es mehr, sind sie entschlossen oder drohen sie mit Gewalt, dann gebt, was sie verlangen, und geht aus dem Weg. Kein Sack Korn ist ein Leben wert. Darum liegt der Vorrat verteilt.',
           'Macht vorher ab: einen Weg hinten hinaus, einen Sammelplatz, wer die Kinder nimmt. Wer flieht, läuft zum nächsten Hof und schlägt dort Alarm.',
           'Danach, noch am selben Tag, die Dorfrunde: Was ist passiert, wer hat was gesehen, ist jemand verletzt? Die Nachbardörfer mit einem Boten warnen. Den Verlust tragen alle gemeinsam, nicht der Hof, den es getroffen hat. Dann erst: Was ändern wir an Wache, Lager und Zeichen?',
-          'Kommt der Dieb aus dem eigenen Dorf, ist es meistens Hunger oder Scham. Das gehört vor die Schlichtung, siehe «Konflikte lösen», nicht in eine Schlägerei.',
+          'Kommt der Dieb aus dem eigenen Dorf, ist es meistens Hunger oder Scham. Das gehört vor die Schlichtung, nicht in eine Schlägerei. Wie sie geht, und was die Runde mit jemandem tut, der trotz allem weiter stiehlt, schlägt oder droht, steht in «Konflikte lösen», Abschnitte «Schlichten ohne Gericht» und «Wenn jemand gefährlich bleibt».',
         ],
       },
     ],
@@ -183,7 +183,7 @@ export default {
       'Schliesst niemanden aus, weil er wenig beitragen kann. Wer krank oder alt ist, wird mitgetragen und hütet dafür das Feuer, die Kinder oder das Wissen. Jede Gruppe ist nur so sicher, wie sie mit ihren Schwächsten umgeht.',
     ],
     tipp: 'Die wichtigste Rolle steht in keiner Tabelle: jemand, der merkt, wenn die Stimmung kippt, und dann Tee kocht. Wenn ihr so jemanden habt, behandelt ihn gut.',
-    stichworte: ['Gruppe', 'Aufgaben verteilen', 'wer entscheidet', 'Nachtwache', 'Diebstahl', 'Dieb', 'Überfall', 'bedroht', 'ansteckend', 'Sicherheit'],
+    stichworte: ['Gruppe', 'Aufgaben verteilen', 'wer entscheidet', 'Nachtwache', 'Diebstahl', 'Dieb', 'Überfall', 'bedroht', 'ansteckend', 'Quarantäne', 'absondern', 'Seuche', 'Sicherheit'],
   },
 
   'konflikte-loesen': {
@@ -242,14 +242,24 @@ export default {
         titel: 'Schlichten ohne Gericht',
         text: 'Für Streit, der zwei Familien oder Höfe trennt (Diebstahl, Schaden, Grenzen, Wasser), gibt es kein Gericht mehr. Seit jeher bewährt ist die Schlichtung: Jede Seite wählt eine Person, der sie traut, und diese zwei wählen eine dritte. Die drei hören beide Seiten und Zeugen an und schlagen einen Ausgleich vor: den Schaden ersetzen, in Ware oder Arbeit, und eine Abmachung für die Zukunft. Ziel ist, dass beide danach wieder nebeneinander leben können, nicht, dass einer büsst. Was abgemacht ist, wird vor der Runde ausgesprochen und aufgeschrieben.',
       },
+      {
+        titel: 'Wenn jemand gefährlich bleibt',
+        punkte: [
+          'Es geht um die seltene Person, die nach Gespräch und Schlichtung weiter stiehlt, schlägt oder droht. Über sie entscheidet die ganze Runde, nie einer allein und nie am selben Abend im Zorn. Die Person wird angehört, ebenso die, denen sie geschadet hat. Wer selbst betroffen oder nah verwandt ist, redet mit, leitet die Runde aber nicht.',
+          'Zuerst Auflagen und eine Frist: den Schaden ersetzen in Ware oder Arbeit, kein Zugang zum Vorrat, keine Wache allein, und eine verlässliche Person, die mit ihr arbeitet. Sagt laut, was gilt und wann ihr wieder zusammensitzt, zum Beispiel beim nächsten Vollmond, und schreibt es ins Dorfheft.',
+          'Solange die Frist läuft: nie allein mit Schwächeren. Kinder, Kranke, Alte und alle, die bedroht wurden, schlafen und arbeiten nicht bei dieser Person, ausser es ist eine zweite erwachsene Person dabei. Alle wissen das, nicht nur die Leitung.',
+          'Als Letztes die Wegweisung: Wer nach der Frist weitermacht, muss gehen. Am Morgen und bei gangbarem Wetter, mit Proviant für mehrere Tage, warmen Kleidern, Decke, den eigenen Sachen und dem Weg zum nächsten Dorf. Zwei oder drei begleiten bis zur Abzweigung. Ein Bote sagt den Nachbardörfern ehrlich, was war. Im tiefen Winter wartet ihr damit bis zum Tauwetter und haltet so lange die Auflagen. Angehörige entscheiden selbst, ob sie mitgehen oder bleiben.',
+          'Keine Körperstrafen, kein Hungernlassen, kein Zurschaustellen. Kein Einsperren ohne Wache: höchstens für die Stunden, bis jemand wieder ruhig oder nüchtern ist, in einem warmen Raum mit Wasser, und es bleibt jemand in Hörweite vor der Tür. Wer straft, um wehzutun, macht aus einem Dieb einen Feind und aus der Runde etwas, wovor sich alle fürchten.',
+        ],
+      },
     ],
     achtung: [
-      'Bei Drohungen, Schlägen oder wenn jemand eine Waffe oder ein Werkzeug in die Hand nimmt: nicht vermitteln, sondern Abstand schaffen, andere dazuholen und Schwächere in Sicherheit bringen. Geredet wird erst, wenn alle ruhig und getrennt sind, und dann vor der ganzen Runde. Verletzte versorgen: «Wunden und Blutungen». Kommt die Drohung von aussen: «Gruppenbildung», Abschnitt «Wenn jemand nimmt oder droht».',
+      'Bei Drohungen, Schlägen oder wenn jemand eine Waffe oder ein Werkzeug in die Hand nimmt: nicht vermitteln, sondern Abstand schaffen, andere dazuholen und Schwächere in Sicherheit bringen. Geredet wird erst, wenn alle ruhig und getrennt sind, und dann vor der ganzen Runde. Verletzte versorgen: «Wunden und Blutungen». Kommt die Drohung von aussen: «Gruppenbildung», Abschnitt «Wenn jemand nimmt oder droht». Hört jemand aus der eigenen Gruppe nicht auf: unten «Wenn jemand gefährlich bleibt».',
       'Gewalt gegen Kinder, Partner oder Wehrlose ist kein Konflikt, sondern ein Notfall. Die betroffene Person braucht Schutz, nicht ein klärendes Gespräch mit dem Täter. Für diesen Schutz sorgt die Gruppe: anderer Schlafplatz, nie mehr allein mit der Person, und alle wissen es.',
       'Wirkt jemand im Streit völlig ausser sich, verwirrt oder redet er wirr, steckt vielleicht eine seelische Krise dahinter. Ruhig bleiben, Gefährliches wegräumen und jemanden dazuholen, dem die Person traut. Mehr in «Schock erkennen und behandeln».',
     ],
     tipp: 'Faustregel: Nach zehn Uhr abends wird kein Problem mehr gelöst, nur noch vergrössert. «Darüber reden wir morgen nach dem Frühstück» ist kein Ausweichen, sondern Taktik.',
-    stichworte: ['Streit', 'streiten', 'Krach', 'Zoff', 'wütend', 'Wut', 'Schlägerei', 'schlichten', 'Gewalt', 'vermitteln'],
+    stichworte: ['Streit', 'streiten', 'Krach', 'Zoff', 'wütend', 'Wut', 'Schlägerei', 'schlichten', 'Gewalt', 'vermitteln', 'gefährlich', 'stiehlt immer wieder', 'wegschicken', 'ausschliessen', 'Strafe'],
   },
 
   'wissen-weitergeben': {
@@ -373,11 +383,11 @@ export default {
       },
     ],
     achtung: [
-      'Hoffnungslosigkeit, die bleibt, ist ein Warnzeichen. Wenn jemand tagelang sagt, es habe alles keinen Sinn, Dinge verschenkt, sich verabschiedet oder vom Sterben spricht: Frag direkt, ob er daran denkt, sich das Leben zu nehmen. Das Fragen schadet nicht, es entlastet. Lass die Person nicht allein, auch nachts nicht, räum weg, womit sie sich etwas antun könnte, und teilt euch das Dableiben in der Gruppe auf. Mehr in «Trauma nach Unfällen».',
+      'Hoffnungslosigkeit, die bleibt, ist ein Warnzeichen. Wenn jemand tagelang sagt, es habe alles keinen Sinn, Dinge verschenkt, sich verabschiedet oder vom Sterben spricht: Lass die Person nicht allein und frag direkt nach. Wie du fragst und was ihr dann tut, steht in «Trauma nach Unfällen».',
       'Mach keine Versprechen, die du nicht halten kannst («Bald ist alles wieder wie früher»). Sag lieber: «Ich weiss es nicht. Aber ich bleibe da, und wir machen den nächsten Schritt zusammen.»',
       'Rituale sind ein Angebot, kein Zwang. Wer nicht mitsingen mag, darf zuhören.',
     ],
     tipp: 'Die Abendrunde mit den drei guten Dingen wirkt am ersten Tag gekünstelt und ab dem vierten fehlt sie allen, wenn sie ausfällt. Am besten macht man sie, solange die Suppe noch warm ist.',
-    stichworte: ['Hoffnung', 'Mut', 'Sinn', 'Trauer', 'Kalender', 'Datum', 'welcher Tag', 'Sonnenwende', 'Feste', 'verzweifelt'],
+    stichworte: ['Hoffnung', 'Mut', 'Sinn', 'Trauer', 'traurig', 'trauern', 'hoffnungslos', 'Kalender', 'Datum', 'welcher Tag', 'Sonnenwende', 'Feste', 'verzweifelt'],
   },
 };

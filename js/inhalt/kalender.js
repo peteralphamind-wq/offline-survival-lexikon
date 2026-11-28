@@ -208,7 +208,7 @@ export default {
       "Fuchsbandwurm: Bodennah Gesammeltes gründlich waschen. Sicher abgetötet werden die Eier nur durch Erhitzen über 60 Grad, also durch Kochen. Frost genügt nicht.",
     ],
     tipp: "Fang mit der Brennnessel an. Die kennt jeder, sie wehrt sich ehrlich, und sie hat mehr Eiweiss und Eisen als fast alles, was du im Garten mühsam hochpäppelst.",
-    stichworte: ["Hunger", "was kann ich essen", "essbar", "Beeren", "Nüsse", "Bärlauch", "Herbstzeitlose", "Eicheln", "Marroni", "sammeln"],
+    stichworte: ["Hunger", "was kann ich essen", "essbar", "Beeren", "Nüsse", "Bärlauch", "Herbstzeitlose", "Eicheln", "Marroni", "sammeln", "Sammelkalender", "Monat"],
   },
 
   "vorbereitungszeiten-vor-dem-winter": {
@@ -341,16 +341,16 @@ export default {
         "Mageres Fleisch allein reicht nicht: Wer wochenlang fast nur Hase, Kaninchen oder mageren Fisch isst, bekommt Durchfall und Übelkeit und wird trotz vollem Bauch schwach. Iss Fett oder Stärke dazu: Öl, Nüsse, Kartoffeln, Eichelbrei, vom Tier auch Fett, Mark, Leber und Haut.",
         "Lebende Hühner, Kaninchen, Ziegen und Schafe auf verlassenen Höfen sind mehr wert als ihr Fleisch. Fang sie ein, statt sie zu essen: Eier und Milch kommen jeden Tag. Siehe «Hühner» und «Ziegen».",
       ] },
-      { titel: "Die ehrliche Rechnung", text: "Ein Erwachsener, der draussen arbeitet, braucht am Tag rund 2200 Kilokalorien, bei Kälte und schwerer Arbeit mehr. Kinder brauchen je nach Alter die Hälfte bis drei Viertel. Von Ende Oktober bis zu den ersten Frühkartoffeln sind es rund 240 Tage: gut eine halbe Million Kilokalorien pro Person. Rechne jeden Fund in Tage für eine Person um und zähl zusammen. 1 Kilo ist so schwer wie 1 Liter Wasser.", tabelle: { kopf: ["Was", "Kilokalorien", "Reicht 1 Person"], zeilen: [
-        ["1 Liter Öl", "rund 8000", "3 bis 4 Tage"],
-        ["1 kg Nusskerne", "rund 6500", "3 Tage"],
-        ["1 kg Zucker", "rund 4000", "knapp 2 Tage"],
-        ["1 kg Reis, Teigwaren, Mehl, Linsen", "rund 3500", "1 bis 2 Tage"],
-        ["1 Feldhase", "rund 2000", "1 Tag"],
+      { titel: "Die ehrliche Rechnung", text: "Ein Erwachsener, der draussen arbeitet, braucht am Tag rund 2500 Kilokalorien, bei Kälte und schwerer Arbeit mehr. Kinder brauchen je nach Alter die Hälfte bis drei Viertel. Von Ende Oktober bis zu den ersten Frühkartoffeln sind es rund 240 Tage: 600 000 Kilokalorien pro Person. Rechne jeden Fund in Tage für eine Person um und zähl zusammen. 1 Kilo ist so schwer wie 1 Liter Wasser.", tabelle: { kopf: ["Was", "Kilokalorien", "Reicht 1 Person"], zeilen: [
+        ["1 Liter Öl", "rund 8000", "gut 3 Tage"],
+        ["1 kg Nusskerne", "rund 6500", "2 bis 3 Tage"],
+        ["1 kg Zucker", "rund 4000", "anderthalb Tage"],
+        ["1 kg Reis, Teigwaren, Mehl, Linsen", "rund 3500", "knapp anderthalb Tage"],
+        ["1 Feldhase", "rund 2000", "knapp 1 Tag"],
         ["1 kg Marroni, frisch", "rund 2000", "knapp 1 Tag"],
-        ["1 kg Kartoffeln", "rund 750", "ein Drittel Tag"],
-        ["1 grosse Dose (800 g)", "500 bis 800", "ein Drittel Tag"],
-        ["1 kg Fisch am Stück", "600 bis 800", "ein Drittel Tag"],
+        ["1 kg Kartoffeln", "rund 750", "knapp ein Drittel Tag"],
+        ["1 grosse Dose (800 g)", "500 bis 800", "ein Viertel bis ein Drittel Tag"],
+        ["1 kg Fisch am Stück", "600 bis 800", "ein Viertel bis ein Drittel Tag"],
         ["1 kg Brennnesseln", "rund 400", "Vitamine"],
       ] } },
       { titel: "Wenn es knapp wird", punkte: [
@@ -378,7 +378,7 @@ export default {
       "Iss das Saatgut nicht auf. Die Kartoffeln und Körner, die du im Frühling in den Boden steckst, sind das Essen des zweiten Jahres.",
     ],
     tipp: "Mach aus dem Zählen ein Ritual: Einmal in der Woche wird laut vorgelesen, für wie viele Tage noch Essen im Regal steht. Eine Zahl, die alle kennen, verhindert Streit ums Essen besser als jedes Schloss.",
-    stichworte: ["Hunger", "nichts zu essen", "Winter", "Konserven", "Büchse", "abgelaufen", "verlassene Häuser", "Skorbut", "Vitamin C", "Botulismus"],
+    stichworte: ["Hunger", "verhungern", "nichts zu essen", "Winter", "Winter essen", "Januar", "Februar", "Dezember", "Konserven", "Büchse", "abgelaufen", "verlassene Häuser", "Skorbut", "Vitamin C", "Botulismus"],
   },
 
   "essbare-wildpflanzen-erkennen": {
@@ -400,7 +400,7 @@ export default {
         ["Löwenzahn", "Flache Rosette am Boden. Blätter kahl, grob gezähnt, die Zähne zeigen zurück zum Boden. Hohler Stiel ohne Blätter mit einer einzigen gelben Blüte. Überall weisser Milchsaft.", "Blätter vor der Blüte roh oder gekocht (später bitter), Knospen gebraten. Wurzel siehe unten. 1 Stunde: 1 Kilo Blätter.", "Jakobs-Kreuzkraut (giftig für die Leber): Blätter kraus zerschlitzt, kein Milchsaft, später ein verzweigter Stängel mit Blättern und vielen Blüten. Kein Milchsaft: kein Löwenzahn."],
         ["Spitzwegerich", "Rosette aus schmalen, lanzenförmigen Blättern mit 3 bis 7 Längsrippen, die unten vorstehen und beim Zerreissen Fäden ziehen. Brauner Blütenkopf auf kantigem Stiel ohne Blätter. Wiesen, Wege.", "Junge Blätter April bis Juni roh oder gekocht, Knospen (schmecken nach Pilz). 1 Stunde: ein halbes Kilo.", "Herbstzeitlose (tödlich) steht im Frühling in der gleichen Wiese: Blätter dick, glatt, glänzend, steif aufrecht wie bei einer Tulpe, ohne vorstehende Rippen, ohne Fäden."],
         ["Sauerampfer", "Blatt länglich, am Grund zwei spitze Zipfel, die nach hinten zum Stiel zeigen (Pfeilform). Matt, eine Mittelrippe. Schmeckt deutlich sauer. Rötliche Blütenrispe. Fette Wiesen.", "Junge Blätter April bis Juni roh oder in der Suppe, nur als Zugabe: Die Säure schadet den Nieren, wenn du täglich viel davon isst. 1 Stunde: ein halbes Kilo.", "Aronstab (giftig, brennt im Mund): wächst im Wald und in Hecken, Blatt glänzend, breiter, mit Netzadern. Aus dem Schatten kommt kein Sauerampfer."],
-        ["Giersch", "Drei mal drei: Der Blattstiel teilt sich in drei Stiele mit je drei Blättchen. Blättchen breit, eiförmig, gesägt, fingerlang. Blattstiel im Querschnitt dreikantig. Riecht zerrieben nach Rüebli und Petersilie. Dichte Teppiche in Gärten und Hecken.", "Junge, noch glänzende Blätter März bis Mai roh, ältere gekocht wie Spinat. 1 Stunde: 1 Kilo.", "Schierling, Hundspetersilie, Kälberkropf (giftig bis tödlich): Blätter fein zerteilt wie Rüeblikraut, Stängel rund, oft rot gefleckt, Geruch muffig. Sind die Blättchen nicht breit und eiförmig: kein Giersch. Nur Blätter aus dem Teppich, nie nach der Dolde."],
+        ["Giersch", "Drei mal drei: Der Blattstiel teilt sich in drei Stiele mit je drei Blättchen. Blättchen breit, eiförmig, gesägt, fingerlang. Blattstiel im Querschnitt dreikantig. Riecht zerrieben nach Rüebli und Petersilie. Dichte Teppiche in Gärten und Hecken.", "Junge, noch glänzende Blätter März bis Mai roh, ältere gekocht wie Spinat. 1 Stunde: 1 Kilo.", "Schierling, Hundspetersilie, Kälberkropf (giftig bis tödlich): Blätter fein zerteilt wie Rüeblikraut, Stängel rund, oft rot gefleckt, Geruch muffig. Sind die Blättchen nicht breit und eiförmig: kein Giersch. Nur Blätter aus dem Teppich, nie nach der Dolde. Keine Anfängerpflanze: Lern ihn erst, wenn du satt bist und jedes Merkmal in Ruhe prüfen kannst."],
         ["Guter Heinrich, Weisser Gänsefuss", "Blattunterseite und junge Triebe wie mit Mehl bestäubt, der Belag lässt sich abreiben. Guter Heinrich: Blatt dreieckig wie eine Speerspitze, bei Alphütten und Viehlägern. Weisser Gänsefuss: Blatt rautenförmig, stumpf gezähnt, in Gärten und Äckern.", "Mai bis September Blätter und Triebspitzen, immer gekocht wie Spinat, das Kochwasser weggiessen. 1 Stunde: 1 Kilo.", "Kein Mehl: kein Gänsefuss. Aronstab (Wald, glänzend). Schwarzer Nachtschatten im Garten (giftig): Blätter dunkel, nie mehlig, weisse Sternblüten, schwarze Beeren."],
         ["Vogelmiere", "Zarte, liegende Stängel mit einer einzigen Haarlinie auf einer Seite. Ziehst du den Stängel langsam auseinander, bleibt innen ein dehnbarer Faden. Kleine weisse Sternblüten. Kein Milchsaft. Gärten, Äcker.", "Fast das ganze Jahr, auch an milden Wintertagen. Roh als Salat, schmeckt nach jungem Mais. 1 Stunde: ein halbes Kilo.", "Acker-Gauchheil (leicht giftig): Stängel vierkantig und kahl, Blüten orangerot oder blau. Wolfsmilch: weisser Milchsaft."],
         ["Linde", "Baum. Blatt herzförmig, am Grund schief, fein gesägt, weich. Im Juni duftende gelbliche Blüten, die an einem schmalen, zungenförmigen Blatt hängen.", "Junge, hellgrüne Blätter im April und Mai roh wie Salat. Blüten im Juni und Juli für Tee. 1 Stunde: ein halbes Kilo Blätter.", "Kein giftiger Doppelgänger unter den Bäumen. Die Hasel hat ähnliche, aber raue Blätter (harmlos)."],
@@ -434,7 +434,7 @@ export default {
         ["Rohrkolben", "Am Wasser, bis 2,5 m hoch. Brauner Kolben wie eine Zigarre auf rundem Stängel, steht den ganzen Winter. Blätter lang, schmal, innen schwammig. Fingerdicker Wurzelstock kriecht waagrecht im Schlamm, innen weiss.", "Wurzelstock Herbst bis Frühling: schälen, kochen oder rösten, die Stärke von den Fasern kauen. Junge Sprosse im Frühling: das weisse Innere, gekocht. Nur aus sauberem Wasser und immer gekocht. 1 Stunde: 2 bis 3 Kilo Wurzelstöcke.", "Gelbe Schwertlilie (giftig) am gleichen Ufer: Blätter flach wie Schwerter, als Fächer in einer Ebene, mit Mittelrippe; Wurzelstock innen rötlich. Nur ernten, wo Kolben stehen."],
         ["Topinambur", "Alte Gärten, Bachufer: 2 bis 3 m hohe Stängel wie dünne Sonnenblumen, im Herbst kleine gelbe Blüten, im Winter dürr. Am Stängelfuss knubbelige Knollen, hellbraun oder rötlich, innen weiss und knackig.", "Oktober bis März, solange der Boden offen ist. Roh, gekocht oder gebraten. Bläht: mit kleinen Mengen anfangen. 1 Stunde: 5 Kilo und mehr.", "Kein giftiger Doppelgänger, wenn die Knollen am dürren Stängel hängen. Lass ein paar im Boden: Sie wachsen jedes Jahr nach."],
       ] } },
-      { titel: "Was satt macht: die Rechnung", text: "Die Mengen sind Faustzahlen aus der Sammelpraxis für einen guten Platz in einem guten Jahr, nicht gemessen. An einem schlechten Platz ist es ein Viertel davon. Ein Erwachsener braucht rund 2200 Kilokalorien am Tag. Die Tabelle zeigt, wohin deine Stunde gehört: im Herbst unter die Nuss- und Kastanienbäume, nicht in die Beeren.", tabelle: { kopf: ["Was", "1 Stunde bringt", "Kilokalorien"], zeilen: [
+      { titel: "Was satt macht: die Rechnung", text: "Die Mengen sind Faustzahlen aus der Sammelpraxis für einen guten Platz in einem guten Jahr, nicht gemessen. An einem schlechten Platz ist es ein Viertel davon. Ein Erwachsener, der draussen arbeitet, braucht rund 2500 Kilokalorien am Tag. Die Tabelle zeigt, wohin deine Stunde gehört: im Herbst unter die Nuss- und Kastanienbäume, nicht in die Beeren.", tabelle: { kopf: ["Was", "1 Stunde bringt", "Kilokalorien"], zeilen: [
         ["Baumnüsse", "5 bis 10 kg mit Schale", "13 000 bis 26 000"],
         ["Marroni", "5 bis 10 kg", "8000 bis 16 000"],
         ["Eicheln", "5 bis 10 kg", "6000 bis 12 000"],

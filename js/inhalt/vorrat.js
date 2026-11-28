@@ -51,7 +51,7 @@ export default {
       'Heisse Gläser springen auf kalter, nasser Unterlage und bei Durchzug. Immer auf ein trockenes Tuch stellen.',
     ],
     tipp: 'Koch lieber viele kleine Gläser ein als wenige grosse. Ein offenes Glas muss in zwei, drei Tagen weg, und wenn eines schlecht ist, verlierst du nur einen Znacht und nicht eine Woche.',
-    stichworte: ['einmachen', 'einwecken', 'Gläser', 'Konfitüre', 'Kompott', 'Botulismus', 'Deckel gewölbt', 'Essiggurken', 'Tomaten', 'Obst haltbar'],
+    stichworte: ['einmachen', 'einwecken', 'Gläser', 'Konfitüre', 'Kompott', 'Botulismus', 'Glas verdorben', 'Essiggurken', 'Tomaten', 'Obst haltbar'],
   },
 
   'trocknen': {
@@ -159,6 +159,13 @@ export default {
         'Nach 1 bis 3 Wochen ist die Oberfläche goldbraun bis dunkelbraun und trocken.',
         'Kühl und luftig aufhängen und weiter trocknen lassen.',
       ] },
+      { titel: 'Heissräucherofen bauen', text: 'Beim Heissräuchern sitzt die Glut direkt unter dem Fisch. Der Ofen ist nur ein Mantel, der Hitze und Rauch zusammenhält.', schritte: [
+        'Mantel: ein Blechfass ohne Boden und Deckel, ein grosser Blecheimer ohne Boden oder eine Holzkiste ohne Boden, etwa hüfthoch. Kein Fass, in dem Öl, Farbe oder Gift war, und kein verzinktes Blech. Ein altes Fass brennst du vorher einmal leer aus.',
+        'Stell den Mantel draussen auf drei faustgrosse Steine. Durch den Spalt unten zieht Luft, und dort schiebst du Holz und Späne nach.',
+        'Darunter kommt ein kleines Glutbett aus Hartholz, zwei Handflächen gross. Keine hohen Flammen: Sie verbrennen die Schwänze und, bei der Kiste, den Ofen.',
+        'Die Fische hängen an Stäben quer über dem oberen Rand, Kopf nach oben, eine gute Armlänge über der Glut, und berühren sich nicht. Spiess sie durch die Augen auf oder häng sie mit Drahthaken hinter dem Kopf ein.',
+        'Obenauf kommt ein Deckel oder ein nasser Sack, mit einem daumenbreiten Spalt als Abzug. Trocknet der Sack, mach ihn wieder nass. Die Späne kommen erst nach dem Garen auf die Glut (siehe unten).',
+      ] },
       { titel: 'Heiss räuchern (Fisch)', schritte: [
         'Fisch ausnehmen, Blutstreifen an der Gräte auskratzen, waschen.',
         '8 bis 12 Stunden kühl in Salzlake legen (60 bis 80 g Salz pro Liter Wasser).',
@@ -215,7 +222,7 @@ export default {
         'Dein Gewicht ist Wasser: 1 Liter wiegt 1 Kilo, 1 Deziliter 100 g. Eine Flasche mit Literangabe oder ein Messbecher gibt das Mass. Füll 1 Liter Wasser in den einen Beutel oder häng die volle Literflasche hinein.',
         'Füll auf der anderen Seite Kohl, Fleisch oder Salz ein, bis der Stab waagrecht hängt: Das ist 1 Kilo.',
         'Kleine Mengen: 1 Kilo Salz auf beide Beutel verteilen, bis der Stab waagrecht hängt. Das sind zweimal 500 g. Eine Hälfte wieder teilen gibt 250 g, dann 125 g, rund 60 g, rund 30 g, rund 15 g.',
-        'Füll diese Mengen in deinen Löffel und deinen Becher und merk dir, wie voll sie werden. Richtwert: Ein gestrichener Esslöffel feines Salz wiegt 15 bis 20 g, ein gestrichener Teelöffel 5 bis 6 g, ein Deziliter gut 120 g. Grobes Salz ist etwas leichter.',
+        'Füll diese Mengen in deinen Löffel und deinen Becher und merk dir, wie voll sie werden. Richtwert: Ein gestrichener Esslöffel feines Salz wiegt rund 15 g, ein gestrichener Teelöffel rund 5 g, ein Deziliter gut 120 g. Grobes Salz ist etwas leichter, und Löffel sind verschieden gross: Eich deinen eigenen einmal an der Waage.',
         'Zum Rechnen: Bei 20 g pro Kilo reicht 1 Kilo Salz für 50 Kilo Kohl und 125 g für gut 6 Kilo.',
       ] },
       { titel: 'Gemüse stark einsalzen', schritte: [
@@ -249,7 +256,7 @@ export default {
       'Salz tötet weder Trichinen noch Fischparasiten zuverlässig. Schwein, Wildschwein und Süsswasserfisch nach dem Wässern durchgaren.',
       'Kein blankes Aluminium, Zink oder rostiges Eisen als Gefäss. Salz und Säure lösen das Metall.',
     ],
-    tipp: 'Wieg einmal aus, wie viel Salz in deinen Lieblingsbecher oder auf einen gestrichenen Esslöffel passt (meist um die 15 bis 20 g), und ritz es in den Griff. Dann hast du deine Waage immer dabei.',
+    tipp: 'Wieg einmal aus, wie viel Salz in deinen Lieblingsbecher oder auf einen gestrichenen Esslöffel passt (meist rund 15 g), und ritz es in den Griff. Dann hast du deine Waage immer dabei.',
     stichworte: ['einsalzen', 'Salzlake', 'Lake ansetzen', 'Salzfisch', 'Salzbohnen', 'wiegen ohne Waage', 'Waage bauen', 'Gramm abmessen', 'wie viel Salz'],
   },
 
@@ -387,7 +394,7 @@ export default {
         'Im Sommer bringt warme Luft Wärme und Feuchtigkeit in den Keller, die an den kalten Wänden zu Wasser wird. Dann bleibt die Tür tagsüber zu.',
         'Bei Frost alle Öffnungen schliessen und mit Stroh oder Säcken abdichten.',
         'Thermometer auf Lagerhöhe aufhängen und jeden Tag ablesen, bei Wetterwechsel zweimal.',
-        'Ohne Thermometer: Ein Wassereimer und ein Stück Butter auf Lagerhöhe sind deine Zeiger. Eishaut heisst 0 Grad. Dampft dein Atem deutlich und ist die Butter hart, bist du unter etwa 7 Grad. Lässt sich die Butter streichen, ist es für Fleisch und Milch zu warm. Alle Proben stehen in «Temperatur schätzen ohne Thermometer».',
+        'Ohne Thermometer: Ein Wassereimer und ein Stück Butter auf Lagerhöhe sind deine Zeiger. Eishaut heisst 0 Grad. Lässt sich die Butter streichen, ist es für Fleisch und Milch viel zu warm. Harte Butter und dampfender Atem beweisen aber noch nichts, beides gibt es auch bei 10 Grad. Für Fleisch zählt die Probe mit der Kellerflasche: Sie muss sich deutlich kälter anfühlen als frisches Quellwasser. Alle Proben stehen in «Temperatur schätzen ohne Thermometer».',
       ] },
       { titel: 'Schutz vor Frost', punkte: [
         'Stell ein paar Eimer oder Fässer mit Wasser in den Lagerraum. Wasser speichert viel Wärme, und wenn es gefriert, gibt es nochmals Wärme ab. Eine Eishaut auf dem Eimer ist deine Warnung, bevor die Kartoffeln leiden.',
@@ -419,12 +426,13 @@ export default {
     brauchst: ['Getreide, trocken und verlesen', 'Reibstein, Stampfe oder Handmühle', 'Sieb oder locker gewebtes Tuch', 'Glas für den Sauerteig', 'Schwerer Topf mit Deckel oder Lehmofen', 'Salz und Wasser'],
     abschnitte: [
       { titel: 'Brei: jeden Tag', punkte: [
-        'Mass: eine Tasse Schrot oder Flocken auf drei Tassen Wasser, dazu eine Prise Salz. Pro Person und Mahlzeit eine knappe Tasse Korn, das sind gut 100 g.',
+        'Mass: eine Tasse Schrot oder Flocken auf drei Tassen Wasser, dazu eine Prise Salz. Pro Person und Mahlzeit gut 100 g: eine gute halbe Tasse ganzes Korn, zwei Drittel Tasse Schrot oder eine Tasse Flocken.',
+        'Was eine Tasse (2,5 dl, gestrichen) wiegt: ganzes Korn rund 190 g, Schrot rund 150 g, Mehl rund 130 g, Flocken rund 100 g. Rechne beim Einteilen des Vorrats mit dem Gewicht, nicht mit der Tasse.',
         'Am Vorabend einweichen. Das spart die halbe Kochzeit und damit Holz.',
         'Aufkochen, dann zugedeckt leise kochen und immer wieder rühren: Schrot 20 bis 30 Minuten, ganze eingeweichte Körner eine gute Stunde, Maisgriess 40 Minuten mit vier Tassen Wasser.',
         'Noch mehr Holz sparst du so: zehn Minuten kochen, dann den Topf mit Deckel dick in Decken oder Heu packen und zwei bis drei Stunden ziehen lassen.',
         'Satt macht Brei mit Fett, Milch, Nüssen oder Dörrobst. Kalter Brei lässt sich in Scheiben schneiden und braten.',
-        'Wer vor allem von Korn lebt, braucht davon 500 bis 700 g am Tag, also vier bis fünf Tassen.',
+        'Wer vor allem von Korn lebt, braucht davon 500 bis 700 g am Tag: rund drei Tassen ganzes Korn oder vier Tassen Schrot.',
       ] },
       { titel: 'Mehl mahlen von Hand', punkte: [
         'Das Korn muss hart sein und beim Draufbeissen knacken. Weiches Korn schmiert: zuerst am Ofen nachtrocknen. Steinchen, Unkrautsamen und Mutterkorn (siehe unten) auslesen.',
@@ -436,7 +444,7 @@ export default {
         'Leichter geht es mit einer alten Kaffeemühle oder Handmühle, und für ein ganzes Dorf mit Wasserkraft: «Kraft ohne Strom: Mühle, Säge, Pumpe». Anbau und Dreschen stehen in «Getreide».',
       ] },
       { titel: 'Fladen auf dem Stein', schritte: [
-        'Zwei Tassen Mehl, einen gestrichenen Teelöffel Salz und knapp eine Tasse Wasser zu einem Teig kneten, der nicht mehr an den Händen klebt. Eine halbe Stunde zugedeckt ruhen lassen.',
+        'Zwei Tassen Mehl, einen gestrichenen Teelöffel Salz und eine gute halbe Tasse Wasser, bei Bedarf schluckweise mehr, zu einem Teig kneten, der nicht mehr an den Händen klebt. Eine halbe Stunde zugedeckt ruhen lassen.',
         'Einen flachen, trockenen Stein zuerst neben dem Feuer anwärmen, dann an die Glut schieben. Eine Pfanne oder ein Blech geht auch.',
         'Probe: Ein Wassertropfen verzischt sofort, eine Prise Mehl wird in ein paar Atemzügen braun.',
         'Teig in faustgrosse Stücke teilen und dünn ausziehen, etwa halb so dick wie dein kleiner Finger.',
@@ -512,7 +520,7 @@ export default {
       'Topf und Deckel aus der Glut sind so heiss, dass sie durch ein dünnes Tuch brennen. Mit einem Haken oder einem dick gefalteten, trockenen Tuch anfassen. Ein nasses Tuch verbrüht dich mit Dampf.',
       'Kinder unter einem Jahr bekommen keinen Honig in den Brei (Botulismus).',
     ],
-    tipp: 'Back nie nur ein Brot. Der Ofen frisst für einen Laib gleich viel Holz wie für sechs. Tu dich mit den Nachbarn zusammen, feuert einmal in der Woche gemeinsam, und jeder ritzt sein Zeichen in den Teig.',
+    tipp: 'Back nie nur ein Brot. Der Ofen frisst für einen Laib gleich viel Holz wie für drei, und mehr als zwei bis drei haben im Ofen oben nicht Platz. Für mehr Leute baust du den Hügel grösser. Tu dich mit den Nachbarn zusammen, feuert einmal in der Woche gemeinsam, und jeder ritzt sein Zeichen in den Teig.',
     stichworte: ['Sauerteig', 'backen', 'Backofen bauen', 'Lehmofen', 'Mehl mahlen', 'Fladenbrot', 'Hafermus', 'Porridge', 'Hefe', 'Mutterkorn'],
   },
 
@@ -639,7 +647,7 @@ export default {
     abschnitte: [
       { titel: 'Feste Punkte von kalt bis heiss', tabelle: { kopf: ['Grad', 'Woran du es erkennst'], zeilen: [
         ['0', 'Eishaut auf dem Wassereimer, Pfützen sind gefroren.'],
-        ['2 bis 5', 'Kein Eis, aber der Atem dampft deutlich. Butter ist hart und bricht.'],
+        ['2 bis 5', 'Kein Eis im Raum, aber draussen lag am Morgen Reif oder Eis. Die Kellerflasche ist deutlich kälter als frisches Quellwasser.'],
         ['8 bis 10', 'Kalt wie Wasser frisch aus der Quelle. Die Hand darin wird nach einer Minute unangenehm kalt.'],
         ['15 bis 18', 'Butter lässt sich knapp streichen.'],
         ['20 bis 22', 'Zimmerwärme: Butter ist weich, der Finger drückt leicht eine Delle.'],
@@ -653,7 +661,7 @@ export default {
         ['90 bis 95', 'Leise kochen: Ständig platzen einzelne Blasen an der Oberfläche.'],
         ['100', 'Sprudelnd kochen: Es wallt, auch wenn du rührst. In der Höhe ist das weniger, auf 1500 m etwa 95 Grad.'],
       ] } },
-      { titel: 'Wasser mischen: die genaue Probe', text: 'Kochendes und kaltes Wasser, nach Mass gemischt, ergibt eine Temperatur, die sich ausrechnen lässt. Nimm immer denselben Becher. Giess zuerst das kalte, dann das kochende Wasser in ein Gefäss, das nicht eiskalt ist, und rühr um. Die Tabelle rechnet mit kaltem Wasser von rund 10 Grad, frisch aus Quelle oder Brunnen. Mit stubenwarmem Wasser wird alles 5 bis 7 Grad wärmer, in der Höhe ein bis zwei Grad kühler. Mach die Mischungen bis 46 Grad einmal in Ruhe und halt die Hand hinein: So lernst du, wie sich diese Zahlen anfühlen. Milch kannst du nicht mischen, aber vergleichen: Stell einen Becher der Mischung daneben und halt in beides einen Finger. Unterschiede spürt die Hand genau.', tabelle: { kopf: ['Kochend', 'Kalt', 'Ergibt etwa', 'Wofür'], zeilen: [
+      { titel: 'Wasser mischen: die genaue Probe', text: 'Kochendes und kaltes Wasser, nach Mass gemischt, ergibt eine Temperatur, die sich ausrechnen lässt. Nimm immer denselben Becher. Giess zuerst das kalte, dann das kochende Wasser in ein Gefäss, das nicht eiskalt ist, und rühr um. Die Tabelle rechnet mit kaltem Wasser von rund 10 Grad, frisch aus Quelle oder Brunnen. Mit stubenwarmem Wasser wird alles 5 bis 7 Grad wärmer, in der Höhe ein bis zwei Grad kühler. Mach die Mischungen bis 46 Grad einmal in Ruhe und halt die Hand hinein: So lernst du, wie sich diese Zahlen anfühlen. Die Finger- und Handproben aus der Tabelle oben machst du nur an Wasser, das du so nach Mass gemischt hast, nie am Topf auf dem Feuer. Milch kannst du nicht mischen, aber vergleichen: Stell einen Becher der Mischung daneben und halt in beides einen Finger. Unterschiede spürt die Hand genau.', tabelle: { kopf: ['Kochend', 'Kalt', 'Ergibt etwa', 'Wofür'], zeilen: [
         ['1 Teil', '3 Teile', '32 Grad', 'Lab in die Milch'],
         ['1 Teil', '2 Teile', '40 Grad', 'Teigwasser, Waschwasser'],
         ['2 Teile', '3 Teile', '46 Grad', 'Joghurt (knapp darunter)'],
@@ -663,9 +671,11 @@ export default {
       ] } },
       { titel: 'Keller und Kälte', punkte: [
         'Wassereimer auf Lagerhöhe: Eishaut heisst 0 Grad und Gefahr für die Kartoffeln. Wasser warnt dich, bevor das Lagergut leidet.',
-        'Atem: Dampft er deutlich, ist es kälter als etwa 7 Grad, bei sehr feuchter Luft schon unter 10. Zum Pökeln und für frisches Fleisch (2 bis 5 Grad) muss der Atem dampfen und der Eimer eisfrei sein.',
+        'Atem: Im trockenen Raum dampft er deutlich ab etwa 7 Grad abwärts, im feuchten Keller aber schon bei 10 bis 12 Grad. Für Fleisch beweist er darum nichts.',
+        'Fleischprobe für 7 Grad: Stell eine Flasche Wasser einen Tag dorthin, wo das Fleisch hängen soll. Hol dann frisches Wasser direkt von der Quelle oder von einem Brunnen, der ständig läuft, und halt beide nacheinander innen ans Handgelenk. Fühlt sich die Kellerflasche deutlich kälter an, bist du unter etwa 7 Grad. Fühlen sich beide gleich an oder zweifelst du, ist es zu warm.',
+        'Feste Regel für 4 Grad und fürs Pökeln (2 bis 5 Grad): Fleisch mehrere Tage hängen lassen und pökeln nur in den Wochen, in denen draussen am Morgen Reif oder Eis liegt, und nur an einem Platz, den diese Kälte erreicht: Schopf, Nordseite, Keller mit nachts offenem Fenster. Der Wassereimer dort bleibt eisfrei oder hat höchstens eine dünne Haut. In allen anderen Wochen wird Fleisch in ein bis zwei Tagen gegessen oder haltbar gemacht, Kleinwild und Geflügel am selben oder nächsten Tag.',
         'Butter oder Schmalz als Zeiger: unter 10 Grad hart und brüchig, ab 15 Grad streichfähig, über 25 Grad glänzend und schmierig.',
-        'Quellwasser als Vergleich: Wasser, das frisch aus dem Boden kommt, hat im Mittelland das ganze Jahr 8 bis 10 Grad, auf 1500 m etwa 5. Fühlt sich eine Flasche, die einen Tag im Keller stand, kälter an als frisches Quellwasser, ist der Keller kühl genug für Gemüse.',
+        'Quellwasser als Vergleich: Wasser, das frisch aus dem Boden kommt, hat im Mittelland das ganze Jahr 8 bis 10 Grad, auf 1500 m etwa 5. Darum taugt es als Massstab für die Fleischprobe, und ein Keller, der kälter ist als Quellwasser, ist auch kühl genug für Gemüse.',
         'Reif am Morgen heisst: Am Boden war es unter 0 Grad.',
       ] },
       { titel: 'Rauch, Rost und Ofen', punkte: [
@@ -693,10 +703,10 @@ export default {
     achtung: [
       'Die Hand täuscht. Nach Kälte fühlt sich lauwarmes Wasser heiss an, nach der Arbeit am Feuer ist es umgekehrt. Verlass dich bei allem, was krank machen kann, auf die festen Punkte: Eis, Kochen, Wachs, Mischen.',
       'Wo Keime die Gefahr sind (Trinkwasser, Fleisch, Milch, Eingekochtes), wählst du ohne Thermometer immer die heisse Seite: richtig kochen statt knapp erwärmen. Wo Kälte schützt (Fleisch lagern, Pökeln), die kalte Seite: lieber auf Frostwetter warten.',
-      'Wasser über 55 Grad verbrüht in Sekunden. Nie die Hand in Wasser tauchen, das dampft. Kinder weg vom Topf.',
+      'Wasser über 55 Grad verbrüht in Sekunden. Tauch die Hand nie in Wasser, das auf dem Feuer steht oder dessen Wärme du nicht kennst. Die Proben mit Finger und Hand (42 bis 50 Grad) machst du nur an Wasser, das du selbst nach Mass gemischt hast. Kinder weg vom Topf.',
       'Fieber misst keine dieser Proben. Dazu «Fieber und Entzündung».',
     ],
     tipp: 'Ein Krümel Bienenwachs im Hosensack ist das kleinste Thermometer der Welt. Es kennt nur eine einzige Zahl, aber die stimmt immer.',
-    stichworte: ['wie warm', 'wie heiss', 'handwarm', 'lauwarm', 'Grad', 'leise kochen', 'simmern', 'Wasser mischen', 'Kellertemperatur', 'Uhr'],
+    stichworte: ['wie warm', 'wie heiss', 'handwarm', 'lauwarm', 'Grad', 'leise kochen', 'simmern', 'heiss und kalt mischen', 'Kellertemperatur', 'Fleisch kalt genug', 'Uhr'],
   },
 };

@@ -120,7 +120,7 @@ export default {
       'Bei Trockenheit und Wind reicht ein Funke im Gras. Boden zuerst freiräumen, siehe «Feuerstellen bauen».',
     ],
     tipp: 'Wenn du denkst, du hast genug Zunder und Reisig, sammle noch einmal so viel. Wer mit dem brennenden Zündholz in der Hand nach dünnen Ästchen sucht, kennt das Gefühl.',
-    stichworte: ['Feuer machen', 'anzünden', 'anfeuern', 'Feuerzeug leer', 'Zündhölzer', 'Feuerstahl', 'Lockenstab', 'nasses Holz', 'brennt nicht', 'Birkenrinde'],
+    stichworte: ['Feuer machen', 'anzünden', 'anfeuern', 'Feuerzeug leer', 'Zündhölzer', 'Feuerstahl', 'Lockenstab', 'nasses Holz', 'brennt nicht', 'Birkenrinde', 'Feuerstein', 'Kienholz', 'Zunderschwamm'],
   },
 
   'holzarten-und-brennwert': {
@@ -391,7 +391,7 @@ export default {
       },
       {
         titel: 'Holzbedarf für einen Winter',
-        text: 'Gemessen wird in Ster: ein Stapel, der einen grossen Schritt lang, breit und hoch ist. Als Erfahrungswert braucht ein kleiner, gut gestopfter Raum mit Ofen im Mittelland etwa 5 bis 8 Ster trockenes Holz für einen Winter, eine zugige Hütte oder ein Ort über 1000 Meter leicht das Doppelte. Dazu kommen 2 bis 3 Ster im Jahr für Kochen und Wasser. Als Bild: ein Stapel, so hoch wie du, einen Schritt tief und acht bis zwölf Schritte lang. Buche und Esche geben pro Ster fast doppelt so viel Wärme wie Fichte. Frisches Holz muss ein bis zwei Jahre trocknen: Im ersten Winter sammelst du darum dürres, stehendes Totholz und holst Holz aus Schöpfen und alten Stapeln. Das Holz für den nächsten Winter schlägst du schon im ersten. Mehr unter «Holzarten und Brennwert» und «Axt, Beil und Säge».',
+        text: 'Gemessen wird in Ster: ein Stapel, der einen grossen Schritt lang, breit und hoch ist. Als Erfahrungswert braucht ein kleiner, gut gestopfter Raum mit Ofen im Mittelland etwa 5 bis 8 Ster trockenes Holz für einen Winter. Dazu kommen 2 bis 3 Ster im Jahr für Kochen und Wasser. Als Bild: ein Stapel, so hoch wie du, einen Schritt tief und vier bis sieben Schritte lang, für eine zugige Hütte oder über 1000 Meter das Doppelte. Buche und Esche geben pro Ster fast doppelt so viel Wärme wie Fichte. Frisches Holz muss ein bis zwei Jahre trocknen: Im ersten Winter sammelst du darum dürres, stehendes Totholz und holst Holz aus Schöpfen und alten Stapeln. Das Holz für den nächsten Winter schlägst du schon im ersten. Mehr unter «Holzarten und Brennwert» und «Axt, Beil und Säge».',
       },
       {
         titel: 'Kohlenmonoxid erkennen',
@@ -440,7 +440,7 @@ export default {
           'Vor Schnee oder hellem Fels sieht man dunklen Rauch besser. Den geben Gummi, Plastik oder Öl. Nur im echten Notfall und nicht einatmen.',
           'In der Nacht zählt Flamme: trockenes, dünnes Holz und Harz geben helles Licht.',
           'Bei Nebel, tiefer Wolkendecke oder starkem Wind verpufft Rauch. Spar das Material für einen besseren Moment.',
-          'Ein kleines Wachfeuer daneben durchbrennen lassen, dann zündest du das grosse in Sekunden an.',
+          'Ein kleines Wachfeuer daneben brennen lassen, immer mit Wache, siehe «Feuerstellen bauen». Dann zündest du das grosse in Sekunden an.',
         ],
       },
       {
