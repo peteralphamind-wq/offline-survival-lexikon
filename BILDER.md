@@ -25,8 +25,14 @@ Passt `nach` zu keinem Abschnittstitel, landet das Bild am Artikelende unter «Z
 - Kein `style`, kein `<style>`, kein `<image>`, kein `<script>`, keine Links, keine externen Schriften.
 - Beschriftung mit `<text>`: `font-size` mindestens 12 (besser 13 bis 14), `stroke="none"`, `fill="currentColor"` oder `var(--muted)`. Kurze Wörter, Schweizer Schreibweise (ss).
 - Strichzeichnung, klar und sparsam: Linien 2 bis 3 dick, wenige Flächen. Lieber ein Merkmal deutlich als alles ein bisschen.
-- Höchstens 12 000 Zeichen pro Bild.
+- Höchstens 12 000 Zeichen pro Bild, im Normalfall deutlich unter 5000: Alle Bilder werden beim Start der App geladen.
 
 ## Ehrlichkeit
 
 Eine Zeichnung, die etwas Falsches zeigt, ist schlimmer als keine. Jede Zeichnung wird gerendert und angeschaut, bevor sie bleibt. Bei Pflanzen sind es Schemas der Unterscheidungsmerkmale, keine Bestimmungsbilder; das steht in der Bildunterschrift.
+
+## Abdeckung
+
+Jeder Artikel soll mindestens eine Zeichnung oder Darstellung haben, die beim Verstehen hilft. `node tools/pruefen.mjs bilder` listet unter «OHNE BILD» die Artikel, denen noch eine fehlt. Was sich nicht zeichnen lässt (Recht, Psyche, Gemeinschaft), bekommt ein Schaubild: Ablauf mit Pfeilen, Entscheidungsweg, Zeitstrahl, Vergleich, Mengen im Verhältnis.
+
+Die Dateien sind nach Kapiteln aufgeteilt: `grundlagen` (Wasser, Feuer, Unterschlupf), `garten` (Anbau, Kalender, Wetter), `hof` (Tiere, Tierprodukte), `vorrat` (Haltbar machen, Jagd, Werkzeug), `gesundheit` (Medizin, Seele, Psyche), `miteinander` (Nachbarschaft, Recht, Orientierung, Signale). `handwerk`, `pflanzen` und `zeichen` enthalten die ersten, themenübergreifenden Zeichnungen.

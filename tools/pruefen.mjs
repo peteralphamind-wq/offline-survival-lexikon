@@ -67,6 +67,12 @@ BILDER.forEach((b, i) => {
   const titel = [...(a.abschnitte || []).map((x) => x.titel), ...(a.schritte ? ['Schritt für Schritt'] : [])];
   if (!b.nach || !titel.includes(b.nach)) { lose++; console.log(`HINWEIS ${w}: «nach» passt zu keinem Abschnitt, Bild landet am Artikelende. Titel dort: ${titel.join(' | ')}`); }
 });
+// Abdeckung: Welche Artikel haben noch keine Zeichnung?
+for (const kat of KATEGORIEN) {
+  if (nur.length && !nur.includes('bilder') && !nur.includes(kat.id)) continue;
+  const ohne = kat.themen.filter((t) => !BILDER.some((b) => b.wo === `${kat.id}/${t.slug}`)).map((t) => t.slug);
+  if (ohne.length) console.log(`OHNE BILD ${kat.id}: ${ohne.join(', ')}`);
+}
 console.log(`zeichnungen   ${BILDER.length} Stück${lose ? `, ${lose} ohne passenden Abschnitt` : ''}`);
 console.log(fehler ? `\n${fehler} Fehler` : '\nAlles in Ordnung');
 process.exit(fehler ? 1 : 0);

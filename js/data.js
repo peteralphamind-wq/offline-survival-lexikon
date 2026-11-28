@@ -21,6 +21,12 @@ import nachbarn from './inhalt/nachbarn.js';
 import bilderHandwerk from './bilder/handwerk.js';
 import bilderPflanzen from './bilder/pflanzen.js';
 import bilderZeichen from './bilder/zeichen.js';
+import bilderGrundlagen from './bilder/grundlagen.js';
+import bilderGarten from './bilder/garten.js';
+import bilderHof from './bilder/hof.js';
+import bilderVorrat from './bilder/vorrat.js';
+import bilderGesundheit from './bilder/gesundheit.js';
+import bilderMiteinander from './bilder/miteinander.js';
 
 export function slug(text) {
   return text
@@ -173,7 +179,7 @@ for (const [kat, artikel] of Object.entries(INHALT)) {
 }
 
 // Zeichnungen: Liste aus { wo: 'kapitel/slug', nach: 'Abschnittstitel', titel, alt, svg }. Aufbau siehe BILDER.md.
-export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen];
+export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander];
 
 // Schnellzugriff für den Ernstfall: [Kategorie-ID, Thema, Beschriftung]
 export const NOTFALL = [
