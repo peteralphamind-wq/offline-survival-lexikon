@@ -66,6 +66,20 @@ export default {
           "Eier liegen lassen. Täglich einsammeln, sonst fangen die Hühner an, sie zu fressen.",
         ],
       },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Eier nie waschen, die Schale hat eine Schutzschicht. Ein Ei, das im Wasser schwimmt, ist alt: Schlag fragliche Eier einzeln in eine Tasse auf, und was faulig riecht, kommt weg. Das Huhn selbst ist lebend der beste Fleischvorrat.",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Eier, ungewaschen", "kühler, trockener Raum oder Keller, Spitze nach unten", "3 bis 4 Wochen ab Legetag, ab der dritten Woche nur durchgegart"],
+            ["Eier in Sommerwärme", "schattigster Platz, täglich einsammeln", "1 bis 2 Wochen (Erfahrungswert)"],
+            ["Eier mit Riss oder viel Kot", "nicht lagern, durchgaren", "am gleichen Tag"],
+            ["Eier in Kalkwasser oder Wasserglas", "alte Methode für frische, saubere, unversehrte Eier, im Keller. Fachstellen raten heute davon ab (Salmonellen)", "früher mehrere Monate, nur durchgegart essen"],
+            ["Fleisch", "Huhn leben lassen, bis du es brauchst. Geschlachtet bei höchstens 4 Grad", "1 bis 2 Tage, wärmer nur Stunden"],
+          ],
+        },
+      },
     ],
     achtung: [
       "Hühner können Salmonellen tragen, ohne krank zu wirken. Nach Stallarbeit Hände waschen, Eier mit Rissen oder viel Kot nur durchgegart essen, Fleisch immer ganz durchgaren.",
@@ -136,6 +150,19 @@ export default {
           "Fehler: zu wenig Bade- und Trinkwasser, nasser Stall, zu viele Erpel, Gänseweide zu klein, Küken zu früh ins tiefe Wasser.",
           "Fehler: Gänse zur Brutzeit unterschätzen. Ein Ganter beisst und schlägt mit den Flügeln, Kinder nicht allein hinlassen.",
         ],
+      },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Enten- und Gänseeier sind oft schmutziger als Hühnereier: trocken abreiben statt waschen, rasch brauchen und immer durchgaren. Geschlachtet wird, wenn es kalt ist oder alles gleich gegessen wird.",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Eier, ungewaschen", "kühler, trockener Raum, wie Hühnereier", "2 bis 3 Wochen (Erfahrungswert)"],
+            ["Fleisch", "Tier leben lassen bis zum Schlachttag. Geschlachtet bei höchstens 4 Grad", "1 bis 2 Tage"],
+            ["Ganzes Tier im Winter", "nur bei Dauerfrost, draussen in fester Kiste", "solange es gefroren bleibt"],
+            ["Gänse- und Entenfett", "auslassen, durch ein Tuch in trockene Töpfe giessen, kühl und dunkel", "mehrere Monate"],
+          ],
+        },
       },
     ],
     achtung: [
@@ -210,6 +237,19 @@ export default {
           "Fehler: Mineralfutter oder Lecksteine für Rinder und Ziegen geben. Sie enthalten Kupfer, und Kupfer vergiftet Schafe schleichend.",
           "Fehler: zu wenig Heu einlagern, Klauen vergessen, zu lange auf der gleichen Weide, Bock als Lamm verhätscheln. Der zahme Bock greift später an.",
         ],
+      },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Ein Schaf ist lebend der sicherste Vorrat. Schlachte im Spätherbst oder Winter, oder wenn genug Leute da sind, um ein ganzes Tier in wenigen Tagen zu essen. Wie Pökeln, Trocknen und Käsen gehen, steht im Kapitel «Tierische Produkte».",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Milch", "abkochen, kalt stellen oder gleich verkäsen", "abgekocht unter 5 Grad 3 bis 5 Tage"],
+            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Fleisch, gepökelt oder getrocknet", "siehe «Wurst und Pökeln», «Trockenfleisch und Biltong»", "Wochen bis Monate"],
+            ["Talg", "ausgelassen, in trockenen Töpfen, kühl und dunkel", "mehrere Monate"],
+          ],
+        },
       },
     ],
     achtung: [
@@ -291,6 +331,20 @@ export default {
           "Gartenschnitt verfüttert, ohne die Pflanzen zu kennen.",
         ],
       },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Ziegenmilch kommt jeden Tag frisch, lagern musst du nur den Überschuss, und der wird am besten Käse. Gitzi und alte Ziegen bleiben lebend, bis du das Fleisch brauchst. Das Wie steht im Kapitel «Tierische Produkte».",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Milch", "abkochen, im Brunnen oder Bach kalt stellen", "abgekocht unter 5 Grad 3 bis 5 Tage, im Keller 1 bis 2"],
+            ["Joghurt, Sauermilch", "aus abgekochter Milch, kalt stellen", "1 bis 2 Wochen"],
+            ["Käse", "Frischkäse kalt, gereifter Käse im Keller", "Frischkäse 2 bis 3 Tage, Hartkäse Monate"],
+            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Fleisch, getrocknet", "mager, durchgegart, dann trocknen", "1 bis 2 Monate"],
+          ],
+        },
+      },
     ],
     achtung: [
       "Giftig für Ziegen: Eibe (schon wenig tötet), Rhododendron und Azalee, Thuja, Kirschlorbeer, Goldregen, Buchsbaum, Herbstzeitlose. Ziegen probieren alles und merken es zu spät.",
@@ -363,6 +417,20 @@ export default {
           "Unregelmässig gemolken. Das Euter entzündet sich und die Milch versiegt.",
           "Dem Tier nicht mit Respekt begegnet. Eine Kuh wiegt 500 bis 700 kg. Ruhig reden, nie von hinten überraschen, immer einen Fluchtweg haben.",
         ],
+      },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Eine Kuh gibt täglich mehr Milch, als ihr trinkt: Der Überschuss wird am selben Tag Käse oder Butter. Ein Rind schlachtet man nur bei Kälte und mit vielen Händen, so viel Fleisch verdirbt sonst, bevor es gesalzen ist. Das Wie steht im Kapitel «Tierische Produkte».",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Milch", "abkochen, im Brunnentrog kalt stellen", "abgekocht unter 5 Grad 3 bis 5 Tage"],
+            ["Butter, eingesotten", "als Butterschmalz in dichten Töpfen, kühl und dunkel", "6 bis 12 Monate"],
+            ["Hartkäse", "im Keller reifen und pflegen", "viele Monate"],
+            ["Fleisch, frisch", "in Vierteln hängend, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Fleisch, gepökelt oder getrocknet", "bei 2 bis 5 Grad pökeln, mageres Fleisch trocknen", "Wochen bis Monate"],
+          ],
+        },
       },
     ],
     achtung: [
@@ -437,6 +505,20 @@ export default {
           "Fehler: Trog leer und Wasser vergessen, oder zu fett gemästet. Ab etwa 110 kg setzt ein Schwein fast nur noch Speck an.",
           "Fehler: Eber ungeschnitten gemästet. Das Fleisch geschlechtsreifer Eber kann beim Braten stark stinken. Weibliche Ferkel kaufen oder Eber vor dem fünften Monat schlachten.",
         ],
+      },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Das Schwein wird im Spätherbst oder Winter geschlachtet, weil Pökeln Kälte braucht (2 bis 5 Grad, höchstens 7). Alles vom Schwein vor dem Essen durchgaren, auch Gepökeltes und Geräuchertes. Das Wie steht im Kapitel «Tierische Produkte».",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Fleisch, frisch", "hängend, luftig, höchstens 7 Grad", "3 bis 5 Tage, wärmer nur Stunden"],
+            ["Hackfleisch, Bratwurst, Innereien", "nicht lagern, gleich durchgaren", "am Schlachttag, kalt 1 bis 2 Tage"],
+            ["Speck, gepökelt und geräuchert", "frei hängend, kühl, luftig", "3 bis 6 Monate"],
+            ["Rohschinken", "gepökelt, getrocknet, frei hängend", "6 bis 12 Monate"],
+            ["Schmalz", "ausgelassen, in dichten Töpfen, kühl und dunkel", "6 bis 12 Monate"],
+          ],
+        },
       },
     ],
     achtung: [
@@ -519,6 +601,19 @@ export default {
           "Krallen vergessen. Auf weichem Boden wachsen sie zu lang.",
         ],
       },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Ein Kaninchen ist eine Mahlzeit für eine Familie: Schlachte eines nach dem anderen, dann brauchst du gar kein Lager. Geschlachtet verdirbt es so schnell wie Geflügel.",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Lebend im Stall", "erst am Tag vor dem Essen schlachten", "bis du es brauchst"],
+            ["Fleisch, frisch", "abgetrocknet, zugedeckt, höchstens 4 Grad", "1 bis 2 Tage, wärmer nur Stunden"],
+            ["Durchgegart, als Eintopf", "zugedeckt kühl, morgens und abends aufkochen", "2 bis 3 Tage"],
+            ["Leber, Herz, Nieren", "am Schlachttag durchgaren", "Stunden"],
+          ],
+        },
+      },
     ],
     achtung: [
       "Kaninchenfleisch ist sehr mager. Wer wochenlang fast nur davon lebt, wird krank: Übelkeit, Durchfall, Schwäche, dem Körper fehlen Fett und Kohlenhydrate. Immer mit Fett, Kartoffeln, Getreide oder Gemüse essen.",
@@ -596,6 +691,20 @@ export default {
           "Fehler: bei Trachtlücke Waben oder Zuckerwasser offen stehen lassen. Dann rauben starke Völker die schwachen aus.",
           "Fehler: bei Gewitterluft, Kälte oder am Abend hastig arbeiten. Ruhig, mit wenig Rauch, um die Mittagszeit an einem warmen Tag.",
         ],
+      },
+      {
+        titel: "Lagern ohne Strom",
+        text: "Reifer Honig hält ohne jede Kühlung, solange kein Wasser dazukommt. Er zieht Feuchtigkeit aus der Luft: Schäumt er oder riecht er sauer oder nach Alkohol, gärt er. Dass Honig fest und körnig wird, ist normal und kein Schaden.",
+        tabelle: {
+          kopf: ["Methode", "So geht es", "Hält etwa"],
+          zeilen: [
+            ["Honig", "reif geerntet, in dichtem Glas oder Topf, trocken, dunkel, eher kühl", "Jahre"],
+            ["Wabenhonig", "verdeckelte Wabe in dichter Dose, trocken, sicher vor Ameisen und Mäusen", "viele Monate (Erfahrungswert)"],
+            ["Fest gewordener Honig", "im warmen Wasserbad sanft erwärmen, nicht kochen", "wird wieder flüssig"],
+            ["Wachs", "einschmelzen, durch ein Tuch giessen, als Block trocken lagern", "unbegrenzt"],
+            ["Leere Waben", "kühl, luftig und hell lagern, sonst fressen Wachsmotten sie", "bis zum nächsten Jahr, oft ansehen"],
+          ],
+        },
       },
     ],
     achtung: [

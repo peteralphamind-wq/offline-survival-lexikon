@@ -239,6 +239,21 @@ export default {
         ],
       },
       {
+        titel: 'Lagern ohne Strom',
+        text: 'Wild sofort ausnehmen und im Schatten hängend auskühlen lassen, ein warmer Tierkörper im Rucksack verdirbt in Stunden. Fang nur, was du in ein, zwei Tagen isst oder haltbar machen kannst. Wie Trocknen, Salzen und Räuchern gehen, steht in den Kapiteln «Tierische Produkte» und «Haltbar machen».',
+        tabelle: {
+          kopf: ['Methode', 'So geht es', 'Hält etwa'],
+          zeilen: [
+            ['Lebend in der Kastenfalle', 'erst töten, wenn du das Fleisch brauchst, höchstens bis zur nächsten Runde', 'Stunden'],
+            ['Frisch, ausgenommen', 'hängend, luftig, vor Fliegen geschützt, Kleinwild und Vögel höchstens 4 Grad', '1 bis 2 Tage'],
+            ['Wärmer als 7 Grad', 'am gleichen Tag durchgaren', 'nur Stunden'],
+            ['Durchgegart, als Eintopf', 'zugedeckt am kühlsten Platz, morgens und abends aufkochen', '2 bis 3 Tage'],
+            ['Getrocknet', 'nur mageres Fleisch von Pflanzenfressern (Hase, Reh), vorher durchgaren', '1 bis 2 Monate, wenn knochentrocken'],
+            ['Dauerfrost', 'hoch aufgehängt oder in fester Kiste, sicher vor Fuchs und Marder', 'solange es gefroren bleibt'],
+          ],
+        },
+      },
+      {
         titel: 'Aufräumen',
         text: 'Wenn du genug hast, krank bist oder weiterziehst: alle Fallen abbauen, Schlingen einsammeln, Steine umlegen. Zähl nach deiner Liste. Innereien, die du nicht als Köder brauchst, weit weg vom Lager und vom Wasser vergraben.',
       },
@@ -287,6 +302,22 @@ export default {
       {
         titel: 'Krebse',
         text: 'In vielen Bächen, Weihern und Seen leben Krebse. Die drei einheimischen Arten (Edelkrebs, Dohlenkrebs, Steinkrebs) sind selten geworden und vielerorts ganz geschützt. Häufig sind dafür eingeschleppte Arten, die die einheimischen verdrängen, vor allem der Signalkrebs: gross, glatt, mit einem hellen, weiss-bläulichen Fleck am Scherengelenk. Wenn überhaupt, nimm diese. Krebse kommen nachts aus ihren Verstecken. Leg bei Dämmerung Fischreste oder Innereien ins flache Wasser, warte eine Stunde und sammle sie mit der Hand von hinten am Rücken auf, oder leg eine Reuse mit Köder aus. Zuerst töten (siehe «Fallen kontrollieren»), dann zehn Minuten in sprudelndem Wasser kochen. Essbar sind Schwanz und Scheren. Trag nie lebende Krebse oder nasses Gerät von einem Gewässer ins andere, so verschleppst du die Krebspest.',
+      },
+      {
+        titel: 'Lagern ohne Strom',
+        text: 'Fisch verdirbt schneller als jedes Fleisch: ohne Kälte in wenigen Stunden, im Sommer noch rascher. Darum sofort töten, ausnehmen, Kiemen und Blutstreifen entfernen und am gleichen Tag durchgaren. Trübe, eingefallene Augen, graue Kiemen, weiches Fleisch oder stechender Geruch: wegwerfen.',
+        tabelle: {
+          kopf: ['Methode', 'So geht es', 'Hält etwa'],
+          zeilen: [
+            ['Lebend im Wasser', 'in der Reuse oder in einem Korb im kühlen, fliessenden Wasser lassen, bis du ihn brauchst', 'höchstens bis zur nächsten Kontrolle'],
+            ['Frisch, ausgenommen, ohne Kälte', 'im Schatten, in feuchtes Gras oder ein nasses Tuch gewickelt', 'wenige Stunden'],
+            ['Frisch, ausgenommen, kalt', 'auf Schnee oder Eis oder unter 5 Grad', '1 Tag, höchstens 2'],
+            ['Durchgegart', 'zugedeckt am kühlsten Platz', 'bis zum nächsten Tag'],
+            ['Heiss geräuchert', 'siehe «Räuchern» im Kapitel «Haltbar machen», unter 5 Grad', '2 bis 4 Tage'],
+            ['Stark eingesalzen', '250 g Salz pro Kilo, ganz in Lake, kühl, siehe «Salzen»', '3 bis 6 Monate'],
+            ['Krebse', 'lebend feucht und kühl halten, vor dem Kochen tote aussortieren, gekocht gleich essen', 'lebend höchstens 1 Tag (Erfahrungswert)'],
+          ],
+        },
       },
       {
         titel: 'Schleuder und Wurfholz',

@@ -13,7 +13,7 @@ export default {
       'Eimer, Tuch und Gefässe gleich nach Gebrauch erst kalt, dann heiss spülen und an der Luft trocknen lassen.',
     ],
     abschnitte: [
-      { titel: 'Lagern ohne Strom', text: 'Auf die Kälte kommt es an: Die langen Zeiten gelten nur unter 5 Grad, also in Quell- oder Brunnenwasser, das wirklich kalt ist. In einem Sommerbach mit 15 Grad rechne mit höchstens einem Tag. Riecht Milch faulig, bitter oder nach Stall oder zieht sie Fäden, gehört sie weg.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Die langen Zeiten gelten nur unter 5 Grad, also in wirklich kaltem Quell- oder Brunnenwasser. In einem Sommerbach mit 15 Grad rechne mit höchstens einem Tag.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Roh, kalt gestellt', 'dichtes Gefäss im Brunnentrog oder Bach, unter 5 Grad', '2 bis 3 Tage'],
         ['Roh, ungekühlt', 'Zimmerwärme', 'wenige Stunden'],
         ['Abgekocht, kalt gestellt', 'sauberes Gefäss mit Deckel, unter 5 Grad', '3 bis 5 Tage'],
@@ -68,7 +68,7 @@ export default {
         'Im kühlen, feuchten Keller bei 10 bis 15 Grad auf einem Holzbrett reifen lassen. Anfangs täglich, später zweimal pro Woche wenden und mit Salzwasser abreiben.',
       ] },
       { titel: 'Lab selber gewinnen', text: 'Lab stammt aus dem Labmagen (dem vierten Magen) eines Kalbes, Zickleins oder Lamms, das noch nur Milch getrunken hat. Magen leeren, nicht auswaschen, einsalzen und aufgespannt an der Luft trocknen. Zum Käsen einen fingerbreiten Streifen über Nacht in einer Tasse lauwarmer, leicht gesalzener Molke oder Wasser einlegen und die Flüssigkeit verwenden. Die Stärke schwankt: an einer kleinen Menge Milch ausprobieren.' },
-      { titel: 'Lagern ohne Strom', text: 'Je trockener, salziger und älter ein Käse, desto länger hält er. Joghurt und Frischkäse brauchen Kälte (Brunnentrog, Bach, kältester Kellerwinkel), gereifter Käse einen gleichmässig kühlen, eher feuchten Keller. Im Zweifel gilt, was unten unter «Achtung» steht.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Je trockener, salziger und älter ein Käse, desto länger hält er. Joghurt und Frischkäse brauchen Kälte (Brunnentrog, Bach), gereifter Käse einen gleichmässig kühlen, eher feuchten Keller.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Joghurt, Sauermilch', 'zugedeckt kalt stellen, mit sauberem Löffel schöpfen', '1 bis 2 Wochen, im warmen Raum nur Tage'],
         ['Frischkäse', 'gesalzen, zugedeckt, kalt', '2 bis 3 Tage'],
         ['Junger Labkäse', 'Keller, 10 bis 15 Grad, wenden und mit Salzwasser abreiben', '2 bis 6 Wochen'],
@@ -105,7 +105,7 @@ export default {
         'Weiterköcheln, bis das Fett klar und goldgelb ist, es nicht mehr zischt und sich am Boden hellbraune Krümel absetzen. Das dauert je nach Menge 20 bis 45 Minuten.',
         'Durch ein trockenes Tuch in saubere, trockene, vorgewärmte Gläser oder Töpfe giessen und verschliessen.',
       ] },
-      { titel: 'Lagern ohne Strom', text: 'Wasser, Wärme, Licht und Luft machen Butter ranzig. Die Zeiten gelten für einen kühlen Keller oder den Brunnentrog. In der Sommerwärme hält frische Butter nur Tage: Was du nicht in zwei, drei Wochen isst, siedest du besser gleich ein.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Die Zeiten gelten für einen kühlen Keller oder den Brunnentrog. In der Sommerwärme wird frische Butter in Tagen ranzig: Was du nicht in zwei, drei Wochen isst, siedest du besser gleich ein.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Rahm', 'zugedeckt kalt stellen (Brunnen, Bach)', '3 bis 5 Tage'],
         ['Buttermilch', 'kalt stellen', '2 bis 3 Tage (Erfahrungswert)'],
         ['Butter, gut gewaschen', 'fest in einen Topf drücken, zudecken, kühl und dunkel', '2 bis 4 Wochen'],
@@ -165,7 +165,7 @@ export default {
         'Geflügel und Kaninchen einen Tag kühl ruhen lassen, dann sind sie zarter.',
         'Nicht essen: Tiere, die krank waren, abgemagert sind oder tot gefunden wurden. Ebenso bei Eiter, Geschwüren, üblem Geruch, gelb verfärbtem Fett oder Fleisch oder stark vergrösserten Organen.',
       ] },
-      { titel: 'Lagern ohne Strom', text: 'Der beste Vorrat ist das lebende Tier: Schlachte erst, wenn du das Fleisch essen oder verarbeiten kannst. Zuerst weg müssen Blut, Innereien, Hackfleisch und Geflügel. Schmieriges, klebriges, graugrünes oder süsslich-faulig riechendes Fleisch wirfst du weg, Kochen rettet es nicht.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Der beste Vorrat ist das lebende Tier: Schlachte erst, wenn du das Fleisch essen oder verarbeiten kannst. Zuerst weg müssen Blut, Innereien, Hackfleisch und Geflügel. Schmieriges, graugrünes oder süsslich-faulig riechendes Fleisch wirfst du weg, Kochen rettet es nicht.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Frisch, kalt gehängt', 'luftig, schattig, vor Fliegen geschützt, höchstens 7 Grad', 'grosse Stücke 3 bis 5 Tage'],
         ['Geflügel, Kaninchen', 'höchstens 4 Grad', '1 bis 2 Tage'],
         ['Wärmer als 7 Grad', 'am Schlachttag garen oder verarbeiten', 'nur Stunden'],
@@ -220,7 +220,7 @@ export default {
         'Brustfleisch links und rechts dem Brustbein entlang vom Knochen lösen.',
         'Gerippe, Hals und Flügelspitzen für die Suppe aufheben.',
       ] },
-      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch. Lass darum gross, was du nicht heute brauchst, und schneide erst vor dem Kochen klein. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad). Ist es wärmer, zählt alles in Stunden.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch: Lass gross, was du nicht heute brauchst. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad), ist es wärmer, zählt alles in Stunden.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Grosse Stücke am Knochen', 'frei hängend, luftig, Fliegennetz oder Tuch darum', '3 bis 5 Tage'],
         ['Kleine Stücke, Geschnetzeltes', 'flach in einer Schüssel, zugedeckt, kalt', '1 bis 2 Tage'],
         ['Hackfleisch, Wurstmasse', 'nicht lagern, gleich verarbeiten und durchgaren', 'am selben Tag'],
@@ -268,14 +268,14 @@ export default {
         'Am gleichen oder nächsten Tag ganz durchbraten oder 20 bis 30 Minuten in heissem, nicht kochendem Wasser garziehen lassen.',
       ] },
       { titel: 'Därme vorbereiten', text: 'Dünndarm von Schwein oder Schaf gleich nach dem Schlachten ausstreifen, mehrmals mit Wasser durchspülen, auf links wenden und die schleimige Innenschicht mit dem Messerrücken abschaben, bis nur die durchsichtige Haut bleibt. In viel Salz eingelegt und kühl gelagert halten Därme Monate. Vor Gebrauch eine halbe Stunde wässern.' },
-      { titel: 'Lagern ohne Strom', text: 'Speck und Schinken hängen am besten kühl (8 bis 15 Grad), luftig, dunkel und in einem Stoffsack gegen Fliegen. Je trockener und salziger das Stück, desto länger hält es. In Sommerwärme wird das Fett ranzig, in feuchter Luft kommt Schimmel. Wie du räucherst, steht im Kapitel «Haltbar machen».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Fertiger Speck und Schinken hängen am besten bei 8 bis 15 Grad, luftig, dunkel und in einem Stoffsack gegen Fliegen. Je trockener und salziger das Stück, desto länger hält es, in Sommerwärme wird das Fett ranzig. Räuchern: siehe Kapitel «Haltbar machen».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Frische Bratwurst', 'unter 5 Grad, sonst am gleichen Tag durchgaren', '1 bis 2 Tage'],
         ['Fleisch in Pökellake', 'ganz untergetaucht, 2 bis 5 Grad', 'die Pökelzeit, 1 bis 3 Wochen'],
         ['Gekochter Pökelschinken', 'unter 5 Grad', 'etwa 1 Woche, im Keller nur wenige Tage'],
         ['Speck, gepökelt und geräuchert', 'frei hängend, kühl, luftig', '3 bis 6 Monate'],
         ['Rohschinken, gepökelt, getrocknet', 'frei hängend, kühl, luftig', '6 bis 12 Monate'],
         ['Schmalz', 'ausgelassen, in dichten Töpfen, kühl und dunkel', '6 bis 12 Monate'],
-        ['In Schmalz eingegossen', 'alte Methode: durchgebratenes Fleisch heiss ganz mit Schmalz bedecken, höchstens 7 Grad', 'wenige Wochen (Erfahrungswert), vor dem Essen 10 Minuten durcherhitzen'],
+        ['In Schmalz eingegossen', 'alte Methode: Durchgebratenes heiss ganz mit Schmalz bedecken, höchstens 7 Grad, vor dem Essen 10 Minuten durcherhitzen', 'wenige Wochen (Erfahrungswert)'],
       ] } },
     ],
     achtung: [
@@ -303,11 +303,10 @@ export default {
     ],
     abschnitte: [
       { titel: 'Biltong', text: 'Das ist die südafrikanische Art mit dickeren Stücken, roh an der Luft getrocknet. Fleisch entlang der Faser in Streifen von 2 bis 3 cm Dicke schneiden, kurz in Essig wenden, dann mit rund 25 g grobem Salz pro Kilo, grob zerstossenem Koriander und Pfeffer einreiben. Über Nacht kühl ziehen lassen, abtupfen und an einem kühlen, trockenen, zugigen Ort frei aufhängen. Nach 4 bis 10 Tagen hat es etwa die Hälfte seines Gewichts verloren und ist aussen hart, innen dunkelrot und fest. Biltong braucht trockene Luft: Bei Nebel und Regenwetter schimmelt es, bevor es trocken ist. Es bleibt rohes Fleisch, also nur von Rind, Schaf oder Ziege aus sauberer Schlachtung.' },
-      { titel: 'Lagern ohne Strom', text: 'Trockenfleisch braucht keine Kälte, aber Trockenheit. Je trockener das Fleisch und die Luft, desto länger hält es. Bei feuchtem Wetter alle paar Tage ansehen und riechen und wenn nötig am Ofen nachtrocknen.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Trockenfleisch braucht keine Kälte, aber Trockenheit: Je trockener das Fleisch und die Luft, desto länger hält es. Bei feuchtem Wetter alle paar Tage ansehen, riechen und wenn nötig am Ofen nachtrocknen.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Dünne Streifen, knochentrocken', 'im Stoffsack trocken, luftig und dunkel aufhängen', '1 bis 2 Monate'],
         ['Dünne Streifen, noch biegsam', 'kühl und luftig, bald aufbrauchen', '1 bis 2 Wochen'],
         ['Biltong', 'frei hängend, kühl und luftig', '2 bis 4 Wochen'],
-        ['Im Rucksack unterwegs', 'in Stoff oder Papier, nie feucht einpacken', 'einige Tage bis Wochen, je nach Wetter'],
       ] } },
       { titel: 'So isst du es', text: 'Pur kauen als Wegzehrung, oder klein schneiden und in Suppe, Eintopf oder Getreidebrei mitkochen. Dann wird es wieder weich, gibt Geschmack ab, und allfällige Keime sind erledigt.' },
     ],
@@ -443,10 +442,10 @@ export default {
     ],
     abschnitte: [
       { titel: 'Mark', text: 'Das Mark in den grossen Röhrenknochen ist fast reines Fett und damit eine der energiereichsten Speisen am ganzen Tier. Knochen der Länge nach spalten oder quer sägen, 15 bis 20 Minuten in der Glut oder im Ofen rösten oder in der Suppe mitkochen und das Mark heiss herauslöffeln. Mit Salz auf Brot ist das ein Festessen.' },
-      { titel: 'Lagern ohne Strom', text: 'Brühe ist für Keime so nahrhaft wie für dich. Ohne Kälte hält sie nur, wenn du sie zweimal am Tag sprudelnd aufkochst, und auch dann höchstens zwei, drei Tage. Was sauer riecht, schäumt oder Fäden zieht, schüttest du weg.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
-        ['Brühe, kalt gestellt', 'zugedeckt unter 5 Grad, Fettschicht geschlossen lassen', '3 bis 4 Tage'],
-        ['Brühe ohne Kühlung', 'morgens und abends einige Minuten sprudelnd aufkochen, zugedeckt am kühlsten Platz', '2 bis 3 Tage'],
-        ['Brühe getrocknet', 'stark einkochen bis zur festen Gallerte, in Stücke schneiden, an der Luft trocknen, trocken lagern', 'einige Wochen'],
+      { titel: 'Lagern ohne Strom', text: 'Ohne Kälte hält Brühe nur, wenn du sie zweimal am Tag sprudelnd aufkochst, und auch dann höchstens zwei, drei Tage. Unter einer geschlossenen Fettschicht hält sie im Kalten etwas länger.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+        ['Brühe, kalt gestellt', 'zugedeckt, unter 5 Grad', '3 bis 4 Tage'],
+        ['Brühe ohne Kühlung', 'morgens und abends einige Minuten sprudelnd aufkochen, zugedeckt am kühlsten Platz stehen lassen', '2 bis 3 Tage'],
+        ['Brühe getrocknet', 'stark einkochen, bis sie kalt fest wird, in Stücke schneiden, an der Luft trocknen, trocken lagern; ein Stück in heissem Wasser gibt wieder Suppe', 'einige Wochen'],
         ['Brühe im Glas', 'nur im Druck-Einkochtopf, siehe Kapitel «Haltbar machen», Thema «Einkochen»', 'siehe dort'],
         ['Abgehobenes Fett', 'nochmals erhitzen, bis es nicht mehr zischt, durch ein Tuch in einen trockenen Topf giessen, kühl und dunkel', 'einige Monate'],
         ['Rohe Knochen, Mark', 'kalt sammeln (höchstens 7 Grad), Mark frisch essen', '2 bis 3 Tage'],
@@ -492,7 +491,7 @@ export default {
         'Blut mit Milch oder Brühe, Zwiebeln, Fett und Gewürzen gemischt in Därme füllen und in heissem Wasser garziehen lassen oder als Fladen in der Pfanne stocken lassen.',
         'Das Fett um Nieren und Darm klein schneiden und mit einem Schluck Wasser bei kleiner Hitze auslassen, bis die Grieben goldbraun schwimmen. Durch ein Tuch in trockene Töpfe giessen.',
       ] },
-      { titel: 'Lagern ohne Strom', text: 'Innereien und Blut sind kein Vorrat. Roh halten sie nur bei höchstens 3 Grad ein bis zwei Tage, und so kalt wird es ohne Strom nur im Winter. Sonst gilt: am Schlachttag durchgaren. Haltbar wird vom Ganzen nur das ausgelassene Fett.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Innereien und Blut sind kein Vorrat: Roh halten sie nur bei höchstens 3 Grad ein bis zwei Tage, und so kalt wird es ohne Strom nur im Winter. Sonst am Schlachttag durchgaren.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Leber, Nieren, Herz, Lunge, Milz', 'flach in einer Schüssel, zugedeckt, höchstens 3 Grad', '1 bis 2 Tage, sonst nur Stunden'],
         ['Blut', 'gerührt, kalt stellen, am Schlachttag verarbeiten und garen', 'Stunden'],
         ['Gekocht (Kutteln, Zunge, Ragout)', 'zugedeckt kalt, morgens und abends aufkochen', '2 bis 3 Tage'],
