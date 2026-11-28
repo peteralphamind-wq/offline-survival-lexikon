@@ -302,7 +302,7 @@ export default {
       },
       {
         titel: 'Stark sein heisst auch fragen',
-        text: 'Die zähesten Leute, die ich im Einsatz erlebt habe, waren nicht die, die nie Hilfe brauchten, sondern die, die rechtzeitig sagten: «Ich brauche eine Pause» oder «Kannst du übernehmen?». Wer alles allein trägt, fällt irgendwann ganz aus. Wer teilt, hält länger.',
+        text: 'Die zähesten Leute sind nicht die, die nie Hilfe brauchen, sondern die, die rechtzeitig sagen: «Ich brauche eine Pause» oder «Kannst du übernehmen?». Wer alles allein trägt, fällt irgendwann ganz aus. Wer teilt, hält länger.',
       },
     ],
     achtung: [

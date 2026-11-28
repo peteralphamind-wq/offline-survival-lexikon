@@ -190,7 +190,7 @@ export default {
       'Gewalt gegen Kinder, Partner oder Wehrlose ist kein Konflikt, sondern ein Notfall. Die betroffene Person braucht Schutz, nicht ein klärendes Gespräch mit dem Täter.',
       'Wirkt jemand im Streit völlig ausser sich, verwirrt, redet er wirr oder spricht davon, sich oder anderen etwas anzutun, steckt vielleicht eine seelische Krise dahinter. Ruhig bleiben, nicht allein lassen, Hilfe holen: 144, Die Dargebotene Hand 143, Kinder und Jugendliche 147.',
     ],
-    tipp: 'Faustregel aus vielen Einsatznächten: Nach zehn Uhr abends wird kein Problem mehr gelöst, nur noch vergrössert. «Darüber reden wir morgen nach dem Frühstück» ist kein Ausweichen, sondern Taktik.',
+    tipp: 'Faustregel: Nach zehn Uhr abends wird kein Problem mehr gelöst, nur noch vergrössert. «Darüber reden wir morgen nach dem Frühstück» ist kein Ausweichen, sondern Taktik.',
   },
 
   'wissen-weitergeben': {
