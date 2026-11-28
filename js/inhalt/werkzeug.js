@@ -84,17 +84,17 @@ export default {
       {
         titel: 'Palstek: Schlaufe um etwas herum',
         schritte: [
-          'Führ das Ende um den Baum oder durch den Ring. Der feste Teil kommt von oben auf dich zu.',
-          'Dreh in den festen Teil ein kleines Auge, so dass das Stück, das zu dir läuft, oben auf dem Stück liegt, das vom Baum wegführt.',
+          'Führ das Ende um den Baum oder durch den Ring. Jetzt hast du in einer Hand das Ende und in der anderen den festen Teil, der zur Last wegführt.',
+          'Dreh in den festen Teil ein kleines Auge. Wichtig: An der Kreuzung liegt der Strang, der zum Baum läuft, oben, und der Strang, der zur Last wegführt, unten.',
           'Steck das Ende von unten durch das Auge nach oben.',
-          'Führ es hinter dem festen Teil herum.',
+          'Führ es hinter dem Strang herum, der zur Last wegführt.',
           'Steck es von oben zurück durch das Auge, neben sich selbst.',
           'Halt das Ende und den Schlaufenstrang zusammen fest und zieh am festen Teil. Das Ende soll mindestens eine Handbreit herausschauen.',
         ],
       },
       {
         titel: 'Wofür der Palstek taugt',
-        text: 'Merkhilfe: Die Schlange kommt aus dem Teich, kriecht hinter dem Baum herum und taucht wieder in den Teich. Der Palstek zieht sich nicht zu und geht auch nach starkem Zug leicht wieder auf. Gut zum Festmachen an Bäumen, Ringen und Pfosten. Bei ruckelnder Last und steifem, glattem Seil kann er sich lockern: Sichere das Ende dann mit einem einfachen Knoten um den Schlaufenstrang.',
+        text: 'Merkhilfe: Die Schlange kommt aus dem Teich (dem Auge), kriecht hinter dem Stamm herum (dem festen Teil) und taucht wieder in den Teich. Löst sich das Auge beim Anziehen einfach auf, lag es verkehrt herum: noch einmal von vorn. Der Palstek zieht sich nicht zu und geht auch nach starkem Zug leicht wieder auf. Gut zum Festmachen an Bäumen, Ringen und Pfosten. Bei ruckelnder Last und steifem, glattem Seil kann er sich lockern: Sichere das Ende dann mit einem einfachen Knoten um den Schlaufenstrang.',
       },
       {
         titel: 'Mastwurf: schnell an eine Stange',
