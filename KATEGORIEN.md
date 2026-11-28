@@ -121,6 +121,47 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Wissen weitergeben
 - Rituale und Hoffnung
 
+## 13 — Notfallkommunikation (ERGÄNZUNG)
+- Spiegel-Signale
+- Trillerpfeife und Reichweite
+- Moos als Warnfarbe
+- Rauchzeichen-Muster
+- Verständigung ohne Sprache
+
+## 14 — Wetterkunde ohne Instrumente (ERGÄNZUNG)
+- Wolkenformen lesen
+- Windrichtung und Luftdruck
+- Barometer aus einer Flasche
+- Tierverhalten als Wetterindikator
+- Saisonale Vorhersagen
+
+## 15 — Psychologische Notfallversorgung (ERGÄNZUNG)
+- Schock erkennen und behandeln
+- Panikattacken beruhigen
+- Trauma nach Unfällen
+- Langeweile und Isolation vorbeugen
+- Mentale Stärke aufbauen
+
+## 16 — Rechtliche Grauzonen (ERGÄNZUNG)
+- Schweiz: Jagdrecht und Fallen
+- Feuer im Wald — Verbote und Ausnahmen
+- Wildpflanzen sammeln — was ist erlaubt
+- Tierschutzgesetze bei Schlachtung
+- Keine Anleitung für Illegales — nur Warnungen
+
+## 17 — Saisonale Kalender pro Region (ERGÄNZUNG)
+- Alpenraum: Anbau- und Erntezeiten
+- Frühling, Sommer, Herbst, Winter
+- Was wann gesammelt und geerntet wird
+- Vorbereitungszeiten vor dem Winter
+
+## 18 — Soziale Infrastruktur (ERGÄNZUNG)
+- Vertrauen zu Nachbarn aufbauen
+- Austausch ohne Geheimnisverrat
+- Gegenseitige Hilfe organisieren
+- Wissen lokal weitergeben
+- Netzwerk ohne digitale Spuren
+
 ---
 
 **Designprinzipien:**
