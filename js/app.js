@@ -128,16 +128,27 @@ function kategorie(kat) {
 
 const schritte = (liste) => `<ol class="schritte">${liste.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}</ol>`;
 
+// Kurzes Stichwort vor einem Doppelpunkt («Faustregel: …») fett setzen: so lassen sich lange Listen überfliegen.
+function punkt(text) {
+  const m = /^([^:.!?]{2,60}):\s/.exec(text);
+  return m ? `<b>${esc(m[1])}:</b> ${esc(text.slice(m[0].length))}` : esc(text);
+}
+const punkte = (liste) => `<ul class="punkte">${liste.map((p) => `<li>${punkt(p)}</li>`).join('')}</ul>`;
+
 function tabelle(t) {
   // data-kopf: auf schmalen Bildschirmen wird jede Zeile zu einem Block mit beschrifteten Werten (siehe app.css).
-  return `<div class="tabelle t${t.kopf.length}"><table><thead><tr>${t.kopf.map((z) => `<th scope="col">${esc(z)}</th>`).join('')}</tr></thead>
+  // Das gilt für 4 Spalten immer, für 3 Spalten, wenn lange Zellen drinstehen.
+  const n = t.kopf.length;
+  const laengste = Math.max(0, ...t.zeilen.flat().map((z) => String(z).length));
+  const stapel = n >= 4 || (n === 3 && laengste > 28);
+  return `<div class="tabelle t${n} ${stapel ? 'stapel' : ''}"><table><thead><tr>${t.kopf.map((z) => `<th scope="col">${esc(z)}</th>`).join('')}</tr></thead>
     <tbody>${t.zeilen.map((r) => `<tr>${r.map((z, i) => `<td data-kopf="${esc(t.kopf[i] || '')}">${esc(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
 function abschnitt(ab) {
   let h = `<h2 class="titel">${esc(ab.titel)}</h2>`;
   if (ab.text) h += `<p class="text">${esc(ab.text)}</p>`;
-  if (ab.punkte) h += `<ul class="punkte">${ab.punkte.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+  if (ab.punkte) h += punkte(ab.punkte);
   if (ab.schritte) h += schritte(ab.schritte);
   if (ab.tabelle) h += tabelle(ab.tabelle);
   return h;
@@ -162,7 +173,7 @@ function artikel(kat, thema) {
     if (a.achtung) inhalt += `<aside class="hinweis achtung"><h2>${icon('notfall')}Achtung</h2><ul>${a.achtung.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></aside>`;
     if (a.tipp) inhalt += `<aside class="hinweis tipp"><h2>${icon('lampe')}Tipp</h2><p>${esc(a.tipp)}</p></aside>`;
   } else {
-    if (thema.punkte) inhalt += `<h2 class="label">Darum geht es</h2><ul class="punkte">${thema.punkte.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+    if (thema.punkte) inhalt += `<h2 class="label">Darum geht es</h2>${punkte(thema.punkte)}`;
     inhalt += `<div class="leer">${leerBild('stift')}<b>Dieser Eintrag wird noch geschrieben</b>
       <p>Der Platz ist reserviert. Sobald der Text da ist, findest du ihn genau hier, auch ohne Netz.</p></div>`;
   }

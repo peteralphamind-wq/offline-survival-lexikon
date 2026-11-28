@@ -350,6 +350,7 @@ ul, ol { list-style: none; }
 
 .punkte { margin-top: 12px; }
 .punkte li { position: relative; padding: 6px 0 6px 24px; }
+.punkte li b { font-weight: 700; }
 .punkte li::before {
   content: ""; position: absolute; left: 5px; top: calc(6px + .8em - 3.5px); width: 7px; height: 7px; border-radius: 50%;
   background: var(--c, var(--accent));
@@ -374,22 +375,22 @@ ul, ol { list-style: none; }
 
 /* Schmaler Bildschirm: breite Tabellen werden zu Karten, jede Zeile ein Block mit beschrifteten Werten */
 @media (max-width: 560px) {
-  .tabelle.t4 thead, :root[data-size] .tabelle.t3 thead {
+  .tabelle.stapel thead, :root[data-size] .tabelle.t3 thead {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
   }
-  .tabelle.t4 table, .tabelle.t4 tbody, .tabelle.t4 tr, .tabelle.t4 td,
+  .tabelle.stapel table, .tabelle.stapel tbody, .tabelle.stapel tr, .tabelle.stapel td,
   :root[data-size] .tabelle.t3 table, :root[data-size] .tabelle.t3 tbody, :root[data-size] .tabelle.t3 tr, :root[data-size] .tabelle.t3 td { display: block; }
-  .tabelle.t4 tr, :root[data-size] .tabelle.t3 tr { padding: 12px 16px 13px; }
-  .tabelle.t4 tr + tr, :root[data-size] .tabelle.t3 tr + tr { border-top: 1px solid var(--line); }
-  .tabelle.t4 td, :root[data-size] .tabelle.t3 td {
+  .tabelle.stapel tr, :root[data-size] .tabelle.t3 tr { padding: 12px 16px 13px; }
+  .tabelle.stapel tr + tr, :root[data-size] .tabelle.t3 tr + tr { border-top: 1px solid var(--line); }
+  .tabelle.stapel td, :root[data-size] .tabelle.t3 td {
     display: flex; gap: 12px; padding: 3px 0; border: 0;
   }
-  .tabelle.t4 td::before, :root[data-size] .tabelle.t3 td::before {
+  .tabelle.stapel td::before, :root[data-size] .tabelle.t3 td::before {
     content: attr(data-kopf); flex: none; width: 42%; max-width: 9.5em; color: var(--muted); font-size: .85em; padding-top: .08em;
     hyphens: auto; overflow-wrap: break-word;
   }
-  .tabelle.t4 td:first-child, :root[data-size] .tabelle.t3 td:first-child { display: block; padding: 0 0 4px; font-size: 1.08em; font-weight: 700; }
-  .tabelle.t4 td:first-child::before, :root[data-size] .tabelle.t3 td:first-child::before { content: none; }
+  .tabelle.stapel td:first-child, :root[data-size] .tabelle.t3 td:first-child { display: block; padding: 0 0 4px; font-size: 1.08em; font-weight: 700; }
+  .tabelle.stapel td:first-child::before, :root[data-size] .tabelle.t3 td:first-child::before { content: none; }
 }
 
 /* Achtung und Tipp: eigene Kästen mit Titel, deutlich verschieden */
@@ -547,7 +548,7 @@ ul, ol { list-style: none; }
 .tabs a .icon { width: 1.5rem; height: 1.5rem; }
 .tabs a:active .fleck { transform: scale(.9); background: var(--surface-2); }
 .tabs a[aria-current="page"] { color: var(--accent); font-weight: 700; }
-.tabs a[aria-current="page"] .fleck { background: var(--surface-2); background: color-mix(in srgb, var(--accent) 18%, transparent); }
+.tabs a[aria-current="page"] .fleck { background: var(--surface-2); background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .tabs a.rot[aria-current="page"] { color: var(--danger); }
 .tabs a.rot[aria-current="page"] .fleck { background: var(--danger-bg); }
 :root[data-size="sehr-gross"] { --tabs-h: 70px; }

@@ -469,6 +469,6 @@ export default {
       'Organe mit Blasen oder Würmern nicht roh an Hunde verfüttern, sonst schliesst sich der Kreislauf der Bandwürmer. Verbrennen oder tief vergraben.',
       'Graugrüne Farbe, schmierige Oberfläche oder stechender Geruch: Innereien sind verdorben. Das geht ohne Kühlung innert Stunden.',
     ],
-    tipp: 'Am Schlachttag gibt es bei uns immer Leber mit Zwiebeln, bevor irgendetwas anderes gemacht wird. Das ist kein Brauch aus Feinschmeckerei, sondern aus Vernunft: Was am schnellsten verdirbt, wird zuerst gegessen.',
+    tipp: 'Am Schlachttag gibt es traditionell zuerst Leber mit Zwiebeln, bevor irgendetwas anderes gemacht wird. Das ist kein Brauch aus Feinschmeckerei, sondern aus Vernunft: Was am schnellsten verdirbt, wird zuerst gegessen.',
   },
 };

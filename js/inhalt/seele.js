@@ -309,6 +309,6 @@ export default {
       'Durchbeissen hat eine Grenze. Wenn du mehrere Nächte kaum schläfst, nur noch funktionierst, dich oder andere gefährdest oder daran denkst, nicht mehr leben zu wollen, ist das kein Zeichen von Schwäche, sondern der Moment für Hilfe: Die Dargebotene Hand 143, Kinder und Jugendliche 147, im Notfall 144.',
       'Mentale Stärke ersetzt keine Vorsicht. Wer sich einredet, Kälte, Erschöpfung oder Schmerzen seien nur Kopfsache, übersieht echte Warnsignale des Körpers.',
     ],
-    tipp: 'Mein Lieblingssatz für schlechte Momente: «So fühlt es sich jetzt an, nicht für immer.» Stimmt praktisch immer. Meistens reicht schon eine Suppe, um es zu beweisen.',
+    tipp: 'Ein guter Satz für schlechte Momente: «So fühlt es sich jetzt an, nicht für immer.» Stimmt praktisch immer. Meistens reicht schon eine Suppe, um es zu beweisen.',
   },
 };
