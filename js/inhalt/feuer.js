@@ -439,7 +439,7 @@ export default {
         punkte: [
           'Brennende Kleider: nicht rennen. Hinlegen und am Boden rollen, oder jemand erstickt die Flammen mit Decke oder Jacke, vom Kopf weg nach unten.',
           'Brennendes Fett oder Öl: Deckel drauf, vom Feuer nehmen. Nie Wasser, das gibt eine Feuerwolke.',
-          'Verbrennung: sofort 10 bis 20 Minuten mit kühlem bis handwarmem, sauberem Wasser kühlen (nicht eiskalt, kein Eis). Bei grossen Flächen und bei kleinen Kindern kürzer, sonst kühlen sie aus.',
+          'Verbrennung: sofort 10 bis 15 Minuten mit handwarmem, sauberem Wasser kühlen (15 bis 20 Grad, nicht eiskalt, kein Eis), bei Kindern 5 bis 10 Minuten. Nur die verbrannte Stelle kühlen, den Rest warm halten. Grosse Flächen (mehr als ein ganzer Arm) und Säuglinge nicht kühlen, sie kühlen sonst aus: zudecken und 144.',
           'Festgeklebte Kleider nicht abreissen, Blasen nicht aufstechen, sauber und locker abdecken. Weiter im Kapitel «Medizin».',
         ],
       },
@@ -447,7 +447,7 @@ export default {
     achtung: [
       'Feuer läuft bergauf viel schneller, als ein Mensch rennen kann. Darum nie oberhalb eines Brandes bleiben.',
       'Rauch ist gefährlicher als Flammen. In verrauchten Räumen tief am Boden bleiben, nasses Tuch vor Mund und Nase, hinaus.',
-      'Verbrennungen grösser als die Handfläche des Betroffenen, im Gesicht, an Händen, Gelenken oder im Schritt, und alle Verbrennungen mit weisser oder verkohlter Haut brauchen ärztliche Hilfe: 144.',
+      'Verbrennungen grösser als die Handfläche des Betroffenen mit Blasen, im Gesicht, an Händen, Füssen, Gelenken oder im Schritt, und alle Verbrennungen mit weisser, lederartiger oder verkohlter Haut brauchen ärztliche Hilfe: 144. Bei Kindern schon bei kleineren Flächen.',
       'Wer in der Schweiz fahrlässig einen Brand verursacht, haftet für den Schaden und kann bestraft werden. Mehr im Kapitel «Recht».',
     ],
     tipp: 'Bevor du anzündest, stell dir eine einzige Frage: «Womit lösche ich das, und zwar jetzt gleich?» Wenn dir nichts einfällt, ist die Antwort: noch nicht anzünden.',

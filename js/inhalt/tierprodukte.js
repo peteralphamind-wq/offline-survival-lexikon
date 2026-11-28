@@ -136,7 +136,7 @@ export default {
       ] },
       { titel: 'Kaninchen', schritte: [
         'Tier ruhig halten, auf eine feste Unterlage setzen oder an den Hinterläufen halten.',
-        'Betäuben: ein kräftiger, gezielter Schlag mit dem Rundholz auf den Hinterkopf direkt hinter den Ohren.',
+        'Betäuben: Im Alltag ist dafür in der Schweiz ein Bolzenschuss- oder Schussschlaggerät vorgeschrieben, der Kopfschlag ist beim Schlachten von Kaninchen nur bei Tieren bis 1,5 Kilo zulässig. Hast du in echter Not kein Gerät: ein einziger, kräftiger, gezielter Schlag mit dem Rundholz auf den Hinterkopf direkt hinter den Ohren.',
         'Sofort den Hals unter dem Kiefer tief durchschneiden und kopfüber ausbluten lassen.',
         'An den Hinterläufen aufhängen. Fell rund um die Sprunggelenke einschneiden, an der Innenseite der Schenkel bis zum After auftrennen.',
         'Fell wie einen Pullover nach unten über den Körper bis zum Kopf abziehen. Kopf und Vorderpfoten abtrennen.',

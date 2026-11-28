@@ -31,7 +31,7 @@ export default {
           'Sichtbare Blutung sofort stoppen: fest draufdrücken, Druckverband.',
           'Notruf 144 (oder 112). Ohne Netz: jemanden losschicken, selbst beim Verletzten bleiben.',
           'Flach auf den Rücken legen, auf eine Unterlage, nicht auf den nackten Boden.',
-          'Beine 20 bis 30 cm hochlagern, zum Beispiel auf einen Rucksack. Ausnahmen siehe unten.',
+          'Nur wenn sicher nichts verletzt ist (zum Beispiel nach einem Kreislaufkollaps): Beine 20 bis 30 cm hochlagern, etwa auf einen Rucksack. Das hilft nur kurz und ersetzt keine Hilfe. Nach einem Unfall bleiben die Beine flach.',
           'Warm halten: Decke oder Jacke unter und über die Person, Rettungsdecke, Mütze.',
           'Nichts zu trinken und nichts zu essen geben, auch wenn der Durst gross ist. Lippen befeuchten ist in Ordnung.',
           'Dableiben, ruhig reden, alle paar Minuten Atmung und Ansprechbarkeit prüfen.',
@@ -41,6 +41,7 @@ export default {
       {
         titel: 'Wann die Beine nicht hochkommen',
         punkte: [
+          'Nach jedem Unfall und bei jeder Verletzung: flach lassen. Heutige Leitlinien empfehlen das Hochlagern nur noch, wenn keine Verletzung im Spiel ist.',
           'Kopfverletzung: flach lagern, Oberkörper leicht erhöht.',
           'Brustverletzung, Atemnot, Verdacht auf Herzproblem: Oberkörper erhöht, halb sitzend, anlehnen lassen.',
           'Bauchverletzung: Rückenlage, Knie angewinkelt mit einer Rolle darunter.',

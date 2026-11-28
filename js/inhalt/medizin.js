@@ -1,13 +1,13 @@
 // Artikel für das Kapitel «medizin». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
 export default {
   'wunden-und-blutungen': {
-    kurz: 'Starke Blutung: sofort fest draufdrücken, Druckverband, hochlagern. Kleine Wunden mit sauberem Wasser spülen und abdecken. Pflanzen kommen erst danach und nur bei Kleinigkeiten.',
+    kurz: 'Starke Blutung: sofort fest draufdrücken, Druckverband, 144. Kleine Wunden mit sauberem Wasser spülen und abdecken. Pflanzen kommen erst danach und nur bei Kleinigkeiten.',
     brauchst: ['Sauberster Stoff, den du hast', 'Stoffstreifen oder Binde', 'Trinkwasser', 'Handschuhe oder Plastiksack'],
     schritte: [
       'Starke Blutung: Schütz deine Hand mit Handschuh oder Plastiksack, wenn einer da ist. Nicht danach suchen, wenn es spritzt.',
       'Leg die Person hin. Wer viel Blut verliert, kippt sonst um.',
       'Drück mit dem saubersten Stoff fest direkt auf die Wunde. Mindestens 10 Minuten durchdrücken, nicht zwischendurch nachschauen.',
-      'Heb den verletzten Arm oder das Bein über Herzhöhe, solange es nicht gebrochen aussieht.',
+      'Was die Blutung stoppt, ist der Druck. Arm oder Bein kannst du zusätzlich hochhalten, wenn es nicht gebrochen aussieht, aber lass dafür nie den Druck los.',
       'Druckverband: Stoff auf die Wunde, darauf ein festes Polster (zusammengerolltes Tuch, Verbandpäckli), dann straff umwickeln und verknoten.',
       'Blutet es durch: zweites Polster obendrauf und nochmals wickeln. Den ersten Verband nicht abnehmen.',
       'Ruf 144 (oder 112). Im Gebirge Rega 1414.',
@@ -17,7 +17,7 @@ export default {
     abschnitte: [
       {
         titel: 'Wenn Druck nicht reicht',
-        text: 'Nur wenn es an Arm oder Bein lebensbedrohlich blutet und fester Druck es nicht stoppt, bindest du ab: Ein mindestens drei Finger breites Stoffband eine Handbreit oberhalb der Wunde (nie auf einem Gelenk) umlegen, verknoten, einen Stock in den Knoten stecken und drehen, bis die Blutung steht. Stock festbinden, Uhrzeit aufschreiben, nicht mehr lösen. Das tut sehr weh und ist trotzdem richtig. Schnur, Draht oder ein schmaler Gurt schneiden ein und taugen nicht.',
+        text: 'Nur wenn es an Arm oder Bein lebensbedrohlich blutet und fester Druck es nicht stoppt, bindest du ab: Ein mindestens drei Finger breites Stoffband (4 cm oder mehr) 5 bis 7 cm oberhalb der Wunde umlegen, das ist eine knappe Handbreit. Nie auf einem Gelenk. Verknoten, einen Stock in den Knoten stecken und drehen, bis die Blutung steht. Stock festbinden, Uhrzeit aufschreiben, nicht mehr lösen. Das tut sehr weh und ist trotzdem richtig. Schnur, Draht oder ein schmaler Gurt schneiden ein und taugen nicht. Ein gekauftes Tourniquet aus dem Notfallset hält besser als jedes selbstgebaute.',
       },
       {
         titel: 'Kleine Wunden versorgen',
@@ -50,7 +50,8 @@ export default {
     achtung: [
       'Sofort Hilfe holen: Blut spritzt im Pulsschlag, die Blutung steht nach 10 bis 15 Minuten festem Druck nicht, oder die Person wird blass, kaltschweissig, unruhig oder verwirrt (Schock).',
       'Zum Arzt innert etwa 6 Stunden: Wunde klafft, ist tief oder länger als etwa 2 cm, liegt im Gesicht, an Hand oder Gelenk, oder Finger sind taub oder lassen sich nicht bewegen. Nicht selber nähen.',
-      'Immer zum Arzt: Bisswunden von Tier oder Mensch, tiefe Stichwunden, Dreck, der sich nicht ausspülen lässt, und jede Wunde, wenn du nicht sicher weisst, wann deine letzte Starrkrampf-Impfung (Tetanus) war.',
+      'Immer zum Arzt: Bisswunden von Tier oder Mensch, tiefe Stichwunden und Dreck, der sich nicht ausspülen lässt.',
+      'Starrkrampf (Tetanus): Bei tiefen oder dreckigen Wunden, Bissen und Stichen die Impfung auffrischen lassen, wenn die letzte mehr als 5 Jahre her ist. Bei kleinen, sauberen Wunden, wenn sie mehr als 10 Jahre her ist. Weisst du es nicht oder warst du nie vollständig geimpft: innert ein bis zwei Tagen zum Arzt, auch mit einer kleinen Wunde.',
       'Steckt etwas Grosses in der Wunde (Ast, Messer): nicht herausziehen. Rundherum polstern, fixieren, 144.',
       'Infektion: Rötung breitet sich aus, roter Streifen zieht Richtung Herz, pochender Schmerz, Eiter, Fieber, geschwollene Knoten in Achsel oder Leiste. Dann hört Selbstbehandlung auf.',
       'Keine Pflanzen, keine Salbe und kein Schnaps in tiefe oder stark blutende Wunden. Ungewaschene Blätter bringen Erde und damit Keime hinein.',
@@ -71,15 +72,16 @@ export default {
           'Beim Frieren und Schüttelfrost (Fieber steigt): zudecken, warm trinken. Beim Schwitzen (Fieber fällt): trockene Kleider, weiter trinken.',
           'Leicht essen, wenn Hunger da ist. Niemand muss.',
           'Fieber muss nicht um jeden Preis herunter. Wichtiger als die Zahl ist, wie es der Person geht: Trinkt sie, ist sie ansprechbar, atmet sie ruhig?',
+          'Messen: am genauesten im Po, bei Säuglingen immer dort. Im Ohr kommt es bei richtiger Handhabung ähnlich heraus. Unter der Achsel und im Mund liest du etwa ein halbes Grad zu wenig ab.',
         ],
       },
       {
         titel: 'Temperatur einordnen',
         tabelle: {
-          kopf: ['Gemessen', 'Bedeutung'],
+          kopf: ['Im Po oder Ohr gemessen', 'Bedeutung'],
           zeilen: [
             ['bis 37,5 °C', 'normal'],
-            ['37,6 bis 38 °C', 'erhöht'],
+            ['37,6 bis 37,9 °C', 'erhöht'],
             ['38 bis 39 °C', 'Fieber'],
             ['über 39 °C', 'hohes Fieber'],
             ['über 39,5 °C', 'Hilfe suchen'],
@@ -124,7 +126,7 @@ export default {
       'Sofort 144: Nackensteife (Kinn geht nicht auf die Brust), starke Kopfschmerzen mit Lichtscheu, Verwirrtheit, schwer weckbar, Krampfanfall, Atemnot, oder rot-violette Hautpünktchen, die nicht verblassen, wenn du ein Glas daraufdrückst.',
       'Ebenfalls zum Arzt: Fieber nach einer Wunde, einem Zeckenstich oder einer Fernreise, Fieber mit starken Bauch- oder Flankenschmerzen, Brennen beim Wasserlösen, kaum noch Urin, oder wenn jemand nicht mehr trinkt.',
       'Bei einer Entzündung: Rötung breitet sich aus, roter Streifen Richtung Herz, Eiter, Fieber dazu. Dann braucht es einen Arzt, kein Kraut.',
-      'Säuglinge unter 3 Monaten mit 38 °C oder mehr: sofort zum Arzt, auch wenn sie sonst munter wirken. Kleine Kinder können Fieberkrämpfe bekommen: auf die Seite legen, nichts in den Mund stecken, 144.',
+      'Säuglinge unter 3 Monaten mit 38 °C oder mehr (im Po gemessen): sofort zum Arzt, auch wenn sie sonst munter wirken. Kleine Kinder können Fieberkrämpfe bekommen: auf die Seite legen, nichts in den Mund stecken, 144.',
       'Schwangere, Menschen über 75, mit Herz- oder Lungenkrankheit oder geschwächter Abwehr: Fieber früh abklären, nicht drei Tage warten.',
       'Weidenrinde gegen Fieber nicht für Kinder und Jugendliche unter 18 und nicht für Schwangere (siehe «Schmerzmittel aus der Natur»). Holunderblütentee ist für Kinder unter 12 nicht geprüft, Lindenblütentee nicht unter 4 Jahren. Keine Wickel mit Alkohol oder Essigessenz, kein kaltes Bad.',
     ],
@@ -190,10 +192,10 @@ export default {
       'Sofort Hilfe: Blut im Stuhl oder schwarzer, teerartiger Stuhl, Erbrechen von Blut oder kaffeesatzartigem Brei, bretthart gespannter Bauch, sehr starke oder ständig zunehmende Bauchschmerzen.',
       'Schmerz, der vom Nabel nach rechts unten wandert und beim Hüpfen oder Loslassen sticht, kann der Blinddarm sein. Bauch geschwollen, Erbrechen, kein Stuhl und kein Wind mehr: Verdacht auf Darmverschluss. Beides ist ein Notfall, nichts mehr essen, keine Abführmittel.',
       'Austrocknung erkennst du an: kaum oder dunkler Urin, trockener Mund, Schwindel beim Aufstehen, eingefallene Augen, Hautfalte am Handrücken bleibt stehen, Verwirrtheit. Dann braucht es dringend Hilfe.',
-      'Zum Arzt, wenn Durchfall länger als 3 Tage dauert, hohes Fieber dazukommt oder jemand 24 Stunden lang nichts bei sich behält.',
-      'Säuglinge, Kleinkinder und alte Menschen trocknen in Stunden aus. Säugling mit Durchfall oder Erbrechen, der schlecht trinkt, 6 bis 8 Stunden keine nasse Windel hat oder schlapp wird: sofort Hilfe. Weiter stillen.',
+      'Zum Arzt mit Durchfall, der nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag), oder wenn jemand 24 Stunden lang nichts bei sich behält. Sofort, ohne abzuwarten: bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung.',
+      'Säuglinge, Kleinkinder, Schwangere und alte Menschen trocknen in Stunden aus und gehören früher zum Arzt. Säugling mit Durchfall oder Erbrechen, der schlecht trinkt, 6 bis 8 Stunden keine nasse Windel hat oder schlapp wird: sofort Hilfe. Weiter stillen.',
       'Durchfall bei mehreren Leuten gleichzeitig heisst meist Wasser oder Essen. Wasser abkochen, Hände waschen, Latrine weg vom Wasser (siehe Kapitel «Wasser»). Nach unbekannten Pilzen, Beeren oder Pflanzen: Tox Info 145.',
-      'Pfefferminztee nicht bei Sodbrennen und Gallensteinen und nicht für Kinder unter 4 Jahren. Pfefferminzöl nie ins Gesicht von Säuglingen und Kleinkindern. Fencheltee wird für Kinder unter 4 Jahren, Schwangere und Stillende heute nicht mehr als Dauergetränk empfohlen; gelegentlich eine Tasse ist etwas anderes als täglich ein Liter.',
+      'Pfefferminztee nicht bei Sodbrennen und Gallensteinen und nicht für Kinder unter 4 Jahren. Pfefferminzöl nie ins Gesicht von Säuglingen und Kleinkindern. Fenchel- und Kümmeltee sind als Arznei erst ab 12 Jahren geprüft. Fencheltee wird für Säuglinge und Kleinkinder unter 4 Jahren, Schwangere und Stillende heute nicht mehr empfohlen (er enthält etwas Estragol), und auch sonst nicht länger als zwei Wochen am Stück.',
     ],
     tipp: 'Die Trinklösung schmeckt nach nichts Gutem. Ein Spritzer Zitronensaft oder ein Schuss Kamillentee macht sie erträglich. Wer richtig ausgetrocknet ist, findet sie übrigens plötzlich fein. Auch das ist ein Zeichen.',
   },
@@ -227,7 +229,7 @@ export default {
       {
         titel: 'Anwendung',
         punkte: [
-          'Thymian- und Spitzwegerichtee: 3 bis 4 Tassen am Tag, warm und langsam getrunken. Mengen gelten für getrocknete Pflanzen, von frischen nimmst du etwa das Doppelte.',
+          'Thymiantee 3 bis 4 Tassen am Tag, Spitzwegerichtee 2 bis 3, warm und langsam getrunken. Mengen gelten für getrocknete Pflanzen, von frischen nimmst du etwa das Doppelte.',
           'Salbeitee lauwarm gurgeln, mehrmals täglich, und ausspucken.',
           'Honig: 1 Teelöffel pur oder im nicht mehr heissen Tee, vor allem vor dem Schlafen. Beruhigt den Hustenreiz. Nicht für Kinder unter 1 Jahr.',
           'Salzwasser für die Nase: 1 gestrichener Teelöffel Salz in einem halben Liter abgekochtem, lauwarmem Wasser auflösen. Aus der hohlen Hand hochziehen oder gurgeln.',
@@ -260,7 +262,7 @@ export default {
       'Halsweh, bei dem jemand den Speichel nicht mehr schlucken kann, den Mund kaum aufbringt oder klossig spricht: Notfall.',
       'Kinder: bellender Husten mit ziehendem Geräusch beim Einatmen (Pseudokrupp), meist nachts. Kind aufrecht halten, beruhigen, an kühle, feuchte Luft bringen. Wird die Atmung nicht rasch leichter: 144. Säuglinge, die schnell atmen, schlecht trinken oder die Nasenflügel blähen, gehören sofort zum Arzt.',
       'Kein Dampfbad für kleine Kinder: Verbrühungen durch umgekippte Schüsseln sind häufig. Pfefferminz-, Eukalyptus- und Kampferöl nie ins Gesicht von Säuglingen und Kleinkindern, das kann einen Atemkrampf auslösen. Bei Asthma können Dampf und ätherische Öle einen Anfall auslösen.',
-      'Salbeitee nicht trinken in Schwangerschaft und Stillzeit und nicht über Wochen. Gurgeln und ausspucken ist in Ordnung. Thymiantee in der Schwangerschaft nur massvoll, Spitzwegerich nicht für Kinder unter 3 Jahren.',
+      'Salbeitee nicht trinken in Schwangerschaft und Stillzeit und nicht über Wochen. Gurgeln und ausspucken ist in Ordnung. Thymiantee nicht in der Schwangerschaft und nicht für Kinder unter 4 Jahren, Spitzwegerich nicht für Kinder unter 3 Jahren.',
     ],
     tipp: 'Thymian trocknest du am besten im Bund kopfüber im Schatten. Reib dann ein Zweiglein zwischen den Fingern: Was nach Pizza riecht, wirkt noch. Was nach Heu riecht, ist nur noch Heu.',
   },
@@ -303,7 +305,7 @@ export default {
       {
         titel: 'Johanniskrautöl und Arnika',
         punkte: [
-          'Johanniskrautöl (Rotöl): dünn einreiben bei Muskelkater, Verspannung, Prellung und Nervenschmerz. Herstellung im Artikel «Salben und Umschläge».',
+          'Johanniskrautöl (Rotöl): nach alter Überlieferung dünn einreiben bei Muskelkater, Verspannung und Prellung. Belegt ist das nicht gut, schaden tut es auf heiler Haut kaum. Herstellung im Artikel «Salben und Umschläge».',
           'Johanniskraut erkennen: Stängel rund mit zwei Längsleisten und innen markig, Blätter gegen das Licht gehalten fein durchlöchert, gelbe Blüten mit fünf Blütenblättern. Zerdrückst du eine Knospe, werden die Finger dunkelrot. Das giftige Jakobs-Kreuzkraut blüht auch gelb, hat aber Blüten wie kleine Margeriten, zerschlitzte Blätter und färbt nicht rot.',
           'Arnika-Umschlag: 2 Teelöffel getrocknete Blüten mit 1 dl kochendem Wasser übergiessen, 10 Minuten ziehen lassen, abseihen, abkühlen. Tuch tränken, 15 bis 20 Minuten auf die Prellung legen, zwei- bis dreimal am Tag.',
           'Arnika-Tinktur: 1 Teil getrocknete Blüten in 10 Teilen starkem Schnaps 10 Tage ziehen lassen, abseihen. Für Umschläge 1 Teil Tinktur mit mindestens 5 Teilen Wasser verdünnen.',
@@ -316,10 +318,10 @@ export default {
       },
     ],
     achtung: [
-      'Weidenrinde nicht für Kinder und Jugendliche unter 18, nicht in Schwangerschaft und Stillzeit, nicht bei Unverträglichkeit von Aspirin (ASS) oder anderen Rheumamitteln, nicht bei Asthma, Magen- oder Darmgeschwür, Nieren- oder Leberkrankheit.',
+      'Weidenrinde nicht für Kinder und Jugendliche unter 18, nicht in Schwangerschaft und Stillzeit, nicht bei Unverträglichkeit von Aspirin (ASS) oder anderen Rheumamitteln, nicht bei Asthma, Magen- oder Darmgeschwür, Gerinnungsstörung, Nieren- oder Leberkrankheit. Hält das Fieber länger als 3 Tage oder das Kopfweh länger als einen Tag an: zum Arzt, nicht weiter Tee trinken.',
       'Weidenrinde nicht zusammen mit Blutverdünnern und nicht zusätzlich zu Aspirin, Ibuprofen oder Diclofenac. Nicht bei frischen, stark blutenden Verletzungen.',
-      'Arnika nur äusserlich und nur auf heile Haut. Nie trinken, nie auf offene Wunden, nicht an Augen und Mund. Nicht bei Allergie auf Korbblütler; bei Ausschlag sofort absetzen. Arnika ist in vielen Kantonen geschützt (siehe Kapitel «Recht»), nimm sie aus dem Garten oder Vorrat.',
-      'Johanniskrautöl macht die Haut lichtempfindlich: eingeriebene Stellen nicht in die Sonne. Johanniskraut als Tee oder Kapseln schwächt viele Medikamente ab (Pille, Blutverdünner, Mittel gegen Epilepsie, HIV und Abstossung, Antidepressiva). Hier geht es nur ums Öl auf der Haut.',
+      'Arnika nur äusserlich und nur auf heile Haut. Nie trinken, nie auf offene Wunden, nicht an Augen und Mund. Nicht für Kinder unter 12 Jahren und nicht in der Schwangerschaft. Nicht bei Allergie auf Korbblütler; bei Ausschlag sofort absetzen. Arnika ist in vielen Kantonen geschützt (siehe Kapitel «Recht»), nimm sie aus dem Garten oder Vorrat.',
+      'Johanniskrautöl macht die Haut lichtempfindlich: eingeriebene Stellen nicht in die Sonne. Für Kinder unter 12 Jahren ist es nicht geprüft. Johanniskraut als Tee oder Kapseln schwächt viele Medikamente ab (Pille, Blutverdünner, Mittel gegen Epilepsie, HIV und Abstossung, Antidepressiva). Hier geht es nur ums Öl auf der Haut.',
       'Sofort 144: schlagartiger, heftigster Kopfschmerz, Kopfweh mit Fieber und Nackensteife, mit Lähmung, Sprach- oder Sehstörung oder nach einem Sturz auf den Kopf.',
       'Sofort 144: Druck oder Schmerz in der Brust länger als ein paar Minuten, besonders mit Atemnot, kaltem Schweiss oder Ausstrahlung in Arm, Kiefer oder Rücken. Ebenso heftigste Bauchschmerzen mit hartem Bauch.',
       'Zum Arzt: Rückenschmerz mit tauben Beinen, taubem Gesäss oder Problemen beim Wasserlösen, Schmerz nach Unfall mit Fehlstellung oder wenn du nicht belasten kannst, Zahnweh mit geschwollener Backe oder Fieber, und jeder Schmerz, der von Tag zu Tag stärker wird.',
@@ -389,11 +391,11 @@ export default {
     ],
     achtung: [
       'Fettsalben und Öl gehören nicht auf frische, tiefe, nässende oder entzündete Wunden. Sie schliessen Keime ein. Erst wenn die Wunde zu ist.',
-      'Frische Verbrennung: sofort 10 bis 20 Minuten unter fliessendes, kühles bis handwarmes Wasser (nicht eiskalt, kein Eis), dann sauber und locker abdecken. Bei grossen Flächen und kleinen Kindern kürzer, sonst kühlen sie aus. Kein Öl, keine Salbe, kein Mehl, keine Butter. Blasen nicht aufstechen.',
+      'Frische Verbrennung: sofort 10 bis 15 Minuten unter fliessendes, handwarmes Wasser (15 bis 20 Grad, nicht eiskalt, kein Eis), bei Kindern 5 bis 10 Minuten. Nur die verbrannte Stelle kühlen, den Rest warm halten. Grosse Flächen (mehr als ein ganzer Arm) und Säuglinge nicht kühlen, sie kühlen sonst aus: zudecken und 144. Danach sauber und locker abdecken. Kein Öl, keine Salbe, kein Mehl, keine Butter. Blasen nicht aufstechen.',
       'Zum Arzt mit Verbrennungen, die grösser sind als die Handfläche der betroffenen Person und Blasen haben, die im Gesicht, an Händen, Füssen, Gelenken oder im Schritt liegen oder weiss, lederartig und schmerzlos sind. Bei Kindern schon bei kleineren Flächen.',
       'Selbstbehandlung hört auf, wenn sich die Rötung ausbreitet, ein roter Streifen Richtung Herz zieht, Eiter kommt, der Schmerz zunimmt oder Fieber dazukommt.',
       'Wachs und Öl nie direkt über die Flamme stellen, immer im Wasserbad. Überhitztes Fett brennt, und Wasser löscht es nicht: Deckel drauf.',
-      'Ringelblume, Kamille und Arnika sind Korbblütler und können Allergien auslösen. Neue Salbe zuerst einen Tag lang an einer kleinen Stelle in der Ellenbeuge testen. Bei Ausschlag oder Jucken abwaschen und weglassen.',
+      'Ringelblumensalbe ist für Kinder unter 6 Jahren nicht geprüft. Ringelblume, Kamille und Arnika sind Korbblütler und können Allergien auslösen. Neue Salbe zuerst einen Tag lang an einer kleinen Stelle in der Ellenbeuge testen. Bei Ausschlag oder Jucken abwaschen und weglassen.',
       'Johanniskrautöl: behandelte Haut nicht der Sonne aussetzen. Bei Säuglingen keine Salben mit Minze, Kampfer oder anderen stark riechenden Ölen, schon gar nicht im Gesicht. Stillende waschen Salbe vor dem Stillen von der Brust.',
       'Schimmel, Trübung, ranziger Geruch: wegwerfen, nicht «nur noch für aussen» brauchen.',
     ],

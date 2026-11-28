@@ -84,7 +84,9 @@ export default {
         punkte: [
           'Tabletten zur Wasserdesinfektion genau nach Packung dosieren. Üblich sind 30 Minuten Wartezeit, bei kaltem Wasser und gegen Giardien (Darmparasiten) bis 2 Stunden.',
           'Deckel nach ein paar Minuten kurz lösen und die Flasche kippen, damit auch das Gewinde benetzt wird.',
-          'Notlösung Javelwasser: nur reines, ohne Duft und Zusätze. Bei rund 5 % Wirkstoff 2 Tropfen pro Liter klares Wasser, bei rund 2,5 % 4 Tropfen. Mischen, 30 Minuten warten, bei sehr kaltem Wasser eine Stunde. Es soll danach schwach nach Schwimmbad riechen, sonst wiederholen.',
+          'Notlösung Javelwasser: nur reines, dünnflüssiges, ohne Duft, Farbe und Zusätze. Kein Gel, kein «Javel-Reiniger», kein WC-Mittel. Auf der Etikette muss stehen, wie viel Prozent Natriumhypochlorit oder Aktivchlor drin sind. Steht nichts drauf, lass es.',
+          'Dosierung pro Liter klares Wasser: bei 5 bis 9 % 2 Tropfen, bei 2 bis 3 % (in der Schweiz häufig) 4 Tropfen. Konzentrat mit 13 bis 14 % (Stall, Schwimmbad) ist stark ätzend: höchstens 1 Tropfen. Bei trübem oder sehr kaltem Wasser die doppelte Menge.',
+          'Mischen, 30 Minuten warten, bei sehr kaltem Wasser eine Stunde. Es soll danach schwach nach Schwimmbad riechen. Wenn nicht: nochmals gleich viel dazugeben und 15 Minuten warten.',
           'Chlor schafft Kryptosporidien nicht zuverlässig (Parasiten aus Tierkot, häufig unter Viehweiden). Dort lieber kochen oder filtern.',
         ],
       },
@@ -93,8 +95,8 @@ export default {
         schritte: [
           'Klares Wasser in saubere, durchsichtige PET- oder Glasflaschen füllen, höchstens 2 Liter pro Flasche. Etiketten ab.',
           'Flaschen flach in die volle Sonne legen, am besten auf Blech oder einen hellen Stein.',
-          '6 Stunden liegen lassen, wenn die Sonne scheint oder der Himmel höchstens halb bedeckt ist.',
-          'Bei stark bewölktem Himmel 2 volle Tage liegen lassen. Bei Dauerregen funktioniert es nicht.',
+          'Mindestens 6 Stunden über Mittag liegen lassen, wenn die Sonne scheint oder der Himmel höchstens halb bedeckt ist.',
+          'Ist der Himmel mehr als halb bedeckt: 2 volle Tage liegen lassen. Bei Dauerregen funktioniert es nicht.',
           'Aus der Flasche trinken, nicht umfüllen.',
         ],
       },
@@ -105,9 +107,9 @@ export default {
     ],
     achtung: [
       'Keine dieser Methoden entfernt Chemikalien, Treibstoff, Dünger, Schwermetalle oder Blaualgengift zuverlässig. Riecht oder schillert das Wasser, such anderes.',
-      'Javelwasser ist ätzend und verliert mit den Monaten an Kraft. Nie pur schlucken, nicht in die Augen bringen, nie mit Säure oder anderen Reinigern mischen.',
+      'Javelwasser ist ätzend und verliert mit den Monaten an Kraft, in einer alten, angebrochenen Flasche ist oft viel weniger drin als draufsteht. Nie pur schlucken, nicht in die Augen bringen, nie mit Säure oder anderen Reinigern mischen.',
       'Sauberes Wasser wird schnell wieder schmutzig: Nie dieselbe Flasche oder Tasse für rohes und behandeltes Wasser brauchen, ohne sie mitzubehandeln.',
-      'Wässriger Durchfall über mehr als zwei Tage, Blut im Stuhl oder hohes Fieber: viel trinken (mit etwas Salz und Zucker) und Hilfe suchen. Siehe Kapitel «Medizin».',
+      'Durchfall: viel trinken, mit etwas Salz und Zucker. Zum Arzt, wenn er nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag). Sofort Hilfe holen bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung. Säuglinge, Kleinkinder, Schwangere und alte Menschen gehören früher zum Arzt. Siehe Kapitel «Medizin».',
     ],
     tipp: 'Wenn du kannst, mach zwei Dinge hintereinander: erst filtern, dann kochen oder chloren. Hosenträger und Gürtel. Dein Darm dankt es dir.',
   },

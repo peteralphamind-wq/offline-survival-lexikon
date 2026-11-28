@@ -85,7 +85,7 @@ export default {
         punkte: [
           'Schneegraben: der schnellste Bau. Einen Graben ausheben, so lang und breit wie du und gut knietief, mit Ski, Stöcken, Ästen und Plane oder Schneeblöcken abdecken, Schnee darüber.',
           'Schneehöhle: in eine tiefe, feste Schneewehe graben. Der Eingang liegt tiefer als der Schlafplatz, damit die Kälte abfliesst. Decke gewölbt und mindestens eine Unterarmlänge dick.',
-          'Lüftungsloch so dick wie dein Handgelenk schräg durch die Decke stossen und mit einem Stock offen halten.',
+          'Lüftungsloch so dick wie dein Handgelenk schräg durch die Decke stossen und mit einem Stock immer wieder freistossen, es weht schnell zu. Den Eingang nie ganz zustopfen.',
           'Schaufel oder Grabwerkzeug mit hineinnehmen. Aussen die Stelle mit Stöcken oder Ski markieren.',
           'Beim Graben langsam arbeiten und eine Schicht ausziehen: Wer schwitzt, friert nachher.',
           'Auch im Schnee gilt: dicke Unterlage aus Reisig, Seil, Rucksack.',
@@ -399,7 +399,7 @@ export default {
       },
     ],
     achtung: [
-      'Durchfall mit Blut, hohem Fieber oder länger als zwei bis drei Tage, und jeder starke Durchfall bei Kindern und alten Menschen ist gefährlich: Der Körper trocknet aus. Hilfe holen, Sanität 144. Siehe Kapitel «Medizin».',
+      'Zum Arzt mit Durchfall, der nach 2 Tagen nicht besser wird (bei Kindern nach 1 Tag). Sofort Hilfe holen bei Blut im Stuhl, Fieber über 39 °C oder Zeichen der Austrocknung (kaum Urin, trockener Mund, Schwindel, Verwirrtheit). Säuglinge, Kleinkinder, Schwangere und alte Menschen trocknen in Stunden aus und gehören früher zum Arzt. Im Notfall Sanität 144. Siehe Kapitel «Medizin».',
       'Seife, Zahnpasta und Abwaschmittel gehören nie direkt in Bach oder See, auch wenn «biologisch abbaubar» draufsteht.',
       'Mäusekot und Staub in alten Hütten nicht trocken aufwischen und einatmen. Zuerst lüften, anfeuchten, dann mit Tuch vor Mund und Nase wegputzen und Hände waschen.',
       'Eine Latrine oberhalb der Wasserstelle vergiftet früher oder später das Trinkwasser, auch durch den Boden hindurch.',
