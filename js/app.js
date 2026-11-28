@@ -277,6 +277,7 @@ function notfall() {
   <div class="notrufe">
     ${NOTRUF.map((n) => `<a href="tel:${n.nr}" aria-label="${n.name} anrufen, ${n.nr}">${icon('telefon')}<b>${n.nr}</b><small>${n.name}</small></a>`).join('')}
   </div>
+  <p class="hinweis">Anrufen geht in der Schweiz nur mit SIM-Karte und Empfang. Sag zuerst, wo du bist, dann was passiert ist.</p>
   <h2 class="label">Ohne Netz: selber handeln</h2>
   <ul class="liste">
     ${NOTFALL.map((n, i) => {

@@ -137,7 +137,7 @@ export default {
       'Der häufigste Fehler: Kompass verkehrt herum angelegt, und du läufst genau in die Gegenrichtung. Prüf jede Richtung mit dem Gelände oder der Sonne auf «kann das stimmen?».',
       'Ein Kompass sagt dir die Richtung, nicht, ob der Weg dorthin begehbar ist. Felswände und Schluchten zeigt nur die Karte.',
     ],
-    tipp: 'Vertrau der Nadel, nicht dem Bauch. Im Nebel läuft jeder Mensch Kreise und ist dabei felsenfest überzeugt, geradeaus zu gehen. Ich auch.',
+    tipp: 'Vertrau der Nadel, nicht dem Bauch. Im Nebel läuft jeder Mensch Kreise und ist dabei felsenfest überzeugt, geradeaus zu gehen.',
   },
 
   'sterne-und-sonne': {
@@ -429,6 +429,6 @@ export default {
       'Notsignale ohne Not binden Retter, die anderswo fehlen, und Missbrauch kann bestraft werden. Hast du versehentlich Alarm ausgelöst oder hat sich die Lage erledigt: sofort melden.',
       'Ein Helikopter fliegt nicht bei jedem Wetter und nicht immer bei Nacht. Richte dich darauf ein, die Nacht zu überstehen: Kälteschutz zuerst.',
     ],
-    tipp: 'Die meisten Rucksäcke haben am Brustgurt eine kleine Pfeife in der Schnalle. Schau jetzt nach, ob deiner auch eine hat. Dreimal habe ich das Leuten gezeigt, die seit zehn Jahren mit einer Pfeife vor dem Mund herumliefen und es nicht wussten.',
+    tipp: 'Die meisten Rucksäcke haben am Brustgurt eine kleine Pfeife in der Schnalle. Schau jetzt nach, ob deiner auch eine hat. Erstaunlich viele Leute laufen seit zehn Jahren mit einer Pfeife vor dem Mund herum und wissen es nicht.',
   },
 };

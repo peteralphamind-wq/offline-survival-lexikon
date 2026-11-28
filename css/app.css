@@ -578,3 +578,5 @@ ul, ol { list-style: none; }
   .tabs, .bar, .blaettern, .zum-kapitel, .skip { display: none; }
   #view { padding-bottom: 0; }
 }
+
+.hinweis { margin-top: 10px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
