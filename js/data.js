@@ -202,6 +202,6 @@ export const NOTFALL = [
   ['wasser', 'Kochen', 'Wasser trinkbar machen'],
   ['unterschlupf', 'Notunterschlupf', 'Notunterschlupf bauen'],
   ['feuer', 'Zunder und Anzündhilfen', 'Feuer machen'],
-  ['orientierung', 'Notfall-Signale', 'Hilfe rufen ohne Netz'],
+  ['orientierung', 'Notfall-Signale', 'Andere Menschen erreichen'],
   ['seele', 'Panikattacken beruhigen', 'Panik beruhigen'],
 ].map(([kat, thema, label]) => ({ kat, slug: slug(thema), label }));
