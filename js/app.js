@@ -119,6 +119,20 @@ function kategorie(kat) {
   </ul>`;
 }
 
+const schritte = (liste) => `<ol class="schritte">${liste.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}</ol>`;
+
+function abschnitt(ab) {
+  let h = `<h2 class="label">${esc(ab.titel)}</h2>`;
+  if (ab.text) h += `<p class="text">${esc(ab.text)}</p>`;
+  if (ab.punkte) h += `<ul class="punkte">${ab.punkte.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+  if (ab.schritte) h += schritte(ab.schritte);
+  if (ab.tabelle) {
+    h += `<div class="tabelle"><table><thead><tr>${ab.tabelle.kopf.map((z) => `<th>${esc(z)}</th>`).join('')}</tr></thead>
+      <tbody>${ab.tabelle.zeilen.map((r) => `<tr>${r.map((z) => `<td>${esc(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  return h;
+}
+
 function artikel(kat, thema) {
   const key = `${kat.id}/${thema.slug}`;
   const a = ARTIKEL[key];
@@ -132,10 +146,11 @@ function artikel(kat, thema) {
   let inhalt = '';
   if (a) {
     inhalt += `<p class="kurz">${esc(a.kurz)}</p>`;
-    if (a.schritte) inhalt += `<h2 class="label">Schritt für Schritt</h2><ol class="schritte">${a.schritte.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}</ol>`;
+    if (a.brauchst) inhalt += `<h2 class="label">Das brauchst du</h2><ul class="chips">${a.brauchst.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
+    if (a.schritte) inhalt += `<h2 class="label">Schritt für Schritt</h2>${schritte(a.schritte)}`;
+    for (const ab of a.abschnitte || []) inhalt += abschnitt(ab);
     if (a.achtung) inhalt += `<h2 class="label">Achtung</h2><div class="achtung">${icon('notfall')}<ul>${a.achtung.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>`;
     if (a.tipp) inhalt += `<h2 class="label">Tipp</h2><div class="notiz">${icon('lampe')}<p>${esc(a.tipp)}</p></div>`;
-    if (a.brauchst) inhalt += `<h2 class="label">Das brauchst du</h2><ul class="chips">${a.brauchst.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
   } else {
     if (thema.punkte) inhalt += `<h2 class="label">Darum geht es</h2><ul class="punkte">${thema.punkte.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
     inhalt += `<div class="leer">${icon('stift')}<b>Dieser Eintrag wird noch geschrieben</b>
@@ -160,7 +175,8 @@ function artikel(kat, thema) {
 const SUCH_INDEX = KATEGORIEN.flatMap((kat) =>
   kat.themen.map((thema) => {
     const a = ARTIKEL[`${kat.id}/${thema.slug}`];
-    const text = a ? [a.kurz, ...(a.schritte || []), ...(a.achtung || []), a.tipp || '', ...(a.brauchst || [])].join(' ') : '';
+    const text = a ? [a.kurz, ...(a.schritte || []), ...(a.achtung || []), a.tipp || '', ...(a.brauchst || []),
+      ...(a.abschnitte || []).flatMap((ab) => [ab.titel, ab.text || '', ...(ab.punkte || []), ...(ab.schritte || []), ...(ab.tabelle ? ab.tabelle.zeilen.flat() : [])])].join(' ') : '';
     return {
       kat, thema,
       titel: flach(thema.name),

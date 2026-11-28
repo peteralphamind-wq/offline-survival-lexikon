@@ -1,5 +1,23 @@
 // Inhalt des Lexikons. Alles liegt lokal in dieser Datei – kein Server, kein Konto.
-// Neue Artikel kommen unten bei ARTIKEL dazu, Schlüssel: "<kategorie-id>/<slug des Themas>".
+// Kapitel und Themen stehen hier, die Artikeltexte in js/inhalt/.
+import wasser from './inhalt/wasser.js';
+import anbau from './inhalt/anbau.js';
+import tiere from './inhalt/tiere.js';
+import tierprodukte from './inhalt/tierprodukte.js';
+import vorrat from './inhalt/vorrat.js';
+import feuer from './inhalt/feuer.js';
+import jagd from './inhalt/jagd.js';
+import unterschlupf from './inhalt/unterschlupf.js';
+import medizin from './inhalt/medizin.js';
+import werkzeug from './inhalt/werkzeug.js';
+import orientierung from './inhalt/orientierung.js';
+import psyche from './inhalt/psyche.js';
+import signale from './inhalt/signale.js';
+import wetter from './inhalt/wetter.js';
+import seele from './inhalt/seele.js';
+import recht from './inhalt/recht.js';
+import kalender from './inhalt/kalender.js';
+import nachbarn from './inhalt/nachbarn.js';
 
 export function slug(text) {
   return text
@@ -144,25 +162,12 @@ export const KATEGORIEN = roh.map((k) => ({
   }),
 }));
 
-// Artikel-Aufbau: kurz (1–2 Sätze), schritte (Liste), achtung (Liste), tipp, brauchst (Liste).
-export const ARTIKEL = {
-  'wasser/kochen': {
-    beispiel: true,
-    kurz: 'Sprudelnd kochen macht Wasser sicher: Bakterien, Viren und Parasiten überleben das nicht.',
-    schritte: [
-      'Trübes Wasser zuerst durch ein Tuch giessen oder stehen lassen, bis sich der Schmutz gesetzt hat.',
-      'Wasser aufkochen, bis grosse Blasen aufsteigen, die auch beim Umrühren nicht aufhören.',
-      'Mindestens 1 Minute sprudelnd kochen lassen. Über 2000 m Höhe: 3 Minuten.',
-      'Zugedeckt abkühlen lassen und nicht mit den Fingern hineinfassen.',
-      'In ein sauberes Gefäss umfüllen und verschliessen.',
-    ],
-    achtung: [
-      'Kochen hilft nicht gegen Chemikalien, Schwermetalle, Treibstoff oder Salz. Solches Wasser gar nicht erst verwenden.',
-    ],
-    tipp: 'Schmeckt das Wasser fad? Giess es ein paarmal zwischen zwei sauberen Gefässen hin und her, dann kommt wieder Luft hinein.',
-    brauchst: ['Feuer oder Kocher', 'Hitzefester Topf', 'Tuch zum Vorfiltern', 'Sauberes Gefäss mit Deckel'],
-  },
-};
+// Die Artikel liegen pro Kapitel in js/inhalt/<kapitel-id>.js. Aufbau siehe INHALT.md.
+const INHALT = { wasser, anbau, tiere, tierprodukte, vorrat, feuer, jagd, unterschlupf, medizin, werkzeug, orientierung, psyche, signale, wetter, seele, recht, kalender, nachbarn };
+export const ARTIKEL = {};
+for (const [kat, artikel] of Object.entries(INHALT)) {
+  for (const [slug, a] of Object.entries(artikel)) ARTIKEL[`${kat}/${slug}`] = a;
+}
 
 // Schnellzugriff für den Ernstfall: [Kategorie-ID, Thema, Beschriftung]
 export const NOTFALL = [
