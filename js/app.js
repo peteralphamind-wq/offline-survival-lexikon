@@ -286,7 +286,7 @@ function notfall() {
   <div class="notrufe">
     ${NOTRUF.map((n) => `<a href="tel:${n.nr}" aria-label="${n.name} anrufen, ${n.nr}">${icon('telefon')}<b>${n.nr}</b><small>${n.name}</small></a>`).join('')}
   </div>
-  <p class="notrufhinweis">Verlass dich nicht auf ein Handy ohne SIM-Karte: Notrufe gehen damit in der Schweiz meist nicht. Sag zuerst, wo du bist, dann was passiert ist.</p>
+  <p class="notrufhinweis">112 geht mit jeder eingelegten SIM-Karte über jedes verfügbare Netz, auch mit ausländischer Karte oder Prepaid ohne Guthaben. Ohne SIM-Karte kommt der Notruf in der Schweiz nicht sicher durch: Verlass dich nicht darauf. Sag zuerst, wo du bist, dann was passiert ist.</p>
   <h2 class="label">Ohne Netz: selber handeln</h2>
   <ul class="liste">
     ${NOTFALL.map((n, i) => {
