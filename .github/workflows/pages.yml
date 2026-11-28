@@ -1,0 +1,27 @@
+# Hält die veröffentlichte App aktuell: Nach jeder Änderung auf main wird der Stand
+# auf den Zweig gh-pages kopiert, den GitHub Pages ausliefert.
+name: App veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  veroeffentlichen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Format der Artikel prüfen
+        run: node tools/pruefen.mjs
+      - name: Stand nach gh-pages kopieren
+        run: git push --force origin HEAD:gh-pages
