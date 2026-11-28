@@ -282,7 +282,7 @@ export default {
       {
         titel: 'Eis betreten',
         punkte: [
-          'Eis trägt erst nach vielen Tagen Dauerfrost. Als vorsichtiges Faustmass: Klares, dunkles Eis muss für einen einzelnen Menschen mindestens eine Handbreit dick sein (10 cm), für mehrere Leute oder einen Schlitten das Doppelte. Weisses, milchiges Eis und Eis mit Schneematsch tragen höchstens halb so viel.',
+          'Eis trägt erst nach vielen Tagen Dauerfrost. Als vorsichtiges Faustmass: Klares, dunkles Eis muss für einen einzelnen Menschen mindestens 15 cm dick sein, so hoch wie deine Faust mit abgespreiztem Daumen, für mehrere Leute oder einen Schlitten das Doppelte. Weisses, milchiges Eis und Eis mit Schneematsch tragen höchstens halb so viel.',
           'Messen: Schlag nahe am Ufer mit Axt oder Messer ein Loch und halt die Hand an die Kante. Miss alle zwanzig Schritte wieder, das Eis ist nicht überall gleich dick.',
           'Dünn ist es immer: beim Zufluss und Abfluss, an Bachmündungen und Quellen, im Schilf, an Stegen, Pfählen und Steinen, unter Brücken, an dunklen Flecken und unter einer Schneedecke (Schnee hält das Eis warm).',
           'Flüsse und Bäche gar nicht betreten. Die Strömung nagt das Eis von unten dünn, und wer einbricht, wird unter das Eis gezogen.',
