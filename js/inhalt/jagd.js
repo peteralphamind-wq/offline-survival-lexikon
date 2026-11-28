@@ -571,6 +571,6 @@ export default {
       'Fisch, der riecht oder dessen Fleisch weich ist, rettet auch Kochen nicht. Im Zweifel ist er Köder.',
     ],
     tipp: 'Der Anfänger fischt dort, wo es schön ist. Der Fisch steht dort, wo es mühsam ist: unter dem Brombeergestrüpp, hinter dem glitschigen Stein, im Schatten der Brücke. Geh dahin.',
-    stichworte: ['angeln', 'Fisch fangen', 'Angelhaken', 'Fischhaken', 'Forelle', 'Egli', 'Fisch ausnehmen', 'Fischfalle', 'Netz', 'Hunger'],
+    stichworte: ['angeln', 'Fisch fangen', 'Angelhaken', 'Fischhaken', 'Forelle', 'Egli', 'Fisch ausnehmen', 'Fischfalle', 'Netz', 'Hunger', 'Hecht'],
   },
 };

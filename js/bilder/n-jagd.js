@@ -26,22 +26,22 @@ export default [
     wo: 'jagd/fallenarten-nach-tier',
     nach: 'Kastenfalle bauen',
     titel: 'Kastenfalle für den Marder mit Massen, Seitenwand weggelassen. Die Tür läuft vorne zwischen den Leisten, das Dach beginnt erst dahinter. Unten der Auslöser gross: Das Gewicht der Tür zieht das Stellholz nach oben, seine Kerbe hakt unter der Dachkante. Zieht das Tier am Köder, rutscht die Kerbe ab und die Tür fällt.',
-    alt: 'Seitenansicht einer Kastenfalle aus Brettern: vorne die hochgezogene Falltür zwischen zwei Paar Führungsleisten, die innen an den Seitenwänden sitzen und über die Kiste hinausragen, das Dach beginnt erst hinter den Leisten, auf dem Dach eine Stütze mit einem Hebel wie eine Wippe. Vorne hängt die Tür am Hebel, hinten führt eine Schnur zum Stellholz, das durch ein Loch im Dach in die Kiste ragt und unten den Köder trägt. Die Rückwand ist ein Gitter. Masse: innen 20 mal 20 Zentimeter, Länge 80 bis 100 Zentimeter für den Marder, 50 Zentimeter für die Ratte. Darunter vergrössert der Auslöser: Die Kerbe im Stellholz hakt unter der Kante des Dachbretts, die Schnur zieht nach oben.',
-    svg: S(316,
-      '<path d="M10 150L330 150" stroke="var(--muted)" stroke-width="1.5"/>'
+    alt: 'Seitenansicht einer Kastenfalle aus Brettern: vorne die hochgezogene Falltür zwischen zwei Paar Führungsleisten, die innen an den Seitenwänden sitzen und über die Kiste hinausragen, das Dach beginnt erst hinter den Leisten, auf dem Dach eine Stütze, etwa so hoch wie die Kiste, mit einem Hebel wie eine Wippe. Der Hebel steht schräg: vorn hoch über den Leisten, hinten tiefer, aber noch über dem Dach. Vorne hängt die Tür am Hebel, ihre Unterkante steht auf der Höhe der Dachunterseite, hinten führt eine Schnur zum Stellholz, das durch ein Loch im Dach in die Kiste ragt und unten den Köder trägt. Die Rückwand ist ein Gitter. Masse: innen 20 mal 20 Zentimeter, Länge 80 bis 100 Zentimeter für den Marder, 50 Zentimeter für die Ratte. Darunter vergrössert der Auslöser: Die Kerbe im Stellholz hakt unter der Kante des Dachbretts, die Schnur zieht nach oben.',
+    svg: S(328,
+      '<g transform="translate(0 12)"><path d="M10 150L330 150" stroke="var(--muted)" stroke-width="1.5"/>'
       + '<path d="M86 96L255 96M269 96L292 96M68 147L292 147" stroke-width="4"/>'
       + '<path d="M290 100L290 144" stroke-width="2" stroke-dasharray="2 5"/><path d="M284 100L284 144" stroke-width="2" stroke-dasharray="2 5"/>'
-      + '<path d="M70 145L70 38M82 145L82 38" stroke="var(--muted)" stroke-width="2.5"/>'
+      + '<path d="M70 145L70 28M82 145L82 28" stroke="var(--muted)" stroke-width="2.5"/><rect x="66" y="23" width="8" height="6" rx="1" fill="var(--muted)" stroke="var(--muted)" stroke-width="1.5"/>'
       + '<rect x="73" y="98" width="6" height="47" rx="2" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 4"/>'
-      + '<rect x="73" y="42" width="6" height="53" rx="2" fill="var(--accent)" fill-opacity="0.55" stroke="var(--accent)" stroke-width="2"/>'
-      + '<path d="M170 94L170 52M164 45L170 52L176 45" stroke-width="3"/><path d="M56 31L266 66" stroke-width="3"/>'
-      + '<path d="M76 35L76 42M262 66L262 80" stroke-width="1.8"/>'
+      + '<rect x="73" y="28" width="6" height="68" rx="2" fill="var(--accent)" fill-opacity="0.55" stroke="var(--accent)" stroke-width="2"/>'
+      + '<path d="M170 94L170 44M163 35L170 44L177 35" stroke-width="3"/><path d="M75 20.8L266 55.4" stroke-width="3"/>'
+      + '<path d="M76 21L76 28M262 55L262 80" stroke-width="1.8"/>'
       + '<path d="M259 80L265 80L265 128L255 128L255 99L259 99Z" fill="currentColor" fill-opacity="0.3" stroke-width="1.8"/><circle cx="260" cy="134" r="5" fill="var(--g1)" stroke="none"/>'
       + A(52, 100, 52, 140, 'var(--accent)')
-      + T(30, 22, 'Falltür') + L(40, 26, 73, 48)
-      + T(118, 22, 'Hebel') + L(118, 26, 118, 39)
-      + T(214, 84, 'Stütze') + L(192, 80, 173, 74)
-      + T(274, 58, 'Schnur', 'start')
+      + T(28, 48, 'Falltür') + L(48, 50, 73, 56)
+      + T(130, 12, 'Hebel, schräg') + L(124, 16, 124, 28)
+      + T(162, 64, 'Stütze,', 'end') + T(162, 80, 'kistenhoch', 'end')
+      + T(272, 72, 'Schnur', 'start')
       + T(238, 116, 'Loch', 'end') + L(241, 110, 256, 99)
       + T(96, 128, 'innen 20 × 20 cm', 'start')
       + T(298, 126, 'Gitter', 'start')
@@ -59,13 +59,13 @@ export default [
       + T(8, 266, 'Dach', 'start')
       + T(150, 288, 'Kerbe hakt unter die Kante', 'start') + L(147, 284, 128, 271)
       + T(8, 302, 'Tier zieht', 'start')
-      + T(150, 306, 'rutscht ab: Tür fällt', 'start', 'var(--accent)', true)),
+      + T(150, 306, 'rutscht ab: Tür fällt', 'start', 'var(--accent)', true) + '</g>'),
   },
   {
     wo: 'jagd/fallenarten-nach-tier',
     nach: 'Kastenfalle bauen',
-    titel: 'Die Türführung. Links von vorn: Die vier Leisten sitzen innen an den Seitenwänden und ragen über die Kiste hinaus, die Tür hängt dazwischen. Rechts von oben, ohne Dach: Die Tür läuft im Spalt zwischen dem vorderen und dem hinteren Leistenpaar.',
-    alt: 'Zwei Zeichnungen. Links die Kastenfalle von vorn: ein Kasten aus Brettern, innen links und rechts je eine senkrechte Leiste, die vom Boden bis weit über das Dach reicht. Zwischen den Leisten hängt die hochgezogene Falltür an einer Schnur, gestrichelt ist ihre Lage, wenn sie gefallen ist. Rechts der Blick von oben auf das vordere Ende ohne Dach: An jeder Seitenwand sitzen innen zwei Leisten hintereinander, im Spalt dazwischen steckt die Tür quer über die ganze Breite. Das Dach beginnt erst hinter den hinteren Leisten.',
+    titel: 'Die Türführung. Links von vorn: Die vier Leisten sitzen innen an den Seitenwänden und ragen über die Kiste hinaus, die Tür hängt dazwischen, ein Querholz hält die vorderen Leisten oben zusammen. Rechts von oben, ohne Dach: Die Tür läuft im Spalt zwischen dem vorderen und dem hinteren Leistenpaar.',
+    alt: 'Zwei Zeichnungen. Links die Kastenfalle von vorn: ein Kasten aus Brettern, innen links und rechts je eine senkrechte Leiste, die vom Boden bis weit über das Dach reicht, oben verbindet ein Querholz die beiden. Zwischen den Leisten hängt die hochgezogene Falltür an einer Schnur, gestrichelt ist ihre Lage, wenn sie gefallen ist. Rechts der Blick von oben auf das vordere Ende ohne Dach: An jeder Seitenwand sitzen innen zwei Leisten hintereinander, im Spalt dazwischen steckt die Tür quer über die ganze Breite. Das Dach beginnt erst hinter den hinteren Leisten.',
     svg: S(232,
       T(86, 16, 'von vorn', 'middle', 'var(--muted)') + T(256, 16, 'von oben, ohne Dach', 'middle', 'var(--muted)')
       + '<path d="M10 196L164 196" stroke="var(--muted)" stroke-width="1.5"/>'
@@ -73,8 +73,8 @@ export default [
       + '<rect x="47" y="42" width="7" height="147" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/><rect x="118" y="42" width="7" height="147" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/>'
       + '<rect x="56" y="52" width="60" height="68" fill="var(--accent)" fill-opacity="0.45" stroke="var(--accent)" stroke-width="2"/>'
       + '<rect x="56" y="131" width="60" height="57" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 4"/>'
-      + '<path d="M86 52L86 28" stroke-width="1.8"/>' + A(86, 84, 86, 112, 'var(--accent)')
-      + T(92, 38, 'Schnur', 'start')
+      + '<path d="M86 52L86 28" stroke-width="1.8"/><rect x="43" y="37" width="86" height="7" rx="1" fill="var(--surface-2)" stroke-width="1.8"/>' + T(2, 62, 'Quer-', 'start') + T(2, 77, 'holz', 'start') + L(30, 53, 45, 44) + A(86, 84, 86, 112, 'var(--accent)')
+      + T(142, 32, 'Schnur', 'start') + L(139, 28, 88, 31)
       + T(142, 78, 'Tür', 'start') + L(140, 74, 114, 74)
       + T(4, 216, 'Leisten innen, links und rechts', 'start') + L(30, 204, 50, 180)
       + '<path d="M210 62L334 62M210 150L334 150" stroke-width="5"/>'
