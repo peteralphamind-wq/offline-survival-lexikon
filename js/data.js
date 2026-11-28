@@ -19,6 +19,7 @@ import seele from './inhalt/seele.js';
 import recht from './inhalt/recht.js';
 import kalender from './inhalt/kalender.js';
 import nachbarn from './inhalt/nachbarn.js';
+import energie from './inhalt/energie.js';
 import bilderHandwerk from './bilder/handwerk.js';
 import bilderPflanzen from './bilder/pflanzen.js';
 import bilderZeichen from './bilder/zeichen.js';
@@ -28,6 +29,7 @@ import bilderHof from './bilder/hof.js';
 import bilderVorrat from './bilder/vorrat.js';
 import bilderGesundheit from './bilder/gesundheit.js';
 import bilderMiteinander from './bilder/miteinander.js';
+import bilderEnergie from './bilder/energie.js';
 
 export function slug(text) {
   return text
@@ -41,7 +43,7 @@ export function slug(text) {
 export const GRUPPEN = [
   { id: 'g1', name: 'Zuerst überleben', text: 'Was dich die ersten Tage trägt' },
   { id: 'g2', name: 'Essen sichern', text: 'Anbauen, halten, haltbar machen' },
-  { id: 'g3', name: 'Draussen zurechtfinden', text: 'Werkzeug, Wege, Wetter' },
+  { id: 'g3', name: 'Draussen zurechtfinden', text: 'Werkzeug, Wege, Wetter, Energie' },
   { id: 'g4', name: 'Kopf und Gemeinschaft', text: 'Damit du nicht allein durchmusst' },
 ];
 
@@ -163,6 +165,15 @@ const roh = [
     name: 'Nachbarschaft', titel: 'Soziale Infrastruktur',
     themen: ['Vertrauen zu Nachbarn aufbauen', 'Austausch ohne Geheimnisverrat', 'Gegenseitige Hilfe organisieren', 'Wissen lokal weitergeben', 'Netzwerk ohne digitale Spuren'],
   },
+  {
+    id: 'energie', nr: '19', gruppe: 'g3', icon: 'energie',
+    name: 'Energie', titel: 'Energie selbst erzeugen',
+    hinweis: 'Strom gibt es nur noch, wenn du ihn selbst machst. Vieles geht aber auch ganz ohne: mit Wasser, Wind, Feuer und Muskelkraft.',
+    themen: [
+      'Strom verstehen: Volt, Ampere, Watt', 'Wasserrad bauen', 'Windrad bauen', 'Generator aus alten Motoren',
+      'Batterien laden und pflegen', 'Leitungen, Sicherungen und Sicherheit', 'Kraft ohne Strom: Mühle, Säge, Pumpe', 'Licht ohne Steckdose',
+    ],
+  },
 ];
 
 export const KATEGORIEN = roh.map((k) => ({
@@ -174,14 +185,14 @@ export const KATEGORIEN = roh.map((k) => ({
 }));
 
 // Die Artikel liegen pro Kapitel in js/inhalt/<kapitel-id>.js. Aufbau siehe INHALT.md.
-const INHALT = { wasser, anbau, tiere, tierprodukte, vorrat, feuer, jagd: { ...jagd, ...wild }, unterschlupf, medizin, werkzeug, orientierung, psyche, signale, wetter, seele, recht, kalender, nachbarn };
+const INHALT = { wasser, anbau, tiere, tierprodukte, vorrat, feuer, jagd: { ...jagd, ...wild }, unterschlupf, medizin, werkzeug, orientierung, psyche, signale, wetter, seele, recht, kalender, nachbarn, energie };
 export const ARTIKEL = {};
 for (const [kat, artikel] of Object.entries(INHALT)) {
   for (const [slug, a] of Object.entries(artikel)) ARTIKEL[`${kat}/${slug}`] = a;
 }
 
 // Zeichnungen: Liste aus { wo: 'kapitel/slug', nach: 'Abschnittstitel', titel, alt, svg }. Aufbau siehe BILDER.md.
-export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander];
+export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander, ...bilderEnergie];
 
 // Schnellzugriff für den Ernstfall: [Kategorie-ID, Thema, Beschriftung]
 export const NOTFALL = [

@@ -280,14 +280,9 @@ function notfall() {
   return `
   <div class="kopf oben">
     <h1>Notfall</h1>
-    <p class="sub">Erst durchatmen. Dann einen Schritt nach dem anderen.</p>
+    <p class="sub">Erst durchatmen. Dann einen Schritt nach dem anderen. Niemand kommt, aber du kannst mehr, als du denkst.</p>
   </div>
-  <h2 class="label">Wenn du Netz hast: anrufen</h2>
-  <div class="notrufe">
-    ${NOTRUF.map((n) => `<a href="tel:${n.nr}" aria-label="${n.name} anrufen, ${n.nr}">${icon('telefon')}<b>${n.nr}</b><small>${n.name}</small></a>`).join('')}
-  </div>
-  <p class="notrufhinweis">112 geht mit jeder eingelegten SIM-Karte über jedes verfügbare Netz, auch mit ausländischer Karte oder Prepaid ohne Guthaben. Ohne SIM-Karte kommt der Notruf in der Schweiz nicht sicher durch: Verlass dich nicht darauf. Sag zuerst, wo du bist, dann was passiert ist.</p>
-  <h2 class="label">Ohne Netz: selber handeln</h2>
+  <h2 class="label">Du bist die Hilfe: das Wichtigste zuerst</h2>
   <ul class="liste">
     ${NOTFALL.map((n, i) => {
       const e = themaVon(`${n.kat}/${n.slug}`);
@@ -297,7 +292,12 @@ function notfall() {
         ${icon('weiter', 'pfeil')}
       </a></li>`;
     }).join('')}
-  </ul>`;
+  </ul>
+  <h2 class="label">Falls es noch einen Rettungsdienst gibt</h2>
+  <div class="notrufe">
+    ${NOTRUF.map((n) => `<a href="tel:${n.nr}" aria-label="${n.name} anrufen, ${n.nr}">${icon('telefon')}<b>${n.nr}</b><small>${n.name}</small></a>`).join('')}
+  </div>
+    <p class="notrufhinweis">Nur mit SIM-Karte und Empfang. In der Zeit, für die dieses Lexikon gedacht ist, antwortet dort niemand mehr: Dann zählt, was du und deine Leute selbst können.</p>`;
 }
 
 function wahl(name, optionen) {

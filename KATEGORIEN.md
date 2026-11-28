@@ -166,7 +166,19 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Wissen lokal weitergeben
 - Netzwerk ohne digitale Spuren
 
+## 19 — Energie selbst erzeugen (ERGÄNZUNG)
+- Strom verstehen: Volt, Ampere, Watt
+- Wasserrad bauen
+- Windrad bauen
+- Generator aus alten Motoren
+- Batterien laden und pflegen
+- Leitungen, Sicherungen und Sicherheit
+- Kraft ohne Strom: Mühle, Säge, Pumpe
+- Licht ohne Steckdose
+
 ---
+
+**Grundannahme:** Das Lexikon ist für eine Zeit ohne Technik geschrieben. Kein Rettungsdienst, kein Netz, kein Laden, kein Strom aus der Steckdose. Was man braucht, macht man selbst.
 
 **Designprinzipien:**
 - Komplett offline, keine Internetverbindung nötig
