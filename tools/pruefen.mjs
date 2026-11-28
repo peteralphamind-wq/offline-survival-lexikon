@@ -1,6 +1,6 @@
 // Prüft die Artikeldateien. Aufruf: node tools/pruefen.mjs [kapitel-id ...]
 // Ohne Angabe werden alle Kapitel geprüft. Endet mit Fehlercode, wenn etwas nicht stimmt.
-import { KATEGORIEN, ARTIKEL } from '../js/data.js';
+import { KATEGORIEN, ARTIKEL, BILDER } from '../js/data.js';
 
 const nur = process.argv.slice(2);
 const FELDER = ['kurz', 'brauchst', 'schritte', 'abschnitte', 'achtung', 'tipp'];
@@ -47,5 +47,26 @@ for (const kat of KATEGORIEN) {
   }
   console.log(`${kat.id.padEnd(13)} ${da.length}/${slugs.length} Artikel${fehlen.length ? '  – fehlt: ' + fehlen.join(', ') : ''}`);
 }
+// Zeichnungen
+const ERLAUBTE_FARBEN = /^(none|currentColor|var\(--(text|muted|accent|danger|g1|g2|g3|g4|surface|surface-2|bg|line)\))$/;
+let lose = 0;
+BILDER.forEach((b, i) => {
+  const w = `bild ${i + 1} (${b.wo || '?'} – ${b.titel || '?'})`;
+  if (nur.length && !nur.includes('bilder') && !nur.includes((b.wo || '').split('/')[0])) return;
+  for (const f of Object.keys(b)) if (!['wo', 'nach', 'titel', 'alt', 'svg'].includes(f)) melde(w, `unbekanntes Feld «${f}»`);
+  if (!ARTIKEL[b.wo]) { melde(w, 'wo zeigt auf keinen Artikel (kapitel-id/slug)'); return; }
+  for (const f of ['titel', 'alt', 'svg']) if (!istText(b[f])) melde(w, `${f} fehlt`);
+  if (!istText(b.svg)) return;
+  if (/ß/.test(b.titel + b.alt + b.svg)) melde(w, 'enthält ß');
+  if (!/^<svg [^>]*viewBox="0 0 \d+ \d+"/.test(b.svg) || !b.svg.trim().endsWith('</svg>')) melde(w, 'svg muss mit <svg viewBox="0 0 B H" ...> beginnen und mit </svg> enden');
+  if (/<script|<image|<foreignObject|href=|style=|<style|\son\w+=/i.test(b.svg)) melde(w, 'svg darf kein script, image, foreignObject, href, style oder on…-Attribut enthalten');
+  for (const m of b.svg.matchAll(/\b(?:fill|stroke)="([^"]*)"/g)) if (!ERLAUBTE_FARBEN.test(m[1])) melde(w, `Farbe «${m[1]}» nicht erlaubt (nur none, currentColor oder var(--…) laut BILDER.md)`);
+  for (const m of b.svg.matchAll(/font-size="([\d.]+)"/g)) if (+m[1] < 12) melde(w, `Schrift ${m[1]} zu klein (mindestens 12)`);
+  if (b.svg.length > 12000) melde(w, `svg zu gross (${b.svg.length} Zeichen, höchstens 12000)`);
+  const a = ARTIKEL[b.wo];
+  const titel = [...(a.abschnitte || []).map((x) => x.titel), ...(a.schritte ? ['Schritt für Schritt'] : [])];
+  if (!b.nach || !titel.includes(b.nach)) { lose++; console.log(`HINWEIS ${w}: «nach» passt zu keinem Abschnitt, Bild landet am Artikelende. Titel dort: ${titel.join(' | ')}`); }
+});
+console.log(`zeichnungen   ${BILDER.length} Stück${lose ? `, ${lose} ohne passenden Abschnitt` : ''}`);
 console.log(fehler ? `\n${fehler} Fehler` : '\nAlles in Ordnung');
 process.exit(fehler ? 1 : 0);

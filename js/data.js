@@ -18,6 +18,9 @@ import seele from './inhalt/seele.js';
 import recht from './inhalt/recht.js';
 import kalender from './inhalt/kalender.js';
 import nachbarn from './inhalt/nachbarn.js';
+import bilderHandwerk from './bilder/handwerk.js';
+import bilderPflanzen from './bilder/pflanzen.js';
+import bilderZeichen from './bilder/zeichen.js';
 
 export function slug(text) {
   return text
@@ -168,6 +171,9 @@ export const ARTIKEL = {};
 for (const [kat, artikel] of Object.entries(INHALT)) {
   for (const [slug, a] of Object.entries(artikel)) ARTIKEL[`${kat}/${slug}`] = a;
 }
+
+// Zeichnungen: Liste aus { wo: 'kapitel/slug', nach: 'Abschnittstitel', titel, alt, svg }. Aufbau siehe BILDER.md.
+export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen];
 
 // Schnellzugriff für den Ernstfall: [Kategorie-ID, Thema, Beschriftung]
 export const NOTFALL = [

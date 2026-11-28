@@ -1,4 +1,4 @@
-import { GRUPPEN, KATEGORIEN, ARTIKEL, NOTFALL, NOTRUF } from './data.js';
+import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL, NOTRUF } from './data.js';
 import { icon } from './icons.js';
 
 const view = document.getElementById('view');
@@ -145,12 +145,15 @@ function tabelle(t) {
     <tbody>${t.zeilen.map((r) => `<tr>${r.map((z, i) => `<td data-kopf="${esc(t.kopf[i] || '')}">${esc(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
-function abschnitt(ab) {
+const bild = (b) => `<figure class="bild">${b.svg.replace('<svg ', `<svg role="img" aria-label="${esc(b.alt)}" `)}<figcaption>${esc(b.titel)}</figcaption></figure>`;
+
+function abschnitt(ab, bilder = []) {
   let h = `<h2 class="titel">${esc(ab.titel)}</h2>`;
   if (ab.text) h += `<p class="text">${esc(ab.text)}</p>`;
   if (ab.punkte) h += punkte(ab.punkte);
   if (ab.schritte) h += schritte(ab.schritte);
   if (ab.tabelle) h += tabelle(ab.tabelle);
+  for (const b of bilder) h += bild(b);
   return h;
 }
 
@@ -169,7 +172,13 @@ function artikel(kat, thema) {
     inhalt += `<p class="kurz">${esc(a.kurz)}</p>`;
     if (a.brauchst) inhalt += `<h2 class="label">Das brauchst du</h2><ul class="chips">${a.brauchst.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
     if (a.schritte) inhalt += `<h2 class="titel">Schritt für Schritt</h2>${schritte(a.schritte)}`;
-    for (const ab of a.abschnitte || []) inhalt += abschnitt(ab);
+    // Zeichnungen stehen beim Abschnitt mit passendem Titel, «Schritt für Schritt» bei den Schritten, alle übrigen am Schluss.
+    const bilder = BILDER.filter((b) => b.wo === key);
+    const titel = (a.abschnitte || []).map((ab) => ab.titel);
+    if (a.schritte) inhalt += bilder.filter((b) => b.nach === 'Schritt für Schritt').map(bild).join('');
+    for (const ab of a.abschnitte || []) inhalt += abschnitt(ab, bilder.filter((b) => b.nach === ab.titel));
+    const rest = bilder.filter((b) => !titel.includes(b.nach) && !(a.schritte && b.nach === 'Schritt für Schritt'));
+    if (rest.length) inhalt += `<h2 class="titel">Zeichnungen</h2>${rest.map(bild).join('')}`;
     if (a.achtung) inhalt += `<aside class="hinweis achtung"><h2>${icon('notfall')}Achtung</h2><ul>${a.achtung.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></aside>`;
     if (a.tipp) inhalt += `<aside class="hinweis tipp"><h2>${icon('lampe')}Tipp</h2><p>${esc(a.tipp)}</p></aside>`;
   } else {
@@ -384,6 +393,11 @@ function route() {
     html = notfall(); tab = '#/notfall'; titel = 'Notfall';
   } else if (pfad === '/einstellungen') {
     html = einstellungen(); titel = 'Einstellungen';
+  } else if (pfad === '/bilder') {
+    // Übersicht aller Zeichnungen zum Durchsehen; in der App nicht verlinkt.
+    html = `${leiste('#/', 'Lexikon')}<div class="kopf"><h1>Zeichnungen</h1><p class="sub">${BILDER.length} Stück</p></div>` +
+      BILDER.map((b) => `<p class="notrufhinweis"><a href="#/k/${b.wo}">${esc(b.wo)}</a>${b.nach ? ' › ' + esc(b.nach) : ''}</p>${bild(b)}`).join('');
+    titel = 'Zeichnungen';
   } else {
     html = nichtGefunden();
   }
