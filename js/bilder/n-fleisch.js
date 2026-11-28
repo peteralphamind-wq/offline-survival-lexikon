@@ -256,4 +256,25 @@ export default [
       + li('M16 136L324 136', { c: 'var(--line)', sw: 1 })
       + t(60, 160, 'Lab einrühren', { b: 1 }) + t(170, 160, 'Bruch, Quark', { b: 1 }) + t(280, 160, 'Joghurt', { b: 1 })),
   },
+  // ==R2-HOF-START==
+  {
+    wo: 'tierprodukte/kaese-und-joghurt',
+    nach: 'Lab selber gewinnen',
+    titel: 'Die vier Mägen beim Milchlamm oder Gitzi: Der Labmagen ist der letzte und der grösste, voll geronnener Milch. Am Eingang und am Ausgang abschneiden. Schema.',
+    alt: 'Kette von links nach rechts: Speiseröhre, drei kleine Vormägen (1 Pansen, 2 Netzmagen, 3 Blättermagen), dann der grosse, längliche Labmagen (4), gefüllt mit geronnener Milch, danach der dünne Darm. Zwei gestrichelte Linien vor und nach dem Labmagen zeigen, wo abgeschnitten wird',
+    svg: svg(212,
+      t(170, 18, 'Milchlamm oder Gitzi, 2 bis 4 Wochen alt', { m: 1 })
+      + li('M8 62L40 84', { sw: 4 }) + t(8, 52, 'Speiseröhre', { a: 'start', f: 12, m: 1 })
+      + '<ellipse cx="60" cy="100" rx="24" ry="20" fill="currentColor" fill-opacity="0.08"/>' + t(60, 105, '1', { b: 1 })
+      + '<ellipse cx="98" cy="84" rx="12" ry="11" fill="currentColor" fill-opacity="0.08"/>' + t(98, 89, '2', { b: 1 })
+      + '<ellipse cx="126" cy="102" rx="14" ry="13" fill="currentColor" fill-opacity="0.08"/>' + t(126, 107, '3', { b: 1 })
+      + `<ellipse cx="204" cy="104" rx="56" ry="30" fill="${A}" fill-opacity="0.3" stroke="${A}"/>` + t(204, 100, '4 Labmagen', { b: 1 }) + t(204, 116, 'geronnene Milch', { f: 12 })
+      + li('M260 104Q270 88 280 104T300 104T320 104L334 96', { sw: 3 }) + t(300, 132, 'Darm', { f: 12, m: 1 })
+      + li('M144 70L144 138M262 74L262 134', { c: D, sw: 2.5, d: '6 5' })
+      + t(203, 50, 'hier abschneiden') + pf(160, 54, 147, 68, D) + pf(246, 54, 259, 72, D)
+      + t(12, 164, '1 Pansen, 2 Netzmagen, 3 Blättermagen: noch klein', { a: 'start', f: 12 })
+      + t(12, 182, '4 Labmagen: der grösste, direkt vor dem Darm', { a: 'start', b: 1 })
+      + t(12, 202, 'Beim erwachsenen Tier ist der Pansen der grösste.', { a: 'start', f: 12, m: 1 })),
+  },
+  // ==R2-HOF-ENDE==
 ];

@@ -314,4 +314,101 @@ export default [
       + t(280, 182, 'Reste schmelzen,', { f: 12 }) + t(280, 198, 'erkalten lassen', { f: 12 })
       + li('M114 50L114 200M224 50L224 200', { c: 'var(--line)', sw: 1 })),
   },
+  // ==R2-HOF-START==
+  // ------------------------------------------------------------------ Nachtrag Runde 2
+  {
+    wo: 'tiere/heu-machen',
+    nach: 'Wetzen und Dengeln',
+    titel: 'Wetzen: Die Sense steht, die Hand hält das Blatt am Rücken, der nasse Stein fährt fast flach vom breiten Ende zur Spitze. Dengeln: Die Schneide liegt auf dem Eisen, der Hammer klopft einen schmalen Streifen dünn.',
+    alt: 'Links Wetzen: Die Sense steht mit dem Stielende am Boden, das Blatt waagrecht auf Brusthöhe. Eine Hand hält das Blatt oben am Rücken, der Wetzstein liegt fast flach an der Schneide, ein Pfeil zeigt vom breiten Ende zur Spitze. Rechts Dengeln: Das Blatt liegt flach, die Schneide auf einem kleinen Eisen, ein Hammer schlägt auf einen schmalen, hervorgehobenen Streifen entlang der Schneide',
+    svg: svg(252,
+      t(86, 18, 'Wetzen', { b: 1 }) + t(256, 18, 'Dengeln', { b: 1 })
+      + li('M170 28L170 214', { c: 'var(--line)', sw: 1 })
+      // Wetzen: Stiel steht, Blatt waagrecht
+      + li('M8 214L160 214', { c: M, sw: 1.5 })
+      + li('M24 214L22 100', { sw: 4 })
+      + li('M22 96Q84 66 158 88Q92 108 22 122Z', { sw: 1.5, f: 'currentColor', fo: 0.1 })
+      + li('M22 96Q84 66 158 88', { sw: 4.5 })
+      + el(52, 80, 15, 9, { r: -22, f: 'var(--surface)' }) + li('M42 78L40 90M49 75L47 88M56 73L55 85', { sw: 1.5 })
+      + pf(60, 48, 54, 68) + t(14, 42, 'Hand hinter dem Rücken', { a: 'start', f: 12 })
+      + `<rect x="78" y="97" width="48" height="11" rx="4" transform="rotate(-13 102 102)" fill="${A}" fill-opacity="0.6" stroke="${A}" stroke-width="2"/>`
+      + pf(70, 136, 138, 114, A)
+      + t(128, 140, 'Stein', { a: 'start', f: 12 })
+      + t(22, 138, 'breites', { a: 'start', f: 12, m: 1 }) + t(22, 152, 'Ende', { a: 'start', f: 12, m: 1 }) + t(160, 78, 'Spitze', { a: 'end', f: 12, m: 1 })
+      + t(96, 176, 'Stein nass, fast flach,') + t(96, 192, 'beide Seiten im Wechsel')
+      // Dengeln: Blatt liegt, Schneide auf dem Eisen
+      + re(238, 88, 30, 26, { fo: 0.4, rx: 2 })
+      + li('M184 72Q250 44 332 66Q256 90 184 104Z', { sw: 1.5, f: 'currentColor', fo: 0.1 })
+      + li('M184 72Q250 44 332 66', { sw: 4.5 })
+      + li('M184 104Q256 90 332 66', { c: A, sw: 5 })
+      + `<rect x="244" y="100" width="18" height="30" rx="2" transform="rotate(8 253 115)" fill="var(--surface)" stroke="currentColor" stroke-width="2.5"/>`
+      + li('M255 124L318 146', { sw: 4 })
+      + li('M236 98L230 92M270 96L276 90', { c: M, sw: 1.5 })
+      + t(184, 60, 'Rücken', { a: 'start', f: 12, m: 1 })
+      + pf(206, 136, 222, 104, A) + t(180, 150, 'Streifen so breit', { a: 'start', f: 12 }) + t(180, 164, 'wie ein Strohhalm', { a: 'start', f: 12 })
+      + t(256, 186, 'leichte Schläge, dicht') + t(256, 202, 'an dicht, dann wetzen')
+      + t(170, 240, 'Beim Wetzen alle Finger hinter dem Blattrücken.', { b: 1 })),
+  },
+  {
+    wo: 'tiere/ziegen',
+    nach: 'Zaun bauen und flicken',
+    titel: 'Zaun für Ziegen und Schafe: Pfähle knietief und alle zwei bis drei Schritte, der Eckpfahl mit Strebe, die Drähte oder Stangen unten eng. Ohne Draht: Ruten um enger gesetzte Pfähle flechten.',
+    alt: 'Oben ein Zaun von der Seite: drei Pfähle stecken 60 cm tief im Boden, Abstand zwei bis drei Schritte. Der Eckpfahl links ist mit einer schrägen Strebe gegen einen Stein abgestützt. Sieben Drähte, unten eng und oben weiter, bis 1,2 Meter Höhe. Unten ein Flechtzaun von oben gesehen: Ruten laufen abwechselnd vor und hinter den Pfählen durch',
+    svg: svg(300,
+      // Boden
+      re(8, 150, 324, 50, { c: M, fo: 0.1, sw: 0, rx: 0 }) + li('M8 150L332 150', { c: M, sw: 1.5 })
+      // Drähte: 10, 22, 35, 57, 80, 102, 120 cm (0.75 px pro cm)
+      + li([142.5, 133.5, 124, 107, 90, 73.5, 60].map((y) => `M40 ${y}L300 ${y}`).join(''), { c: A, sw: 1.8 })
+      // Pfähle über und unter dem Boden
+      + li('M40 150L40 52', { sw: 7 }) + li('M132 150L132 56M224 150L224 56', { sw: 5 })
+      + li('M40 150L40 198', { sw: 7, c: M }) + li('M132 150L132 195M224 150L224 195', { sw: 5, c: M })
+      // Strebe und Stein
+      + li('M44 86L92 148', { sw: 5 }) + el(100, 147, 9, 6, { f: 'currentColor', fo: 0.3 })
+      + t(12, 26, 'Eckpfahl: dick, 80 cm tief,', { a: 'start' }) + t(12, 42, 'mit Strebe', { a: 'start' })
+      + mass(132, 212, 224, 212) + t(178, 228, '2 bis 3 Schritte')
+      + mass(246, 152, 246, 194) + t(254, 170, '60 cm tief,', { a: 'start', f: 12 }) + t(254, 184, 'bis zum Knie', { a: 'start', f: 12 })
+      + mass(312, 60, 312, 148) + t(330, 40, '1,2 m', { a: 'end' }) + t(330, 54, 'Ziegen', { a: 'end', f: 12, m: 1 })
+      + t(236, 138, 'unten eng', { a: 'start', f: 12 }) + t(236, 86, 'oben weiter', { a: 'start', f: 12 })
+      // Flechtzaun von oben
+      + t(12, 252, 'Flechtzaun von oben: Hasel- oder Weidenruten', { a: 'start', f: 12 }) + t(12, 267, 'abwechselnd vor und hinter den Pfählen', { a: 'start', f: 12 })
+      + li('M14 286Q39 274 64 286T114 286T164 286T214 286T264 286T314 286', { c: G2, sw: 3 })
+      + li('M14 286Q39 298 64 286T114 286T164 286T214 286T264 286T314 286', { c: A, sw: 3 })
+      + [39, 89, 139, 189, 239, 289].map((x) => punkt(x, 286, 5)).join('')),
+  },
+  {
+    wo: 'tiere/bienen',
+    nach: 'Ein Volk übernehmen und erstmals öffnen',
+    titel: 'Wabe lesen: oben und am Rand Honig, darunter ein Band Pollen, in der Mitte die Brut. Bucklige Deckel am Rand sind Drohnenbrut, ein hängender Zapfen ist eine Schwarmzelle. Schema.',
+    alt: 'Eine Wabe im Rahmen. Oben und an den Seiten ein Bogen Honig, darunter ein schmaler Bogen Pollen, in der Mitte eine grosse Fläche Brut mit einzelnen offenen Zellen. Unten rechts ein Fleck mit grösseren, buckligen Zellen: Drohnenbrut. Am unteren Rand hängt ein Zapfen nach unten: Schwarmzelle. Darunter eine Legende mit den Merkmalen der Deckel',
+    svg: svg(296,
+      // Honig, Pollen, Brut als Bögen
+      li('M24 34L216 34L216 176L24 176Z', { c: G1, sw: 0, f: G1, fo: 0.4 })
+      + li('M36 176L36 138Q36 62 120 62Q204 62 204 138L204 176Z', { c: 'var(--g4)', sw: 0, f: 'var(--bg)' })
+      + li('M36 176L36 138Q36 62 120 62Q204 62 204 138L204 176Z', { c: 'var(--g4)', sw: 0, f: 'var(--g4)', fo: 0.45 })
+      + li('M52 176L52 144Q52 82 120 82Q188 82 188 144L188 176Z', { sw: 0, f: 'var(--bg)' })
+      + li('M52 176L52 144Q52 82 120 82Q188 82 188 144L188 176Z', { sw: 1.5, c: M, f: 'currentColor', fo: 0.16 })
+      // offene Brutzellen
+      + [[96, 104], [130, 98], [112, 126], [150, 122], [78, 136], [134, 150], [98, 158], [70, 164]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="3.5" fill="var(--bg)" stroke="${M}" stroke-width="1.2"/>`).join('')
+      // Drohnenbrut
+      + li('M160 176L160 158Q174 146 188 156L188 176Z', { sw: 0, f: 'var(--bg)' })
+      + li('M160 176L160 158Q174 146 188 156L188 176Z', { c: G3, sw: 1.5, f: G3, fo: 0.4 })
+      + [[168, 162], [179, 160], [173, 170], [184, 169]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="none" stroke="${G3}" stroke-width="1.5"/>`).join('')
+      // Schwarmzelle
+      + li('M100 176Q97 198 106 201Q115 198 112 176Z', { c: D, sw: 2, f: D, fo: 0.45 })
+      // Rahmen
+      + li('M8 30L232 30', { sw: 6 }) + li('M22 32L22 208L218 208L218 32', { sw: 3 })
+      // Beschriftung
+      + pf(240, 46, 214, 46) + t(246, 50, 'Honig', { a: 'start', b: 1 })
+      + pf(240, 76, 190, 76) + t(246, 80, 'Pollen', { a: 'start', b: 1 })
+      + pf(240, 116, 180, 116) + t(246, 120, 'Brut', { a: 'start', b: 1 })
+      + pf(240, 162, 192, 164) + t(246, 160, 'Drohnen-', { a: 'start', b: 1 }) + t(246, 175, 'brut', { a: 'start', b: 1 })
+      + pf(240, 196, 116, 194, D) + t(246, 196, 'Schwarm-', { a: 'start', b: 1 }) + t(246, 211, 'zelle', { a: 'start', b: 1 })
+      + t(120, 22, 'Wabe aus der Mitte des Volks', { m: 1, f: 12 })
+      // Legende
+      + t(12, 232, 'Honig: Deckel flach, hell, wächsern', { a: 'start', f: 12 })
+      + t(12, 248, 'Pollen: offene Zellen, matt gelb bis braun', { a: 'start', f: 12 })
+      + t(12, 264, 'Brut: Deckel bräunlich, matt, leicht gewölbt', { a: 'start', f: 12 })
+      + t(12, 280, 'Schwarmzelle: hängender Zapfen, erdnussgross', { a: 'start', f: 12 })),
+  },
+  // ==R2-HOF-ENDE==
 ];
