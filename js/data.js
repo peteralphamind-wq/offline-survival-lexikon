@@ -245,3 +245,10 @@ export const ERSTE_STUNDEN = [
   ['orientierung', 'Lawinen, Eis und Wasser', null, 'Lawine oder ins Eis eingebrochen', 'Verschüttete sofort suchen und graben. Eis: flach hinlegen, zum Ufer robben.'],
 ].map(notfallEintrag);
 
+export const TIER_IN_NOT = [
+  ['tiere', 'Geburt und Klauenpflege', 'Wann und wie du eingreifst', 'Geburt stockt', 'Erst warten und schauen, dann mit sauberer, eingefetteter Hand nachfühlen.'],
+  ['tiere', 'Geburt und Klauenpflege', 'Unterkühlt oder verwaist', 'Lamm oder Gitzi kalt und schlaff', 'Trocken reiben, wärmen, dann erste Milch geben.'],
+  ['tiere', 'Rinder', 'Kranke Rinder erkennen', 'Linke Flanke prall wie eine Trommel', 'Tier auf die Beine, vorn höher stellen, bewegen. Es eilt.'],
+  ['tiere', 'Schafe', 'Maden, Durchfall, Wunden: was du tust', 'Maden, Durchfall oder Wunde', 'Wolle wegschneiden, auswaschen, Tier absondern.'],
+  ['tierprodukte', 'Schaf, Ziege und Schwein schlachten', 'Ein Tier erlösen', 'Ein Tier erlösen', 'Wenn es nicht mehr aufsteht und leidet: ruhig, schnell, sicher.'],
+].map(notfallEintrag);

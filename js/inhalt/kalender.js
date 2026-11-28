@@ -256,7 +256,7 @@ export default {
         "Dach, Fenster und Türen auf Löcher und Zugluft prüfen. Ritzen stopfen, solange es trocken ist.",
         "Wasserleitungen und Schläuche im Freien vor dem ersten Frost leeren, Fässer nur zu drei Vierteln füllen: Eis sprengt Rohre und Behälter.",
         "Einen Wasservorrat im frostfreien Raum anlegen und klären, wo du Wasser holst, wenn der Brunnen einfriert.",
-        "Heu und Stroh trocken unter Dach bringen. Zähl die Tiere und rechne das Futter bis zum Weidegang im Mai. Was das Futter nicht trägt, wird im Herbst geschlachtet.",
+        "Heu und Stroh trocken unter Dach bringen. Zähl die Tiere und rechne das Futter bis zum Weidegang im Mai. Was das Futter nicht trägt, wird im Herbst geschlachtet. Bist du erst im Herbst angekommen und hast kein Heu: siehe «Heu machen», Abschnitt «Spät dran: Heu im Herbst».",
         "Stall abdichten, aber nicht luftdicht: Tiere ertragen Kälte besser als feuchte, stickige Luft.",
         "Warme Kleider, Schuhe, Decken und Lichtquellen durchsehen und flicken. Schaufel, Schlitten und ein Seil griffbereit stellen.",
         "Wege zu Holz, Wasser, Stall und Nachbarn mit Stangen markieren, bevor Schnee liegt.",

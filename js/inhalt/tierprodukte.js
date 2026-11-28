@@ -175,7 +175,7 @@ export default {
       { titel: 'Schaf, Ziege, Schwein, Rind', text: 'Grössere Tiere folgen demselben Grundsatz, brauchen aber einen schweren Schlag an einer genau bestimmten Stelle, eine Aufhängung und mehr Hände. Der ganze Ablauf mit Schlagstelle, Halsschnitt, Aufhängen, Abziehen, Ausweiden und Brühen steht in «Schaf, Ziege und Schwein schlachten». Dort steht auch, wie du ein krankes oder verletztes Tier erlöst. Schaf und Ziege schafft ihr zu zweit, das Schwein zu dritt, ans Rind geht ihr nicht ohne Geübte. Üb an Huhn und Kaninchen, bevor du dich an ein Schaf wagst.' },
       { titel: 'Kühlen und prüfen', punkte: [
         'Fleisch sofort in den Schatten und so schnell wie möglich auf höchstens 7 Grad bringen, Geflügel und Kaninchen auf höchstens 4 Grad, Innereien auf höchstens 3 Grad. Hängend und mit Luft rundherum kühlt es am besten.',
-        'Ohne Thermometer: Unter 7 Grad siehst du deinen Atem, und Butter oder Talg sind steinhart. Bei 3 bis 4 Grad gefriert das Wasser im Eimer über Nacht gerade noch nicht oder bekommt nur einen dünnen Eisrand. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
+        'Ohne Thermometer: Unter 7 Grad sind Butter oder Talg steinhart, und draussen lag am Morgen Reif oder Eis. Der sichtbare Atem beweist nichts. Bei 3 bis 4 Grad gefriert das Wasser im Eimer über Nacht gerade noch nicht oder bekommt nur einen dünnen Eisrand. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
         'Ohne Kühlung nur bei kaltem Wetter schlachten (Spätherbst, Winter) oder das Fleisch am gleichen Tag verarbeiten, siehe «Lagern ohne Strom».',
         'Geflügel und Kaninchen einen Tag kühl ruhen lassen, dann sind sie zarter.',
         'Nicht essen: Tiere, die krank waren, abgemagert sind oder tot gefunden wurden. Ebenso bei Eiter, Geschwüren, üblem Geruch, gelb verfärbtem Fett oder Fleisch oder stark vergrösserten Organen.',
@@ -266,7 +266,7 @@ export default {
       { titel: 'Spalten und Auskühlen', punkte: [
         'Schaf und Ziege kühlen auch ungespalten aus. Wichtig ist, dass Luft hineinkommt: Bauch und Brustkorb mit einem sauberen Holzstäbchen aufspreizen.',
         'Hängen lassen an einem schattigen, luftigen Ort, in ein sauberes, dünnes Tuch gehüllt gegen Fliegen, ausser Reichweite von Katzen, Hunden und Füchsen. Nicht in die Sonne, nicht in den geheizten Raum.',
-        'Kalt genug ist es unter etwa 7 Grad: Du siehst deinen Atem, und Butter oder Talg bleiben steinhart. Nach einer kalten Nacht fühlt sich das Fleisch bis an den Knochen kalt und fest an. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
+        'Kalt genug ist es unter etwa 7 Grad: Butter oder Talg bleiben steinhart, und draussen lag am Morgen Reif oder Eis (der sichtbare Atem beweist nichts). Nach einer kalten Nacht fühlt sich das Fleisch bis an den Knochen kalt und fest an. Mehr Proben: «Temperatur schätzen ohne Thermometer».',
         'Spalten nach dem Auskühlen, wenn die Hälften einzeln getragen oder gelagert werden: von der Schwanzseite her mit Säge oder Beil genau der Mitte der Wirbelsäule entlang. Das Rückenmark (der weisse Strang im Wirbelkanal) herausnehmen und wegwerfen.',
         'In der Kälte zwei bis vier Tage hängen lassen macht das Fleisch zarter. Ist es wärmer, am nächsten Tag zerlegen und verarbeiten: «Zerlegung und Fleischteile», «Wurst und Pökeln», «Trockenfleisch und Biltong».',
       ] },
@@ -367,7 +367,7 @@ export default {
         'Brustfleisch links und rechts dem Brustbein entlang vom Knochen lösen.',
         'Gerippe, Hals und Flügelspitzen für die Suppe aufheben.',
       ] },
-      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch: Lass gross, was du nicht heute brauchst. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad). Ohne Thermometer heisst das: Du siehst deinen Atem, und Butter oder Talg bleiben steinhart. Ist es wärmer, muss das Fleisch im Sommer am selben Tag verarbeitet sein, sonst in höchstens ein bis zwei Tagen. Hackfleisch und Innereien immer am selben Tag. Mehr Proben: «Temperatur schätzen ohne Thermometer».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
+      { titel: 'Lagern ohne Strom', text: 'Je kleiner geschnitten, desto schneller verdirbt Fleisch: Lass gross, was du nicht heute brauchst. Die Zeiten gelten bei höchstens 7 Grad (Geflügel und Kaninchen 4 Grad). Ohne Thermometer heisst das: Butter oder Talg bleiben steinhart, und draussen lag am Morgen Reif oder Eis. Ist es wärmer, muss das Fleisch im Sommer am selben Tag verarbeitet sein, sonst in höchstens ein bis zwei Tagen. Hackfleisch und Innereien immer am selben Tag. Mehr Proben: «Temperatur schätzen ohne Thermometer».', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Grosse Stücke am Knochen', 'frei hängend, luftig, Fliegennetz oder Tuch darum', '3 bis 5 Tage'],
         ['Kleine Stücke, Geschnetzeltes', 'flach in einer Schüssel, zugedeckt, kalt', '1 bis 2 Tage'],
         ['Hackfleisch, Wurstmasse', 'nicht lagern, gleich verarbeiten und durchgaren', 'am selben Tag'],
@@ -410,7 +410,7 @@ export default {
       { titel: 'Speck und Schinken trocken pökeln', schritte: [
         'Frisches, gut gekühltes Fleisch nehmen. Stücke wiegen und das Salz abmessen: 40 g pro Kilo ist ein guter Mittelwert, das sind gut zweieinhalb gestrichene Esslöffel. Gewürze nach Lust dazu (Pfeffer, Wacholder, Lorbeer, Knoblauch).',
         'Fleisch rundum kräftig einreiben, besonders an Knochen und in Taschen.',
-        'Eng in ein Gefäss schichten, Schwarte nach unten, zudecken und kühl stellen (2 bis 5 Grad, höchstens 7). Das ist die Kälte eines ungeheizten Raums im Winter: Du siehst deinen Atem, das Wasser im Eimer gefriert aber nicht.',
+        'Eng in ein Gefäss schichten, Schwarte nach unten, zudecken und kühl stellen (2 bis 5 Grad, höchstens 7). Das ist die Kälte eines ungeheizten Raums in den Wochen, in denen draussen am Morgen Reif oder Eis liegt: Das Wasser im Eimer dort gefriert aber nicht.',
         'Alle zwei, drei Tage umschichten und mit der entstandenen Lake übergiessen.',
         'Dauer: Rechne mit etwa einer Woche pro 2,5 cm Dicke (gut zwei Fingerbreit). Flacher Speck braucht 2 bis 3 Wochen, dicke Stücke und Schinken 4 bis 6 Wochen. Mit abgewogenem Salz schadet eine Woche länger nicht, zu kurz dagegen schon.',
         'Herausnehmen, lauwarm abwaschen, abtrocknen und einige Tage kühl und luftig aufhängen, damit sich das Salz innen verteilt.',
@@ -440,7 +440,7 @@ export default {
       'Nitritpökelsalz, falls du noch welches hast, schützt vor Botulismus, ist aber nur fertig gemischt zu verwenden und genau wie normales Salz zu dosieren. Reines Nitrit oder Salpeter nie nach Gefühl beigeben, das ist giftig.',
       'Salz, Rauch und Trocknen töten Trichinen nicht sicher. Rohschinken, Speck und Rohwurst von Schwein oder Wildschwein nur durchgegart essen.',
       'Trockener, weisser, mehliger Belag aussen ist meist harmlos und lässt sich mit Essigwasser oder Salzwasser abreiben. Grüner, schwarzer oder pelziger Schimmel, schmierige Stellen, graugrünes Fleisch am Knochen oder süsslich-fauler Geruch: wegwerfen.',
-      'Gepökelt wird in der Kälte, am besten 2 bis 5 Grad: Dein Atem ist sichtbar, Butter ist steinhart, auf dem Wassereimer liegt aber kein Eis (Proben in «Temperatur schätzen ohne Thermometer»). Ein Kühlschrank läuft nur mit selbst erzeugtem Strom (Kapitel «Energie»), sonst bleibt der Winter. Nahe am Gefrierpunkt dringt das Salz kaum ein, und je wärmer es über 5 Grad wird, desto eher verdirbt das Fleisch, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter, und nie in einem Raum, der über 7 Grad warm wird.',
+      'Gepökelt wird in der Kälte, am besten 2 bis 5 Grad: Draussen liegt am Morgen Reif oder Eis, Butter ist steinhart, auf dem Wassereimer im Raum liegt aber kein Eis (Proben in «Temperatur schätzen ohne Thermometer»). Ein Kühlschrank läuft nur mit selbst erzeugtem Strom (Kapitel «Energie»), sonst bleibt der Winter. Nahe am Gefrierpunkt dringt das Salz kaum ein, und je wärmer es über 5 Grad wird, desto eher verdirbt das Fleisch, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter, und nie in einem Raum, der über 7 Grad warm wird.',
     ],
     tipp: 'Schreib dir bei jedem Stück Gewicht, Salzmenge und Datum auf einen Zettel und häng ihn dran. In sechs Wochen weisst du sonst garantiert nicht mehr, welcher Speck der gute war.',
     stichworte: ['Speck', 'Schinken', 'Bratwurst', 'einsalzen', 'Fleisch haltbar machen', 'wiegen', 'Balkenwaage', 'Därme', 'Lake', 'wursten'],

@@ -1,4 +1,4 @@
-import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL, ERSTE_STUNDEN, slug } from './data.js';
+import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL, ERSTE_STUNDEN, TIER_IN_NOT, slug } from './data.js';
 import { icon } from './icons.js';
 
 const view = document.getElementById('view');
@@ -253,8 +253,12 @@ function bewerte(e, ws, phrase) {
     // Kurze Wörter zählen nur als ganzes Wort («Ei» soll nicht «Einkochen» treffen).
     const anfang = w.length <= 3 ? ' ' + w + ' ' : ' ' + w;
     let p = 0;
-    if (e.titel.includes(anfang + ' ')) p = 100;
+    // Ein Titel aus einem einzigen Wort («Schafe») schlägt den Sammeltitel («Schaf, Ziege und Schwein schlachten»).
+    const einWort = e.titel.trim().indexOf(' ') < 0;
+    if (einWort && w.length >= 4 && e.titel.includes(' ' + w)) p = 110;
+    else if (e.titel.includes(anfang + ' ')) p = 100;
     else if (e.titel.includes(anfang)) p = 70;
+    else if (e.stich.includes(' ' + w + ' ')) p = 66;
     else if (e.stich.includes(anfang)) p = 60;
     else if (w.length >= 4 && e.titel.includes(w)) p = 35;
     else {
@@ -411,7 +415,9 @@ function notfall() {
   <h2 class="label">Jemand ist in Gefahr</h2>
   ${notfallListe(NOTFALL, true)}
   <h2 class="label">Die ersten Stunden draussen</h2>
-  ${notfallListe(ERSTE_STUNDEN, false)}`;
+  ${notfallListe(ERSTE_STUNDEN, false)}
+  <h2 class="label">Ein Tier ist in Not</h2>
+  ${notfallListe(TIER_IN_NOT, false)}`;
 }
 
 function wahl(name, optionen) {
