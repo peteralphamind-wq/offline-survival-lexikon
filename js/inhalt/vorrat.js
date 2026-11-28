@@ -1,7 +1,7 @@
 // Artikel für das Kapitel «vorrat». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
 export default {
   'einkochen': {
-    kurz: 'Im Glas erhitzt und luftdicht verschlossen hält Essen ein Jahr und länger. Saures wie Obst ist einfach. Gemüse, Bohnen und Fleisch brauchen wegen Botulismus besondere Vorsicht.',
+    kurz: 'Im Glas erhitzt und luftdicht verschlossen hält Saures wie Obst ein Jahr und länger. Gemüse, Bohnen und Fleisch sind wegen Botulismus nur im Druck-Einkochtopf sicher, das Wasserbad reicht dafür nicht.',
     brauchst: ['Gläser mit Deckel oder Gummiring, unbeschädigt', 'Grosser Topf mit Deckel', 'Tuch oder Gitter für den Topfboden', 'Zange oder Tuch zum Herausheben', 'Thermometer, wenn vorhanden'],
     schritte: [
       'Gläser, Deckel und Gummiringe prüfen (keine Risse, kein Rost, keine Dellen am Rand) und zehn Minuten in Wasser auskochen.',
@@ -21,24 +21,24 @@ export default {
         ['Äpfel, Birnen, Mus', '90 Grad', '30 Min.', '1 bis 2 Jahre'],
         ['Tomaten mit Zitronensaft oder Essig', '90 bis 100 Grad', '30 bis 40 Min.', '1 Jahr'],
         ['Essiggurken, Essiggemüse', '85 bis 90 Grad', '30 Min.', '1 Jahr'],
-        ['Bohnen, Erbsen, anderes Gemüse', '100 Grad', '120 Min., zweimal', '1 Jahr'],
-        ['Fleisch, Wurstmasse, Brühe', '100 Grad', '120 Min., zweimal', '1 Jahr'],
+        ['Gemüse, Bohnen, Fleisch, Brühe', 'Wasserbad reicht nicht', 'siehe unten', 'siehe unten'],
       ] } },
       { titel: 'Sauer oder nicht sauer?', text: 'Das ist die wichtigste Frage beim Einkochen. In saurer Umgebung (Obst, Beeren, Rhabarber, alles in Essig, Sauerkraut) kann der Botulismus-Keim nicht wachsen, da reicht das einfache Wasserbad. Säurearm sind alle Gemüse, Bohnen, Erbsen, Pilze, Kürbis, Fleisch, Fisch, Brühe und fertige Eintöpfe. Tomaten liegen an der Grenze, darum pro Halbliterglas einen Esslöffel Zitronensaft oder zwei Esslöffel Essig dazugeben.' },
       { titel: 'Säurearmes sicher einkochen', punkte: [
         'Der Keim lebt im Boden und sitzt als Spore an Gemüse und Fleisch. Die Sporen überleben stundenlanges Kochen bei 100 Grad. Im verschlossenen Glas ohne Luft keimen sie aus und bilden ein Gift, das man oft weder sieht noch riecht noch schmeckt.',
-        'Am sichersten ist ein Druck-Einkochtopf, der rund 120 Grad erreicht. Dafür gelten eigene Zeiten nach Anleitung des Geräts.',
-        'Ohne Druck: zweimal einkochen. Das erste Mal 120 Minuten bei 100 Grad. Dann die Gläser 1 bis 2 Tage bei Zimmerwärme stehen lassen, damit überlebende Sporen auskeimen, und ein zweites Mal gleich lang bei 100 Grad einkochen.',
-        'Zusätzlich: Selbst eingekochtes Gemüse, Fleisch und Brühe vor dem Essen immer 10 Minuten sprudelnd kochen. Hitze zerstört das Gift. Nie kalt aus dem Glas probieren.',
+        'Als sicher gilt nur der Druck-Einkochtopf, der im Glas 121 Grad erreicht. Zeiten und Druck nach Anleitung des Geräts, in der Höhe braucht es mehr Druck. Ein gewöhnlicher Dampfkochtopf zählt nur, wenn der Hersteller ihn ausdrücklich zum Einkochen vorsieht.',
+        'Nicht sicher ist das Wasserbad, egal wie lange: Mehr als 100 Grad gibt es darin nie. Dasselbe gilt für Backofen und Einkochautomat.',
+        'Notbehelf ohne Drucktopf: zweimal einkochen, nach alter Einkochtabelle je 120 Minuten bei 100 Grad, dazwischen die Gläser 1 bis 2 Tage bei Zimmerwärme stehen lassen. Beim zweiten Mal erwischt die Hitze, was inzwischen ausgekeimt ist. Das senkt das Risiko, eine Garantie ist es nicht.',
+        'Darum gehört zum Notbehelf zwingend: den Inhalt vor dem Essen 10 Minuten sprudelnd kochen, nicht nur aufwärmen. Hitze zerstört das Gift. Nie kalt aus dem Glas probieren, auch nicht einen Löffel.',
         'Einfacher und sicherer ist es oft, Gemüse sauer einzulegen, zu fermentieren oder zu trocknen statt es einzukochen.',
       ] },
-      { titel: 'In der Höhe', text: 'Je höher du wohnst, desto früher siedet das Wasser: auf 1500 m schon bei etwa 95 Grad. Verlängere die Zeiten für alles, was bei 100 Grad eingekocht wird, ab 1000 m um ein Viertel und ab 2000 m um die Hälfte, und halte dich bei Gemüse und Fleisch strikt ans zweimalige Einkochen und ans Aufkochen vor dem Essen.' },
+      { titel: 'In der Höhe', text: 'Je höher du wohnst, desto früher siedet das Wasser: auf 1500 m schon bei etwa 95 Grad. Verlängere bei Obst und Saurem die Zeiten ab 1000 m um ein Viertel und ab 2000 m um die Hälfte. Für Gemüse und Fleisch taugt das Wasserbad in der Höhe noch weniger als im Tal, weil es die 100 Grad gar nicht mehr erreicht: dort besser trocknen, einsalzen oder fermentieren. Das Aufkochen vor dem Essen dauert oben länger: 10 Minuten und pro 300 Höhenmeter eine Minute dazu, auf 1500 m also 15 Minuten.' },
     ],
     achtung: [
       'Botulismus ist lebensgefährlich. Anzeichen einige Stunden bis Tage nach dem Essen: Doppeltsehen, hängende Augenlider, trockener Mund, Schluck- und Sprechstörungen, dann Lähmungen, die von oben nach unten wandern. Das ist ein Notfall: sofort Hilfe holen (144).',
       'Glas wegwerfen, ohne zu probieren, wenn der Deckel gewölbt oder lose ist, es beim Öffnen zischt oder spritzt, der Inhalt schäumt, Bläschen aufsteigen, er trüb, schleimig oder schimmlig ist oder unangenehm riecht.',
-      'Ein dichtes Glas mit normalem Geruch ist bei Gemüse und Fleisch kein Beweis für Sicherheit. Darum das Aufkochen vor dem Essen.',
-      'Knoblauch, Kräuter oder Gemüse in Öl einlegen birgt dieselbe Gefahr. Nur getrocknete oder vorher in Essig gesäuerte Ware in Öl legen und kühl lagern.',
+      'Ein dichtes Glas mit normalem Geruch ist bei Gemüse und Fleisch kein Beweis für Sicherheit. Was nicht im Druck-Einkochtopf war, wird vor dem Essen 10 Minuten sprudelnd gekocht.',
+      'Knoblauch, Kräuter oder Gemüse in Öl einlegen birgt dieselbe Gefahr. Nur getrocknete oder vorher in Essig gesäuerte Ware in Öl legen, kühl lagern und bald aufbrauchen.',
       'Kleinkinder unter einem Jahr bekommen keinen Honig, auch das wegen Botulismus.',
       'Heisse Gläser springen auf kalter, nasser Unterlage und bei Durchzug. Immer auf ein trockenes Tuch stellen.',
     ],
@@ -260,7 +260,7 @@ export default {
       ] },
     ],
     achtung: [
-      'Grüne Stellen und Keime an Kartoffeln enthalten giftiges Solanin, das auch beim Kochen bleibt. Grosszügig wegschneiden, stark grüne oder bitter schmeckende Kartoffeln nicht essen.',
+      'Grüne Stellen und Keime an Kartoffeln enthalten giftiges Solanin, das Kochen nicht zerstört. Grosszügig wegschneiden, stark grüne, stark gekeimte oder bitter schmeckende Kartoffeln nicht essen und das Kochwasser wegschütten.',
       'Schimmliges und angefaultes Lagergemüse nicht nur ausschneiden, wenn es weich ist: bei Äpfeln, Kürbis und weichem Gemüse das ganze Stück weg. Bei harten Rüebli oder Kabis reicht grosszügiges Wegschneiden.',
       'Gefrorene Kartoffeln und Rüben werden nach dem Auftauen matschig und faulen schnell. Sofort verbrauchen.',
       'In Kellern, in denen Most oder Wein gärt oder viel Obst fault, sammelt sich am Boden Kohlendioxid. Das riecht man nicht. Vor dem Hinuntersteigen gut lüften, bei Schwindel sofort hinaus.',
@@ -273,7 +273,7 @@ export default {
     kurz: 'Ein Wintervorrat ist Rechnen und Ordnung: genug Kalorien pro Kopf, das Richtige am richtigen Ort, Altes vorne, und jede Woche ein Kontrollgang.',
     brauchst: ['Regale oder Latten, vom Boden abgehoben', 'Dichte Gefässe aus Glas, Metall oder dickem Kunststoff', 'Stift und Etiketten oder Kreide', 'Heft für die Vorratsliste', 'Mausefallen'],
     abschnitte: [
-      { titel: 'Wie viel brauchst du?', text: 'Ein Erwachsener braucht pro Tag etwa 2000 bis 2500 Kilokalorien, bei schwerer Arbeit in der Kälte deutlich mehr. Rechne so: Tage mal Personen mal 2500, und vergleiche das mit dem, was im Lager liegt. Für einen Winter von sechs Monaten sind das pro Person rund 450 000 Kilokalorien. Getreide, Hülsenfrüchte, Kartoffeln und Fett tragen die Hauptlast. Gemüse, Obst und Fermentiertes liefern Vitamine. Für kurze Notlagen empfiehlt der Bund einen Vorrat für etwa eine Woche und 9 Liter Wasser pro Person.' },
+      { titel: 'Wie viel brauchst du?', text: 'Ein Erwachsener braucht pro Tag etwa 2000 bis 2500 Kilokalorien, bei schwerer Arbeit in der Kälte deutlich mehr. Rechne so: Tage mal Personen mal 2500, und vergleiche das mit dem, was im Lager liegt. Für einen Winter von sechs Monaten sind das pro Person rund 450 000 Kilokalorien. Getreide, Hülsenfrüchte, Kartoffeln und Fett tragen die Hauptlast. Gemüse, Obst und Fermentiertes liefern Vitamine. Für kurze Notlagen empfiehlt der Bund Lebensmittel für rund eine Woche und 9 Liter Wasser pro Person. Das Wasser ist für drei Tage zum Trinken und Kochen gerechnet, 3 Liter pro Tag.' },
       { titel: 'Was wie viel Energie gibt', tabelle: { kopf: ['Lebensmittel', 'kcal pro kg', 'Hält etwa'], zeilen: [
         ['Öl, Schmalz, eingesottene Butter', 'rund 9000', '6 bis 12 Monate'],
         ['Nüsse in der Schale', 'rund 6000 (Kerne)', 'etwa 1 Jahr'],
@@ -344,7 +344,7 @@ export default {
         'Im Winter Schnee und Eis nutzen: fest gestampfter Schnee oder Eisblöcke in einer schattigen Grube, dick mit Stroh, Sägemehl oder Tannästen zugedeckt, halten bis weit in den Frühling.',
         'Draussen gefrieren lassen geht nur bei Dauerfrost. Lebensmittel in einer festen Kiste auf der Nordseite lagern, sicher vor Fuchs, Marder und Vögeln.',
       ] },
-      { titel: 'Wenn der Tiefkühler ausfällt', text: 'Tür zulassen. Eine volle, geschlossene Truhe hält rund zwei Tage kalt, eine halb volle etwa einen Tag, in Decken eingepackt etwas länger. Was noch Eiskristalle hat und sich kalt wie aus dem Kühlschrank anfühlt, kannst du durchgaren und essen oder sofort einkochen, trocknen oder einsalzen. Im Winter trägst du den Inhalt einfach in einer dichten Kiste nach draussen in den Frost.' },
+      { titel: 'Wenn der Tiefkühler ausfällt', text: 'Tür zulassen. Eine volle, geschlossene Truhe hält rund zwei Tage kalt, eine halb volle etwa einen Tag, in Decken eingepackt etwas länger. Was noch Eiskristalle hat oder höchstens kühlschrankkalt ist (bis etwa 4 Grad), kannst du durchgaren und essen, wieder einfrieren oder sofort trocknen oder einsalzen. Im Winter trägst du den Inhalt einfach in einer dichten Kiste nach draussen in den Frost.' },
     ],
     achtung: [
       'Zwischen etwa 5 und 60 Grad vermehren sich Keime schnell. Fleisch, Fisch, Milch und gekochte Speisen, die länger als zwei Stunden in dieser Wärme gestanden haben, sind verdächtig, an heissen Tagen schon nach einer Stunde.',

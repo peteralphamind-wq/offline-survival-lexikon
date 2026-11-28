@@ -19,7 +19,7 @@ export default {
         titel: 'Schärfen auf dem Stein',
         schritte: [
           'Stein nass machen und auf eine rutschfeste Unterlage legen, zum Beispiel auf ein feuchtes Tuch.',
-          'Klinge flach auflegen und den Rücken so weit anheben, dass etwa zwei Münzen darunter passen würden. Das ergibt rund 20 Grad.',
+          'Klinge flach auflegen und den Rücken um etwa ein Drittel der Klingenbreite anheben. Das ergibt rund 20 Grad. Bei einer schmalen Taschenmesserklinge passen dann etwa zwei Münzen darunter, bei einer breiten Klinge entsprechend mehr.',
           'Mit leichtem Druck die Schneide voran über den Stein schieben, als wolltest du eine dünne Scheibe vom Stein abschneiden. Dabei von der Klingenwurzel bis zur Spitze ziehen.',
           'Den Winkel immer gleich halten. Das ist wichtiger als Kraft oder Tempo.',
           'Etwa zehn Züge auf einer Seite, dann zehn auf der anderen. Wiederholen, bis du auf der Gegenseite mit dem Fingernagel einen feinen Grat spürst (ein hauchdünner umgebogener Rand).',
@@ -54,7 +54,7 @@ export default {
     achtung: [
       'Tiefer Schnitt: sofort fest draufdrücken und die Stelle hochhalten. Wie es weitergeht, steht im Kapitel «Medizin» unter Wunden und Blutungen.',
       'Klappmesser ohne Verriegelung können beim Stechen oder Hebeln zuklappen. Nur ziehend schneiden.',
-      'Manche Messer sind in der Schweiz verboten, und auch ein erlaubtes Messer kann in der Stadt Ärger geben. Siehe Kapitel «Recht».',
+      'In der Schweiz verboten sind Messer, die sich mit einer Hand automatisch öffnen (Springmesser), Schmetterlingsmesser, Wurfmesser und Dolche mit symmetrischer Klinge. Ein gewöhnliches Taschen- oder Arbeitsmesser ist erlaubt, kann in der Stadt ohne ersichtlichen Grund aber trotzdem Ärger geben. Siehe Kapitel «Recht».',
     ],
     tipp: 'Lieber alle paar Tage zwei Minuten abziehen als einmal im Jahr eine Stunde schleifen. Ein Messer, das Tomaten zerdrückt statt schneidet, hat schon lange um Hilfe gerufen.',
   },
@@ -64,37 +64,26 @@ export default {
     brauchst: ['Seil oder Schnur', 'Zum Üben: einen Ast oder Pfosten'],
     abschnitte: [
       {
-        titel: 'Drei Wörter vorweg',
-        text: 'Das «Ende» ist das lose Stück, mit dem du arbeitest. Der «feste Teil» ist der lange Rest, an dem später gezogen wird. Eine «Bucht» ist ein Stück Seil, das du zu einem U zusammenlegst, ohne dass es sich kreuzt. Ein «Auge» ist ein kleiner Ring, bei dem sich das Seil kreuzt.',
-      },
-      {
         titel: 'Achterschlinge: feste Schlaufe',
         schritte: [
           'Leg das Seil auf einer Unterarmlänge doppelt. Das geschlossene U ist deine Bucht, die beiden Stränge daneben liegen parallel.',
-          'Leg die Bucht quer über den Doppelstrang, sodass ein Auge entsteht.',
+          'Leg die Bucht quer über den Doppelstrang, sodass ein Ring entsteht (das Auge).',
           'Führ die Bucht hinter dem Doppelstrang herum auf die andere Seite.',
           'Steck die Bucht von vorne durch das Auge. Es muss wie eine liegende Acht aussehen.',
-          'Zieh an allen vier Strängen einzeln nach, bis die Stränge sauber nebeneinander liegen.',
+          'Zieh an allen vier Strängen einzeln nach, bis sie sauber nebeneinander liegen. Sieht der Knoten wie eine saubere Acht aus, stimmt er.',
         ],
-      },
-      {
-        titel: 'Wofür die Achterschlinge taugt',
-        text: 'Sie hält zuverlässig und lässt sich gut kontrollieren: Sieht sie wie eine saubere Acht aus, stimmt sie. Gut zum Einhängen, Aufhängen und als Griffschlaufe. Machst du den gleichen Knoten nur mit einem einzelnen Strang, hast du einen dicken Stopperknoten für das Seilende.',
       },
       {
         titel: 'Palstek: Schlaufe um etwas herum',
         schritte: [
-          'Führ das Ende um den Baum oder durch den Ring. Jetzt hast du in einer Hand das Ende und in der anderen den festen Teil, der zur Last wegführt.',
+          'Führ das Ende um den Baum oder durch den Ring. Jetzt hast du in einer Hand das lose Ende und in der anderen den festen Teil, der zur Last wegführt.',
           'Dreh in den festen Teil ein kleines Auge. Wichtig: An der Kreuzung liegt der Strang, der zum Baum läuft, oben, und der Strang, der zur Last wegführt, unten.',
           'Steck das Ende von unten durch das Auge nach oben.',
           'Führ es hinter dem Strang herum, der zur Last wegführt.',
           'Steck es von oben zurück durch das Auge, neben sich selbst.',
           'Halt das Ende und den Schlaufenstrang zusammen fest und zieh am festen Teil. Das Ende soll mindestens eine Handbreit herausschauen.',
+          'Merkhilfe: Die Schlange kommt aus dem Teich, kriecht hinter dem Baum herum und taucht wieder in den Teich. Löst sich das Auge beim Anziehen einfach auf, lag es verkehrt herum: noch einmal von vorn.',
         ],
-      },
-      {
-        titel: 'Wofür der Palstek taugt',
-        text: 'Merkhilfe: Die Schlange kommt aus dem Teich (dem Auge), kriecht hinter dem Stamm herum (dem festen Teil) und taucht wieder in den Teich. Löst sich das Auge beim Anziehen einfach auf, lag es verkehrt herum: noch einmal von vorn. Der Palstek zieht sich nicht zu und geht auch nach starkem Zug leicht wieder auf. Gut zum Festmachen an Bäumen, Ringen und Pfosten. Bei ruckelnder Last und steifem, glattem Seil kann er sich lockern: Sichere das Ende dann mit einem einfachen Knoten um den Schlaufenstrang.',
       },
       {
         titel: 'Mastwurf: schnell an eine Stange',
@@ -119,8 +108,8 @@ export default {
       {
         titel: 'Spannknoten: Leine nachspannen',
         schritte: [
-          'Führ das Ende um den Hering oder Ast und zurück zum festen Teil.',
-          'Wickle das Ende zweimal um den festen Teil, und zwar innerhalb der Schlaufe, also in Richtung Hering.',
+          'Führ das Ende um den Hering oder Ast und zurück zum festen Teil. So entsteht eine grosse Schlaufe.',
+          'Wickle das Ende zweimal um den festen Teil, und zwar innerhalb der Schlaufe: Die zweite Windung liegt näher beim Hering als die erste.',
           'Führ das Ende über diese zwei Windungen hinweg auf die andere Seite, also weiter weg vom Hering.',
           'Mach dort noch eine Windung um den festen Teil in derselben Drehrichtung und steck das Ende unter sich selbst durch.',
           'Zieh den Knoten zusammen. Jetzt lässt er sich von Hand auf der Leine verschieben und hält unter Zug.',
@@ -139,33 +128,24 @@ export default {
       {
         titel: 'Welcher Knoten wofür',
         tabelle: {
-          kopf: ['Aufgabe', 'Knoten'],
+          kopf: ['Aufgabe', 'Knoten', 'Merke'],
           zeilen: [
-            ['Feste Schlaufe im Seil', 'Achterschlinge'],
-            ['Seil um Baum oder Ring', 'Palstek'],
-            ['Schnell an Stange', 'Mastwurf'],
-            ['Zwei Seile verbinden', 'Schotstek'],
-            ['Zeltleine, Wäscheleine', 'Spannknoten'],
-            ['Gestell, Dreibein, Bahre', 'Kreuzbund'],
-            ['Seilende sichern', 'Achterknoten'],
+            ['Feste Schlaufe im Seil', 'Achterschlinge', 'Einhängen, aufhängen, Griff'],
+            ['Seil um Baum oder Ring', 'Palstek', 'Zieht sich nicht zu, geht leicht auf'],
+            ['Schnell an Stange', 'Mastwurf', 'Ende zusätzlich sichern'],
+            ['Zwei Seile verbinden', 'Schotstek', 'Auch für ungleich dicke'],
+            ['Zeltleine, Wäscheleine', 'Spannknoten', 'Verschiebbar, hält unter Zug'],
+            ['Gestell, Dreibein, Bahre', 'Kreuzbund', 'Jede Runde hart anziehen'],
+            ['Seilende sichern', 'Achterknoten', 'Wie Achterschlinge, mit einem Strang'],
+            ['Bündel, Verband zubinden', 'Kreuzknoten', 'Nie für Last'],
           ],
         },
       },
-      {
-        titel: 'Schnur selber drehen',
-        schritte: [
-          'Nimm lange Fasern: Bast unter der Rinde von toten Linden- oder Weidenästen, trockene Brennnesselstängel (aufbrechen, das holzige Innere entfernen) oder Streifen aus Stoff oder Plastiksäcken.',
-          'Leg ein Faserbündel so zusammen, dass ein Teil länger ist als der andere, und halt es am Knick mit der linken Hand.',
-          'Dreh den oberen Strang zwischen Daumen und Zeigefinger fest von dir weg.',
-          'Leg ihn zu dir hin über den unteren Strang. Jetzt ist der andere Strang oben.',
-          'Wiederholen: von dir weg drehen, zu dir hin überlegen. Die Schnur hält sich durch die Gegendrehung selbst.',
-          'Wird ein Strang kurz, leg neue Fasern mit einigen Fingerbreit Überlappung dazu und dreh sie mit ein. Nie beide Stränge an derselben Stelle verlängern.',
-        ],
-      },
     ],
     achtung: [
-      'Der Kreuzknoten (rechts über links, dann links über rechts) ist nur zum Zubinden von Bündeln und Verbänden. Zum Verbinden von Seilen unter Last kann er umschlagen und aufgehen.',
+      'Der Kreuzknoten (rechts über links, dann links über rechts) ist nur zum Zubinden von Bündeln und Verbänden. Als Verbindung zweier Seile unter Last kann er sich lösen, vor allem bei glatten oder ungleich dicken Seilen.',
       'Der Mastwurf kann an glatten Stangen und bei wechselndem Zug rutschen. Sichere das Ende mit zwei halben Schlägen um den festen Teil.',
+      'Der Palstek kann sich bei ruckelnder Last und steifem, glattem Seil lockern. Sichere das Ende dann mit einem einfachen Knoten um den Schlaufenstrang.',
       'Häng dein Leben nie an selbst gedrehte, alte, angescheuerte oder unbekannte Seile. Diese Anleitung ersetzt keine Kletterausbildung.',
     ],
     tipp: 'Fädle dir einen Meter Schnur in die Jackentasche und knote beim Warten. Wer den Palstek im Dunkeln hinter dem Rücken kann, kann ihn auch bei Regen mit klammen Fingern.',
@@ -186,7 +166,7 @@ export default {
       },
       {
         titel: 'Kochen in der Dose',
-        text: 'Dosen sind innen meist dünn beschichtet. Für den Notfall ist das in Ordnung. Brenn die leere Dose vor dem ersten Kochen einmal im Feuer aus und reib sie mit Sand und Wasser sauber. Stell sie neben die Flammen auf die Glut oder häng sie darüber, nie mitten ins lodernde Feuer. Aluminiumdosen sind dünn: Nur mit Wasser gefüllt erhitzen, sonst brennen sie durch.',
+        text: 'Dosen sind innen meist mit einem dünnen Kunststofflack beschichtet, der beim Erhitzen Stoffe ans Essen abgeben kann. Für den Alltag ist das nichts, für ein paar Tage in der Not ist es das kleinere Übel als ungekochtes Wasser. Brenn die leere Dose vor dem ersten Kochen einmal im Feuer aus, bleib dabei aus dem Rauch und reib sie danach mit Sand und Wasser sauber. Stell sie neben die Flammen auf die Glut oder häng sie darüber, nie mitten ins lodernde Feuer. Aluminiumdosen sind dünn: Nur mit Wasser gefüllt erhitzen, sonst brennen sie durch.',
       },
       {
         titel: 'Schale aus Birkenrinde falten',
@@ -222,6 +202,7 @@ export default {
     ],
     achtung: [
       'Steine aus Bächen, vom nassen Boden und geschichtete, blättrige Steine können im Feuer mit Wucht zerspringen. Nimm nur dichte Steine von trockenen Stellen und halt beim Aufheizen Abstand.',
+      'Verzinkte Eimer, Wannen und Giesskannen taugen zum Wasserholen, aber nicht zum Kochen und nicht für Saures: Dabei löst sich Zink.',
       'Keine Behälter verwenden, in denen Treibstoff, Öl, Farbe, Putzmittel oder Pflanzenschutzmittel waren. Das bekommst du nicht mehr heraus.',
       'Rinde von lebenden Bäumen zu schälen, schadet dem Baum schwer und ist auf fremdem Boden nicht erlaubt. Siehe Kapitel «Recht».',
     ],

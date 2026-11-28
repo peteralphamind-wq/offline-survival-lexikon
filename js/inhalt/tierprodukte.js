@@ -154,7 +154,7 @@ export default {
         'Hol dir jemanden, der es gelernt hat: Metzger, Bäuerin, Jäger. Schau zuerst zu, hilf dann mit.',
       ] },
       { titel: 'Kühlen und prüfen', punkte: [
-        'Fleisch sofort in den Schatten und so schnell wie möglich unter 7 Grad bringen, Geflügel und Innereien unter 4 Grad. Hängend und mit Luft rundherum kühlt es am besten.',
+        'Fleisch sofort in den Schatten und so schnell wie möglich auf höchstens 7 Grad bringen, Geflügel und Kaninchen auf höchstens 4 Grad, Innereien auf höchstens 3 Grad. Hängend und mit Luft rundherum kühlt es am besten.',
         'Ohne Kühlung nur bei kaltem Wetter schlachten (Spätherbst, Winter) oder das Fleisch am gleichen Tag kochen, einsalzen, trocknen oder einkochen.',
         'Geflügel und Kaninchen einen Tag kühl ruhen lassen, dann sind sie zarter.',
         'Nicht essen: Tiere, die krank waren, abgemagert sind oder tot gefunden wurden. Ebenso bei Eiter, Geschwüren, üblem Geruch, gelb verfärbtem Fett oder Fleisch oder stark vergrösserten Organen.',
@@ -163,7 +163,7 @@ export default {
     achtung: [
       'In der Schweiz ist das Schlachten im Alltag streng geregelt: Betäubung ist Pflicht, und wer was wo schlachten darf, ist festgelegt. Lies dazu das Kapitel «Recht», Thema «Tierschutzgesetze bei Schlachtung».',
       'Nie ein Tier ohne Betäubung entbluten und nie ohne sofortiges Entbluten nach der Betäubung warten: Es kann wieder zu sich kommen.',
-      'Schwein und Wildschwein können Trichinen tragen (winzige Würmer im Muskel, von Auge nicht sichtbar). Ohne Untersuchung das Fleisch immer ganz durchgaren, bis es im Kern nirgends mehr rosa und der Saft klar ist. Pökeln, Räuchern und Trocknen töten sie nicht zuverlässig.',
+      'Schwein und Wildschwein können Trichinen tragen (winzige Würmer im Muskel, von Auge nicht sichtbar). Ohne Untersuchung das Fleisch immer ganz durchgaren: im Kern mindestens 70 Grad während zwei Minuten, lieber mehr. Ohne Thermometer: bis es auch an der dicksten Stelle grau statt rosa und der Saft klar ist. Pökeln, Räuchern und Trocknen töten sie nicht zuverlässig.',
       'Darminhalt, Galle oder Urin auf dem Fleisch: sofort grosszügig wegschneiden, nicht verreiben.',
       'Schnitt in die eigene Hand: gründlich auswaschen und verbinden. Rötung, Schwellung oder ein roter Strich am Arm in den Tagen danach sind ein Fall für medizinische Hilfe.',
     ],
@@ -207,7 +207,7 @@ export default {
       { titel: 'Alter macht den Unterschied', text: 'Ein junges Tier kannst du braten. Ein altes Suppenhuhn, ein alter Bock oder eine alte Kuh werden nur durch langes, leises Sieden oder Schmoren weich: zwei bis vier Stunden, knapp unter dem Siedepunkt. Zäh heisst nicht schlecht, sondern nur falsch gekocht.' },
     ],
     achtung: [
-      'Fleisch von Schwein und Wildschwein, Geflügel und alles Hackfleisch immer ganz durchgaren.',
+      'Fleisch von Schwein und Wildschwein, Geflügel, Wild und alles Hackfleisch immer ganz durchgaren: mindestens 70 Grad im Kern während zwei Minuten. Ohne Thermometer: nirgends mehr rosa, Saft klar, Geflügel löst sich vom Knochen.',
       'Verdorbenes Fleisch erkennst du so: schmierige, klebrige Oberfläche, süsslich-fauliger oder stechender Geruch, graugrüne Farbe. Das kannst du nicht mehr retten, auch nicht durch Kochen.',
       'Fleisch nicht länger als zwei Stunden in der Wärme liegen lassen. Zerlege an einem kühlen Ort und trag fertige Stücke laufend in die Kühle.',
       'Ein stumpfes Messer rutscht ab. Immer vom Körper weg schneiden, die freie Hand hinter der Klinge.',
@@ -217,7 +217,7 @@ export default {
 
   'wurst-und-poekeln': {
     kurz: 'Pökeln heisst mit Salz haltbar machen. Auf die Menge kommt es an: wiegen statt schätzen. Für den Anfang sind ganze Stücke sicherer als Rohwurst.',
-    brauchst: ['Waage', 'Salz, wenn möglich Nitritpökelsalz', 'Gefäss aus Steingut, Glas oder Holz (kein blankes Metall)', 'Kühler Ort mit 2 bis 8 Grad', 'Haken und Schnur', 'Für Wurst: Fleischwolf oder Wiegemesser, Därme, Trichter'],
+    brauchst: ['Waage', 'Salz, wenn möglich Nitritpökelsalz', 'Gefäss aus Steingut, Glas oder Holz (kein blankes Metall)', 'Kühler Ort mit 2 bis 5 Grad, höchstens 7', 'Haken und Schnur', 'Für Wurst: Fleischwolf oder Wiegemesser, Därme, Trichter'],
     abschnitte: [
       { titel: 'Salzmengen im Überblick', tabelle: { kopf: ['Produkt', 'Salz pro kg Fleisch'], zeilen: [
         ['Bratwurst, Kochwurst', '18 bis 20 g'],
@@ -228,9 +228,9 @@ export default {
       { titel: 'Speck und Schinken trocken pökeln', schritte: [
         'Frisches, gut gekühltes Fleisch nehmen. Stücke wiegen und das Salz abwiegen: 40 g pro Kilo ist ein guter Mittelwert. Gewürze nach Lust dazu (Pfeffer, Wacholder, Lorbeer, Knoblauch).',
         'Fleisch rundum kräftig einreiben, besonders an Knochen und in Taschen.',
-        'Eng in ein Gefäss schichten, Schwarte nach unten, zudecken und kühl stellen (2 bis 8 Grad).',
+        'Eng in ein Gefäss schichten, Schwarte nach unten, zudecken und kühl stellen (2 bis 5 Grad, höchstens 7).',
         'Alle zwei, drei Tage umschichten und mit der entstandenen Lake übergiessen.',
-        'Dauer: flacher Speck 2 bis 3 Wochen, dicke Stücke und Schinken 4 bis 6 Wochen. Mit abgewogenem Salz schadet eine Woche länger nicht, zu kurz dagegen schon.',
+        'Dauer: Rechne mit etwa einer Woche pro 2,5 cm Dicke. Flacher Speck braucht 2 bis 3 Wochen, dicke Stücke und Schinken 4 bis 6 Wochen. Mit abgewogenem Salz schadet eine Woche länger nicht, zu kurz dagegen schon.',
         'Herausnehmen, lauwarm abwaschen, abtrocknen und einige Tage kühl und luftig aufhängen, damit sich das Salz innen verteilt.',
         'Danach kalt räuchern oder an der Luft trocknen, bis das Stück etwa ein Drittel seines Gewichts verloren hat und sich fest anfühlt.',
       ] },
@@ -255,35 +255,37 @@ export default {
       'Nitritpökelsalz schützt vor Botulismus, ist aber nur fertig gemischt zu verwenden und genau wie normales Salz zu dosieren. Reines Nitrit oder Salpeter nie nach Gefühl beigeben, das ist giftig.',
       'Salz, Rauch und Trocknen töten Trichinen nicht sicher. Rohschinken, Speck und Rohwurst von Schwein oder Wildschwein ohne Trichinenuntersuchung nur durchgegart essen.',
       'Trockener, weisser, mehliger Belag aussen ist meist harmlos und lässt sich mit Essigwasser abreiben. Grüner, schwarzer oder pelziger Schimmel, schmierige Stellen, graugrünes Fleisch am Knochen oder süsslich-fauler Geruch: wegwerfen.',
-      'Unter 2 Grad nimmt das Fleisch das Salz kaum auf, über 8 Grad verdirbt es, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter.',
+      'Gepökelt wird bei Kühlschrankkälte, am besten 2 bis 5 Grad. Nahe am Gefrierpunkt dringt das Salz kaum ein, und je wärmer es über 5 Grad wird, desto eher verdirbt das Fleisch, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter, und nie in einem Raum, der über 7 Grad warm wird.',
     ],
     tipp: 'Schreib dir bei jedem Stück Gewicht, Salzmenge und Datum auf einen Zettel und häng ihn dran. In sechs Wochen weisst du sonst garantiert nicht mehr, welcher Speck der gute war.',
   },
 
   'trockenfleisch-und-biltong': {
-    kurz: 'Mageres Fleisch, dünn geschnitten, gesalzen und rasch an bewegter Luft getrocknet, hält Wochen bis Monate und wiegt fast nichts.',
+    kurz: 'Mageres Fleisch, dünn geschnitten, gesalzen, kurz durchgegart und rasch getrocknet, hält Wochen und wiegt fast nichts. Nur an der Luft getrocknet bleibt es ein Rohprodukt.',
     brauchst: ['Mageres Fleisch von Rind, Hirsch, Reh, Gämse, Schaf oder Ziege', 'Scharfes Messer', 'Salz', 'Für Biltong: Essig, Pfeffer, Koriander', 'Schnur, Haken oder Gitter', 'Feines Netz oder Tuch gegen Fliegen'],
     schritte: [
       'Frisches Fleisch aus Keule oder Rücken nehmen. Alles Fett und alle Sehnen wegschneiden: Fett trocknet nicht und wird ranzig.',
       'In Streifen schneiden, höchstens einen halben Zentimeter dick. Leicht angefroren geht das am besten.',
       'Salzen: 20 bis 30 g Salz pro Kilo Fleisch gut einmassieren, dazu nach Wunsch Pfeffer und Kräuter. Ein paar Stunden bis über Nacht kühl ziehen lassen.',
+      'Der sichere Weg: Streifen vor dem Trocknen kurz durchgaren, im Dampf, im Ofen oder ein bis zwei Minuten in kochender Salzlake, bis sie durch und durch grau sind (71 Grad im Kern). Trocknen allein wird dafür nicht heiss genug.',
       'Streifen einzeln aufhängen oder auf ein Gitter legen. Sie dürfen sich nicht berühren.',
-      'Trocknen an warmer, trockener, bewegter Luft: im Wind im Schatten, hoch über einem kleinen Feuer mit wenig Rauch oder im Ofen bei 50 bis 70 Grad mit einen Spalt offener Tür.',
+      'Trocknen an warmer, trockener, bewegter Luft: im Ofen bei 55 bis 70 Grad mit einen Spalt offener Tür, hoch über einem kleinen Feuer mit wenig Rauch oder bei trockenem Wetter im Wind im Schatten.',
       'Fertig ist es nach einigen Stunden bis zwei Tagen, wenn ein Streifen beim Biegen reisst und faserig bricht, aber nicht mehr weich und feucht nachgibt.',
       'Ganz auskühlen lassen und trocken, luftig und dunkel lagern, zum Beispiel im Stoffsack.',
     ],
     abschnitte: [
-      { titel: 'Biltong', text: 'Das ist die südafrikanische Art mit dickeren Stücken. Fleisch entlang der Faser in Streifen von 2 bis 3 cm Dicke schneiden, kurz in Essig wenden, dann mit rund 25 g grobem Salz pro Kilo, grob zerstossenem Koriander und Pfeffer einreiben. Über Nacht kühl ziehen lassen, abtupfen und an einem kühlen, trockenen, zugigen Ort frei aufhängen. Nach 4 bis 10 Tagen hat es etwa die Hälfte seines Gewichts verloren und ist aussen hart, innen dunkelrot und fest. Biltong braucht trockene Luft: Bei Nebel und Regenwetter schimmelt es, bevor es trocken ist.' },
+      { titel: 'Biltong', text: 'Das ist die südafrikanische Art mit dickeren Stücken, roh an der Luft getrocknet. Fleisch entlang der Faser in Streifen von 2 bis 3 cm Dicke schneiden, kurz in Essig wenden, dann mit rund 25 g grobem Salz pro Kilo, grob zerstossenem Koriander und Pfeffer einreiben. Über Nacht kühl ziehen lassen, abtupfen und an einem kühlen, trockenen, zugigen Ort frei aufhängen. Nach 4 bis 10 Tagen hat es etwa die Hälfte seines Gewichts verloren und ist aussen hart, innen dunkelrot und fest. Biltong braucht trockene Luft: Bei Nebel und Regenwetter schimmelt es, bevor es trocken ist. Es bleibt rohes Fleisch, also nur von Rind, Schaf oder Ziege aus sauberer Schlachtung.' },
       { titel: 'Haltbarkeit', tabelle: { kopf: ['Produkt', 'Lagerung', 'Hält etwa'], zeilen: [
-        ['Dünne Streifen, knochentrocken', 'trocken, luftig', '1 bis 3 Monate'],
+        ['Dünne Streifen, knochentrocken', 'trocken, luftig', '1 bis 2 Monate'],
         ['Dünne Streifen, noch biegsam', 'kühl', '1 bis 2 Wochen'],
         ['Biltong', 'kühl, luftig', '2 bis 4 Wochen'],
       ] } },
       { titel: 'So isst du es', text: 'Pur kauen als Wegzehrung, oder klein schneiden und in Suppe, Eintopf oder Getreidebrei mitkochen. Dann wird es wieder weich, gibt Geschmack ab, und allfällige Keime sind erledigt.' },
     ],
     achtung: [
-      'Nicht roh trocknen: Schwein, Wildschwein, Dachs, Fuchs und Bär (Trichinen) sowie Geflügel. Dieses Fleisch wird gegart gegessen.',
-      'Trocknen hält Keime auf, tötet sie aber nicht alle. Nimm nur einwandfreies Fleisch von gesunden Tieren und arbeite sauber. Kinder, Schwangere und Geschwächte essen Trockenfleisch besser mitgekocht.',
+      'Nie roh trocknen: Schwein, Wildschwein, Pferd, Dachs, Fuchs und Bär (Trichinen) sowie Geflügel. Salz, Rauch und Trocknen töten Trichinen nicht. Dieses Fleisch wird immer durchgegart.',
+      'Auch Reh, Hirsch und Gämse können Parasiten und Durchfallkeime tragen. Wild darum vor dem Trocknen durchgaren oder das Trockenfleisch nur mitgekocht essen.',
+      'Trocknen hält Keime auf, tötet sie aber nicht. Roh getrocknetes Fleisch und Biltong sind nichts für Kinder, Schwangere, Alte und Geschwächte. Im Zweifel mitkochen.',
       'Fliegen legen in Minuten Eier. Hänge ein feines Netz darum oder sorge für leichten Rauch.',
       'Schimmel (pelzig, grün, schwarz, weiss wattig), schmierige Oberfläche oder ranziger oder fauliger Geruch: wegwerfen. Feucht gewordenes Trockenfleisch sofort nachtrocknen oder aufbrauchen.',
       'Plastiksäcke nur für wirklich knochentrockenes Fleisch. Restfeuchte im dichten Sack gibt Schimmel.',

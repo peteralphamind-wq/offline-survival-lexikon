@@ -38,7 +38,7 @@ export default {
       { titel: "Ertrag und Pflanzgut", text: "Aus einem Kilo Saatkartoffeln werden in einem guten Jahr 8 bis 12 Kilo, pro Quadratmeter 2 bis 4 Kilo. Leg von der Ernte die schönsten, gesunden, hühnereigrossen Knollen der kräftigsten Stauden als Pflanzgut fürs nächste Jahr auf die Seite. Nach einigen Jahren Nachbau lässt der Ertrag nach, weil sich Viren ansammeln. Dann, wenn möglich, Pflanzgut mit jemandem aus einer höheren Lage tauschen: dort gibt es weniger Blattläuse, die die Viren übertragen." },
     ],
     achtung: [
-      "Grüne Stellen und Keime enthalten das Gift Solanin. Grosszügig wegschneiden. Stark grüne oder bitter schmeckende Knollen nicht essen, auch gekocht nicht.",
+      "Grüne Stellen und Keime enthalten das Gift Solanin, das Kochen nicht zerstört. Grosszügig wegschneiden. Stark grüne, stark gekeimte oder bitter schmeckende Knollen nicht essen, auch gekocht nicht. Kochwasser wegschütten, für kleine Kinder schälen.",
       "Die grünen Beeren am Kraut sehen aus wie kleine Tomaten und sind giftig. Kindern zeigen.",
       "Faule Knollen stecken im Lager die Nachbarn an. Alle paar Wochen durchsehen und aussortieren.",
     ],
@@ -191,7 +191,7 @@ export default {
       ] },
     ],
     achtung: [
-      "Rohe Bohnen sind giftig (Phasin). Schon wenige rohe Kerne oder Hülsen machen Erbrechen und Durchfall, für Kinder kann es gefährlich werden. Grüne Bohnen mindestens 10 bis 15 Minuten sprudelnd kochen.",
+      "Rohe Bohnen sind giftig (Phasin). Schon wenige rohe Kerne oder Hülsen machen Erbrechen und Durchfall, für Kinder kann es gefährlich werden. Grüne Bohnen mindestens 15 Minuten sprudelnd kochen. Dämpfen oder kurz anbraten genügt nicht.",
       "Trockenbohnen über Nacht einweichen, Einweichwasser wegschütten, dann in frischem Wasser weich kochen. Nur warm ziehen lassen, etwa am Ofenrand, genügt nicht: Das Gift wird erst durch richtiges Kochen zerstört.",
       "Feuerbohnen enthalten besonders viel davon. Die Regel gilt dort erst recht.",
       "Nach rohen Bohnen mit starkem Erbrechen oder Blut im Stuhl: viel trinken und Hilfe holen, bei Kindern sofort.",
@@ -329,8 +329,8 @@ export default {
     abschnitte: [
       { titel: "Wie lange Samen keimen", tabelle: { kopf: ["Dauer", "Arten"], zeilen: [
         ["1-2 Jahre", "Pastinake, Zwiebel, Lauch, Schnittlauch"],
-        ["2-3 Jahre", "Rüebli, Petersilie, Mais"],
-        ["3-4 Jahre", "Bohne, Erbse, Salat, Spinat"],
+        ["2-3 Jahre", "Rüebli, Petersilie, Mais, Salat"],
+        ["3-4 Jahre", "Bohne, Erbse, Spinat"],
         ["4-5 Jahre", "Kohl, Radiesli, Randen, Krautstiel"],
         ["5 Jahre und mehr", "Tomate, Kürbis, Zucchetti, Gurke"],
       ] } },
@@ -390,7 +390,7 @@ export default {
       { titel: "Zurückgeben, was du nimmst", punkte: [
         "Kompost: Grünes (Küchenabfall, Gras, Unkraut ohne Samen) und Braunes (Laub, Stroh, gehäckselte Äste) etwa halb und halb mischen. Feucht wie ein ausgedrückter Schwamm, luftig aufgeschichtet, mindestens 1 Meter breit und hoch. Nach 6 bis 12 Monaten ist er dunkel, krümelig und riecht nach Walderde. 2 bis 5 Liter pro Quadratmeter und Jahr.",
         "Mist: von Rind, Pferd, Schaf, Ziege, Kaninchen, Huhn. Ein halbes Jahr gelagert auf das Beet, oder frisch im Herbst einarbeiten. Hühnermist ist scharf, sparsam verwenden.",
-        "Urin: von gesunden Menschen, frisch, 1 zu 10 mit Wasser verdünnt, an den Boden giessen, nicht auf Blätter. Guter Stickstoffdünger für Kohl, Kürbis, Mais. Einen Monat vor der Ernte aufhören.",
+        "Urin: von gesunden Menschen aus dem eigenen Haushalt, mit Wasser verdünnt (mindestens 1 zu 3, für junge Pflanzen 1 zu 10), an den Boden giessen, nicht auf Blätter. Guter Stickstoffdünger für Kohl, Kürbis, Mais. Spätestens einen Monat vor der Ernte aufhören.",
         "Holzasche: bringt Kalium und Kalk und hebt den pH. Nur von unbehandeltem Holz, höchstens 1 bis 2 Handvoll pro Quadratmeter und Jahr.",
         "Brennnessel- oder Beinwelljauche: 1 Kilo Kraut auf 10 Liter Wasser, 2 Wochen gären lassen und täglich rühren, 1 zu 10 verdünnt giessen. Stinkt, wirkt.",
         "Mulch: 3 bis 5 cm angewelktes Gras, Laub oder Stroh zwischen den Pflanzen. Hält feucht, füttert die Würmer und unterdrückt Unkraut. Bei Schneckenplage dünner.",
@@ -424,8 +424,8 @@ export default {
     brauchst: ["Kescher, Tuch oder Glas mit Deckel", "Topf oder Pfanne", "Blech oder Gitter zum Trocknen", "Mörser oder zwei Steine", "dichtes Glas"],
     abschnitte: [
       { titel: "Erkennen und sicheres Sammeln", punkte: [
-        "Gut geeignet: Heuschrecken und Grashüpfer (Sprungbeine, auf Sommerwiesen von Juli bis Oktober), Grillen, Mehlwürmer (die gelben, harten Larven des Mehlkäfers in altem Mehl und Kleie), Engerlinge von Mai- und Junikäfern (weiss, dick, C-förmig gekrümmt, beim Umgraben), Drohnenbrut aus dem Bienenstock, Ameisenpuppen (die weissen «Ameiseneier»).",
-        "Faustregel: tarnfarben, also grün, braun, grau, ist eher essbar. Grell rot, gelb, orange oder schwarz-gelb gemustert heisst: Ich bin giftig oder ich steche.",
+        "Gut geeignet: Heuschrecken und Grashüpfer (Sprungbeine, auf Sommerwiesen von Juli bis Oktober), Grillen, Mehlwürmer (die gelben, harten Larven des Mehlkäfers in altem Mehl und Kleie), Engerlinge von Mai- und Junikäfern (weiss, dick, C-förmig gekrümmt, beim Umgraben), Drohnenbrut aus dem Bienenstock.",
+        "Grell rot, gelb, orange oder schwarz-gelb gemustert heisst meist: Ich bin giftig oder ich steche. Umgekehrt ist Tarnfarbe kein Beweis für essbar. Halt dich an die Gruppen oben.",
         "Finger weg von: behaarten Raupen, Marienkäfern, Ölkäfern (schwarzblau, plumper Hinterleib, sondern gelbe Tropfen ab, stark giftig), Wanzen und allem, was stinkt, Fliegen und Maden von Aas oder Kot, Wespen, Zecken, Spinnen und Tausendfüssern.",
         "Sammle am frühen Morgen. Dann sind Heuschrecken klamm vor Kälte und lassen sich von Hand ablesen. Oder streif mit einem Tuch oder Kescher durchs hohe Gras.",
         "Nur von Flächen, die nicht gespritzt werden: Magerwiesen, Waldränder, Alpweiden. Nicht von Äckern, Rebbergen, Obstplantagen, Bahndämmen, Strassenrändern oder Industriegelände.",
@@ -435,7 +435,7 @@ export default {
       ] },
       { titel: "Parasiten weg: kochen oder braten", schritte: [
         "Wasch die Tiere in einem Sieb kurz mit kaltem Wasser.",
-        "Gib sie in sprudelnd kochendes Wasser und lass sie mindestens 5 Minuten richtig kochen, grosse Engerlinge und dicke Heuschrecken 10 Minuten. Wilde Insekten tragen oft Wurmlarven in sich; Hitze tötet sie und die Keime sicher ab.",
+        "Gib sie in sprudelnd kochendes Wasser und lass sie mindestens 5 Minuten richtig kochen, grosse Engerlinge und dicke Heuschrecken 10 Minuten. Wilde Insekten können Wurmlarven und Keime in sich tragen; richtiges Kochen tötet sie ab.",
         "Abgiessen. Bei Heuschrecken und Grillen jetzt Sprungbeine und Flügel abzupfen: Die Dornen an den Beinen kratzen im Hals und können stecken bleiben. Bei Engerlingen den dunklen Darm am Hinterende abschneiden und ausdrücken.",
         "Dann in der Pfanne mit etwas Fett rösten, bis sie knusprig sind und nussig riechen, etwa 5 bis 10 Minuten. Salzen.",
         "Ohne Topf: auf einen Stecken spiessen oder auf einem heissen Stein über der Glut rösten, bis sie durch und durch hart und trocken sind. Nur angesengt genügt nicht.",
@@ -459,7 +459,7 @@ export default {
       "Keine Tiere von gespritzten Flächen und keine, die du tot gefunden hast.",
       "Behaarte Raupen nie anfassen. Die Haare des Eichen- und des Pinien-Prozessionsspinners lösen schwere Hautausschläge und Atemnot aus, auch wenn sie nur durch die Luft fliegen.",
       "Schnecken sind keine Insekten und brauchen eine eigene, gründlichere Behandlung. Nie roh.",
-      "Viele Heuschrecken und Käfer sind in der Schweiz geschützt, und in Naturschutzgebieten ist das Sammeln verboten. Im Alltag gilt das, siehe Kapitel «Recht».",
+      "Einige Insekten sind in der Schweiz geschützt, darunter die hügelbauenden Roten Waldameisen (Haufen nie aufgraben) und der Hirschkäfer; die Kantone schützen weitere Arten, und in Naturschutzgebieten ist das Sammeln verboten. Im Alltag gilt das, siehe Kapitel «Recht».",
     ],
     tipp: "Der Kopf isst mit. Röste sie richtig knusprig, salz sie gut und denk an Chips statt an Käfer. Nach dem dritten Stück ist es nur noch Znüni.",
   },
