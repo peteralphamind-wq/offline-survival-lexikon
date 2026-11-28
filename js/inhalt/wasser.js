@@ -301,7 +301,7 @@ export default {
           'Pack rund um den Rohranfang faustgrosse saubere Steine, darüber Kies. Das Wasser läuft dann durch die Steine ins Rohr.',
           'Deck die Packung mit einer flachen Steinplatte oder Brettern ab, darüber eine handbreite Schicht fetter Lehm, darüber Erde und Grassoden. So kommt von oben kein Schmutz hinein.',
           'Zieh oberhalb im Bogen einen handtiefen Graben, der Regenwasser um die Fassung herumleitet.',
-          'Halt Vieh und Latrine fern: Zaun oder Astverhau mindestens 20 Schritte hangaufwärts, Latrine nie oberhalb.',
+          'Halt Vieh und Latrine fern: Zaun oder Astverhau mindestens 20 Schritte hangaufwärts; Latrine 60 grosse Schritte weg und nie oberhalb.',
           'Unter das Rohr einen Trog oder flache Steine legen, damit kein Schlammloch entsteht. Läuft es nach starkem Regen trüb: abkochen.',
         ],
       },

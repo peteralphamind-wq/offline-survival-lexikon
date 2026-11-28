@@ -308,15 +308,18 @@ const WORTSCHATZ = [...new Set(SUCH_INDEX.flatMap((e) => (e.titel + e.stich + e.
 function abstand(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;
   let vor = Array.from({ length: b.length + 1 }, (_, i) => i);
+  let vorvor = null;
   for (let i = 1; i <= a.length; i++) {
     const zeile = [i];
     let klein = i;
     for (let j = 1; j <= b.length; j++) {
       zeile[j] = Math.min(vor[j] + 1, zeile[j - 1] + 1, vor[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) zeile[j] = Math.min(zeile[j], vor[j - 2] !== undefined ? zeile[j] : zeile[j]);
+      // Zwei vertauschte Nachbarbuchstaben («feiber») zählen als ein Fehler.
+      if (vorvor && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) zeile[j] = Math.min(zeile[j], vorvor[j - 2] + 1);
       klein = Math.min(klein, zeile[j]);
     }
-    if (klein > max) return max + 1;
+    if (klein > max && (!vorvor || Math.min(...vor) > max)) return max + 1;
+    vorvor = vor;
     vor = zeile;
   }
   return vor[b.length];
@@ -547,6 +550,8 @@ function route() {
     if (ziel) ziel.scrollIntoView();
   }
   beimScrollen();
+  // Marke im Verlauf: Nur ein Eintrag, der schon einmal gezeigt wurde, ist ein echtes «Zurück».
+  try { if (!(history.state && history.state.lupe)) history.replaceState({ besucht: true }, ''); } catch (_) {}
   letzterPfad = pfad;
 
   if (pfad === '/suche' && !gleich) {
@@ -633,15 +638,11 @@ document.addEventListener('keydown', (e) => {
 
 // Zurück-Taste: schliesst zuerst ein vergrössertes Bild; sonst merken wir uns, dass es ein Zurück war (Scrollposition).
 let ausVerlauf = false;
-let linkGetippt = false;
-document.addEventListener('click', (e) => {
-  if (e.target.closest('a[href^="#/"]')) { linkGetippt = true; setTimeout(() => { linkGetippt = false; }, 0); }
-}, true);
-window.addEventListener('popstate', () => {
+window.addEventListener('popstate', (e) => {
   const lupe = document.querySelector('.lupe');
   if (lupe) lupe.remove();
-  if (linkGetippt) return; // Chromium meldet popstate auch beim Antippen eines Links
-  ausVerlauf = true;
+  // Chromium meldet popstate auch beim Antippen eines Links; ein neuer Eintrag hat aber noch keine Marke.
+  ausVerlauf = !!(e.state && e.state.besucht);
   setTimeout(() => { ausVerlauf = false; }, 0);
 });
 window.addEventListener('hashchange', route);

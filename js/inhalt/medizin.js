@@ -102,7 +102,7 @@ export default {
       'Wer Blutverdünner nimmt, blutet länger: deutlich länger drücken und den Verband länger kontrollieren. Schafgarbe, Kamille und Ringelblume nicht bei Allergie auf Korbblütler; Schafgarbe für Kinder unter 12 Jahren und in der Schwangerschaft lieber weglassen.',
     ],
     tipp: 'Zehn Minuten drücken fühlt sich an wie eine halbe Stunde. Zähl langsam bis 600 oder sing ein Lied dreimal durch, aber lass nicht los, um nachzuschauen.',
-    stichworte: ['blutet stark', 'Blut spritzt', 'spritzt', 'Schnitt', 'Schnittwunde', 'abbinden', 'Druckverband', 'Eiter', 'Blutvergiftung', 'roter Streifen', 'Biss', 'Starrkrampf', 'verletzt', 'Nasenbluten', 'Nase blutet'],
+    stichworte: ['blutet stark', 'Blut spritzt', 'spritzt', 'Schnitt', 'Schnittwunde', 'abbinden', 'Druckverband', 'Eiter', 'Blutvergiftung', 'roter Streifen', 'Biss', 'Starrkrampf', 'verletzt', 'Nasenbluten', 'Nase blutet', 'Wundbrand'],
   },
 
   'fieber-und-entzuendung': {
@@ -375,7 +375,7 @@ export default {
       'Salbeitee nicht trinken in Schwangerschaft und Stillzeit und nicht über Wochen. Gurgeln und ausspucken ist in Ordnung. Thymiantee nicht in der Schwangerschaft und nicht für Kinder unter 4 Jahren, Spitzwegerich nicht für Kinder unter 3 Jahren.',
     ],
     tipp: 'Thymian trocknest du am besten im Bund kopfüber im Schatten. Reib dann ein Zweiglein zwischen den Fingern: Was nach Pizza riecht, wirkt noch. Was nach Heu riecht, ist nur noch Heu.',
-    stichworte: ['Husten', 'Schnupfen', 'Halsweh', 'Erkältung', 'Atemnot', 'Lungenentzündung', 'Asthma', 'Allergie', 'heiser', 'Pseudokrupp'],
+    stichworte: ['Husten', 'Schnupfen', 'Halsweh', 'Erkältung', 'Atemnot', 'Lungenentzündung', 'Asthma', 'Allergie', 'heiser', 'Pseudokrupp', 'Keuchhusten'],
   },
 
   'schmerzmittel-aus-der-natur': {
@@ -465,7 +465,7 @@ export default {
     achtung: [
       'Weidenrinde nicht für Kinder und Jugendliche unter 18, nicht in Schwangerschaft und Stillzeit, nicht bei Unverträglichkeit von Aspirin (ASS) oder anderen Rheumamitteln, nicht bei Asthma, Magen- oder Darmgeschwür, Gerinnungsstörung, Nieren- oder Leberkrankheit. Hält das Fieber länger als 3 Tage oder das Kopfweh länger als einen Tag an: Tee absetzen und nach der Ursache suchen (siehe «Fieber und Entzündung»).',
       'Weidenrinde nicht zusammen mit Blutverdünnern und nicht zusätzlich zu Aspirin, Ibuprofen oder Diclofenac. Nicht bei frischen, stark blutenden Verletzungen.',
-      'Arnika nur äusserlich und nur auf heile Haut. Nie trinken, nie auf offene Wunden, nicht an Augen und Mund. Nicht für Kinder unter 12 Jahren und nicht in der Schwangerschaft. Nicht bei Allergie auf Korbblütler; bei Ausschlag sofort absetzen. Arnika ist in vielen Kantonen geschützt (siehe Kapitel «Recht»), nimm sie aus dem Garten oder Vorrat.',
+      'Arnika nur äusserlich und nur auf heile Haut. Nie trinken, nie auf offene Wunden, nicht an Augen und Mund. Nicht für Kinder unter 12 Jahren und nicht in der Schwangerschaft. Nicht bei Allergie auf Korbblütler; bei Ausschlag sofort absetzen. Arnika war früher in vielen Kantonen geschützt, weil sie selten ist: Nimm nur wenige Blüten pro Bestand oder zieh sie im Garten.',
       'Johanniskrautöl macht die Haut lichtempfindlich: eingeriebene Stellen nicht in die Sonne. Für Kinder unter 12 Jahren ist es nicht geprüft. Johanniskraut als Tee oder Kapseln schwächt viele Medikamente ab (Pille, Blutverdünner, Mittel gegen Epilepsie, HIV und Abstossung, Antidepressiva). Hier geht es nur ums Öl auf der Haut.',
       'Dann ist es ernst: schlagartiger, heftigster Kopfschmerz, Kopfweh mit Fieber und Nackensteife, mit Lähmung, Sprach- oder Sehstörung oder nach einem Sturz auf den Kopf. Das kommt aus dem Kopf selbst (Blutung, Schlag, Hirnhaut), und kein Tee erreicht es. Gibt es noch ärztliche Hilfe: sofort holen. Du kannst: mit leicht erhöhtem Oberkörper lagern, Ruhe und Halbdunkel, keine Weidenrinde, bei Erbrechen oder Schläfrigkeit Seitenlage, dabeibleiben und stündlich prüfen, ob die Person dich erkennt.',
       'Druck oder Schmerz in der Brust länger als ein paar Minuten, besonders mit Atemnot, kaltem Schweiss oder Ausstrahlung in Arm, Kiefer oder Rücken, ist wahrscheinlich das Herz. Sofort halb sitzend lagern, enge Kleider öffnen, warm halten, beruhigen, keinen Schritt gehen lassen. Habt ihr Aspirin (ASS): einmal 150 bis 300 mg zerkauen lassen; für wen das nicht gilt, steht in «Erste Hilfe ohne Werkzeug» unter Achtung. Wer die ersten Stunden übersteht, bleibt mehrere Tage liegen und fängt danach ganz langsam wieder an. Heftigste Bauchschmerzen mit hartem Bauch: siehe «Verdauung und Magen».',
@@ -473,7 +473,7 @@ export default {
       'Rückenschmerz mit tauben Beinen, taubem Gesäss oder Problemen beim Wasserlösen: Ein Nerv ist eingeklemmt, lösen kann das nur eine Operation. Flach und bequem lagern, nichts heben, abwarten; es kann eine Schwäche bleiben. Schmerz nach Unfall mit Fehlstellung oder wenn du nicht belasten kannst: als Bruch behandeln und schienen. Jeder Schmerz, der von Tag zu Tag stärker wird, sagt dir: Ruhe geben, Ursache suchen, nicht übertönen.',
     ],
     tipp: 'Schmerz ist ein Bote. Wenn du ihn mit Tee zum Schweigen bringst, hast du die Nachricht noch nicht gelesen. Frag zuerst, was er dir sagen will, dann darf er leiser werden.',
-    stichworte: ['Schmerzen', 'Kopfweh', 'Zahnweh', 'Zahnschmerzen', 'Zahn ziehen', 'Abszess', 'Eiterzahn', 'Zahn eitert', 'geschwollene Backe', 'verstaucht', 'Rückenschmerzen', 'Brustschmerz', 'Regelschmerzen', 'Aspirin'],
+    stichworte: ['Schmerzen', 'Kopfweh', 'Zahnweh', 'Zahnschmerzen', 'Zahn ziehen', 'Abszess', 'Eiterzahn', 'Zahn eitert', 'geschwollene Backe', 'verstaucht', 'Rückenschmerzen', 'Brustschmerz', 'Regelschmerzen', 'Aspirin', 'Kopfschmerzen'],
   },
 
   'salben-und-umschlaege': {
@@ -716,7 +716,7 @@ export default {
       'Drücken, Seitenlage und Schienen lernt man mit den Händen. Übt alle drei in der Gruppe, bevor ihr sie braucht.',
     ],
     tipp: 'Für den Takt beim Drücken: knapp zweimal pro Sekunde. Zähl laut mit, so schnell wie beim strammen Marschieren. Wer «Stayin Alive» von den Bee Gees noch im Ohr hat: Das Lied hat genau das richtige Tempo. Es ist niemandem peinlich, der damit ein Leben rettet.',
-    stichworte: ['atmet nicht', 'bewusstlos', 'ohnmächtig', 'leblos', 'Wiederbelebung', 'Reanimation', 'Herzdruckmassage', 'erstickt', 'keine Luft', 'Arm oder Bein gebrochen', 'Hand kalt', 'Hand taub', 'verbrannt', 'Verbrennung', 'Verbrühung', 'Herzinfarkt', 'ertrunken', 'Unterzucker', 'Krampfanfall'],
+    stichworte: ['atmet nicht', 'bewusstlos', 'ohnmächtig', 'leblos', 'Wiederbelebung', 'Reanimation', 'Herzdruckmassage', 'erstickt', 'keine Luft', 'Arm oder Bein gebrochen', 'Hand kalt', 'Hand taub', 'verbrannt', 'Verbrennung', 'Verbrühung', 'Herzinfarkt', 'ertrunken', 'Unterzucker', 'Krampfanfall', 'Knochenbruch', 'Beinbruch', 'Armbruch', 'verrenkt', 'Verrenkung', 'Brustschmerz', 'Herz'],
   },
 
   'giftpflanzen-erkennen': {
@@ -830,6 +830,6 @@ export default {
       'Die Liste ist nicht vollständig: Auch Goldregen, Bilsenkraut, Stechapfel und Jakobs-Kreuzkraut sind giftig, und bei den Pilzen töten ausser den Knollenblätterpilzen auch Gifthäubling und Raukopf. Die Zeichnungen hier sind Schemas der Merkmale, keine Bestimmungsbilder. Lerne Pflanzen und Pilze mit jemandem, der sie kennt.',
     ],
     tipp: 'Lern zuerst die zehn Giftigen, dann erst die hundert Essbaren. Wer Herbstzeitlose und Eisenhut im Schlaf erkennt, sammelt den Rest viel entspannter.',
-    stichworte: ['Vergiftung', 'vergiftet', 'giftige Beeren', 'Kind hat Beeren gegessen', 'Pilz gegessen', 'Knollenblätterpilz', 'Tollkirsche', 'Herbstzeitlose', 'Eisenhut', 'Falsches gegessen'],
+    stichworte: ['Vergiftung', 'vergiftet', 'giftige Beeren', 'Kind hat Beeren gegessen', 'Pilz gegessen', 'Knollenblätterpilz', 'Tollkirsche', 'Herbstzeitlose', 'Eisenhut', 'Falsches gegessen', 'Pilzvergiftung', 'Pilz'],
   },
 };

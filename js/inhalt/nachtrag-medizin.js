@@ -111,7 +111,7 @@ export default {
       'Schlangenbiss bei einem kleinen Kind, Biss ins Gesicht oder in den Hals, oder Schwellung, die über Schulter oder Hüfte hinauswandert: streng liegen, viel zu trinken geben, Tag und Nacht jemand daneben. Ein Gegengift gibt es ohne Spital nicht.',
     ],
     tipp: 'Das Gemeine an der Unterkühlung ist, dass sie den Kopf zuerst erwischt: Wer drinsteckt, findet alles halb so schlimm. Macht ab, dass in der Kälte jeder auf den anderen schaut, und wer zweimal stolpert, bekommt Tee und eine Jacke, ob er will oder nicht.',
-    stichworte: ['Unterkühlung', 'erfroren', 'Erfrierung', 'friert', 'zittert', 'Hitzschlag', 'Sonnenstich', 'Kreuzotter', 'Schlange', 'Wespe', 'Biene', 'Allergie', 'Hundebiss', 'Tollwut', 'Zecke', 'Zeckenbiss', 'schneeblind'],
+    stichworte: ['Unterkühlung', 'erfroren', 'Erfrierung', 'friert', 'zittert', 'Hitzschlag', 'Sonnenstich', 'Kreuzotter', 'Schlange', 'Wespe', 'Biene', 'Allergie', 'Hundebiss', 'Tollwut', 'Zecke', 'Zeckenbiss', 'schneeblind', 'unterkühlt', 'unterkült', 'Stich'],
   },
 
   'medizin/haut-augen-und-ungeziefer': {

@@ -135,7 +135,7 @@ export default {
       'Schneehöhlen nicht in Lawinenhänge und nicht unter Wächten (überhängende Schneekanten am Grat) graben.',
     ],
     tipp: 'Wenn du denkst, die Laubschicht sei dick genug, hol noch einmal so viel. Eine Laubhütte ist ein Schlafsack aus Wald, und niemand hat sich je über einen zu dicken Schlafsack beklagt.',
-    stichworte: ['Nacht draussen', 'Biwak', 'Laubhütte', 'Plane', 'Blache', 'Rettungsdecke', 'Zelt', 'frieren', 'kalt', 'im Auto schlafen', 'Schneehöhle', 'Laubhütte oder Schrägdach'],
+    stichworte: ['Nacht draussen', 'Biwak', 'Laubhütte', 'Plane', 'Blache', 'Rettungsdecke', 'Zelt', 'frieren', 'kalt', 'im Auto schlafen', 'Schneehöhle', 'Laubhütte oder Schrägdach', 'Iglu'],
   },
 
   'langzeitunterkunft': {
@@ -470,6 +470,6 @@ export default {
       'Eine Latrine oberhalb der Wasserstelle vergiftet früher oder später das Trinkwasser, auch durch den Boden hindurch.',
     ],
     tipp: 'Häng die Seife an eine Schnur direkt neben den Weg von der Latrine zurück. Was man mit der Nase fast berührt, vergisst man nicht, und der ganze Trupp bleibt gesund.',
-    stichworte: ['WC', 'Toilette', 'Klo', 'Plumpsklo', 'Händewaschen', 'Zähne putzen', 'Periode', 'Menstruation', 'Windeln', 'Abfall'],
+    stichworte: ['WC', 'Toilette', 'Klo', 'Plumpsklo', 'Händewaschen', 'Zähne putzen', 'Periode', 'Menstruation', 'Windeln', 'Abfall', 'Kacke', 'Scheisse', 'Latrine'],
   },
 };

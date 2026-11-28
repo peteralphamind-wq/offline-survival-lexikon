@@ -231,7 +231,7 @@ export const NOTFALL = [
   ['medizin', 'Kälte, Hitze und Bisse', 'Bienen- und Wespenstich', 'Stich: schwillt zu, bekommt kaum Luft', 'Aufrecht hinsetzen, beruhigen, Notfallmittel suchen, falls vorhanden.'],
   ['medizin', 'Kälte, Hitze und Bisse', 'Schlangenbiss', 'Schlangenbiss', 'Ruhig halten, Arm oder Bein schienen. Nicht aussaugen, nicht abbinden.'],
   ['feuer', 'Heizen in Unterkünften', 'Bei Verdacht sofort', 'Kopfweh und Schwindel am Ofen', 'Sofort alle an die frische Luft. Das ist Kohlenmonoxid.'],
-  ['seele', 'Schock erkennen und behandeln', null, 'Blass, kalt, schwacher Puls', 'Hinlegen, warm halten, Blutung suchen und stoppen.'],
+  ['seele', 'Schock erkennen und behandeln', 'Kreislaufschock behandeln', 'Blass, kalt, schwacher Puls', 'Hinlegen, warm halten, Blutung suchen und stoppen.'],
   ['seele', 'Panikattacken beruhigen', 'Schritt für Schritt', 'Panik', 'Länger ausatmen als einatmen: 4 ein, 6 aus.'],
   ['seele', 'Trauma nach Unfällen', 'Wenn jemand nicht mehr leben will', 'Will nicht mehr leben', 'Direkt fragen, dableiben, nicht allein lassen. Auch nachts.'],
 ].map(notfallEintrag);
