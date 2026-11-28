@@ -707,6 +707,6 @@ export default {
       'Fieber misst keine dieser Proben. Dazu «Fieber und Entzündung».',
     ],
     tipp: 'Ein Krümel Bienenwachs im Hosensack ist das kleinste Thermometer der Welt. Es kennt nur eine einzige Zahl, aber die stimmt immer.',
-    stichworte: ['wie warm', 'wie heiss', 'handwarm', 'lauwarm', 'Grad', 'leise kochen', 'simmern', 'heiss und kalt mischen', 'Kellertemperatur', 'Fleisch kalt genug', 'Uhr'],
+    stichworte: ['wie warm', 'wie heiss', 'handwarm', 'lauwarm', 'Grad', 'leise kochen', 'simmern', 'heiss und kalt mischen', 'Kellertemperatur', 'Fleisch kalt genug'],
   },
 };
