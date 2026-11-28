@@ -18,7 +18,7 @@ export default {
     abschnitte: [
       {
         titel: 'Wenn Druck nicht reicht',
-        text: 'Nur wenn es an Arm oder Bein lebensbedrohlich blutet und fester Druck es nicht stoppt, bindest du ab: Ein mindestens drei Finger breites Stoffband (4 cm oder mehr) 5 bis 7 cm oberhalb der Wunde umlegen, das ist eine knappe Handbreit. Nie auf einem Gelenk. Verknoten, einen Stock in den Knoten stecken und drehen, bis die Blutung steht. Stock festbinden, Uhrzeit aufschreiben, nicht mehr lösen. Das tut sehr weh und ist trotzdem richtig. Schnur, Draht oder ein schmaler Gurt schneiden ein und taugen nicht. Ein gekauftes Tourniquet aus dem Notfallset hält besser als jedes selbstgebaute.',
+        text: 'Nur wenn es an Arm oder Bein lebensbedrohlich blutet und fester Druck es nicht stoppt, bindest du ab: Ein mindestens drei Finger breites Stoffband (4 cm oder mehr) 5 bis 7 cm oberhalb der Wunde umlegen, das ist eine knappe Handbreit. Nie auf einem Gelenk. Verknoten, einen Stock in den Knoten stecken und drehen, bis die Blutung steht. Stock festbinden, Uhrzeit aufschreiben. Das tut sehr weh und ist trotzdem richtig. Schnur, Draht oder ein schmaler Gurt schneiden ein und taugen nicht. Falls du noch ein fertiges Tourniquet hast, hält es besser als jedes selbstgebaute. Weil niemand kommt, der übernimmt, darf das Band nicht für immer bleiben, sonst stirbt das Glied ab: Leg einen festen Druckverband auf die Wunde und löse die Abbindung nach spätestens etwa 2 Stunden ganz langsam, den Blick auf dem Verband. Blutet es wieder stark, sofort wieder zudrehen. War das Band länger als etwa 6 Stunden zu, bleibt es zu.',
       },
       {
         titel: 'Kleine Wunden versorgen',
@@ -29,6 +29,28 @@ export default {
           'Kurz bluten lassen ist in Ordnung, das spült mit.',
           'Mit sauberem, trockenem Stoff abdecken und fixieren. Ideal ist Stoff, der ausgekocht und getrocknet wurde.',
           'Jeden Tag anschauen und frisch verbinden. Wird der Verband nass oder dreckig, sofort wechseln.',
+        ],
+      },
+      {
+        titel: 'Grössere Wunden über Tage pflegen',
+        punkte: [
+          'Spülen ist das Wirksamste, was du hast: abgekochtes, abgekühltes Wasser mit Druck durch die Wunde, etwa aus einer Flasche mit durchstochenem Deckel. So lange, bis kein Dreck mehr zu sehen ist, auch wenn es wehtut.',
+          'Dreckige Wunden, Bisse und tiefe Stiche bleiben offen: nur locker mit feuchtem, ausgekochtem Stoff abdecken. Nicht zukleben, nicht zunähen, sonst eitert es in der Tiefe.',
+          'Saubere, glatte Schnitte, die klaffen: nach dem Spülen die Ränder mit schmalen Klebestreifen quer zusammenziehen, mit Lücken dazwischen, damit Wundwasser abläuft. Ohne Klebestreifen: offen lassen und verbinden. Nicht nähen.',
+          'Ruhigstellen und hochlagern: Hand in die Schlinge, Bein aufs Polster. Liegt die Wunde über einem Gelenk, schienen.',
+          'Jeden Tag: Verband ab, anschauen, riechen, spülen, mit ausgekochtem Stoff neu verbinden (siehe «Salben und Umschläge»). Zeichne den Rand der Rötung mit Kohle auf die Haut. Morgen siehst du, ob sie wächst.',
+          'Gut ist: jeden Tag etwas weniger Schmerz und Schwellung, rosa Wundgrund, wenig klare bis gelbliche Flüssigkeit. Offene Wunden wachsen vom Grund her zu. Das dauert Wochen und gibt eine breite Narbe.',
+        ],
+      },
+      {
+        titel: 'Wenn sich die Wunde entzündet',
+        punkte: [
+          'Zeichen: Die Rötung breitet sich aus, die Stelle wird heiss, dick und pocht, es kommt Eiter oder es riecht faulig.',
+          'Dann alles andere liegen lassen. Klebestreifen und Krusten mit abgekochtem Wasser aufweichen und entfernen, damit der Eiter abfliessen kann. Gründlich spülen. Nicht drücken, nicht schneiden.',
+          'Warme, feuchte Umschläge mit abgekochtem Wasser, je 15 bis 20 Minuten, drei- bis viermal am Tag. Dazwischen locker feucht abdecken.',
+          'Glied ruhigstellen und hochlagern, die Person liegt, trinkt viel und isst, was sie mag.',
+          'Besser: Die Rötung zieht sich innert ein bis zwei Tagen hinter den Kohlestrich zurück, der Schmerz lässt nach.',
+          'Schlechter: roter Streifen Richtung Herz, geschwollene Knoten in Achsel oder Leiste, Fieber, Schüttelfrost, schneller Puls, Verwirrtheit. Das ist eine Blutvergiftung, und die kann nur ein Antibiotikum aufhalten. Hat die Gruppe noch welches und jemanden, der sich damit auskennt: Dafür ist es da. Sonst: weiter spülen und Umschläge machen, Fieber pflegen, zu trinken geben, dabeibleiben. Manche schaffen es, nicht alle.',
         ],
       },
       {
