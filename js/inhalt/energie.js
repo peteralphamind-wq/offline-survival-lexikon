@@ -70,6 +70,7 @@ export default {
       'Welle: ein gerader Stamm aus Eiche oder Lärche, 15 bis 20 cm dick (gut eine Handspanne), oder ein dickes Stahlrohr. Wo die Arme des Rads sitzen, den Stamm vierkantig behauen.',
       'Zapfen einsetzen: In beide Stirnseiten genau in der Mitte ein Loch bohren, 20 cm tief und eine Spur enger als der Stahlzapfen (3 bis 4 cm dick, alte Achse oder Rundstahl). Zuerst einen Eisenring stramm auf das Wellenende treiben, dann den Zapfen einschlagen, bis er noch eine Handbreit herausschaut. Zwei, drei schmale Keile neben dem Zapfen ins Stirnholz schlagen: Sie pressen das Holz gegen Ring und Zapfen.',
       'Lager: zwei feste Böcke auf Stein oder Beton, nicht auf Erde. Die Zapfen laufen in Halbschalen aus Hartholz (Weissbuche, Eiche, Obstbaum), dick mit Talg oder Fett geschmiert. Besser sind alte Stehlager oder Radlager von Landmaschinen. Die Welle muss genau waagrecht liegen.',
+      'Lagerbock und seitliche Führung: Jeder Bock besteht aus zwei armdicken Pfosten mit einem Querriegel obendrauf, steht auf einer Steinplatte und ist nach beiden Seiten schräg verstrebt. Auf dem Riegel sitzt der Lagerklotz mit der Halbschale. Das Wellenende mit seinem Eisenring läuft auf jeder Seite mit wenig Luft (ein Messerrücken) gegen den Lagerklotz. Dieser Anlauf hält die Welle seitlich; ohne ihn wandert sie, bis der Kranz am Bock streift. Die Anlauffläche mitschmieren. Über jeden Zapfen kommt ein Deckholz oder ein Eisenbügel, damit die Welle bei einem Ruck nicht aus der Schale springt.',
       'Arme: Für jede Radseite vier Balken. Je zwei liegen parallel links und rechts an der vierkantigen Welle, die anderen zwei quer dazu oben und unten, wie ein Doppelkreuz (#). Wo sie sich kreuzen, beide Balken halb ausschneiden, ineinanderlegen und mit Holzdübel oder Schraube sichern. Mit Hartholzkeilen zwischen Welle und Armen wird das Kreuz festgezogen und genau ausgemittet. Die Welle bleibt dabei ganz, du musst kein Loch hineinstemmen.',
       'Zwei Radkränze: Auf die acht Armenden jeder Seite Bogenstücke aus 3 cm dicken Brettern nageln, in zwei Lagen mit versetzten Stössen, sodass ein Ring von 20 bis 25 cm Tiefe entsteht (eine gute Handspanne). Den Kreis reisst du mit einer Schnur an, die an einem Nagel in der Wellenmitte hängt.',
       'Radboden: Die beiden Kränze innen ringsum mit Brettern dicht verbinden. Das ist der Boden aller Zellen, er muss dicht sein.',
@@ -87,7 +88,7 @@ export default {
           'Bei grösseren Bächen: Breite mal mittlere Tiefe (beides in Metern) mal Geschwindigkeit (ein Holzstück über 5 m treiben lassen, Meter pro Sekunde) mal 700 ergibt grob die Liter pro Sekunde.',
           'Fallhöhe: Eine gerade Latte waagrecht an den Hang halten (Wasserwaage drauf), am unteren Ende senkrecht zum Boden messen, dort die Latte neu ansetzen. Alle Höhen zusammenzählen.',
           'Ohne Wasserwaage: ein durchsichtiger, mit Wasser gefüllter Schlauch. Das Wasser steht an beiden Enden immer gleich hoch.',
-          'Leistung schätzen: Watt ≈ Fallhöhe in Metern × Liter pro Sekunde × 5 bis 6. Beispiel: 3 m × 10 l/s × 5 = 150 Watt an der Welle. Mit nur 2 m: 2 × 10 × 5 = 100 Watt an der Welle, etwa 50 Watt in der Batterie; das reicht immer noch für Licht, Funk und Laden. Das ist eine Faustformel für ein gut gebautes Rad; nach Getriebe und Generator kommt etwa die Hälfte als Strom in der Batterie an.',
+          'Leistung schätzen: Watt ≈ Fallhöhe in Metern × Liter pro Sekunde, die du wirklich aufs Rad leitest, × 5 bis 6. Rechne mit höchstens zwei Dritteln des Bachs, der Rest bleibt im Bett. Beispiel: Der Bach führt 10 l/s, du nimmst 6 bis 7. Bei 3 m Gefälle: 3 × 6,5 × 5 = rund 100 Watt an der Welle. Bei nur 2 m: 2 × 6,5 × 5 = 65 Watt an der Welle, gut 30 Watt in der Batterie; das reicht immer noch für Licht, Funk und Handy. Das ist eine Faustformel für ein gut gebautes Rad; nach Getriebe und Generator kommt etwa die Hälfte als Strom in der Batterie an.',
           'Im trockensten Monat messen (Spätsommer oder tiefer Winter). Was der Bach dann führt, darauf kannst du dich verlassen. Und nimm nie den ganzen Bach: Mindestens ein Drittel bleibt im Bett.',
         ],
       },
@@ -106,8 +107,11 @@ export default {
         titel: 'Langsame Drehung übersetzen',
         punkte: [
           'Drehzahl zählen: Kreidestrich an den Kranz und die Umdrehungen zählen, während du ruhig auf 60 zählst. Ein Rad von 2,6 m macht etwa 10, eines von 1,6 m etwa 16. Ein Generator will je nach Bauart 150 bis 2000. Du brauchst also eine Übersetzung ins Schnelle, meist in zwei Stufen.',
+          'Mit einer E-Bike-Nabe als Generator genügt die erste Stufe: Sie bringt 12 Volt schon bei 100 bis 150 Umdrehungen, und 16 × 10 ergibt 160. Der Flachriemen läuft von der grossen Scheibe direkt auf eine Rolle von 10 cm an der Nabe, die Zwischenwelle fällt weg. Beim grossen Rad mit 10 Umdrehungen muss die Scheibe dafür 1,3 bis 1,5 m gross sein. Wie die Nabe befestigt und angetrieben wird, steht in «Generator aus alten Motoren».',
           'Erste Stufe: eine grosse Riemenscheibe aus verleimten Brettern, 1 m gross, auf der verlängerten Radwelle, eine Armlänge neben dem Rad und unter einem Dach. Sie treibt eine Rolle von 10 cm auf einer Zwischenwelle: zehnmal schneller.',
+          'Scheibe festmachen: Sie sitzt wie die Arme des Rads auf einem vierkantig behauenen Stück der Welle, zwischen Rad und Lagerbock. In der Scheibenmitte ein viereckiges Loch, rundum einen Fingerbreit grösser als der Vierkant. Aufschieben, bevor die Welle in die Lager kommt, und auf allen vier Seiten von links und rechts je einen Hartholzkeil eintreiben. Mit den Keilen mittest du sie aus: Welle drehen, einen Stecken als Zeiger an den Scheibenrand halten und nachkeilen, bis der Abstand überall gleich bleibt.',
           'Zweite Stufe: auf der Zwischenwelle eine Scheibe von 40 cm, am Generator eine von 10 cm: nochmals viermal schneller. Zusammen 40-mal: Aus 16 Umdrehungen werden 640. Statt der zweiten Riemenstufe geht eine Velokette (grosses Kettenblatt auf kleines Ritzel, etwa dreimal schneller) oder ein altes Getriebe, das du von der langsamen Seite her antreibst.',
+          'Zwischenwelle samt Lagern nimmst du fertig vom Schrott. Am besten das Tretlager eines Velos: das Rahmenstück mit dem Lager heraussägen und auf ein Brett schrauben oder binden. Die kleine Rolle bekommt ein Loch für die Achse und wird mit zwei Schrauben mittig an die linke Kurbel geschraubt; rechts sitzt schon das Kettenblatt für die zweite Stufe. Ebenso gehen eine Hinterradnabe vom Velo oder die Radnabe eines Anhängers. Notlösung: ein Rundstahl in zwei gefetteten Hartholzklötzen. Kleine Rolle und grosse Scheibe sitzen nebeneinander auf derselben Welle und drehen gleich schnell.',
           'Riemen trocken führen: Nimm nicht den nassen Radkranz als Riemenscheibe. Ein nasser Riemen rutscht, längt sich und fault. Spritzwasser mit einem Brett abschirmen.',
           'Riemen: Für die erste Stufe ein Flachriemen, 5 bis 8 cm breit (drei bis vier Finger), aus Leder, Förderband oder Feuerwehrschlauch, denn an der Radwelle wirkt grosse Kraft bei wenig Tempo. Die Enden schräg überlappen und vernähen oder vernieten. Für die schnelle zweite Stufe reicht ein Keilriemen aus einem Auto.',
           'Scheiben leicht bauchig machen, in der Mitte 2 bis 3 mm höher als am Rand: Dann bleibt ein Flachriemen von selbst in der Mitte.',
@@ -139,7 +143,8 @@ export default {
             ['Zellenbretter, 40 cm lang', '18 schmale (7 cm) und 18 breite (22 cm)', '28 schmale (7 cm) und 28 breite (22 cm)'],
             ['Nägel 8 cm oder Holzdübel', 'rund 400', 'rund 700'],
             ['Drehzahl unter Last', 'etwa 16 pro Minute', 'etwa 10 pro Minute'],
-            ['Leistung an der Welle bei 10 l/s', 'rund 100 Watt', 'rund 150 Watt'],
+            ['Leistung an der Welle, wenn 10 l/s durchs Rad laufen', 'rund 100 Watt', 'rund 150 Watt'],
+            ['Dasselbe mit 6,5 l/s (Bach mit 10 l/s)', 'rund 65 Watt', 'rund 100 Watt'],
           ],
         },
       },
@@ -149,7 +154,8 @@ export default {
           kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
           zeilen: [
             ['Welle', 'Eiche oder Lärche aus dem Wald; Stahlrohr, Kardanwelle oder Achse von Lastwagen und Landmaschinen', 'Jedes gerade, zähe Hartholz wie Esche oder Robinie. Buche fault im Nassen schnell'],
-            ['Zapfen und Ringe', 'Achsen, Rundstahl, dickes Wasserrohr; Ringe aus Rohrstücken oder Fassreifen', 'Zapfen direkt an die Hartholzwelle schnitzen, dafür doppelt so dick, und öfter schmieren'],
+            ['Zapfen und Ringe', 'Achsen, Rundstahl, dickes Wasserrohr; Ringe aus Rohrstücken oder Fassreifen. Zurichten: «Schmieden und Metall richten»', 'Zapfen direkt an die Hartholzwelle schnitzen, dafür doppelt so dick, und öfter schmieren'],
+            ['Zwischenwelle mit Lagern', 'Tretlager oder Hinterradnabe vom Velo, Radnabe von Anhänger oder Schubkarre', 'Rundstahl in zwei gefetteten Hartholzklötzen'],
             ['Lager', 'Stehlager von Landmaschinen, Radnaben von Auto oder Anhänger', 'Halbschalen aus Weissbuche, Eiche oder Obstholz, dick mit Talg oder Fett'],
             ['Bretter und Balken', 'Scheunen, Schalungsbretter, Paletten, alte Böden', 'Selbst spalten und behauen. Lärche und Eiche halten im Nassen am längsten'],
             ['Nägel, Schrauben', 'Aus Abbruchholz ziehen und gerade klopfen', 'Dübel aus trockenem Hartholz in gebohrte Löcher schlagen, dazu Keile'],
@@ -285,8 +291,20 @@ export default {
         ],
       },
       {
+        titel: 'E-Bike-Nabe antreiben',
+        punkte: [
+          'Bei der Nabe ist alles umgekehrt: Die Achse steht still, das Gehäuse mit den Magneten dreht sich. Die Kabel kommen aus der hohlen Achse. Du hältst also die Achse fest und treibst das Gehäuse an.',
+          'Speichen einzeln mit der Zange durchkneifen (Brille auf, sie springen) und die Felge wegnehmen. Die zwei Lochkränze am Gehäuse, in denen die Speichen hingen, bleiben dran.',
+          'Achse klemmen: Die Achsenden sind auf zwei Seiten abgeflacht. Sie kommen in zwei Winkeleisen oder Hartholzbacken mit einem Schlitz, der genau so breit ist wie die flache Stelle, und werden mit den Achsmuttern festgezogen. Am einfachsten sägst du die Gabel des Velos, in der das Rad sass, samt einer Handspanne Rahmen heraus und schraubst sie auf ein Brett.',
+          'Die Achse darf sich um keinen Millimeter mitdrehen, sonst würgt sie die Kabel ab. Probe: Kabelenden zusammenhalten und das Gehäuse kräftig drehen. Die Achse muss stehen bleiben.',
+          'Antrieb mit Riemen: Auf einer Seite sitzen sechs Schrauben im Kreis, dort war die Bremsscheibe. An ihre Stelle schraubst du eine Rolle aus Hartholz oder eine Riemenscheibe mit einem Loch für die Achse. Fehlen die Schrauben, die Rolle mit Schrauben durch die Speichenlöcher am Lochkranz befestigen.',
+          'Antrieb mit Kette: Bei einer Hinterradnabe sitzt auf der anderen Seite das Ritzel oder ein ganzer Zahnkranz. Er hat einen Freilauf: In die eine Richtung nimmt er die Nabe mit, in die andere dreht er leer. Zieh an der Kette in die Richtung, in der er mitnimmt. Welche Richtung die Nabe dreht, ist dem Generator gleich.',
+          'Nabe unter Dach oder mit den Kabeln nach unten einbauen, damit kein Wasser der Achse entlang hineinläuft. Die drei dicken Kabel gehen zum Gleichrichter mit sechs Dioden.',
+        ],
+      },
+      {
         titel: 'Gleichrichter bauen',
-        text: 'Die meisten Generatoren liefern Wechselstrom, die Batterie braucht Gleichstrom. Eine Diode lässt Strom nur in eine Richtung durch, wie ein Rückschlagventil. Der Strich auf dem Diodenkörper zeigt die Seite, auf der der Strom herauskommt (Richtung Plus der Batterie). Vier Dioden in der Brückenschaltung machen aus zwei Wechselstrom-Kabeln Plus und Minus. Bei drei Kabeln (Drehstrom) brauchst du sechs Dioden: von jedem Kabel eine zum Plus und eine vom Minus her. Beim E-Bike-Nabenmotor sind das die drei dicken Kabel; die dünnen gehören zu Fühlern im Motor und bleiben frei. Fertige Brückengleichrichter sind schwarze Klötzchen mit vier Anschlüssen, beschriftet mit zwei Wellenzeichen, Plus und Minus; du findest sie in Netzteilen, Schweissgeräten und Ladegeräten. In jeder Auto-Lichtmaschine steckt eine kräftige Sechser-Diodenplatte. Dioden werden warm: auf ein Stück Aluminium oder Blech schrauben. Der Gleichrichter verhindert zugleich, dass die Batterie sich nachts rückwärts durch den Generator entlädt. Er kostet etwa 1,5 Volt. Jede Diode vor dem Einbau prüfen: Batterie, Prüflampe und Diode hintereinander zu einem Kreis verbinden. In einer Richtung leuchtet die Lampe, mit umgedrehter Diode bleibt sie dunkel. Leuchtet sie beide Male oder gar nie, ist die Diode kaputt.',
+        text: 'Die meisten Generatoren liefern Wechselstrom, die Batterie braucht Gleichstrom. Eine Diode lässt Strom nur in eine Richtung durch, wie ein Rückschlagventil. Der Strich auf dem Diodenkörper zeigt die Seite, auf der der Strom herauskommt (Richtung Plus der Batterie). Vier Dioden in der Brückenschaltung machen aus zwei Wechselstrom-Kabeln Plus und Minus. Bei drei Kabeln (Drehstrom) brauchst du sechs Dioden: von jedem Kabel eine zum Plus und eine vom Minus her. Beim E-Bike-Nabenmotor sind das die drei dicken Kabel; die dünnen gehören zu Fühlern im Motor und bleiben frei. Fertige Brückengleichrichter sind schwarze Klötzchen mit vier Anschlüssen, beschriftet mit zwei Wellenzeichen, Plus und Minus; du findest sie in Netzteilen, Schweissgeräten und Ladegeräten. In jeder Auto-Lichtmaschine steckt eine kräftige Sechser-Diodenplatte. Auf die Grösse achten: Dünne Dioden, kaum dicker als ein Zündholz, vertragen nur etwa 1 Ampere, die dickeren mit einem Körper von gut 5 mm Dicke bis 3 Ampere. Beim Laden fliessen 5 bis 10 Ampere, da verbrennen sie. Nimm dafür den Klotz mit Metallboden und Schraubloch in der Mitte (aufgedruckt meist 25 oder 35 A) oder die Diodenplatte der Lichtmaschine. Dioden werden warm: auf ein Stück Aluminium oder Blech schrauben. Der Gleichrichter verhindert zugleich, dass die Batterie sich nachts rückwärts durch den Generator entlädt. Er kostet etwa 1,5 Volt. Jede Diode vor dem Einbau prüfen: Batterie, Prüflampe und Diode hintereinander zu einem Kreis verbinden. In einer Richtung leuchtet die Lampe, mit umgedrehter Diode bleibt sie dunkel. Leuchtet sie beide Male oder gar nie, ist die Diode kaputt.',
       },
       {
         titel: 'So hängt alles zusammen',
@@ -329,7 +347,7 @@ export default {
         tabelle: {
           kopf: ['Teil', 'Woher', 'Ersatz, wenn es fehlt'],
           zeilen: [
-            ['Motor mit Dauermagneten', 'E-Bike (Nabe), Laufband, Waschmaschine mit Direktantrieb, Kühler- und Heizgebläse im Auto, Drucker und Kopierer', 'Selbst wickeln, siehe «Dynamo selbst wickeln»'],
+            ['Motor mit Dauermagneten', 'E-Bike (Nabe im Hinter- oder Vorderrad, so gross wie ein Suppenteller), Laufband, Waschmaschine mit Direktantrieb, Kühler- und Heizgebläse im Auto, Drucker und Kopierer', 'Selbst wickeln, siehe «Dynamo selbst wickeln»'],
             ['Dioden, Gleichrichter', 'Netzteile, Ladegeräte, Schweissgeräte; Diodenplatte in jeder Auto-Lichtmaschine', 'Kein Ersatz, darum Netzteile und Lichtmaschinen sammeln. Ein Gleichstrom-Motor braucht nur eine einzige Diode'],
             ['Kühlblech', 'Kühlkörper aus Verstärkern, Computern, Netzteilen', 'Jedes Stück Aluminium- oder Kupferblech, ein alter Pfannendeckel'],
             ['Riemen, Kette, Räder', 'Velo, Auto, Waschmaschine, Landmaschinen', 'Lederriemen, Seil in Rille, Scheiben aus Holz'],
@@ -349,7 +367,7 @@ export default {
       'Riemen und Ketten abdecken. Ein Finger zwischen Kette und Ritzel ist weg.',
     ],
     tipp: 'Schreib mit einem Nagel aufs Gehäuse, was du über einen Motor herausgefunden hast: «12 V bei 400 U/min». In einem Jahr weisst du es nicht mehr, und der Nächste, der ihn findet, dankt dir.',
-    stichworte: ['Lichtmaschine', 'Dioden', 'Gleichrichter', 'Nabenmotor', 'Multimeter', 'messen', 'Strom machen', 'Strom erzeugen', 'Schrottplatz'],
+    stichworte: ['Lichtmaschine', 'Dioden', 'Gleichrichter', 'Nabenmotor', 'Multimeter', 'messen', 'Strom machen', 'Strom erzeugen', 'Schrottplatz', 'E-Bike', 'Velomotor'],
   },
 
   'dynamo-selbst-wickeln': {
@@ -387,7 +405,7 @@ export default {
       {
         titel: 'Magnete gewinnen und ordnen',
         punkte: [
-          'Festplatten aus Computern: je zwei sehr starke, nierenförmige Magnete auf Stahlwinkeln. Die besten Fundstücke. Achtung: Sie haben oft Nord und Süd nebeneinander auf derselben Fläche. Vor dem Aufkleben prüfen.',
+          'Festplatten aus Computern: je zwei sehr starke, nierenförmige Magnete auf Stahlwinkeln. Die besten Fundstücke. Achtung: Die meisten haben Nord und Süd nebeneinander auf derselben Fläche, die Grenze läuft quer durch die Mitte. Prüfen: einen kleinen Magneten flach darüberführen. Wird er auf der einen Hälfte angezogen und auf der anderen weggestossen, sind es zwei Pole. Die Stapel-Methode unten versagt bei ihnen. Nicht in der Mitte brechen: Sie splittern scharf und verlieren Kraft. Kleb sie so auf, dass die Grenze wie eine Speiche zur Achse zeigt. Dann zählt jede Hälfte als eigener Pol, auch beim Abzählen und beim Bemessen der Spulen, und Nord und Süd müssen sich über alle Hälften rund um die Scheibe abwechseln. Ist dir das zu heikel, nimm Lautsprecher- oder Blockmagnete.',
           'Lautsprecher: ein schwarzer Ring aus Ferrit zwischen zwei Eisenplatten, schwächer, aber gross. Die Platten mit einem Holzkeil abhebeln; Ferrit ist spröde wie Keramik.',
           'Weitere Quellen: Velodynamos, Schranktür-Schnapper, Kopfhörer, Magnetleisten, kleine Gleichstrom-Motoren. Die Magnete in E-Bike-Naben sind stark, aber fest verklebt und brechen beim Lösen: Lass die Nabe ganz und nimm sie als fertigen Generator.',
           'Pole ordnen ohne Kompass: Alle Magnete zu einem Stapel zusammenschnappen lassen und bei jedem die obere Fläche mit einem Punkt markieren. Dann zeigen alle Punkte denselben Pol. Auf der Scheibe klebst du abwechselnd Punkt oben, Punkt unten.',
@@ -463,8 +481,8 @@ export default {
   },
 
   'batterien-laden-und-pflegen': {
-    kurz: 'Die Batterie ist das Fass, in das dein Rad den Strom füllt. Eine Bleibatterie aus Auto oder Lastwagen hält Jahre, wenn du sie nie ganz leerst, nie überlädst und beim Laden lüftest.',
-    brauchst: ['12-Volt-Bleibatterie aus Auto, Traktor, Lastwagen oder Wohnmobil', 'Zwei Polklemmen und kurze, dicke Kabel; Sicherung direkt am Pluspol', 'Messgerät oder Prüflampe', 'Destilliertes Wasser oder sauberes Regenwasser', 'Fett oder Vaseline für die Pole; Drahtbürste oder Messer zum Blankmachen', 'Schutzbrille oder dicht schliessende Brille, Handschuhe, ein Eimer Wasser in Griffweite', 'Kunststoffwanne oder Holzkiste als Unterlage; luftiger, frostfreier Platz ausserhalb des Schlafraums', 'Autolampen als Heizlast', 'Alter Auto-USB-Lader für Handy und Lampen', 'Schraubenschlüssel für die Polklemmen, Griff mit Band umwickelt'],
+    kurz: 'Die Batterie ist das Fass, in das Rad oder Solarmodul den Strom füllen. Eine Bleibatterie aus Auto oder Lastwagen hält Jahre, wenn du sie nie ganz leerst, nie überlädst und beim Laden lüftest.',
+    brauchst: ['12-Volt-Bleibatterie aus Auto, Traktor, Lastwagen oder Wohnmobil', 'Zwei Polklemmen und kurze, dicke Kabel; Sicherung direkt am Pluspol', 'Messgerät oder Prüflampe', 'Destilliertes Wasser oder sauberes Regenwasser', 'Fett oder Vaseline für die Pole; Drahtbürste oder Messer zum Blankmachen', 'Schutzbrille oder dicht schliessende Brille, Handschuhe, ein Eimer Wasser in Griffweite', 'Kunststoffwanne oder Holzkiste als Unterlage; luftiger, frostfreier Platz ausserhalb des Schlafraums', 'Autolampen als Heizlast', 'Falls gefunden: Solarmodul mit seinem Solar-Laderegler', 'Alter Auto-USB-Lader für Handy und Lampen', 'Schraubenschlüssel für die Polklemmen, Griff mit Band umwickelt'],
     abschnitte: [
       {
         titel: 'Welcher Akku taugt',
@@ -502,7 +520,7 @@ export default {
           'Beim Wasserrad: Wasserzufuhr am Schütz drosseln, bis die Spannung bei vollem Akku unter 14 Volt bleibt.',
           'Den Generator nicht einfach abhängen, solange er dreht. Ohne Last dreht das Rad hoch und die Spannung wird gefährlich.',
           'Ohne Messgerät: Wenn es in den Zellen hörbar sprudelt und stechend riecht, ist die Batterie voll und du lädst zu stark. Ein wenig Perlen gegen Ende ist normal.',
-          'Einen Solar-Laderegler nie zwischen Generator und Batterie schalten: Er trennt bei voller Batterie die Quelle ab, und dein Generator dreht dann ohne Last hoch. Er passt nur zu einem Solarmodul. Der Regler einer Auto-Lichtmaschine gehört nur zu seiner eigenen Lichtmaschine und regelt an einem anderen Generator nichts.',
+          'Einen Solar-Laderegler nie zwischen Generator und Batterie schalten: Er trennt bei voller Batterie die Quelle ab, und dein Generator dreht dann ohne Last hoch. Er passt nur zu einem Solarmodul (Abschnitt unten). Der Regler einer Auto-Lichtmaschine gehört nur zu seiner eigenen Lichtmaschine und regelt an einem anderen Generator nichts.',
         ],
       },
       {
@@ -515,6 +533,31 @@ export default {
           'Probe am Abend: Brennt das Licht deutlich trüber als sonst, war der Tag zu teuer. Schütz weiter auf oder morgen sparen.',
           'Grosse Verbraucher (Pumpe, Laptop, Geräte laden) am Tag einschalten, wenn die Batterie voll ist. So brauchst du den Überschuss, statt ihn zu verheizen.',
           'Lastabwurf, falls du das Gerät findest: Es gibt Regler für kleine Wind- und Wasseranlagen, die parallel zur Batterie hängen und ab etwa 14 Volt den Überschuss in eine Heizlast leiten. Nur so ein Regler darf an einen Generator. Ein gewöhnliches Autorelais kann das nicht allein: Es schaltet schon weit unter 12 Volt und kennt die Schwelle nicht.',
+        ],
+      },
+      {
+        titel: 'Solarmodul gefunden: so anschliessen',
+        schritte: [
+          'Modul erkennen: eine Glasplatte mit dunkelblauen oder schwarzen Feldern im Alurahmen, auf Wohnmobilen, Alphütten, Booten und Gartenhäusern, an Weidezaungeräten, Parkuhren und Strassensignalen. Hinten klebt ein Typenschild. Zu einer 12-Volt-Batterie passt ein Modul, bei dem dort als Leerlaufspannung (Voc) etwa 18 bis 22 Volt stehen. Ohne Schild: Zellen zählen, es sind meist 36 (4 × 9).',
+          'Den Regler mitnehmen: Neben der Batterie von Wohnmobil oder Hütte sitzt ein handgrosses Kästchen mit drei Klemmenpaaren, bezeichnet mit Sonne oder Modul, Batterie und Lampe. Das ist der Solar-Laderegler. Hier ist er richtig: Ein Solarmodul darf er bei voller Batterie gefahrlos abtrennen, einen drehenden Generator nicht. Kabel, Stecker und Sicherungshalter gleich mit ausbauen.',
+          'Modul mit einer Decke zudecken oder mit dem Glas nach unten legen. In der Sonne steht an seinen Kabeln sofort Spannung.',
+          'Zuerst die Batterie an den Regler klemmen: Plus an Plus, Minus an Minus, mit einer Sicherung im Pluskabel, eine Handspanne vom Pluspol. So erkennt der Regler die 12 Volt. Meist leuchtet jetzt ein Lämpchen.',
+          'Erst danach das Modul an die Modul-Klemmen. Plus und Minus stehen auf der Dose hinten am Modul. Im Zweifel mit dem Messgerät oder im Salzwasserglas prüfen, siehe «Generator aus alten Motoren».',
+          'Abbauen in umgekehrter Reihenfolge: zuerst das Modul weg, dann die Batterie.',
+          'Sicherung: so gross, wie auf dem Regler steht (meist 10 oder 20 A), und nie grösser, als das Kabel verträgt. Faustwert: 100 Watt Modul bringen höchstens 6 Ampere. Kabeldicke nach «Leitungen, Sicherungen und Sicherheit».',
+          'Aufstellen: Glas nach Süden, so steil wie ein Hausdach, im Winter fast doppelt so steil, dann rutscht auch der Schnee ab. Kein Schatten: Schon ein Ast oder ein Kamin, der eine einzige Zelle beschattet, bremst das ganze Modul. Glas sauber halten.',
+          'Verbraucher hängst du mit eigener Sicherung an die Batterie. Der Lampen-Ausgang des Reglers schaltet ab, bevor die Batterie zu leer wird, verträgt aber nur kleine Ströme: gut für Licht und USB-Lader.',
+        ],
+      },
+      {
+        titel: 'Was ein Solarmodul bringt',
+        punkte: [
+          'Ein Modul von 100 Watt (etwa 1 m lang und einen halben Meter breit) lädt an einem klaren Sommertag 400 bis 500 Wattstunden in die Batterie. Das ist Licht für alle Abende, Funk und ein Dutzend Handyladungen. Ein Modul von 50 Watt bringt die Hälfte.',
+          'An einem trüben Wintertag sind es mit 100 Watt nur 20 bis 50 Wattstunden, unter einer Schneedecke nichts. Im Winter brauchst du die drei- bis vierfache Fläche oder sparst. Über dem Nebel, bei Sonne und Schnee, liefert es dagegen fast wie im Sommer.',
+          'Mehrere gleiche 12-Volt-Module schaltest du parallel (Plus an Plus, Minus an Minus), solange der Regler den Strom verträgt.',
+          'Grosse Module vom Hausdach haben 30 bis 50 Volt. Sie gehen nur an einem Regler, auf dem «MPPT» steht und dessen erlaubte Eingangsspannung höher ist als die des Moduls. Mehrere solche Module in Reihe ergeben schnell über 100 Volt: lebensgefährlich, Finger weg.',
+          'Ohne Regler: Ein kleines Modul bis etwa 10 Watt (Weidezaun, Parkuhr) darfst du direkt an eine Autobatterie hängen, mit einer Diode im Pluskabel, Strich zur Batterie. Es ist zu schwach, um sie zu überladen. Grössere Module ohne Regler nur unter Aufsicht: zudecken, sobald es in den Zellen perlt.',
+          'Ein Solarmodul hat keine drehenden Teile und hält zwanzig Jahre und länger. Wo eines zu finden ist, ist es der erste Strom, lange vor Wasserrad und Windrad.',
         ],
       },
       {
@@ -532,7 +575,7 @@ export default {
       {
         titel: 'Handy, Lampen und Lithium-Akkus',
         punkte: [
-          'Alte USB-Lader für den Zigarettenanzünder machen aus 12 Volt saubere 5 Volt. Damit lädst du Handys, Stirnlampen, Funkgeräte und Akkulampen mit USB-Buchse. Der Mittelstift ist Plus, die seitliche Feder Minus.',
+          'Alte USB-Lader für den Zigarettenanzünder machen aus 12 Volt saubere 5 Volt. Damit lädst du Handys, Stirnlampen, Handfunkgeräte und Akkulampen mit USB-Buchse. Funkgeräte mit eigener Ladeschale nur laden, wenn auf ihrem Netzteil 12 V steht oder ein Autoladekabel dabei ist. Der Mittelstift ist Plus, die seitliche Feder Minus.',
           'Geräte mit Lithium-Akku nur über ihr eigenes Ladegerät oder USB laden. Darin steckt die Schutzschaltung.',
           'Lithium-Zellen aus Laptops, Werkzeug und E-Bikes nicht direkt an Generator oder Bleibatterie hängen und Akkupacks nicht umbauen. Überladen, tiefentladen oder beschädigt fangen sie Feuer.',
           'Aufgeblähte, verbeulte, heisse oder süsslich riechende Lithium-Akkus sofort aus dem Haus, auf Stein oder Erde, weit weg von Brennbarem.',
@@ -550,6 +593,7 @@ export default {
             ['Polfett', 'Vaseline, Lagerfett', 'Talg oder Wollfett, dünn aufgetragen'],
             ['Schutzbrille', 'Werkstatt; Skibrille, Schwimm- oder Taucherbrille', 'Gewöhnliche Brille ist besser als nichts. Gesicht nie über die Zellen halten'],
             ['Lastabwurf-Regler', 'Kleine Wind- und Wasseranlagen (selten)', 'Von Hand: Dauerlast und Schütz. Solar-Laderegler und Lichtmaschinen-Regler passen NICHT an den Generator'],
+            ['Solarmodul mit Solar-Laderegler', 'Wohnmobile, Alphütten, Boote, Gartenhäuser, Weidezaungeräte, Parkuhren, Strassensignale', 'Modul bis 10 Watt mit Diode direkt an die Batterie; grössere ohne Regler nur unter Aufsicht'],
             ['Heizlast', 'Scheinwerfer- und Blinkerlampen aus Autos', 'Heckscheiben- oder Sitzheizung, 12-Volt-Tauchsieder aus dem Auto'],
             ['USB-Lader', 'Stecker für den Zigarettenanzünder, in fast jedem Auto', 'Kein sicherer Ersatz. Handys nie direkt an 12 Volt hängen'],
             ['Messgerät', 'Werkstätten, Garagen, Bastelkeller, Schulzimmer', 'Zeigerinstrumente aus Ladegeräten und Armaturenbrettern; Vergleich mit einer Lampe an voller Batterie'],
@@ -565,7 +609,7 @@ export default {
       'Blei und Säure sind giftig. Tote Batterien nicht aufbrechen, nicht verbrennen, nicht in Bachnähe lagern.',
     ],
     tipp: 'Häng einen Zettel neben die Batterie und schreib jeden Morgen die Spannung auf. Nach zwei Wochen siehst du auf einen Blick, ob du mehr brauchst, als dein Rad liefert. Batterien sterben selten plötzlich, sie verhungern langsam.',
-    stichworte: ['Akku', 'Autobatterie', 'aufladen', 'Akku leer', 'Laderegler', 'überladen', 'Säure', 'Knallgas', 'Lithium', 'USB'],
+    stichworte: ['Akku', 'Batterie', 'Autobatterie', 'aufladen', 'Akku leer', 'Laderegler', 'Solar', 'Solarpanel', 'Solarmodul', 'Solarzelle', 'Funk', 'Funkgerät laden', 'überladen', 'Knallgas'],
   },
 
   'leitungen-sicherungen-und-sicherheit': {
@@ -706,8 +750,9 @@ export default {
         punkte: [
           'Getreidemühle am Rad: dieselben zwei Steine wie bei der Handmühle, nur grösser (60 bis 80 cm) und über eine stehende Welle angetrieben. Dazu brauchst du ein Winkelgetriebe (Zapfenrad aus Holz oder das Differential einer alten Autoachse), ein Lager, das den schweren Läufer trägt, und eine Vorrichtung, die ihn um Haaresbreite hebt und senkt. Das ist ein Bau für das zweite Jahr. Fang mit Handmühle und Stampfe an.',
           'Stampfe: Auf der verlängerten Radwelle sitzen Holznocken (Daumen). Jeder hebt einen senkrechten Stössel an und lässt ihn fallen. Kein Getriebe nötig. Damit quetschst du Hafer und Gerste, stampfst Ölsaat, Hanf, Flachs, Knochen und Gerberrinde und walkst Wollstoff.',
+          'Faustmasse der Stampfe (Erfahrungswerte alter Mühlen): Stössel aus Hartholz, 10 bis 12 cm im Vierkant, 2 bis 3 m lang, 20 bis 30 kg schwer. Er gleitet zwischen zwei Querriegeln mit einem Fingerbreit Luft. Aus dem Stössel ragt ein Zapfen, unter den der Nocken greift. Hub: eine Handspanne bis 30 cm. Zwei bis drei Nocken pro Stössel, rund um die Welle verteilt; bei mehreren Stösseln versetzt, damit nie zwei zugleich gehoben werden. Der Trog ist aus einem Hartholzstamm gehöhlt und unten rund, damit das Korn immer wieder unter den Stössel rutscht. Den Stösselfuss für Knochen und Rinde mit Eisen beschlagen (Ring oder breitköpfige Nägel), für Korn bleibt er aus blankem Holz. Ein Rad mit 65 Watt hebt einen solchen Stössel, eines mit 150 Watt zwei.',
           'Schleifstein: ein runder Sandstein auf einer Welle, per Riemen etwas schneller übersetzt, unten ins Wasser tauchend. Schon mit 50 Watt schärfst du jedes Werkzeug.',
-          'Blasebalg: Eine Kurbel oder ein Nocken an der Welle drückt den Balg der Schmiede. Spart einen Menschen.',
+          'Blasebalg: Eine Kurbel oder ein Nocken an der Welle drückt den Balg der Schmiede. Spart einen Menschen. Siehe «Schmieden und Metall richten».',
           'Säge: Eine Kurbel an der Welle bewegt über eine Stange einen Sägerahmen auf und ab. Ehrlich: Eine Gattersäge braucht 1000 Watt und mehr. Ein kleines Rad sägt Bretter nur sehr langsam; für Brennholz ist die Zweimannsäge schneller.',
           'Butterfass, Waschtrommel, Drehbank, Seilwinde: alles, was eine Kurbel hat, kann am Riemen hängen.',
         ],
@@ -858,6 +903,20 @@ export default {
         ],
       },
       {
+        titel: 'Das Lexikon selbst nicht verlieren',
+        punkte: [
+          'Dieses Lexikon ist keine gewöhnliche App. Es liegt im Speicher deines Browsers (Safari, Chrome, Firefox, Samsung Internet). Wird dieser Speicher geleert, ist es weg, und ohne Netz holst du es nie wieder.',
+          'Zum Startbildschirm hinzufügen, falls noch nicht geschehen: In den Einstellungen des Lexikons steht, wie es auf deinem Handy geht. Meist im Browser das Menü (drei Punkte) oder das Teilen-Zeichen (Viereck mit Pfeil) antippen und «Zum Startbildschirm» oder «App installieren» wählen. Das geht auch ohne Netz, solange das Lexikon offen ist.',
+          'Nie «Browserdaten löschen», «Verlauf und Websitedaten löschen», «Cache leeren» oder «Speicher bereinigen» antippen. Keine Aufräum-App benutzen.',
+          'Den Browser nicht deinstallieren und das Handy nicht auf Werkseinstellungen zurücksetzen. Das Symbol des Lexikons nicht vom Startbildschirm löschen.',
+          'Meldet das Handy «Speicher fast voll»: Videos, Fotos und andere Apps löschen, nie die Daten des Browsers.',
+          'Einmal prüfen, solange alles gut ist: Flugmodus ein, das Lexikon ganz schliessen und neu öffnen. Öffne je einen Artikel aus drei, vier Kapiteln, auch einen mit Fotos, zum Beispiel «Essbare Wildpflanzen erkennen». Erscheinen Text, Zeichnungen und Fotos, liegt alles auf dem Gerät.',
+          'Fehlt etwas und du hast noch einmal Netz: Lexikon öffnen, warten, bis in den Einstellungen «Alles ist auf deinem Gerät gespeichert» steht, und nochmals im Flugmodus prüfen.',
+          'Manche Handys räumen Seiten weg, die wochenlang nicht geöffnet wurden. Mit dem Symbol auf dem Startbildschirm und einem kurzen Öffnen alle paar Tage bist du auf der sicheren Seite.',
+          'Gibt es noch Netz und ein zweites Handy in der Gruppe: das Lexikon auch dort öffnen, installieren und prüfen.',
+        ],
+      },
+      {
         titel: 'Akku schonen',
         punkte: [
           'Nicht ganz leer fahren und nicht tagelang bei 100 Prozent am Kabel lassen. Zwischen etwa 20 und 80 Prozent lebt der Akku am längsten.',
@@ -895,9 +954,10 @@ export default {
     achtung: [
       'Ein Handy nie direkt an eine 12-Volt-Batterie, einen Dynamo oder einen Generator hängen. Immer über einen USB-Lader, der 5 Volt daraus macht.',
       'Aufgeblähte oder heisse Akkus können brennen, und das Feuer lässt sich kaum löschen. Nicht im Schlafraum laden, nicht unter dem Kissen, nicht unbeaufsichtigt neben Brennbarem.',
+      'Browserdaten löschen, Handy zurücksetzen oder eine Aufräum-App: Jedes davon löscht dieses Lexikon für immer. Siehe Abschnitt «Das Lexikon selbst nicht verlieren».',
       'Verlass dich nie nur auf das Handy. Der Weg zurück, die Wasserstelle, die giftige Pflanze: Was dein Leben trägt, muss im Kopf und auf Papier sein.',
     ],
     tipp: 'Mach das Nachschlagen zum Ritual: einmal am Abend, alle zusammen, mit einer Liste der Fragen vom Tag. Das spart Akku, und was die ganze Runde gehört hat, weiss am Morgen noch jemand.',
-    stichworte: ['Akku sparen', 'Flugmodus', 'Telefon', 'Natel', 'Smartphone', 'Handy laden', 'abschreiben', 'Papier', 'Akku leer', 'Powerbank'],
+    stichworte: ['Akku sparen', 'Flugmodus', 'Telefon', 'Natel', 'Smartphone', 'Handy laden', 'abschreiben', 'Papier', 'Akku leer', 'Powerbank', 'Lexikon weg', 'App installieren', 'Browserdaten'],
   },
 };

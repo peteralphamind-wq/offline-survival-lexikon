@@ -288,7 +288,7 @@ export default {
         punkte: [
           'Echte Kamille: Der gelbe Blütenboden ist kegelförmig hochgewölbt und innen hohl (längs aufschneiden). Typischer Kamillenduft, Blätter fein fadenförmig. Geruchlose Kamille und Hundskamille haben einen gefüllten Blütenboden und riechen nicht oder unangenehm. Sie nützen nichts und reizen eher.',
           'Pfefferminze und andere Minzen: vierkantiger Stängel, Blätter immer paarweise gegenüber, beim Zerreiben klarer Minzgeruch. Ohne den Geruch ist es keine Minze.',
-          'Fenchel und Kümmel sind Doldenblütler und haben tödlich giftige Verwandte (Gefleckter Schierling, Hundspetersilie). Nimm sie aus dem Garten oder Vorrat. Wilden Kümmel nur sammeln, wenn du ihn wirklich kennst und die Früchte beim Zerbeissen eindeutig nach Kümmel schmecken und riechen.',
+          'Fenchel und Kümmel sind Doldenblütler und haben tödlich giftige Verwandte (Gefleckter Schierling, Hundspetersilie). Nimm beide nur aus dem Garten oder Vorrat und sammle sie nicht wild: Kümmel säst du selbst, wilde Doldenblütler bleiben stehen.',
           'Heidelbeere: grüne, kantige Zweige, Saft färbt Finger und Zunge blaurot. Die Tollkirsche trägt eine einzelne, glänzend schwarze, kirschgrosse Beere in einem grünen Stern an einer hüfthohen Staude. Siehe «Giftpflanzen erkennen».',
         ],
       },

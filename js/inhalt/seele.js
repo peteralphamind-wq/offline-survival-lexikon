@@ -224,7 +224,7 @@ export default {
       'Helfen belastet auch. Wenn du selbst nicht mehr schläfst oder nur noch funktionierst, gilt das alles genauso für dich.',
     ],
     tipp: 'Die beste Frage ist selten «Wie geht es dir?», sondern «Was brauchst du gerade?». Und wenn die Antwort «Weiss nicht» ist: einen Tee hinstellen und sitzen bleiben. Das ist schon ziemlich viel Notfallpsychologie.',
-    stichworte: ['Suizid', 'Selbstmord', 'will nicht mehr', 'nicht mehr leben', 'kann nicht schlafen', 'Schlaflosigkeit', 'Albtraum', 'Trauer', 'Schuldgefühle', 'schlimme Bilder'],
+    stichworte: ['Suizid', 'Selbstmord', 'umbringen', 'sich umbringen', 'sterben wollen', 'sterben will', 'will sterben', 'will nicht mehr', 'nicht mehr leben', 'lebensmüde', 'kann nicht schlafen', 'Schlaflosigkeit', 'Albtraum', 'Trauer', 'Schuldgefühle', 'schlimme Bilder'],
   },
 
   'langeweile-und-isolation-vorbeugen': {

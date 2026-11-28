@@ -292,7 +292,7 @@ export default {
       "Giftig für Schafe: Eibe (schon eine Handvoll tötet), Rhododendron, Thuja, Kirschlorbeer, Herbstzeitlose, Jakobskreuzkraut. Gartenschnitt gehört nie auf die Weide.",
     ],
     tipp: "Mach einen Kessel mit etwas Getreide zu deinem Zeichen. Schafe, die dem Kessel nachlaufen, zügelst du allein. Schafe, die du treiben musst, zügeln dich.",
-    stichworte: ["Schaf","Lamm","lammen","Wolle","Aue","Widder","Moderhinke","lahmt","Blähung","Würmer beim Schaf","Schaf halten","Maden in der Wolle","Schaf krank"],
+    stichworte: ["Schaf","Lamm","lammen","Wolle","Aue","Widder","Moderhinke","lahmt","aufgebläht","Würmer beim Schaf","Schaf halten","Maden in der Wolle","Schaf krank"],
   },
 
   "ziegen": {
@@ -509,7 +509,7 @@ export default {
       "Ein Tier, das festliegt, hohes Fieber hat oder krank gestorben ist, wird nicht gegessen. Knoten und Abszesse in Lunge, Leber oder Lymphknoten beim Schlachten: Fleisch nicht essen.",
     ],
     tipp: "Kühe lieben Gewohnheit. Gleiche Zeit, gleicher Platz, gleiche Reihenfolge, gleiches Lied beim Melken. Du musst nicht schön singen, nur jeden Tag gleich falsch.",
-    stichworte: ["Kuh","Kalb","Stier","Ochse","kalben","Kuhmilch","Zugtier","Milchfieber","Blähung","Euter hart"],
+    stichworte: ["Kuh","Kalb","Stier","Ochse","kalben","Kuhmilch","Zugtier","Milchfieber","aufgebläht","Euter hart","Kuh halten"],
   },
 
   "schweine": {
@@ -975,7 +975,7 @@ export default {
   },
 
   "melken-von-hand": {
-    kurz: "Melken ist Drücken, nicht Ziehen: oben abklemmen, die Finger nacheinander schliessen, loslassen. Zweimal täglich, ruhig, sauber und ganz leer. In der ersten Woche schmerzen die Hände, das vergeht.",
+    kurz: "Melken ist Drücken, nicht Ziehen: oben abklemmen, die Finger nacheinander schliessen, loslassen. Zweimal täglich, ruhig, sauber und ganz leer. In der ersten Woche tun dir die Hände weh, das vergeht.",
     brauchst: ["Sauberer Eimer oder Topf mit weiter Öffnung", "Becher für die ersten Strahlen", "Sauberes Tuch und lauwarmes Wasser", "Strick oder Halsband", "Schemel oder Melkpodest", "Eine Handvoll Futter"],
     abschnitte: [
       {

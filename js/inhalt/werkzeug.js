@@ -100,9 +100,9 @@ export default {
         schritte: [
           'Leg das dickere Seil am Ende zu einer Bucht (U) und halt sie fest.',
           'Steck das Ende des dünneren Seils von unten durch die Bucht.',
-          'Führ es einmal hinten um beide Stränge der Bucht herum.',
+          'Führ es zuerst über den kurzen Strang der Bucht (das Ende des dicken Seils), dann einmal hinten um beide Stränge herum.',
           'Steck es vorne unter sich selbst durch, also zwischen dem dünnen Seil und der Bucht. Nicht noch einmal durch die Bucht.',
-          'Festziehen. Beide kurzen Enden sollen auf derselben Seite herausschauen.',
+          'Festziehen. Beide kurzen Enden sollen auf derselben Seite herausschauen. Schauen sie auf verschiedenen Seiten heraus, hält der Knoten schlechter: lösen und in Schritt 3 über den anderen Strang beginnen.',
           'Bei glatten oder sehr verschieden dicken Seilen: zweimal herumführen statt einmal, dann unter sich selbst durchstecken.',
         ],
       },
@@ -306,6 +306,18 @@ export default {
         ],
       },
       {
+        titel: 'Holz verbinden ohne Nägel',
+        punkte: [
+          'Überblattung, für Balken, die sich kreuzen oder verlängern: An beiden Hölzern die halbe Dicke wegnehmen. Zwei Sägeschnitte bis zur Mitte, das Holz dazwischen mit Beil oder Stemmeisen herausschlagen. Ineinanderlegen und mit einem Holznagel sichern.',
+          'Zapfen und Zapfenloch, für Pfosten auf Schwelle und Riegel am Pfosten: Am einen Holz bleibt ein Zapfen stehen, ein Drittel so dick wie das Holz. Ins andere kommt das passende Loch: Umriss anreissen, eine Reihe Löcher bohren oder brennen, den Rest mit dem Stemmeisen ausräumen. Der Zapfen soll mit leichten Schlägen hineingehen, nicht von selbst hineinfallen.',
+          'Holznagel: aus trockenem, geradfasrigem Hartholz (Eiche, Esche, Robinie) spalten, nicht sägen, dann achtkantig schnitzen, daumendick, vorn leicht verjüngt, eine Spur dicker als das Loch. In frisches Bauholz geschlagen, sitzt er nach dem Trocknen eisern, weil das Loch schwindet und der trockene Nagel nicht.',
+          'Zusammenziehen: Das Loch im Zapfen bohrst du einen Messerrücken näher zur Schulter des Zapfens als das Loch im anderen Holz. Der Nagel zieht die Verbindung beim Einschlagen stramm.',
+          'Löcher brennen, wenn kein Bohrer da ist: einen Eisenstab (Armierungseisen, grosser Nagel, alter Schraubenzieher) in der Glut rotglühend machen, mit Zange oder Holzgriff fassen und unter leichtem Drehen ins Holz drücken. Er brennt sich einen Fingerbreit ein, dann zurück in die Glut. Zwei Eisen im Wechsel sparen Zeit. Von beiden Seiten her brennen, damit das Loch gerade wird, und die Kohleschicht zum Schluss ausschaben.',
+          'Bohrer suchen: Schlangenbohrer mit Bohrwinde oder Quergriff hängen in alten Werkstätten und Scheunen. Für kleine Löcher reicht ein Nagel, dessen Spitze du flach hämmerst und zur Schneide feilst, in einem Quergriff aus Holz. Wie du Eisen dafür zurichtest, steht in «Schmieden und Metall richten».',
+          'Was nicht halten muss wie ein Haus, bindest du: Kreuzbund in «Seile und Bindungen».',
+        ],
+      },
+      {
         titel: 'Scharfe Kante aus Stein',
         schritte: [
           'Such im Bachbett einen faustgrossen, feinkörnigen, harten Stein ohne Risse. Klingt er beim Anschlagen hell, ist er gut. Bröseliger Sandstein und blättriger Schiefer taugen nicht.',
@@ -322,12 +334,13 @@ export default {
       },
     ],
     achtung: [
+      'Glühendes Eisen beim Löcherbrennen: Schwarz gewordenes Eisen ist noch heiss genug für eine tiefe Brandwunde. Immer am selben Platz ablegen, Eimer Wasser daneben, nicht in der Hütte auf dem Holzboden.',
       'Steinsplitter fliegen weit und sind so scharf wie Glas. Augen schützen, Abstand halten, Splitter danach einsammeln, wenn du dort barfuss oder mit Kindern unterwegs bist.',
       'Eibe ist in allen Teilen ausser dem roten Fruchtfleisch giftig. Kein Besteck, keine Schalen und keine Spiesse aus Eibenholz.',
       'Schneide im Wald nur, was du brauchst, und nicht alles am selben Ort. Wo andere denselben Wald nutzen, sprecht euch ab.',
     ],
     tipp: 'Fang mit dem Schlegel an. Er ist in zehn Minuten fertig, sieht nach nichts aus, und du wirst ihn für jedes weitere Werkzeug brauchen.',
-    stichworte: ['Hammer', 'Keil', 'Grabstock', 'graben', 'Hering', 'Zange', 'Steinklinge', 'kein Messer', 'schnitzen', 'Holzarten'],
+    stichworte: ['Hammer', 'Keil', 'Grabstock', 'graben', 'Hering', 'Zange', 'Steinklinge', 'kein Messer', 'schnitzen', 'Holznagel', 'Zapfen', 'bohren', 'keine Nägel'],
   },
 
   'kleidung-naehen-und-flicken': {
@@ -413,7 +426,7 @@ export default {
       'Nasse und kaputte Kleidung kühlt dich aus, vor allem Baumwolle. Flick Löcher an Handschuhen, Socken und Jacke, bevor es kalt wird, nicht erst am Abend. Wie du dich für Kälte anziehst, steht in «Kleidung für Kälte und Nässe».',
     ],
     tipp: 'Wickle dir zwei Meter Zahnseide um eine Nadel, steck beides in ein Stück Klebeband und kleb das in den Rucksackdeckel. Wiegt nichts und rettet dir irgendwann die Hose und mit ihr die Würde.',
-    stichworte: ['Kleider', 'Loch', 'Riss', 'Hose gerissen', 'stopfen', 'Nadel und Faden', 'Knopf', 'Reissverschluss', 'Decke nähen', 'Socken'],
+    stichworte: ['Kleider', 'Loch', 'Riss', 'Hose gerissen', 'stopfen', 'Nadel und Faden', 'Knopf', 'Reissverschluss', 'Decke', 'Decke nähen', 'Wolldecke', 'Socken'],
   },
 
   'schuhe-aus-leder': {

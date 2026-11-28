@@ -74,20 +74,19 @@ export default [
       + '<rect x="56" y="52" width="60" height="68" fill="var(--accent)" fill-opacity="0.45" stroke="var(--accent)" stroke-width="2"/>'
       + '<rect x="56" y="131" width="60" height="57" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 4"/>'
       + '<path d="M86 52L86 28" stroke-width="1.8"/>' + A(86, 84, 86, 112, 'var(--accent)')
-      + T(92, 34, 'Schnur zum Hebel', 'start')
+      + T(92, 38, 'Schnur', 'start')
       + T(142, 78, 'Tür', 'start') + L(140, 74, 114, 74)
       + T(4, 216, 'Leisten innen, links und rechts', 'start') + L(30, 204, 50, 180)
-      + '<path d="M190 70L190 150" stroke="var(--line)" stroke-width="1"/>'
       + '<path d="M210 62L334 62M210 150L334 150" stroke-width="5"/>'
       + '<rect x="212" y="66" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/><rect x="212" y="134" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/>'
       + '<rect x="236" y="66" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/><rect x="236" y="134" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/>'
       + '<rect x="225" y="67" width="8" height="78" fill="var(--accent)" fill-opacity="0.45" stroke="var(--accent)" stroke-width="2"/>'
       + '<path d="M250 66L250 146" stroke-width="2" stroke-dasharray="5 4"/>'
-      + A(204, 106, 186, 106, 'var(--muted)', 1.8) + T(180, 92, 'vorn', 'middle', 'var(--muted)')
+      + A(204, 110, 182, 110, 'var(--muted)', 1.8) + T(192, 98, 'vorn', 'middle', 'var(--muted)')
       + T(292, 100, 'ab hier') + T(292, 116, 'Dach') + L(270, 104, 252, 104)
-      + T(229, 42, 'Tür im Spalt') + L(229, 46, 229, 66)
-      + T(256, 176, 'zwei Leisten je Seite') + L(240, 164, 241, 147) + L(220, 164, 217, 147)
-      + T(256, 196, 'Seitenwand', 'middle', 'var(--muted)') + L(300, 184, 310, 153)),
+      + T(229, 38, 'Tür im Spalt') + L(229, 42, 229, 66)
+      + T(262, 186, 'zwei Leisten je Seite') + L(242, 172, 241, 147) + L(222, 172, 217, 147)
+      + T(334, 54, 'Seitenwand', 'end', 'var(--muted)')),
   },
   {
     wo: 'jagd/fallenarten-nach-tier',
@@ -127,7 +126,7 @@ export default [
       + '<path d="M146 116L194 116M150 112L146 116L150 120M190 112L194 116L190 120" stroke-width="1.5"/>'
       + T(170, 18, 'Feldhase: Schlaufe 15 bis 18 cm weit')
       + T(6, 40, 'Pflock,', 'start') + T(6, 56, 'daumendick', 'start')
-      + T(112, 70, 'Draht doppelt')
+      + T(152, 60, 'Draht doppelt', 'start') + L(160, 64, 124, 85)
       + T(296, 70, 'Zweige') + T(296, 86, 'lenken')
       + T(296, 150, 'Astgabel') + T(296, 166, 'stützt') + L(266, 156, 204, 146)
       + T(170, 222, 'Unterkante 15 cm über dem Boden')
@@ -261,14 +260,14 @@ export default [
     titel: 'Knoten an der Öse, locker gezeichnet: Das Ende geht durch die Öse, fünfmal um die Schnur und zurück durch die kleine Schlaufe direkt an der Öse. Nass machen, langsam festziehen.',
     alt: 'Ein Haken mit Öse links, die Schnur kommt von rechts. Das farbig gezeichnete Schnurende läuft durch die Öse, wickelt sich fünfmal um die Schnur und führt in einem Bogen zurück durch die kleine Schlaufe gleich neben der Öse.',
     svg: S(170,
-      '<circle cx="46" cy="80" r="8" stroke-width="3"/><path d="M46 88L46 132A13 13 0 0 0 72 132L72 118" stroke-width="3"/>'
-      + '<path d="M54 80L334 80" stroke-width="2.2"/>'
-      + '<path d="M52 74Q74 62 100 70" stroke="var(--accent)" stroke-width="2.5"/>'
+      '<circle cx="64" cy="80" r="7" stroke-width="3"/><path d="M57 80L24 80A12 12 0 0 0 24 104L40 104" stroke-width="3"/>'
+      + '<path d="M71 80L334 80" stroke-width="2.2"/>'
+      + '<path d="M69 75Q86 64 104 68" stroke="var(--accent)" stroke-width="2.5"/>'
       + reihe(5, (i) => `<path d="M${104 + i * 26} 68L${116 + i * 26} 92" stroke="var(--accent)" stroke-width="2.5"/>` + (i < 4 ? `<path d="M${116 + i * 26} 92L${130 + i * 26} 68" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="2 4"/>` : ''))
-      + '<path d="M220 92Q236 112 200 112L110 112Q78 112 78 86L78 52" stroke="var(--accent)" stroke-width="2.5"/><path d="M73 60L78 52L83 60" stroke="var(--accent)" stroke-width="2.5"/>'
-      + T(46, 30, '1') + T(46, 46, 'durch die Öse')
-      + T(170, 46, '2  fünfmal um die Schnur')
-      + T(190, 136, '3  zurück durch die Schlaufe an der Öse')
+      + '<path d="M220 92Q246 96 246 70Q246 42 204 42L112 42Q88 42 88 66L88 108" stroke="var(--accent)" stroke-width="2.5"/><path d="M83 100L88 108L93 100" stroke="var(--accent)" stroke-width="2.5"/>'
+      + T(8, 134, '1  durch die Öse', 'start')
+      + T(160, 28, '2  fünfmal um die Schnur')
+      + T(124, 118, '3  zurück durch die', 'start') + T(124, 134, 'Schlaufe an der Öse', 'start')
       + T(300, 70, 'Schnur') + T(170, 160, 'nass machen, langsam festziehen', 'middle', 'var(--muted)')),
   },
   {

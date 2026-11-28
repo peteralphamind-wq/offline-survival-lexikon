@@ -269,6 +269,7 @@ export default [
       + '<ellipse cx="98" cy="84" rx="12" ry="11" fill="currentColor" fill-opacity="0.08"/>' + t(98, 89, '2', { b: 1 })
       + '<ellipse cx="126" cy="102" rx="14" ry="13" fill="currentColor" fill-opacity="0.08"/>' + t(126, 107, '3', { b: 1 })
       + `<ellipse cx="204" cy="104" rx="56" ry="30" fill="${A}" fill-opacity="0.3" stroke="${A}"/>` + t(204, 100, '4 Labmagen', { b: 1 }) + t(204, 116, 'geronnene Milch', { f: 12 })
+      + li('M81 90L88 88M108 90L115 95M139 104L148 104', { sw: 3 })
       + li('M260 104Q270 88 280 104T300 104T320 104L334 96', { sw: 3 }) + t(300, 132, 'Darm', { f: 12, m: 1 })
       + li('M144 70L144 138M262 74L262 134', { c: D, sw: 2.5, d: '6 5' })
       + t(203, 50, 'hier abschneiden') + pf(160, 54, 147, 68, D) + pf(246, 54, 259, 72, D)

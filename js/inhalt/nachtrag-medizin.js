@@ -224,7 +224,7 @@ export default {
   },
 
   'medizin/hausapotheke-aus-alten-bestaenden': {
-    kurz: 'In verlassenen Häusern liegen Mittel, die Leben retten. Lies den Wirkstoff, nicht den Markennamen, und behalte jeden Beipackzettel. Dosis für Paracetamol und Ibuprofen steht hier, alles andere nach Zettel.',
+    kurz: 'In verlassenen Häusern liegen Mittel, die Leben retten. Lies den Wirkstoff, nicht die Marke, und behalte jeden Beipackzettel. Die Dosis für Paracetamol, Ibuprofen und die häufigsten Antibiotika steht hier, alles andere nach Zettel.',
     brauchst: ['Trockene, dichte Kiste', 'Stift und Zettel zum Anschreiben', 'Die Beipackzettel', 'Dieses Lexikon'],
     abschnitte: [
       {
@@ -232,7 +232,7 @@ export default {
         punkte: [
           'Wo: Badezimmerschrank, Nachttisch, Küchenschublade, Handtaschen, Auto-Apotheke (Verbandkasten im Kofferraum), Stall und Werkstatt, Arztpraxen, Apotheken, Altersheime, Tierarzt.',
           'Immer die ganze Packung mit Beipackzettel mitnehmen. Lose Tabletten ohne Aufdruck und umgefüllte Fläschchen bleiben liegen: Was du nicht sicher erkennst, gibst du niemandem.',
-          'Schmerz und Fieber: Paracetamol, Ibuprofen. Die wichtigsten zwei.',
+          'Schmerz und Fieber: Paracetamol, Ibuprofen. Die wichtigsten zwei. Aspirin (Acetylsalicylsäure, ASS) gehört auch in die Kiste: nicht für Kinder, aber für den Verdacht auf Herzinfarkt, siehe «Erste Hilfe ohne Werkzeug» unter Achtung.',
           'Wunden: Desinfektionsmittel (Jod, Octenidin, Chlorhexidin, Alkohol), sterile Kompressen, Binden, Pflaster, Klebestreifen, Dreiecktuch, Handschuhe, Schere, Pinzette, Fieberthermometer.',
           'Durchfall: Elektrolytpulver (Beutel zum Auflösen). Allergie: Antihistaminika, Adrenalin-Pen. Infekte: Antibiotika. Dazu Augensalbe, Pilzsalbe, Wurm- und Krätzemittel, Aktivkohle.',
           'Dauermedikamente für Leute in eurer Gruppe: Insulin, Blutdruck-, Herz-, Epilepsie-, Schilddrüsen- und Asthmamittel. Fragt jeden, was er braucht, und sucht gezielt danach.',
@@ -245,6 +245,7 @@ export default {
           'Der Markenname steht gross auf der Packung und sagt dir nichts. Der Wirkstoff steht klein darunter oder auf der Seite, oft mit einer Zahl: «Paracetamol 500 mg» heisst 500 Milligramm Wirkstoff in jeder Tablette.',
           'Verfall: «EXP» oder «Verw. bis» mit Monat und Jahr, auf der Schachtel und auf den Streifen eingeprägt.',
           'Im Beipackzettel suchst du drei Abschnitte: «Was ist es und wann wird es angewendet», «Wann darf es nicht eingenommen werden» und «Wie verwenden» mit der Dosis nach Alter oder Gewicht.',
+          'Marken, die in Schweizer Haushalten oft liegen: Paracetamol steckt in Dafalgan, Panadol, Ben-u-ron und Acetalgin. Ibuprofen in Algifor, Brufen, Irfen, Nurofen und Spedifen. Acetylsalicylsäure in Aspirin, Aspégic und Alcacyl. Prüf trotzdem jedes Mal den Wirkstoff auf der Packung: Unter demselben Markennamen gibt es Mischungen.',
           'Dasselbe Mittel steckt in vielen Packungen. Schreib den Wirkstoff gross auf jede Schachtel, damit niemand zwei Marken desselben Mittels gleichzeitig nimmt. Viele Grippe- und Erkältungsmittel enthalten schon Paracetamol.',
           'Schrift fremdsprachig? Wirkstoffnamen sind fast überall gleich: paracetamol (in Amerika acetaminophen), ibuprofen, amoxicillin.',
         ],
@@ -276,9 +277,10 @@ export default {
         tabelle: {
           kopf: ['Gewicht (etwa Alter)', 'Paracetamol pro Gabe', 'Ibuprofen pro Gabe'],
           zeilen: [
-            ['6 bis 9 kg (½ bis 1 Jahr)', '80 mg, bis 4-mal', '50 mg, bis 3-mal'],
-            ['10 bis 15 kg (1 bis 3 Jahre)', '125 mg, bis 4-mal', '100 mg, bis 3-mal'],
-            ['16 bis 19 kg (4 bis 5 Jahre)', '250 mg, bis 3-mal', '150 mg, bis 3-mal'],
+            ['6 bis 9 kg (½ bis 1 Jahr)', '80 mg als Zäpfchen oder Sirup, bis 4-mal', '50 mg, bis 3-mal'],
+            ['10 bis 12 kg (1 bis 2 Jahre)', '125 mg, bis 4-mal', '100 mg, bis 3-mal'],
+            ['13 bis 16 kg (3 bis 4 Jahre)', '190 mg, bis 3-mal', '100 mg, bis 3-mal'],
+            ['17 bis 19 kg (5 Jahre)', '250 mg, bis 3-mal', '150 mg, bis 3-mal'],
             ['20 bis 29 kg (6 bis 9 Jahre)', '250 mg, bis 4-mal', '200 mg, bis 3-mal'],
             ['30 bis 39 kg (10 bis 12 Jahre)', '375 mg, bis 4-mal', '200 mg, bis 3-mal'],
             ['40 bis 49 kg', '500 mg, bis 4-mal', '200 bis 400 mg, bis 3-mal'],
@@ -288,7 +290,9 @@ export default {
       {
         titel: 'Tabletten teilen, Gewicht schätzen',
         punkte: [
-          'Eine Tablette zu 500 mg ergibt halbiert 250 mg, geviertelt 125 mg, drei Viertel sind 375 mg. Eine zu 200 mg ergibt 100 und 50 mg. Mit dem Messer auf einem Brett an der Kerbe teilen, zerdrückt in einem Löffel Brei oder Apfelmus geben.',
+          'Eine Tablette zu 500 mg ergibt halbiert 250 mg, geviertelt 125 mg, drei Viertel sind 375 mg. Eine zu 200 mg ergibt 100 und 50 mg, drei Viertel sind 150 mg. Mit dem Messer auf einem Brett an der Kerbe teilen, zerdrückt in einem Löffel Brei oder Apfelmus geben.',
+          'Paracetamol 190 mg sind ein Viertel und ein Achtel einer 500er (ein Viertel nochmals halbieren). Gelingt das Achtel nicht sauber, gib nur das Viertel: Das wirkt schwächer, ist aber sicher.',
+          'Unter 10 kg: 80 mg Paracetamol gibt keine Tablette her. Nimm Zäpfchen zu 80 mg oder Sirup. Hast du nur 500er-Tabletten, dann höchstens ein Achtel (gut 60 mg). Ibuprofen 50 mg gibt es nur als Viertel einer 200er; eine 400er ist für so kleine Kinder zu grob.',
           'Kapseln und Tabletten mit «retard» oder «magensaftresistent» im Namen nicht teilen.',
           'Kind ohne Waage: Alter plus 4, mal 2 ergibt ungefähr die Kilos (ein Dreijähriges also 14 kg). Oder vergleichen: Ein voller 10-Liter-Eimer Wasser wiegt 10 kg. Bei mageren Kindern die tiefere Stufe nehmen.',
           'Im Zweifel lieber etwas zu wenig als zu viel, und nie früher nachgeben, weil es «noch nicht wirkt». Beide Mittel brauchen eine halbe bis ganze Stunde, bis sie wirken.',
@@ -319,12 +323,34 @@ export default {
           'Antibiotika töten Bakterien. Sie sind das Wertvollste in der Kiste und werden nie nachgeliefert. Jede Packung, die für einen Schnupfen draufgeht, fehlt bei der Blutvergiftung.',
           'Sie helfen NICHT bei Schnupfen, Husten, Grippe, Halsweh ohne Eiter, den meisten Durchfällen und gewöhnlichem Fieber in den ersten Tagen. Das sind Viren, da wirkt keines.',
           'Dafür sind sie da: Wunde mit rotem Streifen und Fieber (Blutvergiftung), Lungenentzündung, Hirnhautentzündung, Kindbettfieber, Nierenbeckenentzündung (Fieber mit Flankenschmerz), eitriger Zahn mit geschwollenem Gesicht, Eiter hinter dem Ohr, Wanderröte nach Zeckenstich.',
-          'Welches wofür und wie viel: steht im Beipackzettel unter «Wann wird es angewendet» und «Wie verwenden». Halte dich genau daran. Hier stehen bewusst keine Zahlen, weil sie je nach Mittel ganz verschieden sind.',
+          'Welches wofür und wie viel: steht im Beipackzettel unter «Wann wird es angewendet» und «Wie verwenden». Hast du ihn, gilt er. Für die Wirkstoffe, die man am ehesten findet, steht das Nötigste im nächsten Abschnitt.',
           'Volle Dauer nehmen, so wie der Zettel sagt, auch wenn es nach zwei Tagen besser geht. Regelmässig über den Tag verteilt. Reicht die Packung nicht für eine ganze Kur, fang sie für etwas Leichtes gar nicht erst an.',
           'Allergie: Vorher fragen, ob die Person je auf Penicillin oder ein anderes Antibiotikum mit Ausschlag, Schwellung oder Atemnot reagiert hat. Dann kein Mittel aus derselben Familie. Zur Penicillin-Familie gehören alle Namen auf «-cillin», etwa Amoxicillin.',
           'Wirkt es, geht es innert zwei bis drei Tagen aufwärts: weniger Fieber, weniger Schmerz. Wird es trotzdem schlechter, war es das falsche Mittel oder kein Bakterium. Ausschlag oder Atemnot nach der Einnahme: sofort absetzen.',
           'Tiermedizin enthält oft dieselben Wirkstoffe, aber in Mengen für eine Kuh und ohne Zettel für Menschen. Das ist ein allerletzter Ausweg, kein Plan.',
         ],
+      },
+      {
+        titel: 'Antibiotika: welches wofür',
+        punkte: [
+          'Der Rahmen: nur bei den schweren Zeichen aus dem Abschnitt davor. Kein Antibiotikum bei Schnupfen und Husten ohne Fieber. Vorher nach Allergie fragen. Die volle Dauer nehmen, gleichmässig über den Tag verteilt.',
+          'Die Tabelle gilt für Erwachsene mit gesunden Nieren. Kinder, Schwangere und Stillende: nur nach Beipackzettel. Wer nierenkrank, sehr alt oder sehr mager ist: ebenfalls nach Zettel, ohne Zettel die tiefere Menge.',
+          'Die Milligramm stehen auf der Packung. Rechne mit den Tabletten, die du hast, und schreib jede Gabe auf.',
+          'Welches zuerst: bei entzündeter Wunde und Biss Amoxicillin mit Clavulansäure. Bei Lungenentzündung und Eiterzahn Amoxicillin. Bei Nierenbeckenentzündung Ciprofloxacin oder Co-trimoxazol. Bei Wanderröte Doxycyclin. Die anderen sind der Ersatz, wenn das erste fehlt oder eine Allergie besteht.',
+          'Steht ein Fall nicht in der Tabelle (Eiter hinter dem Ohr, Hirnhautentzündung): Zettel lesen. Ohne Zettel ist Amoxicillin mit Clavulansäure in der höheren Menge der vernünftigste Versuch. Ehrlich: Bei Hirnhautentzündung und schwerer Blutvergiftung sind Tabletten oft zu schwach.',
+        ],
+        tabelle: {
+          kopf: ['Wirkstoff (Marken)', 'Wofür', 'Erwachsene: Menge, Dauer', 'Nicht für'],
+          zeilen: [
+            ['Amoxicillin (Clamoxyl, Amoxi-Mepha)', 'Lungenentzündung, eitriger Zahn mit geschwollenem Gesicht, Wanderröte', '1000 mg (2 Tabletten zu 500 mg) 3-mal am Tag, 5 bis 7 Tage. Wanderröte: 14 Tage.', 'Allergie auf Penicillin (alle Namen auf «-cillin»)'],
+            ['Amoxicillin mit Clavulansäure (Augmentin, Co-Amoxi)', 'Entzündete Wunde mit rotem Streifen oder Fieber, Bisswunde, Kindbettfieber, Nierenbecken', 'Tablette zu 1 g (875/125 mg): 2-mal am Tag, bei schwerem Verlauf 3-mal. Tablette zu 625 mg (500/125 mg): 3-mal am Tag. Zum Essen. Biss 5 bis 7 Tage, Wunde und Kindbettfieber 7 bis 10 Tage, Nierenbecken 10 bis 14 Tage.', 'Allergie auf Penicillin. Wer von diesem Mittel schon einmal Gelbsucht bekam.'],
+            ['Cefuroxim (Zinat)', 'Ersatz für die beiden oben: Lungenentzündung, entzündete Wunde, Wanderröte', '500 mg 2-mal am Tag, nach dem Essen, Tablette ganz schlucken. 7 bis 10 Tage. Wanderröte: 14 Tage.', 'Allergie auf Cephalosporine (Namen mit «Cef-»). Wer auf Penicillin mit Atemnot oder Schwellung reagiert hat.'],
+            ['Clarithromycin (Klacid)', 'Ersatz bei Penicillin-Allergie: Lungenentzündung, entzündete Wunde', '500 mg 2-mal am Tag, 7 bis 14 Tage.', 'Herzrhythmusstörungen. Allergie auf Erythromycin oder Azithromycin. Nicht zusammen mit Cholesterinsenkern (Simvastatin), Colchicin oder Migränemitteln mit Ergotamin.'],
+            ['Ciprofloxacin (Ciproxin)', 'Nierenbeckenentzündung (Fieber mit Flankenschmerz). Für Lunge und Wunden schlecht geeignet.', '500 mg 2-mal am Tag, 7 Tage. Viel trinken. 2 Stunden Abstand zu Milch, Eisen und Magensäuremitteln.', 'Wer von einem Mittel auf «-floxacin» schon Sehnenschmerzen bekam. Vorsicht bei Epilepsie. Schmerzt die Achillessehne: sofort absetzen.'],
+            ['Co-trimoxazol (Bactrim, Nopil)', 'Blasenentzündung, die nicht von selbst heilt; Nierenbecken', '1 Tablette «forte» (800/160 mg) oder 2 Tabletten zu 400/80 mg, 2-mal am Tag nach dem Essen. Viel trinken. Blase 3 Tage, Nierenbecken 7 bis 14 Tage.', 'Allergie auf Sulfonamide. Schwere Nieren- oder Leberkrankheit. Bei Ausschlag sofort absetzen.'],
+            ['Doxycyclin (Vibramycin, Supracyclin)', 'Wanderröte nach Zeckenstich', '100 mg 2-mal am Tag, 10 bis 14 Tage. Aufrecht mit einem grossen Glas Wasser schlucken. 2 Stunden Abstand zu Eisen und Magensäuremitteln. Haut vor Sonne schützen.', 'Allergie auf Tetrazykline (Namen auf «-cyclin»).'],
+          ],
+        },
       },
       {
         titel: 'Abgelaufen: was noch geht',
@@ -337,7 +363,7 @@ export default {
             ['Sirup, Tropfen, Säfte, angerührte Antibiotika', 'weg'],
             ['Augentropfen und Augensalbe, angebrochen', 'weg'],
             ['Alles Verfärbte, Zerbröselte, Verklebte, Riechende', 'weg'],
-            ['Tetrazykline (Doxycyclin, Minocyclin), alt', 'weg, galten verdorben als nierenschädlich'],
+            ['Tetrazykline (Doxycyclin, Minocyclin), alt', 'trocken, im Streifen und unverfärbt: in echter Not brauchbar. Die Warnung vor Nierenschäden betraf frühere Tetracyclin-Rezepturen. Verfärbt, fleckig oder feucht: weg'],
             ['Insulin, Impfstoffe, alles aus dem Kühlschrank', 'ohne Kühlung bald wirkungslos'],
             ['Adrenalin-Pen, klar', 'im Notfall brauchen'],
           ],
@@ -352,7 +378,7 @@ export default {
         punkte: [
           'Zuerst zählen: Wie viele Tabletten oder Ampullen sind da, wie lange reicht das? Dann gezielt suchen, in Häusern, Praxen und Apotheken, solange noch etwas zu finden ist. Sprecht in der Gruppe offen darüber. Wer es verschweigt, steht plötzlich ohne da.',
           'Nichts schlagartig absetzen, wenn es sich vermeiden lässt. Epilepsie-, Blutdruck- und Herzmittel, Kortison, Schlaf- und Beruhigungsmittel und Antidepressiva über Wochen langsam verringern, sobald klar ist, dass nichts nachkommt. So bleibt Zeit, zu sehen, was passiert.',
-          'Diabetes mit Insulin (Typ 1, meist seit der Jugend): Ohne Insulin kann der Körper nicht leben, und es lässt sich nicht selbst herstellen. Ungekühlt hält es Wochen bis wenige Monate; kühl, aber frostfrei lagern (Keller, Tontopf im Bach). Jede Ampulle suchen. Geht es aus, kommen in Tagen Durst, viel Urin, Erbrechen, tiefe Atmung, Schläfrigkeit. Das ist dann ein Sterben, das ihr begleitet (siehe «Fieber und Entzündung»). Sprecht früh darüber, was die Person sich wünscht.',
+          'Diabetes mit Insulin (Typ 1, meist seit der Jugend): Ohne Insulin kann der Körper nicht leben, und es lässt sich nicht selbst herstellen. Ungekühlt hält es Wochen bis wenige Monate; kühl, aber frostfrei lagern (Keller, Tontopf im Bach). Jede Ampulle suchen. Solange gespritzt wird, droht bei wenig Essen und schwerer Arbeit Unterzucker: Zucker oder Honig immer in der Tasche, was zu tun ist, steht in «Erste Hilfe ohne Werkzeug» unter Achtung. Geht das Insulin aus, kommen in Tagen Durst, viel Urin, Erbrechen, tiefe Atmung, Schläfrigkeit. Das ist dann ein Sterben, das ihr begleitet (siehe «Fieber und Entzündung»). Sprecht früh darüber, was die Person sich wünscht.',
           'Altersdiabetes (Typ 2, Tabletten): Hier hilft die neue Lage oft sogar. Wenig Süsses und Weissmehl, viel Bewegung, weniger Gewicht senken den Zucker. Füsse täglich ansehen, jede Wunde ernst nehmen.',
           'Bluthochdruck: Ohne Tabletten steigt der Druck wieder, das spürt man meist nicht. Das Risiko für Schlaganfall und Herz steigt über Jahre, nicht über Tage. Was hilft: wenig Salz, kein Übergewicht, Bewegung, kein Tabak.',
           'Epilepsie: Mittel strecken statt aufbrauchen und abrupt stoppen. Schlafmangel, Alkohol und Fieber lösen Anfälle aus. Die Person arbeitet nicht allein am Wasser, am Feuer, auf Leitern und Dächern. Alle wissen, was beim Anfall zu tun ist: «Erste Hilfe ohne Werkzeug».',
@@ -365,11 +391,11 @@ export default {
       'Zu viel Paracetamol: Die ersten ein bis zwei Tage merkt man fast nichts ausser Übelkeit, danach versagt die Leber (gelbe Augen, Verwirrtheit). Ein Gegenmittel habt ihr nicht. Darum nie über die Tagesmenge, nie zwei Paracetamol-Mittel zugleich, und die Kiste für Kinder unerreichbar. Hat ein Kind gerade Tabletten geschluckt: Aktivkohle wie in «Giftpflanzen erkennen». Gibt es noch ärztliche Hilfe: sofort holen.',
       'Kinder und Jugendliche unter 16 Jahren mit Fieber bekommen kein Aspirin (Acetylsalicylsäure, ASS): Es kann bei ihnen eine seltene, tödliche Hirn- und Leberkrankheit auslösen.',
       'Gib nur, was du am Wirkstoff sicher erkennst und wozu du den Zettel hast. Herz-, Blutdruck-, Zucker-, Schlaf- und Beruhigungsmittel sowie starke Schmerzmittel (Opioide wie Morphin, Tramadol, Oxycodon) können Gesunde und vor allem Kinder töten. Sie gehören beschriftet unter Verschluss.',
-      'Antibiotika, Allergiemittel und alle anderen Mittel ausser Paracetamol und Ibuprofen: Dosis nur nach Beipackzettel. Ohne Zettel und ohne jemanden, der das Mittel kennt, bleibt es in der Kiste.',
+      'Allergiemittel und alle anderen Mittel ausser Paracetamol, Ibuprofen und den Antibiotika in der Tabelle: Dosis nur nach Beipackzettel. Ohne Zettel und ohne jemanden, der das Mittel kennt, bleibt es in der Kiste. Antibiotika für Kinder, Schwangere und Stillende: nur nach Beipackzettel.',
       'Schmerz- und Fiebermittel decken zu, sie heilen nicht. Braucht jemand sie länger als drei Tage, such die Ursache.',
     ],
     tipp: 'Schreib mit dickem Stift auf jede Schachtel drei Dinge: Wirkstoff, wofür, für wen nicht. In der Nacht mit Kerze und Fieberkind liest niemand gern Beipackzettel in Schriftgrösse Ameise.',
-    stichworte: ['Medikamente', 'Tabletten', 'Schmerzmittel', 'Schmerztablette', 'Fiebermittel', 'Dosis', 'Dosierung', 'Antibiotika', 'Antibiotikum', 'Penicillin', 'abgelaufen', 'Verfalldatum', 'Insulin', 'Diabetes', 'Zucker', 'Blutdruck', 'Epilepsie', 'Asthma', 'Desinfektionsmittel', 'Jod'],
+    stichworte: ['Medikamente', 'Tabletten', 'Schmerzmittel', 'Schmerztablette', 'Schmerzen', 'Fiebermittel', 'Dosis', 'Dosierung', 'Kinderdosis', 'Paracetamol', 'Ibuprofen', 'Dafalgan', 'Panadol', 'Algifor', 'Brufen', 'Irfen', 'Aspirin', 'Antibiotika', 'Antibiotikum', 'Penicillin', 'Amoxicillin', 'Augmentin', 'Co-Amoxi', 'Doxycyclin', 'Ciproxin', 'Bactrim', 'abgelaufen', 'Verfalldatum', 'Insulin', 'Diabetes', 'Zucker', 'Blutdruck', 'Epilepsie', 'Asthma', 'Desinfektionsmittel', 'Jod'],
   },
 
   'medizin/geburt-und-neugeborenes': {
@@ -382,7 +408,8 @@ export default {
           'Rechnen: vom ersten Tag der letzten Regel 9 Monate und 1 Woche. Zwei Wochen früher oder später ist normal. Ab etwa der Hälfte spürt die Mutter das Kind täglich.',
           'Sie braucht genug zu essen, vor allem Eiweiss und Eisen (Fleisch, Eier, Hülsenfrüchte, grünes Blattgemüse), Salz, viel zu trinken und Schlaf. Kein Alkohol. Kein rohes Fleisch, keine rohe Milch. Sie hilft nicht bei Geburten von Schafen und Ziegen und fasst deren Nachgeburten nicht an: Diese Keime können ihr Kind töten.',
           'Schwere Arbeit geht lange, aber in den letzten Wochen kein schweres Heben mehr. Legt früh fest, wer bei der Geburt hilft, und richtet alles drei Wochen vorher bereit.',
-          'Warnzeichen: Blutung. Starkes Kopfweh mit Augenflimmern, plötzlich geschwollenes Gesicht und Hände, Schmerz im Oberbauch. Fieber. Wasser geht lange vor der Zeit ab. Das Kind bewegt sich einen ganzen Tag nicht mehr. Dann: hinlegen auf die linke Seite, Ruhe, trinken, nicht allein lassen. Viel mehr kannst du nicht tun; manches beruhigt sich wieder.',
+          'Blutung in den ersten drei Monaten ist oft eine Fehlgeburt. Aufhalten kannst du sie nicht, und schuld ist niemand. Sie blutet stärker als eine Regel, mit Krämpfen und Klumpen, und lässt nach einigen Tagen nach: Ruhe, Wärme, trinken, jemand bleibt da. Ernst ist es, wenn zwei Stunden lang jede Stunde mehr als zwei Vorlagen durchtränkt sind, bei Blässe und Schwindel (flach lagern, Beine hoch), bei Fieber oder übel riechendem Ausfluss in den Tagen danach (dafür ist ein Antibiotikum da) und bei starkem Schmerz auf einer Seite des Unterbauchs: Dann kann es nach innen bluten, und das löst nur eine Operation.',
+          'Warnzeichen später: Blutung. Starkes Kopfweh mit Augenflimmern, plötzlich geschwollenes Gesicht und Hände, Schmerz im Oberbauch. Fieber. Wasser geht lange vor der Zeit ab. Das Kind bewegt sich einen ganzen Tag nicht mehr. Dann: hinlegen auf die linke Seite, Ruhe, trinken, nicht allein lassen. Viel mehr kannst du nicht tun; manches beruhigt sich wieder.',
         ],
       },
       {
@@ -450,7 +477,7 @@ export default {
           'Kind anlegen oder, wenn es nicht saugt, die Brustwarzen zwischen den Fingern rollen. Das Saugen lässt die Gebärmutter sich zusammenziehen.',
           'Blase leeren lassen, notfalls in ein Tuch. Eine volle Blase hindert die Gebärmutter am Zusammenziehen.',
           'Ist die Nachgeburt noch drin: Mutter in die Hocke, pressen lassen, weiter reiben.',
-          'Wird die Kugel immer wieder weich: mit beiden Händen zusammendrücken und halten. Eine Hand greift oberhalb des Schambeins tief in den Bauch und hebt die Gebärmutter an, die andere drückt von oben dagegen. Halten, so lange es nötig ist, abwechseln.',
+          'Wird die Kugel immer wieder weich: mit beiden Händen zusammendrücken und halten. Eine Hand greift oberhalb des Schambeins tief in den Bauch und hebt die Gebärmutter an, die andere drückt von oben dagegen. Halten, so lange es nötig ist. Niemand hält diesen Druck lange durch: Löst euch alle zwei bis drei Minuten ab, Hand über Hand, ohne dass der Druck nachlässt.',
           'Mutter flach lagern, Beine hoch, zudecken, schluckweise zu trinken geben. Zwei Stunden lang alle paar Minuten tasten und sofort wieder reiben, wenn die Kugel weich wird. Danach einen Tag lang immer wieder.',
         ],
       },
@@ -468,6 +495,10 @@ export default {
         ],
       },
       {
+        titel: 'Abstand zum nächsten Kind',
+        text: 'Der Körper der Mutter braucht nach einer Geburt Zeit: Gut sind mindestens zwei Jahre bis zur nächsten Schwangerschaft. Stillen schützt recht verlässlich, solange drei Dinge zugleich gelten: Das Kind ist jünger als sechs Monate, es bekommt Tag und Nacht nur die Brust (keine Pause länger als sechs Stunden, nichts dazu), und die Regel ist noch nicht zurück. Fällt eines weg, schützt Stillen nicht mehr. Dann bleiben Kondome, solange ihr welche findet (kühl, trocken und dunkel lagern; brüchige oder klebrige wegwerfen), oder der Verzicht an den fruchtbaren Tagen: Bei einer Regel, die etwa alle vier Wochen kommt, sind das die Tage 8 bis 19, gezählt vom ersten Tag der Blutung. Das ist unsicherer als ein Kondom, aber viel besser als nichts. Macht Kerben in einen Stock oder Striche im Kalender.',
+      },
+      {
         titel: 'Das Kind in den ersten Wochen',
         punkte: [
           'Warm halten ist das Wichtigste: Haut an Haut, Mütze, trockene Windel. Fühl am Bauch und an den Füssen: Beide sollen warm sein. Zu früh oder sehr klein Geborene trägt man Tag und Nacht nackt auf der Brust unter den Kleidern, abwechselnd Mutter und andere.',
@@ -475,6 +506,18 @@ export default {
           'Leichte Gelbfärbung von Gesicht und Augen ab dem zweiten oder dritten Tag ist häufig und vergeht in ein bis zwei Wochen: oft stillen, tagsüber im hellen Raum.',
           'Wer das Kind hält, wäscht vorher die Hände. Wer hustet oder Fieber hat, bleibt weg.',
           'Schlafen: auf dem Rücken, nah bei der Mutter, nicht unter dicken Decken, kein Rauch im Raum.',
+        ],
+      },
+      {
+        titel: 'Beikost: essen lernen',
+        punkte: [
+          'Bis etwa sechs Monate genügt Muttermilch allein. Bereit für Brei ist das Kind, wenn es mit Stütze sitzt, den Kopf hält, nach eurem Essen greift und den Löffel nicht mehr mit der Zunge hinausschiebt.',
+          'Anfang: einmal am Tag ein paar Löffel, weich gekocht und fein zerdrückt. Rüebli, Kartoffel, Kürbis, gekochter Apfel oder Birne, Brei aus Hafer oder anderem gemahlenem Getreide, mit etwas Butter oder Öl. Alle paar Tage etwas Neues. Davor und danach weiter stillen.',
+          'Ab sieben, acht Monaten braucht das Kind Eisen aus dem Essen: fein zerdrücktes Fleisch oder Fisch ohne Gräten, hart gekochtes Eigelb, sehr weich gekochte Linsen oder Bohnen. Zwei bis drei Mahlzeiten am Tag, ab neun Monaten drei bis vier, immer gröber und mit weichen Stücken für die Finger.',
+          'Ab einem Jahr isst es am Tisch mit, klein geschnitten und wenig gesalzen: drei Mahlzeiten und zweimal etwas dazwischen. Weiterstillen bis ins zweite Jahr ist in dieser Lage Gold wert: sauberes Essen und Schutz vor Durchfall.',
+          'Nicht im ersten Jahr: Honig (kann eine schwere Vergiftung auslösen), Kuh- oder Ziegenmilch als Getränk anstelle der Brust, rohe Milch, rohe Eier, rohes Fleisch, zugesalzenes Essen. Zum Trinken abgekochtes Wasser aus einem kleinen Becher.',
+          'Bis etwa fünf Jahre nichts Hartes, Rundes, das in die Luftröhre passt: ganze Nüsse, ganze Beeren und Trauben, Kirschen mit Stein, rohe Rüeblistücke, Bohnen. Zerdrücken, reiben oder der Länge nach vierteln. Kinder essen im Sitzen und nie allein. Was bei Verschlucken zu tun ist: «Erste Hilfe ohne Werkzeug».',
+          'Sauber: Hände waschen, frisch kochen, Reste vom Kinderbrei nicht aufheben. Bei Durchfall weiter stillen und Trinklösung geben, siehe «Verdauung und Magen».',
         ],
       },
       {
@@ -498,7 +541,7 @@ export default {
       'Ein Kind, das zu früh, still oder nicht lebensfähig geboren wird, ist niemandes Schuld. Gebt ihm einen Namen und einen Abschied; siehe «Abschied und Bestattung». Die Mutter braucht danach dieselbe Pflege wie jede Wöchnerin und jemanden, der bei ihr bleibt.',
     ],
     tipp: 'Die beste Geburtshelferin ist die, die wenig tut und nicht weggeht. Halt die Hände warm und sauber, den Raum ruhig und deinen Mund meistens zu. Frauen haben das schon gekonnt, lange bevor jemand darüber geschrieben hat.',
-    stichworte: ['Baby', 'schwanger', 'Schwangerschaft', 'Wehen', 'gebären', 'Entbindung', 'Hebamme', 'Nabelschnur', 'Säugling', 'stillen', 'Muttermilch', 'Blutung nach Geburt', 'Fruchtwasser', 'Kind kommt', 'Kindbettfieber'],
+    stichworte: ['Baby', 'schwanger', 'Schwangerschaft', 'Wehen', 'gebären', 'Entbindung', 'Hebamme', 'Nabelschnur', 'Säugling', 'stillen', 'Muttermilch', 'Blutung nach Geburt', 'Fruchtwasser', 'Kind kommt', 'Kindbettfieber', 'Fehlgeburt', 'Brei', 'Babybrei', 'abstillen', 'Kleinkind essen', 'Verhütung', 'verhüten', 'Kondom'],
   },
 
   'psyche/abschied-und-bestattung': {
@@ -543,7 +586,7 @@ export default {
         titel: 'Das Grab',
         punkte: [
           'Wann: innert zwei bis drei Tagen, in Sommerhitze nach ein bis zwei. Bei Frost hält ein Körper in einem kalten, tiersicheren Schopf wochenlang, bis der Boden wieder zu graben ist.',
-          'Wo: mindestens 50 Schritte von jeder Quelle, jedem Brunnen und Bach und vom Haus, und nicht oberhalb eurer Wasserstelle am Hang. Nicht in der Mulde, wo sich Wasser sammelt, nicht in der Aue, die überschwemmt wird. Am besten ein Ort, an dem alle weiteren Gräber Platz haben.',
+          'Wo: mindestens 60 grosse Schritte von jeder Quelle, jedem Brunnen und Bach und vom Haus, und nicht oberhalb eurer Wasserstelle am Hang. Nicht in der Mulde, wo sich Wasser sammelt, nicht in der Aue, die überschwemmt wird. Am besten ein Ort, an dem alle weiteren Gräber Platz haben.',
           'Wie gross: Leg einen Stock in der Länge des Verstorbenen hin und gib an Kopf und Fuss eine Handbreit dazu. Breite: von deinem Ellbogen bis zu den Fingerspitzen, zweimal.',
           'Wie tief: brusttief bis mannstief (1,5 bis 1,8 m). Das Mindeste ist, dass ein Meter Erde über dem Körper liegt, also gut hüfthoch; sonst graben Füchse, Hunde und Wildschweine. Für ein kleines Kind genügt hüfttief.',
           'Sickert unten Wasser in die Grube, ist der Ort falsch: einen höheren suchen.',
@@ -592,11 +635,11 @@ export default {
     ],
     achtung: [
       'Niemanden begraben, solange der Tod nicht sicher ist: Warte auf Totenflecken und Starre. Unterkühlte, Ertrunkene aus kaltem Wasser und Blitzopfer zuerst wärmen und wiederbeleben.',
-      'Grab nie näher als 50 Schritte an Quelle, Brunnen oder Bach und nie in Boden, in dem unten Wasser steht. Ein falsch gelegtes Grab kann das Trinkwasser aller verderben.',
+      'Grab nie näher als 60 grosse Schritte an Quelle, Brunnen oder Bach und nie in Boden, in dem unten Wasser steht. Ein falsch gelegtes Grab kann das Trinkwasser aller verderben.',
       'Nach Tod durch ansteckende Krankheit: Schutz für Hände, Mund und Nase, wenige Helfer, kein Küssen, rasch begraben, Wäsche kochen oder verbrennen, Hände waschen. Abschied mit Abstand ist immer noch Abschied.',
       'Beim Graben mannstiefer Gruben in lockerem Boden können die Wände einstürzen: Nie allein graben, die Wände leicht schräg anlegen, den Aushub einen Schritt vom Rand weg aufhäufen.',
     ],
     tipp: 'Lasst die, die graben, nicht allein graben, und lasst die Angehörigen mitschaufeln, wenn sie wollen. Die Arbeit mit den Händen ist für viele der erste Moment, in dem die Trauer irgendwohin kann.',
-    stichworte: ['Tod', 'tot', 'gestorben', 'sterben', 'Leiche', 'Leichnam', 'Beerdigung', 'begraben', 'Grab', 'Friedhof', 'Trauer', 'Totenstarre', 'jemand ist gestorben'],
+    stichworte: ['Tod', 'tot', 'gestorben', 'stirbt', 'sterben', 'Leiche', 'Leichnam', 'Toter', 'Beerdigung', 'begraben', 'Grab', 'Friedhof', 'Trauer', 'traurig', 'trauern', 'Totenstarre', 'jemand ist gestorben'],
   },
 };

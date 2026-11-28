@@ -18,6 +18,8 @@ export default {
         titel: 'Stiel einsetzen und verkeilen',
         schritte: [
           'Holz: Esche ist das beste Stielholz, zäh und federnd. Ersatz sind Hagebuche, Buche oder Hasel. Das Stück muss trocken sein und gerade gewachsen: Die Fasern laufen ohne Unterbruch vom Kopf bis zum Ende.',
+          'Brauchst du den Stiel heute: einen alten Werkzeugstiel umarbeiten, der ist seit Jahren trocken. Für das Beil reicht der Stiel einer Schaufel oder Hacke, für die Axt nimm den dickeren Stiel eines Pickels oder Vorschlaghammers. Frisch geschlagenes Holz grob zuschnitzen und einige Wochen unter Dach im Schatten trocknen lassen, sonst schwindet es im Auge und der Kopf wird locker.',
+          'Form: Der Axtstiel ist so lang wie dein Arm von der Achsel bis zu den Fingerspitzen, der Beilstiel so lang wie dein Unterarm mit der Hand. Der Querschnitt ist oval und steht hochkant in Schlagrichtung, so dick, dass sich Daumen und Zeigefinger beim Umfassen gerade berühren. So spürst du blind, wohin die Schneide zeigt, und der Stiel dreht sich nicht in der Hand. Am Griffende bleibt eine Verdickung stehen, der Knauf: Er hält die Axt, wenn die Hände nass oder müde sind.',
           'Alten Stielrest aus dem Loch im Axtkopf (dem Auge) schlagen: Kopf auf zwei Holzklötze legen und den Rest mit einem Rundholz von oben nach unten heraustreiben. Nicht im Feuer ausbrennen, die Hitze macht die Schneide weich.',
           'Den neuen Stiel oben so zuschnitzen, dass er streng ins Auge passt. Immer wieder anprobieren. Wo das Auge dunkle Druckstellen hinterlässt, nimmst du Holz weg.',
           'Mit der Säge von oben einen Schlitz in den Stielkopf sägen, in der Längsrichtung des Auges, gut halb so tief wie das Auge hoch ist.',
@@ -56,7 +58,7 @@ export default {
           'Baum lesen: Wohin neigt er sich, wo hängt die schwere Seite der Krone, woher kommt der Wind? Hängen dürre Äste oben? Fäll als Anfänger nur gerade, gesunde Bäume bis Oberschenkeldicke, und in die Richtung, in die sie ohnehin fallen wollen.',
           'Fallrichtung festlegen und prüfen, dass dort kein anderer Baum steht, in dem er hängen bleibt. Niemand hält sich im Umkreis von zwei Baumlängen auf.',
           'Stammfuss freiräumen. Dann zwei Fluchtwege schräg nach hinten freimachen, links und rechts, jeweils ein paar Schritte weit. Nie gerade nach hinten: Der Stamm kann über den Stock zurückschnellen.',
-          'Fallkerb: auf der Seite, auf die der Baum fallen soll, so tief, wie du bequem arbeiten kannst (etwa kniehoch), einen Keil aus dem Stamm schlagen oder sägen. Unten ein waagrechter Schnitt, darüber ein schräger. Der Kerb reicht ein Fünftel bis ein Drittel tief in den Stamm und zeigt genau in die Fallrichtung.',
+          'Fallkerb: auf der Seite, auf die der Baum fallen soll, so tief, wie du bequem arbeiten kannst (etwa kniehoch), einen Keil aus dem Stamm schlagen oder sägen. Unten ein waagrechter Schnitt, darüber ein schräger, der im halben rechten Winkel (etwa 45 Grad) von oben kommt. Beide Schnitte müssen sich in einer geraden Linie genau treffen: Läuft einer zu tief, ist die Bruchleiste dort schon angesägt. Der Kerb reicht ein Fünftel bis ein Drittel tief in den Stamm und zeigt genau in die Fallrichtung.',
           'Fällschnitt: von der Gegenseite waagrecht sägen, zwei bis drei Fingerbreit höher als der Boden des Fallkerbs.',
           'Aufhören, bevor du den Kerb erreichst: Es bleibt ein Steg stehen, etwa ein Zehntel des Stammes breit, bei schenkeldicken Bäumen zwei Fingerbreit. Diese Bruchleiste ist das Scharnier, das den Baum führt. Sägst du sie durch, fällt er, wohin er will.',
           'Sobald der Schnitt eine Handbreit tief ist, einen Keil hinter die Säge stecken, damit das Blatt nicht einklemmt. Fällt der Baum nicht von selbst, treibst du den Keil nach.',
@@ -96,7 +98,7 @@ export default {
       'Axtwunden gehen tief und bluten stark, meist an Schienbein, Fuss oder der Haltehand. Sofort fest draufdrücken: «Wunden und Blutungen».',
     ],
     tipp: 'Der Wagner sagt: Zehn Minuten für die Schneide sparen eine Stunde am Holz. Und er zählt nach dem Spalten seine Finger nicht, weil er sie nie auf den Hackstock legt.',
-    stichworte: ['Holz hacken', 'Holz spalten', 'Baum fällen', 'holzen', 'Brennholz machen', 'Stiel locker', 'sägen', 'Säge stumpf', 'Balken', 'Bretter machen'],
+    stichworte: ['Holz hacken', 'Holz spalten', 'Baum fällen', 'holzen', 'Brennholz machen', 'Stiel locker', 'Axtstiel', 'Stiel gebrochen', 'sägen', 'Säge stumpf', 'Balken', 'Bretter machen'],
   },
 
   'werkzeug/schnur-seil-und-koerbe': {
@@ -128,7 +130,7 @@ export default {
       },
       {
         titel: 'Seil schlagen',
-        text: 'Ein Seil ist eine Schnur aus Schnüren. Der einfachste Weg für eine Person: Binde die fertige Schnur an einen Pfosten, steck am anderen Ende einen Stecken durch eine Schlaufe und dreh damit die Schnur in ihrer eigenen Drehrichtung weiter, bis sie sich kringeln will. Halt sie gespannt, fass sie in der Mitte, führ das Stecken-Ende zum Pfosten und lass die Mitte langsam los: Die beiden Hälften legen sich von selbst gegenläufig umeinander. Streich das Seil von der Mitte her glatt und verknote die Enden. Für drei Stränge machst du dasselbe mit drei gleich langen Schnüren, die du einzeln festdrehst und dann zusammen loslässt. Das Seil wird jedes Mal um etwa ein Drittel kürzer und trägt so viel wie sein dünnster Strang an seiner schwächsten Stelle. Zieh jedes neue Seil zu zweit mit ganzer Kraft zur Probe, bevor du etwas daranhängst.',
+        text: 'Ein Seil ist eine Schnur aus Schnüren. Der einfachste Weg für eine Person: Binde die fertige Schnur an einen Pfosten, steck am anderen Ende einen Stecken durch eine Schlaufe und dreh damit die Schnur in ihrer eigenen Drehrichtung weiter, bis sie sich kringeln will. Halt sie gespannt, fass sie in der Mitte, führ das Stecken-Ende zum Pfosten und lass die Mitte langsam los: Die beiden Hälften legen sich von selbst gegenläufig umeinander. Streich das Seil von der Mitte her glatt und verknote die Enden. Für drei Stränge machst du dasselbe mit drei gleich langen Schnüren, die du einzeln festdrehst und dann zusammen loslässt. Rechne mit gut der dreifachen Länge an Schnur: Beim Doppeltlegen wird sie halb so lang, und das Verdrehen frisst nochmals etwa ein Drittel. Das Seil trägt so viel wie sein dünnster Strang an seiner schwächsten Stelle. Zieh jedes neue Seil zu zweit mit ganzer Kraft zur Probe, bevor du etwas daranhängst.',
       },
       {
         titel: 'Korb: Ruten vorbereiten',
@@ -345,6 +347,7 @@ export default {
           'Füsse voran auf der Ebene und bergab, Kopf voran bergauf: Der Kopf liegt immer höher. Wer hinten trägt, sieht das Gesicht und merkt, wenn es schlechter geht.',
           'Alle paar hundert Schritte absetzen und wechseln, bevor jemand nachlässt. Wenn Leute da sind, geht jemand voraus und räumt den Weg.',
           'Wer bewusstlos ist, aber atmet, liegt auch auf der Trage in Seitenlage, mit einem Polster im Rücken.',
+          'Am steilen Hang die Trage mit einem Seil von oben sichern: Das Seil am Kopfende um beide Stangen binden, nicht an Decke oder Jacken. Oben einmal um einen Baum oder Felsblock legen; eine Person lässt es Hand über Hand nach, während die Träger absteigen. Beim Queren trägt die Bergseite tief und die Talseite hoch, damit die Trage waagrecht bleibt.',
           'Ohne Trage: Wer ein Bein belasten kann, geht zwischen zwei Helfern, die Arme über ihren Schultern. Über Schnee und Gras ziehst du jemanden auf einer Blache oder Decke am Kopfende. Für weite Wege ist die Schleife von oben mit Querhölzern und Polster die Trage für einen einzelnen Helfer.',
         ],
       },

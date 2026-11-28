@@ -334,19 +334,18 @@ export default [
       + `<rect x="78" y="97" width="48" height="11" rx="4" transform="rotate(-13 102 102)" fill="${A}" fill-opacity="0.6" stroke="${A}" stroke-width="2"/>`
       + pf(70, 136, 138, 114, A)
       + t(128, 140, 'Stein', { a: 'start', f: 12 })
-      + t(22, 138, 'breites', { a: 'start', f: 12, m: 1 }) + t(22, 152, 'Ende', { a: 'start', f: 12, m: 1 }) + t(160, 78, 'Spitze', { a: 'end', f: 12, m: 1 })
-      + t(96, 176, 'Stein nass, fast flach,') + t(96, 192, 'beide Seiten im Wechsel')
+      + t(32, 138, 'breites', { a: 'start', f: 12, m: 1 }) + t(32, 152, 'Ende', { a: 'start', f: 12, m: 1 }) + t(160, 78, 'Spitze', { a: 'end', f: 12, m: 1 })
+      + t(100, 172, 'Stein nass,') + t(100, 188, 'fast flach,') + t(100, 204, 'beide Seiten')
       // Dengeln: Blatt liegt, Schneide auf dem Eisen
-      + re(238, 88, 30, 26, { fo: 0.4, rx: 2 })
+      + re(222, 86, 40, 28, { fo: 0.4, rx: 2 })
       + li('M184 72Q250 44 332 66Q256 90 184 104Z', { sw: 1.5, f: 'currentColor', fo: 0.1 })
       + li('M184 72Q250 44 332 66', { sw: 4.5 })
       + li('M184 104Q256 90 332 66', { c: A, sw: 5 })
       + `<rect x="244" y="100" width="18" height="30" rx="2" transform="rotate(8 253 115)" fill="var(--surface)" stroke="currentColor" stroke-width="2.5"/>`
       + li('M255 124L318 146', { sw: 4 })
       + li('M236 98L230 92M270 96L276 90', { c: M, sw: 1.5 })
-      + t(184, 60, 'Rücken', { a: 'start', f: 12, m: 1 })
-      + pf(206, 136, 222, 104, A) + t(180, 150, 'Streifen so breit', { a: 'start', f: 12 }) + t(180, 164, 'wie ein Strohhalm', { a: 'start', f: 12 })
-      + t(256, 186, 'leichte Schläge, dicht') + t(256, 202, 'an dicht, dann wetzen')
+      + pf(204, 136, 226, 116) + t(180, 150, 'Eisen', { a: 'start', f: 12 })
+      + t(256, 174, 'Markierter Streifen: so breit', { f: 12 }) + t(256, 190, 'wie ein Strohhalm. Leichte', { f: 12 }) + t(256, 206, 'Schläge, dicht an dicht.', { f: 12 })
       + t(170, 240, 'Beim Wetzen alle Finger hinter dem Blattrücken.', { b: 1 })),
   },
   {
@@ -358,7 +357,7 @@ export default [
       // Boden
       re(8, 150, 324, 50, { c: M, fo: 0.1, sw: 0, rx: 0 }) + li('M8 150L332 150', { c: M, sw: 1.5 })
       // Drähte: 10, 22, 35, 57, 80, 102, 120 cm (0.75 px pro cm)
-      + li([142.5, 133.5, 124, 107, 90, 73.5, 60].map((y) => `M40 ${y}L300 ${y}`).join(''), { c: A, sw: 1.8 })
+      + li([142.5, 133.5, 124, 107, 90, 73.5, 60].map((y) => `M40 ${y}L232 ${y}`).join(''), { c: A, sw: 1.8 })
       // Pfähle über und unter dem Boden
       + li('M40 150L40 52', { sw: 7 }) + li('M132 150L132 56M224 150L224 56', { sw: 5 })
       + li('M40 150L40 198', { sw: 7, c: M }) + li('M132 150L132 195M224 150L224 195', { sw: 5, c: M })
@@ -368,7 +367,7 @@ export default [
       + mass(132, 212, 224, 212) + t(178, 228, '2 bis 3 Schritte')
       + mass(246, 152, 246, 194) + t(254, 170, '60 cm tief,', { a: 'start', f: 12 }) + t(254, 184, 'bis zum Knie', { a: 'start', f: 12 })
       + mass(312, 60, 312, 148) + t(330, 40, '1,2 m', { a: 'end' }) + t(330, 54, 'Ziegen', { a: 'end', f: 12, m: 1 })
-      + t(236, 138, 'unten eng', { a: 'start', f: 12 }) + t(236, 86, 'oben weiter', { a: 'start', f: 12 })
+      + t(242, 138, 'unten eng', { a: 'start', f: 12 }) + t(242, 86, 'oben weiter', { a: 'start', f: 12 })
       // Flechtzaun von oben
       + t(12, 252, 'Flechtzaun von oben: Hasel- oder Weidenruten', { a: 'start', f: 12 }) + t(12, 267, 'abwechselnd vor und hinter den Pfählen', { a: 'start', f: 12 })
       + li('M14 286Q39 274 64 286T114 286T164 286T214 286T264 286T314 286', { c: G2, sw: 3 })
