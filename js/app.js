@@ -34,6 +34,8 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const katVon = (id) => KATEGORIEN.find((k) => k.id === id);
 const farbe = (k) => `--c:var(--${k.gruppe})`;
 const anzahl = (n) => (n === 1 ? '1 Thema' : `${n} Themen`);
+const hatArtikel = (kat, thema) => Boolean(ARTIKEL[`${kat.id}/${thema.slug}`]);
+const leerBild = (name) => `<span class="wappen">${icon(name)}</span>`;
 const flach = (s) => s.toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '');
 const istInstalliert = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 
@@ -53,11 +55,11 @@ function leiste(zurueck, wo, extra = '') {
 
 function themaZeile(kat, thema, { nr, mitKat } = {}) {
   const key = `${kat.id}/${thema.slug}`;
-  const art = ARTIKEL[key];
-  return `<li><a class="zeile" href="#/k/${key}">
-    ${nr ? `<span class="zahl">${nr}</span>` : `<span class="wappen" style="${farbe(kat)}">${icon(kat.icon)}</span>`}
-    <span class="txt"><b>${esc(thema.name)} ${art && art.beispiel ? '<span class="pille">Beispiel</span>' : ''}</b>${mitKat ? `<small>${esc(kat.titel)}</small>` : ''}</span>
-    ${zustand.gemerkt.includes(key) ? icon('merken', 'gemerkt') : ''}${icon('weiter', 'pfeil')}
+  const da = hatArtikel(kat, thema);
+  return `<li><a class="zeile ${da ? '' : 'offen'}" href="#/k/${key}" style="${farbe(kat)}">
+    ${nr ? `<span class="zahl">${nr}</span>` : `<span class="wappen">${icon(kat.icon)}</span>`}
+    <span class="txt"><b>${esc(thema.name)}</b>${mitKat ? `<small>${esc(kat.titel)}</small>` : ''}</span>
+    ${zustand.gemerkt.includes(key) ? icon('merken', 'gemerkt') : ''}${da ? '' : '<span class="folgt">folgt<span class="sr">: Text noch nicht geschrieben</span></span>'}${icon('weiter', 'pfeil')}
   </a></li>`;
 }
 
@@ -77,7 +79,7 @@ function start() {
   <a class="suchknopf" href="#/suche">${icon('suche')}<span>Was suchst du?</span></a>
 
   <a class="alarm" href="#/notfall">
-    ${icon('notfall')}
+    <span class="zeichen">${icon('notfall')}</span>
     <div><b>Notfall</b><span>Die wichtigsten Handgriffe, sofort</span></div>
     ${icon('weiter', 'pfeil')}
   </a>
@@ -85,11 +87,11 @@ function start() {
   ${z ? `<a class="weiter" href="#/k/${zustand.zuletzt}">
     <span class="wappen" style="${farbe(z.kat)}">${icon(z.kat.icon)}</span>
     <div><small>Weiterlesen</small><b>${esc(z.thema.name)}</b></div>
-    ${icon('weiter')}
+    ${icon('weiter', 'pfeil')}
   </a>` : ''}
 
   ${GRUPPEN.map((g) => `
-  <section class="gruppe">
+  <section class="gruppe" style="--c:var(--${g.id})">
     <h2>${esc(g.name)}</h2>
     <p>${esc(g.text)}</p>
     <div class="kacheln">
@@ -97,7 +99,7 @@ function start() {
       <a class="kachel" href="#/k/${k.id}" style="${farbe(k)}">
         <span class="nr">${k.nr}</span>
         <span class="wappen">${icon(k.icon)}</span>
-        <span><b>${esc(k.name)}</b><small>${anzahl(k.themen.length)}</small></span>
+        <span class="name"><b>${esc(k.name)}</b><small>${anzahl(k.themen.length)}</small></span>
       </a>`).join('')}
     </div>
   </section>`).join('')}
@@ -106,12 +108,17 @@ function start() {
 }
 
 function kategorie(kat) {
+  const alle = kat.themen.length;
+  const da = kat.themen.filter((t) => hatArtikel(kat, t)).length;
+  // Solange noch Texte fehlen, zeigt ein schmaler Balken den Stand. Ist alles da, verschwindet er.
+  const stand = da === alle ? '' : `<p class="stand" style="--p:${Math.round((da / alle) * 100)}%"><i></i><span>${da === 0 ? 'Die Texte folgen noch' : `${da} von ${alle} geschrieben`}</span></p>`;
   return `
   ${leiste('#/', 'Lexikon')}
   <div class="kopf" style="${farbe(kat)}">
     <div class="marke"><span class="wappen">${icon(kat.icon)}</span>Kapitel ${kat.nr}</div>
     <h1>${esc(kat.titel)}</h1>
-    <p class="sub">${anzahl(kat.themen.length)}</p>
+    <p class="sub">${anzahl(alle)}</p>
+    ${stand}
   </div>
   ${kat.hinweis ? `<div class="notiz">${icon('lampe')}<p>${esc(kat.hinweis)}</p></div>` : ''}
   <ul class="liste">
@@ -121,15 +128,18 @@ function kategorie(kat) {
 
 const schritte = (liste) => `<ol class="schritte">${liste.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}</ol>`;
 
+function tabelle(t) {
+  // data-kopf: auf schmalen Bildschirmen wird jede Zeile zu einem Block mit beschrifteten Werten (siehe app.css).
+  return `<div class="tabelle t${t.kopf.length}"><table><thead><tr>${t.kopf.map((z) => `<th scope="col">${esc(z)}</th>`).join('')}</tr></thead>
+    <tbody>${t.zeilen.map((r) => `<tr>${r.map((z, i) => `<td data-kopf="${esc(t.kopf[i] || '')}">${esc(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+
 function abschnitt(ab) {
-  let h = `<h2 class="label">${esc(ab.titel)}</h2>`;
+  let h = `<h2 class="titel">${esc(ab.titel)}</h2>`;
   if (ab.text) h += `<p class="text">${esc(ab.text)}</p>`;
   if (ab.punkte) h += `<ul class="punkte">${ab.punkte.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
   if (ab.schritte) h += schritte(ab.schritte);
-  if (ab.tabelle) {
-    h += `<div class="tabelle"><table><thead><tr>${ab.tabelle.kopf.map((z) => `<th>${esc(z)}</th>`).join('')}</tr></thead>
-      <tbody>${ab.tabelle.zeilen.map((r) => `<tr>${r.map((z) => `<td>${esc(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-  }
+  if (ab.tabelle) h += tabelle(ab.tabelle);
   return h;
 }
 
@@ -147,29 +157,30 @@ function artikel(kat, thema) {
   if (a) {
     inhalt += `<p class="kurz">${esc(a.kurz)}</p>`;
     if (a.brauchst) inhalt += `<h2 class="label">Das brauchst du</h2><ul class="chips">${a.brauchst.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
-    if (a.schritte) inhalt += `<h2 class="label">Schritt für Schritt</h2>${schritte(a.schritte)}`;
+    if (a.schritte) inhalt += `<h2 class="titel">Schritt für Schritt</h2>${schritte(a.schritte)}`;
     for (const ab of a.abschnitte || []) inhalt += abschnitt(ab);
-    if (a.achtung) inhalt += `<h2 class="label">Achtung</h2><div class="achtung">${icon('notfall')}<ul>${a.achtung.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></div>`;
-    if (a.tipp) inhalt += `<h2 class="label">Tipp</h2><div class="notiz">${icon('lampe')}<p>${esc(a.tipp)}</p></div>`;
+    if (a.achtung) inhalt += `<aside class="hinweis achtung"><h2>${icon('notfall')}Achtung</h2><ul>${a.achtung.map((s) => `<li>${esc(s)}</li>`).join('')}</ul></aside>`;
+    if (a.tipp) inhalt += `<aside class="hinweis tipp"><h2>${icon('lampe')}Tipp</h2><p>${esc(a.tipp)}</p></aside>`;
   } else {
     if (thema.punkte) inhalt += `<h2 class="label">Darum geht es</h2><ul class="punkte">${thema.punkte.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
-    inhalt += `<div class="leer">${icon('stift')}<b>Dieser Eintrag wird noch geschrieben</b>
+    inhalt += `<div class="leer">${leerBild('stift')}<b>Dieser Eintrag wird noch geschrieben</b>
       <p>Der Platz ist reserviert. Sobald der Text da ist, findest du ihn genau hier, auch ohne Netz.</p></div>`;
   }
 
   return `
   ${leiste(`#/k/${kat.id}`, `<b>${esc(kat.name)}</b>`, merkKnopf)}
-  <article style="${farbe(kat)}">
+  <article class="artikel" style="${farbe(kat)}">
     <div class="kopf">
+      <p class="spur">${icon(kat.icon)}Kapitel ${kat.nr} <span>· Thema ${i + 1} von ${kat.themen.length}</span></p>
       <h1>${esc(thema.name)}</h1>
-      ${a && a.beispiel ? '<p class="sub"><span class="pille">Beispiel</span> So sieht ein fertiger Eintrag aus.</p>' : ''}
     </div>
     ${inhalt}
   </article>
   <nav class="blaettern" aria-label="Weitere Themen">
-    ${davor ? `<a href="#/k/${kat.id}/${davor.slug}"><small>Zurück</small><b>${esc(davor.name)}</b></a>` : ''}
-    ${danach ? `<a class="vor" href="#/k/${kat.id}/${danach.slug}"><small>Weiter</small><b>${esc(danach.name)}</b></a>` : ''}
-  </nav>`;
+    ${davor ? `<a href="#/k/${kat.id}/${davor.slug}">${icon('zurueck')}<span><small>Zurück</small><b>${esc(davor.name)}</b></span></a>` : ''}
+    ${danach ? `<a class="vor" href="#/k/${kat.id}/${danach.slug}"><span><small>Weiter</small><b>${esc(danach.name)}</b></span>${icon('weiter')}</a>` : ''}
+  </nav>
+  <a class="zum-kapitel" href="#/k/${kat.id}" style="${farbe(kat)}">${icon(kat.icon)}Alle Themen in «${esc(kat.name)}»</a>`;
 }
 
 const SUCH_INDEX = KATEGORIEN.flatMap((kat) =>
@@ -212,7 +223,7 @@ function suchErgebnis() {
   }
   const liste = treffer(q);
   if (!liste.length) {
-    return `<div class="leer">${icon('suche')}<b>Nichts gefunden für «${esc(q)}»</b>
+    return `<div class="leer">${leerBild('suche')}<b>Nichts gefunden für «${esc(q)}»</b>
       <p>Probier ein kürzeres Wort, zum Beispiel nur «Feuer» statt «Feuer machen».</p></div>`;
   }
   return `<h2 class="label">${liste.length === 1 ? '1 Treffer' : liste.length + ' Treffer'}</h2>
@@ -221,8 +232,8 @@ function suchErgebnis() {
 
 function suche() {
   return `
-  <div class="kopf" style="padding-top:calc(env(safe-area-inset-top) + 22px)"><h1>Suche</h1></div>
-  <div class="suchfeld" style="margin-top:12px">
+  <div class="kopf oben"><h1>Suche</h1></div>
+  <div class="suchfeld">
     ${icon('suche')}
     <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false"
       placeholder="Stichwort eingeben" aria-label="Im Lexikon suchen" value="${esc(zustand.suche)}">
@@ -234,31 +245,32 @@ function suche() {
 function gemerkt() {
   const liste = zustand.gemerkt.map(themaVon).filter(Boolean);
   return `
-  <div class="kopf" style="padding-top:calc(env(safe-area-inset-top) + 22px)">
+  <div class="kopf oben">
     <h1>Gemerkt</h1>
     <p class="sub">${liste.length ? 'Deine Einträge, mit einem Griff zur Hand.' : 'Hier landet, was du schnell wiederfinden willst.'}</p>
   </div>
   ${liste.length
     ? `<ul class="liste">${liste.map((e) => themaZeile(e.kat, e.thema, { mitKat: true })).join('')}</ul>`
-    : `<div class="leer">${icon('merken')}<b>Noch nichts gemerkt</b>
-        <p>Tipp in einem Eintrag oben rechts auf das Lesezeichen. Dann liegt er hier bereit.</p></div>`}`;
+    : `<div class="leer">${leerBild('merken')}<b>Noch nichts gemerkt</b>
+        <p>Tipp in einem Eintrag oben rechts auf das Lesezeichen. Dann liegt er hier bereit.</p>
+        <a class="knopf leise" href="#/">${icon('buch')}Im Lexikon stöbern</a></div>`}`;
 }
 
 function notfall() {
   return `
-  <div class="kopf" style="padding-top:calc(env(safe-area-inset-top) + 22px)">
+  <div class="kopf oben">
     <h1>Notfall</h1>
     <p class="sub">Erst durchatmen. Dann einen Schritt nach dem anderen.</p>
   </div>
   <h2 class="label">Wenn du Netz hast: anrufen</h2>
   <div class="notrufe">
-    ${NOTRUF.map((n) => `<a href="tel:${n.nr}" aria-label="${n.name} anrufen, ${n.nr}"><b>${n.nr}</b><small>${n.name}</small></a>`).join('')}
+    ${NOTRUF.map((n) => `<a href="tel:${n.nr}" aria-label="${n.name} anrufen, ${n.nr}">${icon('telefon')}<b>${n.nr}</b><small>${n.name}</small></a>`).join('')}
   </div>
   <h2 class="label">Ohne Netz: selber handeln</h2>
   <ul class="liste">
     ${NOTFALL.map((n, i) => {
       const e = themaVon(`${n.kat}/${n.slug}`);
-      return `<li><a class="zeile rot" href="#/k/${n.kat}/${n.slug}">
+      return `<li><a class="zeile rot" href="#/k/${n.kat}/${n.slug}" aria-label="${i + 1}. ${esc(n.label)}">
         <span class="zahl">${i + 1}</span>
         <span class="txt"><b>${esc(n.label)}</b><small>${esc(e.kat.titel)}</small></span>
         ${icon('weiter', 'pfeil')}
@@ -269,7 +281,7 @@ function notfall() {
 
 function wahl(name, optionen) {
   const aktuell = zustand.einstellungen[name];
-  return `<div class="wahl" role="group">${optionen.map(([wert, text]) =>
+  return `<div class="wahl" role="group" aria-label="${name === 'thema' ? 'Darstellung' : 'Schriftgrösse'}">${optionen.map(([wert, text]) =>
     `<button data-setze="${name}" data-wert="${wert}" aria-pressed="${aktuell === wert}">${text}</button>`).join('')}</div>`;
 }
 
@@ -277,7 +289,7 @@ function einstellungen() {
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   let installieren;
   if (istInstalliert()) {
-    installieren = `<p>${icon('haken')} Das Lexikon ist auf deinem Gerät installiert.</p>`;
+    installieren = `<p class="mit-icon">${icon('haken')}<span>Das Lexikon ist auf deinem Gerät installiert.</span></p>`;
   } else if (zustand.installFrage) {
     installieren = `<p>Leg dir das Lexikon wie eine App auf den Startbildschirm. Danach brauchst du kein Netz mehr.</p>
       <button class="knopf" data-installieren>${icon('download')}Auf dem Handy installieren</button>`;
@@ -294,7 +306,7 @@ function einstellungen() {
 
   <h2 class="label">Darstellung</h2>
   ${wahl('thema', [['auto', 'Automatisch'], ['dark', 'Dunkel'], ['light', 'Hell']])}
-  <p class="fuss" style="margin-top:10px;text-align:left">Dunkel schont den Akku. Hell liest sich besser in der Sonne.</p>
+  <p class="hilfe">Dunkel schont den Akku. Hell liest sich besser in der Sonne.</p>
 
   <h2 class="label">Schriftgrösse</h2>
   ${wahl('schrift', [['normal', 'Normal'], ['gross', 'Gross'], ['sehr-gross', 'Sehr gross']])}
@@ -311,7 +323,8 @@ function einstellungen() {
 
 function nichtGefunden() {
   return `${leiste('#/', 'Lexikon')}
-  <div class="leer">${icon('orientierung')}<b>Hier ist nichts</b><p>Diese Seite gibt es nicht. Geh zurück zum Lexikon.</p></div>`;
+  <div class="leer">${leerBild('orientierung')}<b>Hier ist nichts</b><p>Diese Seite gibt es nicht.</p>
+    <a class="knopf leise" href="#/">${icon('buch')}Zurück zum Lexikon</a></div>`;
 }
 
 /* ---------- Leiste unten ---------- */
@@ -325,7 +338,7 @@ const TABS = [
 
 function zeichneTabs(aktiv) {
   tabs.innerHTML = `<ul>${TABS.map(([href, text, ic]) =>
-    `<li><a href="${href}" class="${ic === 'notfall' ? 'rot' : ''}" ${href === aktiv ? 'aria-current="page"' : ''}>${icon(ic)}<span>${text}</span></a></li>`).join('')}</ul>`;
+    `<li><a href="${href}" class="${ic === 'notfall' ? 'rot' : ''}" ${href === aktiv ? 'aria-current="page"' : ''}><span class="fleck">${icon(ic)}</span><span>${text}</span></a></li>`).join('')}</ul>`;
 }
 
 /* ---------- Wegweiser ---------- */
@@ -373,6 +386,7 @@ function route() {
   zeichneTabs(tab);
   document.title = titel === 'Survival-Lexikon' ? titel : `${titel} · Survival-Lexikon`;
   window.scrollTo(0, y);
+  beimScrollen();
   letzterPfad = pfad;
 
   if (pfad === '/suche' && !gleich) {
@@ -439,6 +453,10 @@ document.addEventListener('keydown', (e) => {
 });
 
 window.addEventListener('hashchange', route);
+
+// Feine Linie unter der Kopfleiste, sobald Inhalt darunter durchläuft.
+const beimScrollen = () => document.documentElement.classList.toggle('gescrollt', window.scrollY > 4);
+window.addEventListener('scroll', beimScrollen, { passive: true });
 window.matchMedia('(prefers-color-scheme: light)').addEventListener?.('change', wendeEinstellungenAn);
 
 window.addEventListener('beforeinstallprompt', (e) => {
