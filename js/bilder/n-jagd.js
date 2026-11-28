@@ -25,27 +25,27 @@ export default [
   {
     wo: 'jagd/fallenarten-nach-tier',
     nach: 'Kastenfalle bauen',
-    titel: 'Kastenfalle für den Marder mit Massen. Unten der Auslöser gross: Das Gewicht der Tür zieht das Stellholz nach oben, seine Kerbe hakt unter der Dachkante. Zieht das Tier am Köder, rutscht die Kerbe ab und die Tür fällt.',
-    alt: 'Seitenansicht einer Kastenfalle aus Brettern: vorne die hochgezogene Falltür zwischen Führungsleisten, auf dem Dach eine Stütze mit einem Hebel wie eine Wippe. Vorne hängt die Tür am Hebel, hinten führt eine Schnur zum Stellholz, das durch ein Loch im Dach in die Kiste ragt und unten den Köder trägt. Die Rückwand ist ein Gitter. Masse: innen 20 mal 20 Zentimeter, Länge 80 bis 100 Zentimeter für den Marder, 50 Zentimeter für die Ratte. Darunter vergrössert der Auslöser: Die Kerbe im Stellholz hakt unter der Kante des Dachbretts, die Schnur zieht nach oben.',
+    titel: 'Kastenfalle für den Marder mit Massen, Seitenwand weggelassen. Die Tür läuft vorne zwischen den Leisten, das Dach beginnt erst dahinter. Unten der Auslöser gross: Das Gewicht der Tür zieht das Stellholz nach oben, seine Kerbe hakt unter der Dachkante. Zieht das Tier am Köder, rutscht die Kerbe ab und die Tür fällt.',
+    alt: 'Seitenansicht einer Kastenfalle aus Brettern: vorne die hochgezogene Falltür zwischen zwei Paar Führungsleisten, die innen an den Seitenwänden sitzen und über die Kiste hinausragen, das Dach beginnt erst hinter den Leisten, auf dem Dach eine Stütze mit einem Hebel wie eine Wippe. Vorne hängt die Tür am Hebel, hinten führt eine Schnur zum Stellholz, das durch ein Loch im Dach in die Kiste ragt und unten den Köder trägt. Die Rückwand ist ein Gitter. Masse: innen 20 mal 20 Zentimeter, Länge 80 bis 100 Zentimeter für den Marder, 50 Zentimeter für die Ratte. Darunter vergrössert der Auslöser: Die Kerbe im Stellholz hakt unter der Kante des Dachbretts, die Schnur zieht nach oben.',
     svg: S(316,
       '<path d="M10 150L330 150" stroke="var(--muted)" stroke-width="1.5"/>'
-      + '<path d="M68 96L255 96M269 96L292 96M68 147L292 147" stroke-width="4"/>'
+      + '<path d="M86 96L255 96M269 96L292 96M68 147L292 147" stroke-width="4"/>'
       + '<path d="M290 100L290 144" stroke-width="2" stroke-dasharray="2 5"/><path d="M284 100L284 144" stroke-width="2" stroke-dasharray="2 5"/>'
-      + '<path d="M59 147L59 38M69 96L69 38" stroke="var(--muted)" stroke-width="1.8"/>'
-      + '<rect x="61" y="98" width="6" height="48" rx="2" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 4"/>'
-      + '<rect x="61" y="42" width="6" height="53" rx="2" fill="var(--accent)" fill-opacity="0.55" stroke="var(--accent)" stroke-width="2"/>'
+      + '<path d="M70 145L70 38M82 145L82 38" stroke="var(--muted)" stroke-width="2.5"/>'
+      + '<rect x="73" y="98" width="6" height="47" rx="2" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 4"/>'
+      + '<rect x="73" y="42" width="6" height="53" rx="2" fill="var(--accent)" fill-opacity="0.55" stroke="var(--accent)" stroke-width="2"/>'
       + '<path d="M170 94L170 52M164 45L170 52L176 45" stroke-width="3"/><path d="M56 31L266 66" stroke-width="3"/>'
-      + '<path d="M64 33L64 42M262 66L262 80" stroke-width="1.8"/>'
+      + '<path d="M76 35L76 42M262 66L262 80" stroke-width="1.8"/>'
       + '<path d="M259 80L265 80L265 128L255 128L255 99L259 99Z" fill="currentColor" fill-opacity="0.3" stroke-width="1.8"/><circle cx="260" cy="134" r="5" fill="var(--g1)" stroke="none"/>'
-      + A(44, 100, 44, 140, 'var(--accent)')
-      + T(30, 22, 'Falltür') + L(40, 26, 61, 46)
+      + A(52, 100, 52, 140, 'var(--accent)')
+      + T(30, 22, 'Falltür') + L(40, 26, 73, 48)
       + T(118, 22, 'Hebel') + L(118, 26, 118, 39)
       + T(214, 84, 'Stütze') + L(192, 80, 173, 74)
       + T(274, 58, 'Schnur', 'start')
       + T(238, 116, 'Loch', 'end') + L(241, 110, 256, 99)
-      + T(84, 128, 'innen 20 × 20 cm', 'start')
+      + T(96, 128, 'innen 20 × 20 cm', 'start')
       + T(298, 126, 'Gitter', 'start')
-      + T(8, 170, 'Führungsleisten', 'start') + L(58, 158, 59, 142)
+      + T(8, 170, 'Führungsleisten', 'start') + L(64, 158, 70, 140)
       + T(250, 170, 'Stellholz mit Köder') + L(262, 158, 262, 141)
       + '<path d="M68 186L292 186M68 181L68 191M292 181L292 191" stroke="var(--muted)" stroke-width="1.5"/>'
       + T(180, 204, 'Länge: Marder 80 bis 100 cm, Ratte 50 cm')
@@ -60,6 +60,34 @@ export default [
       + T(150, 288, 'Kerbe hakt unter die Kante', 'start') + L(147, 284, 128, 271)
       + T(8, 302, 'Tier zieht', 'start')
       + T(150, 306, 'rutscht ab: Tür fällt', 'start', 'var(--accent)', true)),
+  },
+  {
+    wo: 'jagd/fallenarten-nach-tier',
+    nach: 'Kastenfalle bauen',
+    titel: 'Die Türführung. Links von vorn: Die vier Leisten sitzen innen an den Seitenwänden und ragen über die Kiste hinaus, die Tür hängt dazwischen. Rechts von oben, ohne Dach: Die Tür läuft im Spalt zwischen dem vorderen und dem hinteren Leistenpaar.',
+    alt: 'Zwei Zeichnungen. Links die Kastenfalle von vorn: ein Kasten aus Brettern, innen links und rechts je eine senkrechte Leiste, die vom Boden bis weit über das Dach reicht. Zwischen den Leisten hängt die hochgezogene Falltür an einer Schnur, gestrichelt ist ihre Lage, wenn sie gefallen ist. Rechts der Blick von oben auf das vordere Ende ohne Dach: An jeder Seitenwand sitzen innen zwei Leisten hintereinander, im Spalt dazwischen steckt die Tür quer über die ganze Breite. Das Dach beginnt erst hinter den hinteren Leisten.',
+    svg: S(232,
+      T(86, 16, 'von vorn', 'middle', 'var(--muted)') + T(256, 16, 'von oben, ohne Dach', 'middle', 'var(--muted)')
+      + '<path d="M10 196L164 196" stroke="var(--muted)" stroke-width="1.5"/>'
+      + '<rect x="40" y="122" width="92" height="74" stroke-width="3"/><rect x="47" y="129" width="78" height="60" stroke-width="1.5"/>'
+      + '<rect x="47" y="42" width="7" height="147" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/><rect x="118" y="42" width="7" height="147" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/>'
+      + '<rect x="56" y="52" width="60" height="68" fill="var(--accent)" fill-opacity="0.45" stroke="var(--accent)" stroke-width="2"/>'
+      + '<rect x="56" y="131" width="60" height="57" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 4"/>'
+      + '<path d="M86 52L86 28" stroke-width="1.8"/>' + A(86, 84, 86, 112, 'var(--accent)')
+      + T(92, 34, 'Schnur zum Hebel', 'start')
+      + T(142, 78, 'Tür', 'start') + L(140, 74, 114, 74)
+      + T(4, 216, 'Leisten innen, links und rechts', 'start') + L(30, 204, 50, 180)
+      + '<path d="M190 70L190 150" stroke="var(--line)" stroke-width="1"/>'
+      + '<path d="M210 62L334 62M210 150L334 150" stroke-width="5"/>'
+      + '<rect x="212" y="66" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/><rect x="212" y="134" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/>'
+      + '<rect x="236" y="66" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/><rect x="236" y="134" width="10" height="12" fill="var(--muted)" fill-opacity="0.45" stroke-width="1.8"/>'
+      + '<rect x="225" y="67" width="8" height="78" fill="var(--accent)" fill-opacity="0.45" stroke="var(--accent)" stroke-width="2"/>'
+      + '<path d="M250 66L250 146" stroke-width="2" stroke-dasharray="5 4"/>'
+      + A(204, 106, 186, 106, 'var(--muted)', 1.8) + T(180, 92, 'vorn', 'middle', 'var(--muted)')
+      + T(292, 100, 'ab hier') + T(292, 116, 'Dach') + L(270, 104, 252, 104)
+      + T(229, 42, 'Tür im Spalt') + L(229, 46, 229, 66)
+      + T(256, 176, 'zwei Leisten je Seite') + L(240, 164, 241, 147) + L(220, 164, 217, 147)
+      + T(256, 196, 'Seitenwand', 'middle', 'var(--muted)') + L(300, 184, 310, 153)),
   },
   {
     wo: 'jagd/fallenarten-nach-tier',
@@ -85,23 +113,25 @@ export default [
   {
     wo: 'jagd/schlingen-und-drueckfallen',
     nach: 'Schlinge für Hasen',
-    titel: 'Schlinge am Wechsel, von vorn gesehen: Die faustgrosse Schlaufe steht quer über dem Pfad, eine Astgabel hält sie offen, das Drahtende ist an einem festen Pflock verankert. Zweige links und rechts lenken das Tier hinein.',
-    alt: 'Ansicht entlang eines schmalen Pfads: In der Mitte hängt eine runde Drahtschlaufe, etwa faustgross, ihre Unterkante vier Finger breit über dem Boden. Eine kleine Astgabel stützt sie von unten. Der Draht läuft von einer kleinen Öse oben an der Schlaufe nach links zu einem daumendicken Pflock. Links und rechts des Pfads stecken Zweige im Boden.',
-    svg: S(232,
-      '<path d="M10 180L330 180" stroke="var(--muted)" stroke-width="1.5"/>'
-      + '<rect x="120" y="181" width="100" height="8" fill="var(--muted)" fill-opacity="0.3" stroke="none"/>'
-      + '<path d="M66 68L66 180" stroke-width="7" opacity="0.55"/>'
-      + '<path d="M150 108L70 96M62 93L70 93M62 99L70 99" stroke="var(--accent)" stroke-width="2"/>'
-      + '<circle cx="170" cy="128" r="24" stroke="var(--accent)" stroke-width="2.5"/><circle cx="152" cy="110" r="3.5" stroke="var(--accent)" stroke-width="2"/>'
-      + '<path d="M192 180L192 150M185 143L192 150L199 143" stroke="var(--muted)" stroke-width="2"/>'
-      + '<path d="M112 180L100 112M112 180L110 104M112 180L121 114M232 180L224 110M232 180L236 102M232 180L246 114" stroke="var(--g2)" stroke-width="2"/>'
-      + '<path d="M170 155L170 177M166 159L170 155L174 159M166 173L170 177L174 173" stroke-width="1.5"/>'
-      + T(170, 84, 'Schlaufe faustgross')
-      + T(6, 44, 'Pflock,', 'start') + T(6, 60, 'daumendick', 'start')
-      + T(292, 100, 'Zweige') + T(292, 116, 'lenken')
-      + T(292, 150, 'Astgabel') + T(292, 166, 'stützt') + L(262, 156, 200, 148)
-      + T(170, 206, 'Wechsel', 'middle', 'var(--muted)')
-      + T(170, 224, 'Unterkante vier Finger über dem Boden')),
+    titel: 'Schlinge für den Feldhasen am Wechsel, von vorn gesehen: Die Schlaufe ist so weit wie deine Hand lang, ihre Unterkante hängt rund 15 cm über dem Boden. Sie steht quer über dem Pfad, eine Astgabel hält sie offen, das Drahtende ist an einem festen Pflock verankert. Zweige links und rechts lenken das Tier hinein.',
+    alt: 'Ansicht entlang eines schmalen Pfads: In der Mitte hängt eine runde Schlaufe aus doppelt genommenem, verdrilltem Draht, 15 bis 18 Zentimeter weit, ihre Unterkante rund 15 Zentimeter über dem Boden, so hoch wie eine Faust mit aufgestelltem Daumen. Für das kleinere Wildkaninchen: faustgross und vier Finger über dem Boden. Eine kleine Astgabel stützt sie von unten. Der Draht läuft von einer kleinen Öse oben an der Schlaufe nach links zu einem daumendicken Pflock. Links und rechts des Pfads stecken Zweige im Boden.',
+    svg: S(250,
+      '<path d="M10 196L330 196" stroke="var(--muted)" stroke-width="1.5"/>'
+      + '<rect x="120" y="197" width="100" height="8" fill="var(--muted)" fill-opacity="0.3" stroke="none"/>'
+      + '<path d="M66 62L66 196" stroke-width="7" opacity="0.55"/>'
+      + '<path d="M149 90L70 80M62 77L70 77M62 83L70 83" stroke="var(--accent)" stroke-width="2.5"/>'
+      + '<circle cx="170" cy="116" r="30" stroke="var(--accent)" stroke-width="3"/><circle cx="149" cy="94" r="3.5" stroke="var(--accent)" stroke-width="2"/>'
+      + '<path d="M196 196L196 140M188 131L196 140L204 131" stroke="var(--muted)" stroke-width="2"/>'
+      + '<path d="M112 196L98 112M112 196L110 102M112 196L122 114M236 196L228 110M236 196L240 100M236 196L250 114" stroke="var(--g2)" stroke-width="2"/>'
+      + '<path d="M170 149L170 193M166 153L170 149L174 153M166 189L170 193L174 189" stroke-width="1.5"/>'
+      + '<path d="M146 116L194 116M150 112L146 116L150 120M190 112L194 116L190 120" stroke-width="1.5"/>'
+      + T(170, 18, 'Feldhase: Schlaufe 15 bis 18 cm weit')
+      + T(6, 40, 'Pflock,', 'start') + T(6, 56, 'daumendick', 'start')
+      + T(112, 70, 'Draht doppelt')
+      + T(296, 70, 'Zweige') + T(296, 86, 'lenken')
+      + T(296, 150, 'Astgabel') + T(296, 166, 'stützt') + L(266, 156, 204, 146)
+      + T(170, 222, 'Unterkante 15 cm über dem Boden')
+      + T(170, 242, 'Wildkaninchen: faustgross, 4 Finger hoch', 'middle', 'var(--muted)')),
   },
   {
     wo: 'jagd/schlingen-und-drueckfallen',
@@ -209,7 +239,7 @@ export default [
   {
     wo: 'jagd/fischen',
     nach: 'Schnur und Haken selber machen',
-    titel: 'Haken selber machen: links aus einer ausgeglühten Nadel oder Draht gebogen, in der Mitte ein Dorn am Zweigstück. Rechts die fertige Angel: Schwimmer, Gewicht, Haken im Köder.',
+    titel: 'Haken selber machen: links aus Nadel oder Draht gebogen, in der Mitte ein Dorn am Zweigstück. Rechts die fertige Angel: Schwimmer, Gewicht, Haken im Köder.',
     alt: 'Drei Zeichnungen. Links ein Haken aus Draht mit kleiner Öse oben und engem Bogen unten, der Bogen ist so weit wie der kleine Fingernagel. In der Mitte ein kurzes Zweigstück mit einem schräg abstehenden Dorn, die Schnur ist oben in einer Kerbe festgebunden. Rechts eine Schnur im Wasser: an der Oberfläche ein Schwimmer, darunter ein kleines Gewicht und zuunterst der Haken im Köder.',
     svg: S(216,
       T(60, 20, 'Nadel oder Draht') + T(178, 20, 'Dorn am Zweig')
@@ -224,6 +254,22 @@ export default [
       + '<circle cx="300" cy="146" r="4.5" fill="currentColor" stroke="none"/>'
       + '<path d="M300 176L300 190A6 6 0 0 0 312 190L312 182" stroke-width="2"/><path d="M296 184Q292 192 300 196Q310 200 314 190" stroke="var(--g1)" stroke-width="3.5"/>'
       + T(290, 62, 'Schwimmer', 'end') + T(290, 150, 'Gewicht', 'end') + T(290, 190, 'Haken im', 'end') + T(290, 206, 'Köder', 'end')),
+  },
+  {
+    wo: 'jagd/fischen',
+    nach: 'Schnur und Haken selber machen',
+    titel: 'Knoten an der Öse, locker gezeichnet: Das Ende geht durch die Öse, fünfmal um die Schnur und zurück durch die kleine Schlaufe direkt an der Öse. Nass machen, langsam festziehen.',
+    alt: 'Ein Haken mit Öse links, die Schnur kommt von rechts. Das farbig gezeichnete Schnurende läuft durch die Öse, wickelt sich fünfmal um die Schnur und führt in einem Bogen zurück durch die kleine Schlaufe gleich neben der Öse.',
+    svg: S(170,
+      '<circle cx="46" cy="80" r="8" stroke-width="3"/><path d="M46 88L46 132A13 13 0 0 0 72 132L72 118" stroke-width="3"/>'
+      + '<path d="M54 80L334 80" stroke-width="2.2"/>'
+      + '<path d="M52 74Q74 62 100 70" stroke="var(--accent)" stroke-width="2.5"/>'
+      + reihe(5, (i) => `<path d="M${104 + i * 26} 68L${116 + i * 26} 92" stroke="var(--accent)" stroke-width="2.5"/>` + (i < 4 ? `<path d="M${116 + i * 26} 92L${130 + i * 26} 68" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="2 4"/>` : ''))
+      + '<path d="M220 92Q236 112 200 112L110 112Q78 112 78 86L78 52" stroke="var(--accent)" stroke-width="2.5"/><path d="M73 60L78 52L83 60" stroke="var(--accent)" stroke-width="2.5"/>'
+      + T(46, 30, '1') + T(46, 46, 'durch die Öse')
+      + T(170, 46, '2  fünfmal um die Schnur')
+      + T(190, 136, '3  zurück durch die Schlaufe an der Öse')
+      + T(300, 70, 'Schnur') + T(170, 160, 'nass machen, langsam festziehen', 'middle', 'var(--muted)')),
   },
   {
     wo: 'jagd/fischen',
@@ -247,13 +293,13 @@ export default [
   {
     wo: 'jagd/fischen',
     nach: 'Reuse aus Weidenruten',
-    titel: 'Reuse aus Weidenruten im Schnitt: Der Fisch schwimmt durch den Trichter hinein, die freien Rutenspitzen federn hinter ihm zusammen. Geleert wird hinten, wo die Spitzen zugebunden sind.',
-    alt: 'Schnitt durch einen langen, nach hinten spitz zulaufenden Korb aus Ruten, rund einen Meter lang. Vorne ein Reifen von 30 Zentimetern, in der Mitte einer von 20, hinten einer von 10 Zentimetern, die Spitzen sind zugebunden. Im Eingang steckt ein Trichter aus dünnen Ruten, dessen Loch faustweit ist und dessen Spitzen frei bleiben. Ein Fisch schwimmt von links auf den Trichter zu, ein zweiter ist schon im Korb, daneben liegen ein Stein und der Köder.',
+    titel: 'Reuse aus Weidenruten im Schnitt: Der Trichter hat gleich viele Ruten wie der Korb, überall nur eine Fingerbreite Abstand. Der Fisch schwimmt durch den Trichter hinein, die freien Rutenspitzen federn hinter ihm zusammen. Geleert wird hinten, wo die Spitzen zugebunden sind.',
+    alt: 'Schnitt durch einen langen, nach hinten spitz zulaufenden Korb aus Ruten, rund einen Meter lang. Vorne ein Reifen von 30 Zentimetern, in der Mitte einer von 20, hinten einer von 10 Zentimetern, die Spitzen sind zugebunden. Im Eingang steckt ein Trichter aus ebenso vielen dünnen Ruten, dicht an dicht, dessen Loch faustweit ist und dessen Spitzen frei bleiben. Ein Fisch schwimmt von links auf den Trichter zu, ein zweiter ist schon im Korb, daneben liegen ein Stein und der Köder.',
     svg: S(240,
       reihe(9, (i) => { const y = [50, 62, 76, 89, 100, 111, 124, 138, 150][i]; return `<path d="M60 ${y}Q200 ${100 + (y - 100) * 0.82} 304 100" stroke-width="1.6"/>`; })
       + '<ellipse cx="60" cy="100" rx="9" ry="51" stroke-width="3"/><ellipse cx="162" cy="100" rx="6" ry="35" stroke-width="3"/><ellipse cx="250" cy="100" rx="4" ry="16" stroke-width="3"/>'
       + '<path d="M300 94L300 106M305 94L305 106" stroke="var(--accent)" stroke-width="2.5"/><path d="M306 100L322 92M306 100L323 100M306 100L322 108" stroke-width="1.6"/>'
-      + '<path d="M60 52L126 93M60 68L128 97M60 132L128 103M60 148L126 107M60 86L124 99M60 114L124 101" stroke="var(--g1)" stroke-width="2"/>'
+      + reihe(8, (i) => { const y = [51, 62, 76, 89, 111, 124, 138, 149][i]; return `<path d="M60 ${y}L126 ${(93 + (y - 51) / 7).toFixed(1)}" stroke="var(--g1)" stroke-width="2"/>`; })
       + F(22, 100, 30, 1) + A(40, 100, 54, 100, 'var(--muted)', 1.8)
       + F(196, 96, 34, 1)
       + '<ellipse cx="214" cy="116" rx="9" ry="5" fill="var(--muted)" fill-opacity="0.6" stroke-width="1.8"/><circle cx="232" cy="110" r="4" fill="var(--g1)" stroke="none"/>'
@@ -261,7 +307,7 @@ export default [
       + T(162, 24, '20 cm') + L(162, 28, 162, 62)
       + T(250, 24, '10 cm') + L(250, 28, 250, 82)
       + T(336, 146, 'zugebunden,', 'end') + T(336, 162, 'hier leeren', 'end') + L(304, 134, 303, 109)
-      + T(8, 180, 'Trichter: Loch faustweit,', 'start') + T(8, 196, 'Spitzen bleiben frei', 'start') + L(112, 168, 122, 106)
+      + T(8, 180, 'Trichter: so viele Ruten wie der Korb,', 'start') + T(8, 196, 'Loch faustweit, Spitzen frei', 'start') + L(112, 168, 122, 106)
       + '<path d="M60 212L304 212M60 207L60 217M304 207L304 217" stroke="var(--muted)" stroke-width="1.5"/>'
       + T(182, 232, 'Länge rund 1 m: ein Arm und eine Hand')),
   },
