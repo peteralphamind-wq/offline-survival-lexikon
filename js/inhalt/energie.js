@@ -67,7 +67,7 @@ export default {
       'Welle: ein gerader Stamm aus Eiche oder Lärche, 15 bis 20 cm dick, oder ein dickes Stahlrohr. In beide Enden mittig einen Stahlzapfen von 3 bis 4 cm Dicke einlassen (alte Achse, Rundstahl) und das Holz darum mit einem Eisenring gegen das Spalten sichern.',
       'Lager: zwei feste Böcke auf Stein oder Beton, nicht auf Erde. Die Zapfen laufen in Halbschalen aus Hartholz (Weissbuche, Eiche, Obstbaum), dick mit Talg oder Fett geschmiert. Besser sind alte Stehlager oder Radlager von Landmaschinen. Die Welle muss genau waagrecht liegen.',
       'Zwei Radkränze bauen: Für jede Seite 6 bis 8 Speichen sternförmig an der Welle befestigen und verkeilen. Aussen Bogenstücke aus 3 cm dicken Brettern in zwei Lagen mit versetzten Stössen aufnageln, sodass ein Ring von 20 bis 25 cm Tiefe entsteht.',
-      'Radboden: Die beiden Kränze innen ringsum mit Brettern dicht verbinden. Das ist der Boden aller Zellen. Löcher bohrst du keine hinein, höchstens ein fingerdickes Loch pro Zelle, damit Luft entweichen kann.',
+      'Radboden: Die beiden Kränze innen ringsum mit Brettern dicht verbinden. Das ist der Boden aller Zellen, er muss dicht sein.',
       'Zellen einsetzen: alle 25 bis 30 cm am Umfang eine Schaufel aus zwei Brettern. Das erste steht vom Radboden ab, etwa ein Drittel der Kranztiefe hoch. Das zweite setzt daran an und läuft schräg nach aussen. So entsteht ein Becher, dessen Öffnung auf der Seite, auf der das Wasser hinunterfährt, nach oben zeigt.',
       'Auswuchten: Das fertige Rad von Hand andrehen und auslaufen lassen. Bleibt es immer an derselben Stelle unten stehen, gegenüber ein Gewicht anschrauben, bis es in jeder Stellung stehen bleibt.',
       'Gerinne bauen: eine Holzrinne oder ein Rohr mit wenig Gefälle (1 cm pro Meter) bis über den Scheitel des Rads. Das Ende liegt eine Handbreit über dem Rad und ein bis zwei Zellen hinter dem höchsten Punkt, sodass das Wasser in die abwärts fahrenden Zellen fällt.',
@@ -156,7 +156,7 @@ export default {
       {
         titel: 'Savonius oder Flügelrad',
         tabelle: {
-          kopf: ['', 'Savonius (stehende Achse)', 'Flügelrad (liegende Achse)'],
+          kopf: ['Merkmal', 'Savonius (stehende Achse)', 'Flügelrad (liegende Achse)'],
           zeilen: [
             ['Bau', 'Ein Fass längs halbieren, Hälften versetzt auf eine senkrechte Welle, sodass von oben ein S entsteht. Die Hälften überlappen in der Mitte um etwa ein Fünftel.', 'Drei geschnitzte Flügel, Nabe, Windfahne, Drehlager.'],
             ['Tempo', 'Langsam: Der Rand läuft etwa so schnell wie der Wind.', 'Schnell: Die Spitzen laufen fünf- bis sechsmal so schnell wie der Wind.'],
@@ -195,8 +195,8 @@ export default {
         tabelle: {
           kopf: ['Fundstück', 'Stärke', 'Haken'],
           zeilen: [
-            ['E-Bike-Nabenmotor ohne Getriebe', 'Bringt 12 V schon bei rund 100 Umdrehungen pro Minute, robust, wetterfest. Erste Wahl für Wasser- und Windrad.', 'Drei Kabel (Drehstrom): braucht sechs Dioden. Nabenmotoren mit Getriebe haben einen Freilauf und taugen nicht.'],
-            ['Waschmaschinen-Direktantrieb (grosse flache Scheibe hinter der Trommel)', 'Viele Magnete, läuft sehr langsam, 100 bis 300 Watt möglich.', 'Liefert schnell über 100 Volt. Langsam drehen oder Wicklung umschalten, sonst lebensgefährlich.'],
+            ['E-Bike-Nabenmotor ohne Getriebe', 'Bringt 12 V schon bei rund 100 bis 150 Umdrehungen pro Minute, robust, wetterfest. Erste Wahl für Wasser- und Windrad.', 'Drei Kabel (Drehstrom): braucht sechs Dioden. Nabenmotoren mit Getriebe haben einen Freilauf und taugen nicht.'],
+            ['Waschmaschinen-Direktantrieb (grosse flache Scheibe hinter der Trommel)', 'Viele Magnete, läuft sehr langsam, 100 bis 300 Watt möglich.', 'Liefert schnell über 100 Volt: nur langsam drehen und nie ohne Batterie am Kabel, sonst lebensgefährlich.'],
             ['Laufband-Motor', 'Gleichstrom, braucht keinen Gleichrichter, 12 V bei etwa 300 bis 600 Umdrehungen.', 'Eine Sperrdiode muss rein, sonst treibt die Batterie den Motor an.'],
             ['Lüfter- und Gebläsemotor aus dem Auto', 'Gleichstrom, überall zu finden.', 'Will 2000 Umdrehungen und mehr. Nur wenige Watt bis einige zehn Watt.'],
             ['Schrittmotor aus Drucker oder Kopierer', 'Bringt schon bei Handkurbel-Tempo Spannung.', 'Nur wenige Watt, vier Kabel: zwei Gleichrichter nötig.'],
@@ -439,7 +439,7 @@ export default {
           'Triebleitung: ein steifes, gerades Rohr aus Stahl (kein weicher Schlauch, der schluckt den Stoss), 1 bis 2 Zoll dick, mindestens fünfmal so lang wie die Fallhöhe. Bei 2 m Fall also 10 m Rohr oder mehr.',
           'Körper aus Wasserleitungs-Teilen zusammenschrauben: am Ende der Triebleitung ein T-Stück. Nach oben ein Rückschlagventil (Druckventil), darüber der Windkessel, seitlich davon der Abgang zur Steigleitung. Geradeaus das Stossventil.',
           'Stossventil: ein Rückschlagventil, verkehrt eingebaut und beschwert, oder eine Klappe mit Gewicht, die im Ruhezustand offen steht und von der Strömung zugeschlagen wird.',
-          'Windkessel: ein senkrechtes, oben dichtes Rohrstück oder eine alte Druckflasche (leerer Feuerlöscher), Inhalt etwa 20- bis 50-mal die Menge eines Stosses. 2 bis 5 Liter reichen für kleine Anlagen.',
+          'Windkessel: ein senkrechtes, oben dichtes Rohrstück oder eine alte Druckflasche (leerer Feuerlöscher). 2 bis 5 Liter Inhalt reichen für kleine Anlagen.',
           'Steigleitung: ein dünner Schlauch oder ein Rohr (halb so dick wie die Triebleitung) bis zum Brunnentrog oder Fass.',
           'Starten: Triebleitung füllen, Stossventil ein paarmal von Hand hinunterdrücken, bis der Widder von selbst schlägt. Gewicht oder Hub verstellen: Schwerer und längerer Hub heisst langsamere, kräftigere Stösse.',
           'Rechnen: Fördermenge ≈ Triebwasser × Fallhöhe ÷ Förderhöhe × 0,6. Beispiel: 20 Liter pro Minute fallen 2 m und sollen 20 m hinauf. 20 × 2 ÷ 20 × 0,6 = 1,2 Liter pro Minute. Das klingt wenig und sind doch 1700 Liter am Tag.',
@@ -459,8 +459,8 @@ export default {
         titel: 'Muskelkraft ehrlich gerechnet',
         punkte: [
           'Ein gesunder Mensch leistet auf Dauer etwa 75 bis 100 Watt mit den Beinen, Ungeübte eher 50. Mit den Armen an einer Kurbel ist es etwa die Hälfte. Kurz, für ein paar Sekunden, geht ein Mehrfaches.',
-          'Eine Stunde treten am Velo-Generator bringt nach allen Verlusten 40 bis 50 Wattstunden: Licht für einen langen Abend oder drei bis vier Handyladungen. Das kostet dich Essen, etwa eine dicke Scheibe Brot. Als tägliche Stromquelle ist das mager, als Notlösung gut.',
-          'Viel besser direkt: Ein Velo ohne Hinterreifen, aufgebockt, treibt über die Felge und einen Riemen eine Getreidemühle, einen Schleifstein, eine Seilpumpe oder eine Dreschtrommel. 75 Watt direkt an der Mühle mahlen in einer Stunde ein paar Kilo Korn.',
+          'Eine Stunde treten am Velo-Generator bringt nach allen Verlusten 40 bis 50 Wattstunden: Licht für einen langen Abend oder drei bis vier Handyladungen. Das kostet dich Essen, etwa zwei Scheiben Brot. Als tägliche Stromquelle ist das mager, als Notlösung gut.',
+          'Viel besser direkt: Ein Velo ohne Hinterreifen, aufgebockt, treibt über die Felge und einen Riemen eine Getreidemühle, einen Schleifstein, eine Seilpumpe oder eine Dreschtrommel. 75 Watt direkt an der Mühle mahlen in einer Stunde ein bis drei Kilo Korn.',
           'Tretrad: ein grosses Laufrad, in dem ein oder zwei Menschen gehen. Uralter Antrieb für Kräne und Winden, kräftig und ausdauernd, weil das ganze Körpergewicht arbeitet.',
           'Göpel: Ein Ochse, Pferd oder Esel geht im Kreis und dreht über einen langen Balken eine stehende Welle; ein Winkelgetriebe (alte Autoachse) und eine Welle am Boden bringen die Drehung zur Maschine. Ein Pferd leistet auf Dauer etwa 500 Watt, so viel wie fünf bis sechs Menschen.',
           'Schwungrad: Ein schweres Rad (Steinscheibe, mit Sand gefüllte Felge) auf der Welle gleicht ruckartiges Treten aus und macht Mahlen und Schleifen viel angenehmer.',
@@ -515,7 +515,7 @@ export default {
           'Kerzen ziehen: Baumwolldocht in den flüssigen, nicht zu heissen Talg tauchen, herausziehen, erkalten lassen, wieder tauchen, 20- bis 30-mal, bis die Kerze daumendick ist. Mehrere Dochte an einem Stab gehen gleichzeitig.',
           'Einfacher: Talg in ein Glas oder eine Büchse giessen, Docht in die Mitte, fertig ist das Talglicht.',
           'Bienenwachs ist das Beste: brennt hell, ruhig, tropft kaum und riecht gut. Gleich verarbeiten wie Talg oder eine warme Wachsplatte um den Docht rollen. Wachs fällt beim Imkern an, siehe «Bienen».',
-          'Eine daumendicke Kerze brennt etwa eine Stunde pro Zentimeter und gibt weniger Licht als eine kleine LED. Kerzen sind kostbar: Das Fett könntest du auch essen.',
+          'Eine daumendicke Kerze brennt pro Stunde etwa 2 bis 3 cm herunter und gibt weniger Licht als eine kleine LED. Kerzen sind kostbar: Das Fett könntest du auch essen.',
         ],
       },
       {

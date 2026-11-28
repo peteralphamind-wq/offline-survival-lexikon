@@ -20,7 +20,7 @@ export default {
             ['Hase', 'Schlinge am Wechsel', 'Hecken, Waldrand, Feld', 'mittel bis schwach'],
             ['Tauben, Krähen', 'Kastenfalle, Stülpkorb', 'Felder, Höfe, Plätze', 'mittel'],
             ['Marder, Fuchs', 'Kastenfalle', 'Scheunen, Bachläufe', 'schwach, sehr schlau'],
-            ['Reh, Wildschwein', 'keine', '–', 'lass es'],
+            ['Reh, Hirsch, Wildschwein', 'keine Falle', 'siehe eigene Artikel', 'schwer'],
           ],
         },
       },
@@ -31,7 +31,7 @@ export default {
       {
         titel: 'Finger weg von diesen',
         punkte: [
-          'Reh, Hirsch, Gämse, Wildschwein: Ohne Gewehr verletzt du sie nur. Sie leiden tagelang, und ein verletztes Wildschwein ist für dich gefährlich.',
+          'Reh, Hirsch, Gämse, Wildschwein: nichts für Fallen. Mit Schleuder, Wurfholz oder Bastelbogen verletzt du sie nur, sie leiden tagelang, und ein verletztes Wildschwein ist für dich gefährlich. Wie es mit Ansitz und einem richtigen Bogen geht, steht in «Reh, Hirsch und Gämse» und «Wildschwein».',
           'Seltene und nützliche Säugetiere: Eichhörnchen, Igel, Siebenschläfer und Haselmaus, Fledermäuse, Biber, Fischotter, Luchs, Wolf, Bär, Wildkatze. Es gibt wenige davon, sie bringen kaum Fleisch, und Igel und Fledermäuse fressen dir Schnecken und Insekten weg.',
           'Greifvögel und Eulen, Reiher, Störche, Schwäne und fast alle Singvögel. Greifvögel und Eulen halten die Mäuse kurz, Singvögel die Raupen, und ein Singvogel bringt ohnehin nur ein paar Gramm Fleisch. Wenn Vögel, dann häufige Arten wie Krähen, Elster, Eichelhäher, Ringeltaube und Stockente.',
           'Alle Frösche, Kröten, Molche, Salamander, Schlangen und Eidechsen. Sie sind selten geworden und fressen Schnecken, Mücken und Mäuse. Froschschenkel sind keine Notnahrung.',
@@ -336,7 +336,7 @@ export default {
     ],
     achtung: [
       NOT,
-      'Kein Speer, kein Pfeil, keine Schleuder auf Reh, Hirsch oder Wildschwein. Du tötest sie damit nicht, sie verenden langsam irgendwo im Wald.',
+      'Keine Schleuder, kein Wurfholz und kein selbst gebastelter Bogen auf Reh, Hirsch oder Wildschwein: Du tötest sie damit nicht, sie verenden langsam irgendwo im Wald. Was auf Grosswild taugt, steht in «Reh, Hirsch und Gämse» und «Wildschwein».',
       'Süsswasserfisch und Krebse immer ganz durchgaren, nie roh essen. Sie können Bandwürmer und andere Parasiten tragen.',
       'Schau, was hinter deinem Ziel ist. Ein Stein aus der Schleuder fliegt weit über hundert Schritte.',
       'Ins Wasser nur dort, wo du stehen kannst und die Strömung dich nicht mitnimmt. Kaltes Wasser nimmt dir in Minuten die Kraft.',

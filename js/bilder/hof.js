@@ -451,14 +451,14 @@ export default [
     titel: 'Hirngerbung in sechs Stationen. Für Pelz fällt die Aschenlauge weg, und der Hirnbrei kommt nur auf die Fleischseite.',
     alt: 'Ablauf in sechs Stationen: 1 Haut abziehen und gleich verarbeiten oder einsalzen, 2 über einem Stamm entfleischen, 3 zwei bis fünf Tage in Aschenlauge legen und Haare abschaben, 4 Hirnbrei einmassieren und über Nacht ruhen lassen, 5 weich arbeiten, bis die Haut ganz trocken ist, 6 über schwelender Glut räuchern, bis sie gelbbraun ist',
     svg: svg(264,
-      st(60, 10, 1, '<path d="M-14 6L-6 10L6 10L14 6L19 14L12 20L12 32L19 40L13 47L5 43L-5 43L-13 47L-19 40L-12 32L-12 20L-19 14Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/>', ['Haut abziehen', 'gleich weiter oder', 'dick einsalzen'])
+      st(60, 10, 1, '<path d="M-14 6L-6 10L6 10L14 6L19 14L12 20L12 32L19 40L13 47L5 43L-5 43L-13 47L-19 40L-12 32L-12 20L-19 14Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/>', ['Haut abziehen', 'sofort weiter', 'oder einsalzen'])
       + weiter(60, 10)
       + st(170, 10, 2, '<path d="M-20 44L20 10" stroke="var(--muted)" stroke-width="10"/><path d="M-6 30L18 9" stroke="var(--g1)" stroke-width="5"/><path d="M-14 22L-2 36" stroke-width="3"/>' + pf(-12, 18, -22, 30, 'currentColor'), ['Entfleischen', 'über dem Stamm,', 'stumpfe Klinge'])
       + weiter(170, 10)
       + st(280, 10, 3, schale(inSchale(26, M, 0.5)) + '<path d="M-12 36Q0 28 12 36" stroke="var(--g1)" stroke-width="4"/><g fill="var(--muted)" stroke="none"><circle cx="-8" cy="8" r="1.8"/><circle cx="0" cy="13" r="1.8"/><circle cx="7" cy="6" r="1.8"/><circle cx="-2" cy="3" r="1.8"/></g>', ['Aschenlauge', '2–5 Tage, dann', 'Haare abschaben'])
-      + st(60, 130, 4, '<path d="M-14 6L-6 10L6 10L14 6L19 14L12 20L12 32L19 40L13 47L5 43L-5 43L-13 47L-19 40L-12 32L-12 20L-19 14Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/><ellipse cx="0" cy="27" rx="7" ry="9" fill="var(--accent)" stroke="none"/>', ['Hirnbrei', 'einmassieren,', 'über Nacht ruhen'])
+      + st(60, 130, 4, '<path d="M-14 6L-6 10L6 10L14 6L19 14L12 20L12 32L19 40L13 47L5 43L-5 43L-13 47L-19 40L-12 32L-12 20L-19 14Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/><ellipse cx="0" cy="27" rx="7" ry="9" fill="var(--accent)" stroke="none"/>', ['Hirnbrei', 'einmassieren,', 'über Nacht'])
       + weiter(60, 130)
-      + st(170, 130, 5, '<rect x="-12" y="14" width="24" height="26" rx="4" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/>' + pf(-14, 27, -27, 27, 'currentColor') + pf(14, 27, 27, 27, 'currentColor'), ['Weich arbeiten', 'ziehen, dehnen,', 'bis ganz trocken'])
+      + st(170, 130, 5, '<rect x="-13" y="14" width="26" height="24" rx="4" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/>' + pf(0, 12, 0, 1, 'currentColor') + pf(0, 40, 0, 51, 'currentColor') + pf(-15, 26, -25, 26, 'currentColor') + pf(15, 26, 25, 26, 'currentColor'), ['Weich arbeiten', 'ziehen, dehnen,', 'bis ganz trocken'])
       + weiter(170, 130)
       + st(280, 130, 6, '<path d="M0 0L-15 32L15 32Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/><path d="M-5 44Q-9 40 -5 36M5 44Q1 40 5 36" stroke="var(--muted)" stroke-width="1.5"/><ellipse cx="0" cy="49" rx="9" ry="2.5" fill="var(--accent)" stroke="none"/>', ['Räuchern', 'nur Rauch, bis', 'gelbbraun'])
       + t(170, 256, 'Für Pelz: Station 3 auslassen', { m: 1 })),
