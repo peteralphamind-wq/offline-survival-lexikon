@@ -181,7 +181,7 @@ export default {
       },
       {
         titel: 'Blasenentzündung',
-        text: 'Brennen beim Wasserlösen, ständiger Drang und jedes Mal nur ein paar Tropfen, Ziehen über dem Schambein: Das ist eine Blasenentzündung, bei Frauen häufig. Viel trinken, mindestens 2 bis 3 Liter am Tag, damit die Blase gespült wird; der Urin soll fast farblos sein. Wärme auf den Unterbauch und an die Füsse, nicht auf kaltem Boden sitzen, die Blase immer ganz leeren, auch nach dem Beischlaf. Nach dem Stuhlgang von vorn nach hinten wischen. So heilt es meist in drei bis fünf Tagen von selbst. Der Fall fürs Antibiotikum ist die Entzündung, die ins Nierenbecken steigt: Fieber oder Schüttelfrost mit Schmerz in der Flanke (seitlich am Rücken unter den Rippen, tut beim Klopfen weh), oft mit Erbrechen. Ebenso bei Schwangeren, bei Männern und wenn es nach drei Tagen Trinken nicht besser wird. Mittel und Menge stehen in «Hausapotheke aus alten Beständen».',
+        text: 'Brennen beim Wasserlösen, ständiger Drang und jedes Mal nur ein paar Tropfen, Ziehen über dem Schambein: Das ist eine Blasenentzündung, bei Frauen häufig. Viel trinken, mindestens 2 bis 3 Liter am Tag, damit die Blase gespült wird; der Urin soll fast farblos sein. Wärme auf den Unterbauch und an die Füsse, nicht auf kaltem Boden sitzen, die Blase immer ganz leeren, auch nach dem Beischlaf. Nach dem Stuhlgang von vorn nach hinten wischen. So heilt es meist in drei bis fünf Tagen von selbst. Der Fall fürs Antibiotikum ist die Entzündung, die ins Nierenbecken steigt: Fieber oder Schüttelfrost mit Schmerz in der Flanke (seitlich am Rücken unter den Rippen, tut beim Klopfen weh), oft mit Erbrechen. Ebenso bei Schwangeren, bei Männern und wenn es nach drei Tagen Trinken nicht besser wird. Schwangere bekommen dafür Amoxicillin mit Clavulansäure oder Cefuroxim, 7 Tage, nicht Co-trimoxazol und nicht Ciprofloxacin. Mittel und Menge stehen in «Hausapotheke aus alten Beständen».',
       },
       {
         titel: 'Kinderkrankheiten mit Ausschlag',
@@ -197,7 +197,7 @@ export default {
       },
       {
         titel: 'Wenn es in der Gruppe umgeht',
-        text: 'Fieber, Durchfall oder Ausschlag bei mehr als einer Person heisst: Es ist ansteckend. Dann gilt für jede Krankheit dasselbe: Kranke sofort an einen eigenen Platz, eine einzige Pflegeperson, eigenes Geschirr und eigener Eimer, Hände waschen nach jedem Kontakt, zurück zu den anderen erst nach zwei Tagen ohne Fieber und Durchfall. Wie ihr das einrichtet, steht in «Gruppenbildung» im Abschnitt «Wenn es ansteckend ist», das Saubere dazu in «Hygiene im Lager», und was nach einem Todesfall gilt, in «Abschied und Bestattung».',
+        text: 'Fieber, Durchfall oder Ausschlag bei mehr als einer Person heisst: Es ist ansteckend. Dann gilt für jede Krankheit dasselbe: Kranke sofort an einen eigenen Platz, eine einzige Pflegeperson, eigenes Geschirr und eigener Eimer, Hände waschen nach jedem Kontakt, zurück zu den anderen erst nach zwei Tagen ohne Fieber und Durchfall. Bei Masern, Windpocken und Scharlach gelten die längeren Zeiten aus dem Abschnitt davor. Wie ihr das einrichtet, steht in «Gruppenbildung» im Abschnitt «Wenn es ansteckend ist», das Saubere dazu in «Hygiene im Lager», und was nach einem Todesfall gilt, in «Abschied und Bestattung».',
       },
       {
         titel: 'Kranke über Tage pflegen',
@@ -239,7 +239,7 @@ export default {
           '6 gestrichene Teelöffel Zucker und einen halben gestrichenen Teelöffel Salz darin auflösen.',
           'Probieren: Es darf nicht salziger schmecken als Tränen. Sonst mit Wasser verdünnen.',
           'In kleinen Schlucken trinken, über den Tag verteilt. Als Erwachsener nach jedem dünnen Stuhl etwa eine grosse Tasse nachtrinken.',
-          'Kinder, nach jedem dünnen Stuhl, löffelweise oder in kleinen Schlucken: unter 2 Jahren etwa eine halbe Tasse (50 bis 100 ml, das sind 5 bis 10 Esslöffel), von 2 bis 10 Jahren eine halbe bis ganze Tasse (100 bis 200 ml). Ältere Kinder so viel, wie sie mögen. Gestillte Kinder trinken dazwischen weiter an der Brust.',
+          'Kinder, nach jedem dünnen Stuhl, löffelweise oder in kleinen Schlucken: unter 2 Jahren etwa eine halbe Tasse (50 bis 100 ml, das sind etwa 4 bis 7 Esslöffel), von 2 bis 10 Jahren eine halbe bis ganze Tasse (100 bis 200 ml). Ältere Kinder so viel, wie sie mögen. Gestillte Kinder trinken dazwischen weiter an der Brust.',
           'Bei Erbrechen: alle 2 bis 3 Minuten einen Teelöffel oder kleinen Schluck. Das bleibt eher drin als ein ganzes Glas.',
           'Jeden Tag frisch ansetzen.',
         ],

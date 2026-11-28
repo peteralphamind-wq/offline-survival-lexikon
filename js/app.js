@@ -633,9 +633,14 @@ document.addEventListener('keydown', (e) => {
 
 // Zurück-Taste: schliesst zuerst ein vergrössertes Bild; sonst merken wir uns, dass es ein Zurück war (Scrollposition).
 let ausVerlauf = false;
+let linkGetippt = false;
+document.addEventListener('click', (e) => {
+  if (e.target.closest('a[href^="#/"]')) { linkGetippt = true; setTimeout(() => { linkGetippt = false; }, 0); }
+}, true);
 window.addEventListener('popstate', () => {
   const lupe = document.querySelector('.lupe');
   if (lupe) lupe.remove();
+  if (linkGetippt) return; // Chromium meldet popstate auch beim Antippen eines Links
   ausVerlauf = true;
   setTimeout(() => { ausVerlauf = false; }, 0);
 });
