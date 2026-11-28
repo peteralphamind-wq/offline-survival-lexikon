@@ -8,7 +8,7 @@ export default {
       'Die ersten zwei, drei Strahlen aus jeder Zitze auf den Boden oder in einen Becher melken und anschauen. Flocken, Blut oder wässrige Milch: Diese Milch nicht verwenden.',
       'Zügig in den sauberen Eimer melken, Eimer danach sofort aus dem Stall tragen.',
       'Milch durch ein sauberes, ausgekochtes Tuch in ein sauberes Gefäss giessen.',
-      'Zum Trinken: einmal aufkochen, bis sie hochsteigt. Mit Thermometer reichen 72 Grad für 15 bis 30 Sekunden oder 63 Grad für 30 Minuten.',
+      'Zum Trinken: einmal aufkochen, bis sie hochsteigt. Hast du noch ein Thermometer, reichen 72 Grad für 15 bis 30 Sekunden oder 63 Grad für 30 Minuten.',
       'Sofort kühlen: Gefäss zugedeckt in kaltes, fliessendes Wasser stellen und ein paarmal umrühren.',
       'Eimer, Tuch und Gefässe gleich nach Gebrauch erst kalt, dann heiss spülen und an der Luft trocknen lassen.',
     ],
@@ -40,26 +40,26 @@ export default {
 
   'kaese-und-joghurt': {
     kurz: 'Joghurt und Frischkäse gelingen mit einem Topf und einem Tuch. Gereifter Käse braucht Lab, Geduld und einen kühlen Keller, hält dafür aber Monate.',
-    brauchst: ['Topf', 'Sauberes Tuch und Sieb', 'Kelle und langes Messer', 'Essig oder Zitronensaft, Joghurt, Lab', 'Salz', 'Thermometer, wenn vorhanden'],
+    brauchst: ['Topf', 'Sauberes Tuch und Sieb', 'Kelle und langes Messer', 'Essig, Joghurt als Starter, selbst gewonnenes Lab', 'Salz', 'Thermometer, falls du noch eines hast'],
     abschnitte: [
       { titel: 'Joghurt', schritte: [
         'Milch aufkochen und ein paar Minuten heiss halten. So wird der Joghurt fester und fremde Keime sind weg.',
         'Abkühlen lassen auf 42 bis 45 Grad. Ohne Thermometer: Du kannst den sauberen Finger gut zehn Sekunden drin halten, es fühlt sich deutlich warm an.',
-        'Pro Liter 1 bis 2 Esslöffel fertigen Joghurt einrühren.',
+        'Pro Liter 1 bis 2 Esslöffel fertigen Joghurt einrühren. Hast du keinen mehr, tausch dir einen Rest ein: Die Kultur lebt nur vom Weitergeben.',
         'Gefäss zudecken, dick in Decken oder Heu packen oder neben den warmen Ofen stellen.',
         '6 bis 10 Stunden ruhig stehen lassen, nicht rühren, nicht schütteln.',
         'Kühl stellen. Ein paar Löffel für den nächsten Ansatz aufheben.',
       ] },
       { titel: 'Frischkäse ohne Lab', schritte: [
         'Milch erhitzen, bis sie fast kocht, dann vom Feuer nehmen.',
-        'Pro Liter 2 bis 3 Esslöffel Essig oder Zitronensaft einrühren. Die Milch trennt sich in weisse Flocken und gelbgrüne Molke. Wenn nicht: noch einen Löffel dazugeben.',
+        'Pro Liter 2 bis 3 Esslöffel Essig einrühren (oder Zitronensaft, falls du welchen hast). Die Milch trennt sich in weisse Flocken und gelbgrüne Molke. Wenn nicht: noch einen Löffel dazugeben.',
         'Zehn Minuten stehen lassen, dann durch ein Tuch im Sieb giessen.',
         'Abtropfen lassen, salzen. Für festen Käse das Tuch zubinden und eine Stunde mit einem Stein beschweren.',
         'Kühl lagern und in 2 bis 3 Tagen essen.',
       ] },
       { titel: 'Einfacher Labkäse', schritte: [
         'Milch auf 32 Grad erwärmen (gut handwarm). Bei abgekochter Milch einen Löffel Joghurt oder Sauermilch dazugeben und eine halbe Stunde warten.',
-        'Lab nach Angabe auf der Packung in etwas kaltem Wasser auflösen, einrühren, Milch zur Ruhe bringen.',
+        'Lab einrühren und die Milch zur Ruhe bringen: deinen eigenen Auszug (siehe «Lab selber gewinnen») oder, falls du noch gekauftes hast, nach Angabe auf der Packung in etwas kaltem Wasser gelöst.',
         '30 bis 45 Minuten zugedeckt stehen lassen, bis die Masse schnittfest ist wie Pudding und klare Molke austritt.',
         'Mit dem Messer in Würfel schneiden, etwa so gross wie Haselnüsse. Kleinere Stücke geben härteren Käse.',
         'Unter sanftem Rühren langsam auf 38 bis 40 Grad erwärmen, 20 bis 30 Minuten rühren, bis die Körner fest und gummig werden.',
@@ -142,7 +142,7 @@ export default {
       ] },
       { titel: 'Kaninchen', schritte: [
         'Tier ruhig halten, auf eine feste Unterlage setzen oder an den Hinterläufen halten.',
-        'Betäuben: Im Alltag ist dafür in der Schweiz ein Bolzenschuss- oder Schussschlaggerät vorgeschrieben, der Kopfschlag ist beim Schlachten von Kaninchen nur bei Tieren bis 1,5 Kilo zulässig. Hast du in echter Not kein Gerät: ein einziger, kräftiger, gezielter Schlag mit dem Rundholz auf den Hinterkopf direkt hinter den Ohren.',
+        'Betäuben: Hast du noch ein Bolzenschussgerät mit Ladungen, nimm das. Sonst ein einziger, kräftiger, gezielter Schlag mit dem Rundholz auf den Hinterkopf direkt hinter den Ohren.',
         'Sofort den Hals unter dem Kiefer tief durchschneiden und kopfüber ausbluten lassen.',
         'An den Hinterläufen aufhängen. Fell rund um die Sprunggelenke einschneiden, an der Innenseite der Schenkel bis zum After auftrennen.',
         'Fell wie einen Pullover nach unten über den Körper bis zum Kopf abziehen. Kopf und Vorderpfoten abtrennen.',
@@ -151,7 +151,7 @@ export default {
         'Leber anschauen: Sie soll glatt und gleichmässig dunkelrot sein. Bei einzelnen weissen Flecken nur in der Leber die Innereien wegwerfen und das Fleisch nur gut durchgegart essen. Bei vielen weissen Punkten oder Knoten in Leber und Milz oder einer stark vergrösserten Milz das ganze Tier nicht essen und die Hände waschen.',
         'Kalt abspülen, abtrocknen, sofort kühlen.',
       ] },
-      { titel: 'Schaf, Ziege, Schwein, Rind', text: 'Der Ablauf ist gleich: Tier ruhig fixieren, betäuben (üblich ist ein Bolzenschussgerät, das an einer genau bestimmten Stelle am Kopf angesetzt wird), innert Sekunden die grossen Blutgefässe am Hals oder an der Brust öffnen, ausbluten lassen, aufhängen, enthäuten (Schwein: bei rund 60 bis 65 Grad brühen und die Borsten abschaben), ausweiden, ohne Darm, Blase und Galle zu verletzen, den Körper längs spalten und kühlen.' },
+      { titel: 'Schaf, Ziege, Schwein, Rind', text: 'Der Ablauf ist gleich: Tier ruhig fixieren, betäuben (am sichersten mit einem Bolzenschussgerät, das an einer genau bestimmten Stelle am Kopf angesetzt wird, solange ihr eines mit Ladungen habt; sonst mit einem Schuss oder dem schweren, gezielten Schlag einer geübten Person auf dieselbe Stelle), innert Sekunden die grossen Blutgefässe am Hals oder an der Brust öffnen, ausbluten lassen, aufhängen, enthäuten (Schwein: bei rund 60 bis 65 Grad brühen und die Borsten abschaben), ausweiden, ohne Darm, Blase und Galle zu verletzen, den Körper längs spalten und kühlen.' },
       { titel: 'Warum nicht allein ans Grosstier?', punkte: [
         'Die richtige Stelle und der Winkel für die Betäubung sind bei jeder Tierart anders. Ein Fehlversuch bedeutet schweres Leiden und ein panisches Tier.',
         'Ein Schwein wiegt 100 Kilo und mehr, ein Rind ein Vielfaches. Ein Tier, das fällt oder um sich schlägt, kann dich schwer verletzen.',
@@ -177,11 +177,11 @@ export default {
       ] } },
     ],
     achtung: [
-      'In der Schweiz ist das Schlachten im Alltag streng geregelt: Betäubung ist Pflicht, und wer was wo schlachten darf, ist festgelegt. Lies dazu das Kapitel «Recht», Thema «Tierschutzgesetze bei Schlachtung».',
+      'Im normalen Alltag ist das Schlachten in der Schweiz streng geregelt, siehe Kapitel «Recht». Dieser Text ist für die echte Notlage.',
       'Nie ein Tier ohne Betäubung entbluten und nie ohne sofortiges Entbluten nach der Betäubung warten: Es kann wieder zu sich kommen.',
-      'Schwein und Wildschwein können Trichinen tragen (winzige Würmer im Muskel, von Auge nicht sichtbar). Ohne Untersuchung das Fleisch immer ganz durchgaren: im Kern mindestens 70 Grad während zwei Minuten, lieber mehr. Ohne Thermometer: bis es auch an der dicksten Stelle grau statt rosa und der Saft klar ist. Pökeln, Räuchern und Trocknen töten sie nicht zuverlässig.',
+      'Schwein und Wildschwein können Trichinen tragen (winzige Würmer im Muskel, von Auge nicht sichtbar). Untersuchen kann das niemand mehr, darum das Fleisch immer ganz durchgaren: im Kern mindestens 70 Grad während zwei Minuten, lieber mehr. Ohne Thermometer: bis es auch an der dicksten Stelle grau statt rosa und der Saft klar ist. Pökeln, Räuchern und Trocknen töten sie nicht zuverlässig.',
       'Darminhalt, Galle oder Urin auf dem Fleisch: sofort grosszügig wegschneiden, nicht verreiben.',
-      'Schnitt in die eigene Hand: gründlich auswaschen und verbinden. Rötung, Schwellung oder ein roter Strich am Arm in den Tagen danach sind ein Fall für medizinische Hilfe.',
+      'Schnitt in die eigene Hand: gründlich auswaschen und verbinden. Rötung, Schwellung oder ein roter Strich am Arm in den Tagen danach sind ernst: siehe Kapitel «Medizin».',
     ],
     tipp: 'Schleif das Messer am Vorabend und danke dem Tier ruhig laut, bevor du anfängst. Das ist kein Kitsch. Es macht die Hand ruhiger, und eine ruhige Hand ist das Beste, was du dem Tier geben kannst.',
   },
@@ -242,9 +242,9 @@ export default {
 
   'wurst-und-poekeln': {
     kurz: 'Pökeln heisst mit Salz haltbar machen. Auf die Menge kommt es an: wiegen statt schätzen. Für den Anfang sind ganze Stücke sicherer als Rohwurst.',
-    brauchst: ['Waage', 'Salz, wenn möglich Nitritpökelsalz', 'Gefäss aus Steingut, Glas oder Holz (kein blankes Metall)', 'Kühler Ort mit 2 bis 5 Grad, höchstens 7', 'Haken und Schnur', 'Für Wurst: Fleischwolf oder Wiegemesser, Därme, Trichter'],
+    brauchst: ['Waage', 'Kochsalz (Nitritpökelsalz nur, falls du noch welches hast)', 'Gefäss aus Steingut, Glas oder Holz (kein blankes Metall)', 'Kühler Ort mit 2 bis 5 Grad, höchstens 7', 'Haken und Schnur', 'Für Wurst: Fleischwolf oder Wiegemesser, Därme, Trichter'],
     abschnitte: [
-      { titel: 'Salzmengen im Überblick', tabelle: { kopf: ['Produkt', 'Salz pro kg Fleisch'], zeilen: [
+      { titel: 'Salzmengen im Überblick', text: 'Sicher zur Verfügung steht nur gewöhnliches Kochsalz, und auch das wird kostbar: Vorräte bergen, Sole aus Salzquellen eindampfen oder eintauschen. Alle Mengen hier gelten für Kochsalz.', tabelle: { kopf: ['Produkt', 'Salz pro kg Fleisch'], zeilen: [
         ['Bratwurst, Kochwurst', '18 bis 20 g'],
         ['Rohwurst (Salami, Landjäger)', '26 bis 30 g'],
         ['Speck, Rohschinken trocken', '35 bis 50 g'],
@@ -279,21 +279,21 @@ export default {
       ] } },
     ],
     achtung: [
-      'Rohwurst (Salami, Landjäger, Salsiz) ist Arbeit für Geübte: Im gehackten Fleisch sind Keime überall verteilt, und in der Wurst fehlt die Luft. Ohne Pökelsalz, genaue Salzmenge, kühle Reifung und Erfahrung droht Botulismus. Lerne es von jemandem, der es kann.',
-      'Nitritpökelsalz schützt vor Botulismus, ist aber nur fertig gemischt zu verwenden und genau wie normales Salz zu dosieren. Reines Nitrit oder Salpeter nie nach Gefühl beigeben, das ist giftig.',
-      'Salz, Rauch und Trocknen töten Trichinen nicht sicher. Rohschinken, Speck und Rohwurst von Schwein oder Wildschwein ohne Trichinenuntersuchung nur durchgegart essen.',
+      'Rohwurst (Salami, Landjäger, Salsiz) ist Arbeit für Geübte: Im gehackten Fleisch sind Keime überall verteilt, und in der Wurst fehlt die Luft. Mit Kochsalz allein fehlt der Schutz des Nitrits, und ohne genaue Salzmenge, kühle Reifung und Erfahrung droht Botulismus. Lass es bleiben, bis es dir jemand zeigt, der es kann. Ganze Stücke und durchgegarte Wurst sind sicherer.',
+      'Nitritpökelsalz, falls du noch welches hast, schützt vor Botulismus, ist aber nur fertig gemischt zu verwenden und genau wie normales Salz zu dosieren. Reines Nitrit oder Salpeter nie nach Gefühl beigeben, das ist giftig.',
+      'Salz, Rauch und Trocknen töten Trichinen nicht sicher. Rohschinken, Speck und Rohwurst von Schwein oder Wildschwein nur durchgegart essen.',
       'Trockener, weisser, mehliger Belag aussen ist meist harmlos und lässt sich mit Essigwasser abreiben. Grüner, schwarzer oder pelziger Schimmel, schmierige Stellen, graugrünes Fleisch am Knochen oder süsslich-fauler Geruch: wegwerfen.',
-      'Gepökelt wird bei Kühlschrankkälte, am besten 2 bis 5 Grad. Nahe am Gefrierpunkt dringt das Salz kaum ein, und je wärmer es über 5 Grad wird, desto eher verdirbt das Fleisch, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter, und nie in einem Raum, der über 7 Grad warm wird.',
+      'Gepökelt wird in der Kälte, am besten 2 bis 5 Grad. Ein Kühlschrank läuft nur mit selbst erzeugtem Strom (Kapitel «Energie»), sonst bleibt der Winter. Nahe am Gefrierpunkt dringt das Salz kaum ein, und je wärmer es über 5 Grad wird, desto eher verdirbt das Fleisch, bevor das Salz innen ankommt. Pökle im Spätherbst und Winter, und nie in einem Raum, der über 7 Grad warm wird.',
     ],
     tipp: 'Schreib dir bei jedem Stück Gewicht, Salzmenge und Datum auf einen Zettel und häng ihn dran. In sechs Wochen weisst du sonst garantiert nicht mehr, welcher Speck der gute war.',
   },
 
   'trockenfleisch-und-biltong': {
     kurz: 'Mageres Fleisch, dünn geschnitten, gesalzen, kurz durchgegart und rasch getrocknet, hält Wochen und wiegt fast nichts. Nur an der Luft getrocknet bleibt es ein Rohprodukt.',
-    brauchst: ['Mageres Fleisch von Rind, Hirsch, Reh, Gämse, Schaf oder Ziege', 'Scharfes Messer', 'Salz', 'Für Biltong: Essig, Pfeffer, Koriander', 'Schnur, Haken oder Gitter', 'Feines Netz oder Tuch gegen Fliegen'],
+    brauchst: ['Mageres Fleisch von Rind, Hirsch, Reh, Gämse, Schaf oder Ziege', 'Scharfes Messer', 'Salz', 'Für Biltong: Essig, Koriander', 'Schnur, Haken oder Gitter', 'Feines Netz oder Tuch gegen Fliegen'],
     schritte: [
       'Frisches Fleisch aus Keule oder Rücken nehmen. Alles Fett und alle Sehnen wegschneiden: Fett trocknet nicht und wird ranzig.',
-      'In Streifen schneiden, höchstens einen halben Zentimeter dick. Leicht angefroren geht das am besten.',
+      'In Streifen schneiden, höchstens einen halben Zentimeter dick. Gut durchgekühlt, im Winter leicht angefroren, geht das am besten.',
       'Salzen: 20 bis 30 g Salz pro Kilo Fleisch gut einmassieren, dazu nach Wunsch Pfeffer und Kräuter. Ein paar Stunden bis über Nacht kühl ziehen lassen.',
       'Der sichere Weg: Streifen vor dem Trocknen kurz durchgaren, im Dampf, im Ofen oder ein bis zwei Minuten in kochender Salzlake, bis sie durch und durch grau sind (71 Grad im Kern). Trocknen allein wird dafür nicht heiss genug.',
       'Streifen einzeln aufhängen oder auf ein Gitter legen. Sie dürfen sich nicht berühren.',
@@ -302,7 +302,7 @@ export default {
       'Ganz auskühlen lassen und trocken, luftig und dunkel lagern, zum Beispiel im Stoffsack.',
     ],
     abschnitte: [
-      { titel: 'Biltong', text: 'Das ist die südafrikanische Art mit dickeren Stücken, roh an der Luft getrocknet. Fleisch entlang der Faser in Streifen von 2 bis 3 cm Dicke schneiden, kurz in Essig wenden, dann mit rund 25 g grobem Salz pro Kilo, grob zerstossenem Koriander und Pfeffer einreiben. Über Nacht kühl ziehen lassen, abtupfen und an einem kühlen, trockenen, zugigen Ort frei aufhängen. Nach 4 bis 10 Tagen hat es etwa die Hälfte seines Gewichts verloren und ist aussen hart, innen dunkelrot und fest. Biltong braucht trockene Luft: Bei Nebel und Regenwetter schimmelt es, bevor es trocken ist. Es bleibt rohes Fleisch, also nur von Rind, Schaf oder Ziege aus sauberer Schlachtung.' },
+      { titel: 'Biltong', text: 'Das ist die südafrikanische Art mit dickeren Stücken, roh an der Luft getrocknet. Fleisch entlang der Faser in Streifen von 2 bis 3 cm Dicke schneiden, kurz in Essig wenden, dann mit rund 25 g grobem Salz pro Kilo, grob zerstossenem Koriander und, falls du noch welchen hast, Pfeffer einreiben. Über Nacht kühl ziehen lassen, abtupfen und an einem kühlen, trockenen, zugigen Ort frei aufhängen. Nach 4 bis 10 Tagen hat es etwa die Hälfte seines Gewichts verloren und ist aussen hart, innen dunkelrot und fest. Biltong braucht trockene Luft: Bei Nebel und Regenwetter schimmelt es, bevor es trocken ist. Es bleibt rohes Fleisch, also nur von Rind, Schaf oder Ziege aus sauberer Schlachtung.' },
       { titel: 'Lagern ohne Strom', text: 'Trockenfleisch braucht keine Kälte, aber Trockenheit: Je trockener das Fleisch und die Luft, desto länger hält es. Bei feuchtem Wetter alle paar Tage ansehen, riechen und wenn nötig am Ofen nachtrocknen.', tabelle: { kopf: ['Methode', 'So geht es', 'Hält etwa'], zeilen: [
         ['Dünne Streifen, knochentrocken', 'im Stoffsack trocken, luftig und dunkel aufhängen', '1 bis 2 Monate'],
         ['Dünne Streifen, noch biegsam', 'kühl und luftig, bald aufbrauchen', '1 bis 2 Wochen'],
@@ -420,7 +420,7 @@ export default {
       ] },
     ],
     achtung: [
-      'Lebenden Tieren Federn auszurupfen ist Tierquälerei und in der Schweiz verboten. Federn stammen vom geschlachteten Tier oder werden zur Mauserzeit im Stall aufgelesen.',
+      'Lebenden Tieren Federn auszurupfen ist Tierquälerei. Federn stammen vom geschlachteten Tier oder werden zur Mauserzeit im Stall aufgelesen.',
       'Nasse Daunen klumpen und wärmen überhaupt nicht mehr. Für Regen und Nässe ist Wolle die bessere Schicht.',
       'Tot gefundene Wildvögel nicht anfassen und nicht rupfen. Sie können Krankheiten wie die Vogelgrippe tragen.',
       'Federstaub reizt die Atemwege. Sortiere draussen, bei viel Staub mit einem Tuch vor Mund und Nase.',

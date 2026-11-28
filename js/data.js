@@ -30,6 +30,7 @@ import bilderVorrat from './bilder/vorrat.js';
 import bilderGesundheit from './bilder/gesundheit.js';
 import bilderMiteinander from './bilder/miteinander.js';
 import bilderEnergie from './bilder/energie.js';
+import bilderFotos from './bilder/fotos.js';
 
 export function slug(text) {
   return text
@@ -192,7 +193,7 @@ for (const [kat, artikel] of Object.entries(INHALT)) {
 }
 
 // Zeichnungen: Liste aus { wo: 'kapitel/slug', nach: 'Abschnittstitel', titel, alt, svg }. Aufbau siehe BILDER.md.
-export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander, ...bilderEnergie];
+export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, ...bilderGrundlagen, ...bilderGarten, ...bilderHof, ...bilderVorrat, ...bilderGesundheit, ...bilderMiteinander, ...bilderEnergie, ...bilderFotos];
 
 // Schnellzugriff für den Ernstfall: [Kategorie-ID, Thema, Beschriftung]
 export const NOTFALL = [

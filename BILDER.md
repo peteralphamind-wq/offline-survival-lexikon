@@ -36,3 +36,24 @@ Eine Zeichnung, die etwas Falsches zeigt, ist schlimmer als keine. Jede Zeichnun
 Jeder Artikel soll mindestens eine Zeichnung oder Darstellung haben, die beim Verstehen hilft. `node tools/pruefen.mjs bilder` listet unter «OHNE BILD» die Artikel, denen noch eine fehlt. Was sich nicht zeichnen lässt (Recht, Psyche, Gemeinschaft), bekommt ein Schaubild: Ablauf mit Pfeilen, Entscheidungsweg, Zeitstrahl, Vergleich, Mengen im Verhältnis.
 
 Die Dateien sind nach Kapiteln aufgeteilt: `grundlagen` (Wasser, Feuer, Unterschlupf), `garten` (Anbau, Kalender, Wetter), `hof` (Tiere, Tierprodukte), `vorrat` (Haltbar machen, Jagd, Werkzeug), `gesundheit` (Medizin, Seele, Psyche), `miteinander` (Nachbarschaft, Recht, Orientierung, Signale). `handwerk`, `pflanzen` und `zeichen` enthalten die ersten, themenübergreifenden Zeichnungen.
+
+## Fotos
+
+Für Pflanzen und Tiere, bei denen ein echtes Bild mehr hilft als eine Zeichnung, gibt es Fotos von Wikimedia Commons. Sie liegen als JPEG in `fotos/` (640 px breit, höchstens 160 kB) und stehen in `js/bilder/fotos.js`:
+
+```js
+{
+  wo: 'medizin/giftpflanzen-erkennen',
+  nach: 'Wald und Hecke',
+  titel: 'Tollkirsche: einzelne glänzend schwarze Beere im fünfzackigen Kelch.',
+  alt: 'Tollkirsche (Atropa belladonna), Beere im Kelch',
+  foto: 'fotos/tollkirsche-beere.jpg',
+  autor: 'Name wie auf Commons angegeben',
+  lizenz: 'CC BY-SA 4.0',
+  quelle: 'https://commons.wikimedia.org/wiki/File:…',
+}
+```
+
+- Nur Lizenzen Public domain, CC0, CC BY und CC BY-SA. Autor, Lizenz und Commons-Seite sind Pflicht; die App zeigt sie unter dem Bild und gesammelt unter «Bildquellen».
+- Nach jeder Änderung `node tools/fotoliste.mjs` laufen lassen (aktualisiert `fotos/liste.json` für den Offline-Speicher).
+- Ein Foto zeigt eine einzelne Pflanze an einem Tag. Es hilft beim Wiedererkennen, ersetzt aber nie die Merkmale im Text. Ein falsch beschriftetes Foto ist gefährlich: Jedes Bild wird angeschaut und mit den Merkmalen im Artikel verglichen, bevor es bleibt.

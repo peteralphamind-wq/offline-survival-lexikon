@@ -587,3 +587,12 @@ ul, ol { list-style: none; }
 .bild svg { display: block; width: 100%; height: auto; max-width: 460px; margin: 0 auto; }
 .bild svg text { font-family: inherit; }
 .bild figcaption { margin-top: 10px; color: var(--muted); font-size: .9rem; line-height: 1.45; text-align: center; }
+
+.bild.foto { padding: 0; overflow: hidden; }
+.bild.foto img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; background: var(--surface-2); }
+.bild.foto figcaption { margin: 0; padding: 10px 12px 12px; }
+.bild.foto figcaption small { display: block; margin-top: 4px; font-size: .75rem; opacity: .8; overflow-wrap: anywhere; }
+
+.quellen { margin-top: 16px; }
+.quellen li { padding: 12px 0; border-top: 1px solid var(--line); font-size: .92rem; line-height: 1.5; overflow-wrap: anywhere; }
+.quellen li span { color: var(--muted); font-size: .8rem; }

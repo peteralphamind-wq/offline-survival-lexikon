@@ -145,7 +145,10 @@ function tabelle(t) {
     <tbody>${t.zeilen.map((r) => `<tr>${r.map((z, i) => `<td data-kopf="${esc(t.kopf[i] || '')}">${esc(z)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 
-const bild = (b) => `<figure class="bild">${b.svg.replace('<svg ', `<svg role="img" aria-label="${esc(b.alt)}" `)}<figcaption>${esc(b.titel)}</figcaption></figure>`;
+const fotoQuelle = (b) => `Foto: ${esc(b.autor)}, ${esc(b.lizenz)}, Wikimedia Commons`;
+const bild = (b) => b.foto
+  ? `<figure class="bild foto"><img src="${esc(b.foto)}" alt="${esc(b.alt)}" loading="lazy" decoding="async"><figcaption>${esc(b.titel)}<small>${fotoQuelle(b)}</small></figcaption></figure>`
+  : `<figure class="bild">${b.svg.replace('<svg ', `<svg role="img" aria-label="${esc(b.alt)}" `)}<figcaption>${esc(b.titel)}</figcaption></figure>`;
 
 function abschnitt(ab, bilder = []) {
   let h = `<h2 class="titel">${esc(ab.titel)}</h2>`;
@@ -335,6 +338,9 @@ function einstellungen() {
   <h2 class="label">Auf dem Handy behalten</h2>
   <div class="karte">${installieren}</div>
 
+  <h2 class="label">Bilder</h2>
+  <div class="karte"><p>Zeichnungen und Fotos liegen auf deinem Gerät.</p><a class="knopf" href="#/quellen">Bildquellen und Lizenzen</a></div>
+
   <h2 class="label">Offline</h2>
   <div class="karte">
     <p class="status ${zustand.offlineBereit ? 'ok' : ''}">${zustand.offlineBereit ? 'Alles ist auf deinem Gerät gespeichert.' : 'Wird beim ersten Öffnen mit Netz gespeichert.'}</p>
@@ -393,6 +399,12 @@ function route() {
     html = notfall(); tab = '#/notfall'; titel = 'Notfall';
   } else if (pfad === '/einstellungen') {
     html = einstellungen(); titel = 'Einstellungen';
+  } else if (pfad === '/quellen') {
+    const fotos = BILDER.filter((b) => b.foto);
+    html = `${leiste('#/einstellungen', 'Einstellungen')}<div class="kopf"><h1>Bildquellen</h1>
+      <p class="sub">Die Zeichnungen sind für dieses Lexikon entstanden. Die ${fotos.length} Fotos stammen von Wikimedia Commons und stehen unter freien Lizenzen.</p></div>
+      <ul class="quellen">${fotos.map((b) => `<li><b>${esc(b.alt)}</b><br>${esc(b.autor)} · ${esc(b.lizenz)}<br><span>${esc(b.quelle)}</span></li>`).join('')}</ul>`;
+    titel = 'Bildquellen';
   } else if (pfad === '/bilder') {
     // Übersicht aller Zeichnungen zum Durchsehen; in der App nicht verlinkt.
     html = `${leiste('#/', 'Lexikon')}<div class="kopf"><h1>Zeichnungen</h1><p class="sub">${BILDER.length} Stück</p></div>` +

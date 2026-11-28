@@ -1,6 +1,8 @@
 // Prüft die Artikeldateien. Aufruf: node tools/pruefen.mjs [kapitel-id ...]
 // Ohne Angabe werden alle Kapitel geprüft. Endet mit Fehlercode, wenn etwas nicht stimmt.
 import { KATEGORIEN, ARTIKEL, BILDER } from '../js/data.js';
+import fs from 'node:fs';
+const WURZEL = new URL('..', import.meta.url).pathname;
 
 const nur = process.argv.slice(2);
 const FELDER = ['kurz', 'brauchst', 'schritte', 'abschnitte', 'achtung', 'tipp'];
@@ -53,10 +55,24 @@ let lose = 0;
 BILDER.forEach((b, i) => {
   const w = `bild ${i + 1} (${b.wo || '?'} – ${b.titel || '?'})`;
   if (nur.length && !nur.includes('bilder') && !nur.includes((b.wo || '').split('/')[0])) return;
-  for (const f of Object.keys(b)) if (!['wo', 'nach', 'titel', 'alt', 'svg'].includes(f)) melde(w, `unbekanntes Feld «${f}»`);
+  for (const f of Object.keys(b)) if (!['wo', 'nach', 'titel', 'alt', 'svg', 'foto', 'autor', 'lizenz', 'quelle'].includes(f)) melde(w, `unbekanntes Feld «${f}»`);
   if (!ARTIKEL[b.wo]) { melde(w, 'wo zeigt auf keinen Artikel (kapitel-id/slug)'); return; }
-  for (const f of ['titel', 'alt', 'svg']) if (!istText(b[f])) melde(w, `${f} fehlt`);
-  if (!istText(b.svg)) return;
+  for (const f of ['titel', 'alt']) if (!istText(b[f])) melde(w, `${f} fehlt`);
+  if (b.foto) {
+    if (b.svg) melde(w, 'entweder svg oder foto, nicht beides');
+    if (!/^fotos\/[a-z0-9-]+\.jpg$/.test(b.foto)) melde(w, 'foto muss «fotos/<kleinbuchstaben-und-bindestriche>.jpg» sein');
+    else if (!fs.existsSync(WURZEL + b.foto)) melde(w, `Datei ${b.foto} fehlt`);
+    else if (fs.statSync(WURZEL + b.foto).size > 160000) melde(w, `${b.foto} ist grösser als 160 kB`);
+    if (!istText(b.autor)) melde(w, 'autor fehlt');
+    if (!/^(Public domain|CC0|CC BY(-SA)? [1-4]\.\d)/.test(b.lizenz || '')) melde(w, `lizenz «${b.lizenz}» nicht erlaubt (nur Public domain, CC0, CC BY, CC BY-SA)`);
+    if (!/^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(b.quelle || '')) melde(w, 'quelle muss die Commons-Seite der Datei sein (https://commons.wikimedia.org/wiki/File:…)');
+    if (/ß/.test(b.titel + b.alt)) melde(w, 'enthält ß');
+    const a2 = ARTIKEL[b.wo];
+    const t2 = [...(a2.abschnitte || []).map((x) => x.titel), ...(a2.schritte ? ['Schritt für Schritt'] : [])];
+    if (!b.nach || !t2.includes(b.nach)) { lose++; console.log(`HINWEIS ${w}: «nach» passt zu keinem Abschnitt, Bild landet am Artikelende. Titel dort: ${t2.join(' | ')}`); }
+    return;
+  }
+  if (!istText(b.svg)) { melde(w, 'svg oder foto fehlt'); return; }
   if (/ß/.test(b.titel + b.alt + b.svg)) melde(w, 'enthält ß');
   if (!/^<svg [^>]*viewBox="0 0 \d+ \d+"/.test(b.svg) || !b.svg.trim().endsWith('</svg>')) melde(w, 'svg muss mit <svg viewBox="0 0 B H" ...> beginnen und mit </svg> enden');
   if (/<script|<image|<foreignObject|href=|style=|<style|\son\w+=/i.test(b.svg)) melde(w, 'svg darf kein script, image, foreignObject, href, style oder on…-Attribut enthalten');
@@ -72,6 +88,12 @@ for (const kat of KATEGORIEN) {
   if (nur.length && !nur.includes('bilder') && !nur.includes(kat.id)) continue;
   const ohne = kat.themen.filter((t) => !BILDER.some((b) => b.wo === `${kat.id}/${t.slug}`)).map((t) => t.slug);
   if (ohne.length) console.log(`OHNE BILD ${kat.id}: ${ohne.join(', ')}`);
+}
+// Fotoliste für den Offline-Speicher muss zu den Einträgen passen.
+{
+  const soll = [...new Set(BILDER.filter((b) => b.foto).map((b) => b.foto))].sort();
+  const ist = JSON.parse(fs.readFileSync(WURZEL + 'fotos/liste.json', 'utf8')).slice().sort();
+  if (JSON.stringify(soll) !== JSON.stringify(ist)) melde('fotos/liste.json', 'passt nicht zu den Foto-Einträgen. Beheben mit: node tools/fotoliste.mjs');
 }
 console.log(`zeichnungen   ${BILDER.length} Stück${lose ? `, ${lose} ohne passenden Abschnitt` : ''}`);
 console.log(fehler ? `\n${fehler} Fehler` : '\nAlles in Ordnung');

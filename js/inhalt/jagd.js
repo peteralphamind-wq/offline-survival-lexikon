@@ -1,5 +1,5 @@
 // Artikel für das Kapitel «jagd». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
-const NOT = 'In der Schweiz ist Jagen und Fallenstellen ohne Berechtigung verboten, Schlingen und fast alle Fallen sind es auch für Jäger. Das hier ist Wissen für echte Not, wenn es ums Überleben geht und keine Hilfe erreichbar ist. Mehr dazu im Kapitel «Recht».';
+const NOT = 'Im normalen Alltag ist das Jagen und Fallenstellen in der Schweiz nur mit Berechtigung erlaubt, siehe Kapitel «Recht». Dieser Text ist für die echte Notlage.';
 
 export default {
   'fallenarten-nach-tier': {
@@ -26,16 +26,16 @@ export default {
       },
       {
         titel: 'Die Kastenfalle zuerst',
-        text: 'Eine Kastenfalle ist eine Kiste oder ein Drahtkäfig mit Falltür: Das Tier geht zum Köder, tritt auf ein Brettchen oder zieht an einer Schnur, die Tür fällt zu. Sie fängt lebend und unverletzt. Das ist ihr grosser Vorteil: Eine Katze, einen Igel, ein Eichhörnchen oder ein anderes geschütztes Tier lässt du einfach wieder laufen. Wenn du Bretter, Draht oder eine alte Kiste hast, bau immer zuerst diese.',
+        text: 'Eine Kastenfalle ist eine Kiste oder ein Drahtkäfig mit Falltür: Das Tier geht zum Köder, tritt auf ein Brettchen oder zieht an einer Schnur, die Tür fällt zu. Sie fängt lebend und unverletzt. Das ist ihr grosser Vorteil: Eine Katze, einen Igel, ein Eichhörnchen oder ein anderes Tier von der Liste unten lässt du einfach wieder laufen. Wenn du Bretter, Draht oder eine alte Kiste hast, bau immer zuerst diese.',
       },
       {
         titel: 'Finger weg von diesen',
         punkte: [
           'Reh, Hirsch, Gämse, Wildschwein: Ohne Gewehr verletzt du sie nur. Sie leiden tagelang, und ein verletztes Wildschwein ist für dich gefährlich.',
-          'Geschützte Säugetiere: Eichhörnchen, Igel, Siebenschläfer und Haselmaus, Fledermäuse, Biber, Fischotter, Luchs, Wolf, Bär, Wildkatze.',
-          'Geschützte Vögel: alle Greifvögel und Eulen, Reiher, Störche, Schwäne und fast alle Singvögel. Jagdbar sind nur wenige Arten wie Krähen, Elster, Eichelhäher, Ringeltaube und Stockente. Ein Singvogel bringt ohnehin nur ein paar Gramm Fleisch.',
-          'Alle Frösche, Kröten, Molche, Salamander, Schlangen und Eidechsen. Froschschenkel sind keine Notnahrung.',
-          'Die einheimischen Krebse: Edelkrebs, Dohlenkrebs und Steinkrebs sind bedroht und vielerorts ganz geschützt (siehe «Jagd ohne Gewehr»).',
+          'Seltene und nützliche Säugetiere: Eichhörnchen, Igel, Siebenschläfer und Haselmaus, Fledermäuse, Biber, Fischotter, Luchs, Wolf, Bär, Wildkatze. Es gibt wenige davon, sie bringen kaum Fleisch, und Igel und Fledermäuse fressen dir Schnecken und Insekten weg.',
+          'Greifvögel und Eulen, Reiher, Störche, Schwäne und fast alle Singvögel. Greifvögel und Eulen halten die Mäuse kurz, Singvögel die Raupen, und ein Singvogel bringt ohnehin nur ein paar Gramm Fleisch. Wenn Vögel, dann häufige Arten wie Krähen, Elster, Eichelhäher, Ringeltaube und Stockente.',
+          'Alle Frösche, Kröten, Molche, Salamander, Schlangen und Eidechsen. Sie sind selten geworden und fressen Schnecken, Mücken und Mäuse. Froschschenkel sind keine Notnahrung.',
+          'Die einheimischen Krebse: Edelkrebs, Dohlenkrebs und Steinkrebs sind fast verschwunden. Nimm die eingeschleppten Arten (siehe «Jagd ohne Gewehr»).',
           'Haustiere und Nutztiere anderer Leute. Die gehören jemandem, der sie auch braucht.',
         ],
       },
@@ -91,7 +91,7 @@ export default {
       'Finger und Kopf nie unter den Stein. Stell die Drückfalle immer von der Seite und halt den Stein mit einer Hand, bis alles steht.',
       'Keine grossen Schlagfallen und keine Schlingen auf Kopfhöhe oder an federnden Bäumen, wo Menschen durchgehen.',
     ],
-    tipp: 'Die Vierer-Stütze sieht einfach aus und fällt dir beim ersten Mal zwanzigmal zusammen. Üb sie zu Hause mit einem Brett statt einem Stein. Das ist erlaubt, harmlos und ziemlich gut gegen Hochmut.',
+    tipp: 'Die Vierer-Stütze sieht einfach aus und fällt dir beim ersten Mal zwanzigmal zusammen. Üb sie zu Hause mit einem Brett statt einem Stein. Das ist harmlos und ziemlich gut gegen Hochmut.',
   },
 
   'koeder-und-duftstoffe': {
@@ -201,7 +201,7 @@ export default {
     schritte: [
       'Geh die Runde früh am Morgen und noch einmal vor dem Eindunkeln. Bei Hitze, Frost und Regen eher öfter.',
       'Nähere dich ruhig und schau aus ein paar Schritten, was in der Falle ist.',
-      'Ist es ein Haustier, ein geschütztes (etwa Igel oder Eichhörnchen) oder ein zu kleines Tier in der Kastenfalle: Tür auf, zurücktreten, laufen lassen.',
+      'Ist es ein Haustier, ein Tier von der «Finger weg»-Liste (etwa Igel oder Eichhörnchen) oder ein zu kleines Tier in der Kastenfalle: Tür auf, zurücktreten, laufen lassen.',
       'Lebt das Tier, töte es sofort. Nicht erst die anderen Fallen ansehen.',
       'Prüf, ob es wirklich tot ist (siehe unten).',
       'Stell die Falle neu oder bau sie ab, wenn du genug hast.',
@@ -214,7 +214,7 @@ export default {
           'Kleine Säugetiere (Ratte, Hase): ein harter, entschlossener Schlag mit dem Knüppel auf den Hinterkopf, gleich hinter den Ohren. Danach sofort die Halsadern durchschneiden und ausbluten lassen.',
           'Vögel: Schlag auf den Hinterkopf, dann Kopf abtrennen oder Hals durchschneiden.',
           'Fische: kräftiger Schlag auf den Kopf knapp hinter den Augen, dann Kiemenschnitt oder sofort ausnehmen.',
-          'Krebse: nie lebend ins kochende Wasser, das ist verboten und ein langsamer Tod. Im Alltag werden sie zuerst mit Strom in einem eigens gebauten Gerät betäubt. Das hast du draussen nicht. Dann bleibt die Klinge: Krebs auf den Rücken legen, mit einem schweren, scharfen Messer in einem Zug längs durch die Mitte von Kopf und Brust spalten, gleich danach den Schwanz ebenso. So sind alle Nervenknoten zerstört. Erst dann kochen.',
+          'Krebse: nie lebend ins kochende Wasser, das ist ein langsamer Tod. Nimm die Klinge: Krebs auf den Rücken legen, mit einem schweren, scharfen Messer in einem Zug längs durch die Mitte von Kopf und Brust spalten, gleich danach den Schwanz ebenso. So sind alle Nervenknoten zerstört. Erst dann kochen.',
           'Zögern ist das Grausamste. Entscheide dich vorher, dann einmal richtig.',
         ],
       },
@@ -260,7 +260,7 @@ export default {
     ],
     achtung: [
       NOT,
-      'Ein gefangenes Tier beisst und kratzt aus Todesangst. Nie mit blosser Hand greifen. Bisswunden sofort gründlich auswaschen, sie entzünden sich leicht. Bei Rötung, Schwellung oder Fieber brauchst du ärztliche Hilfe.',
+      'Ein gefangenes Tier beisst und kratzt aus Todesangst. Nie mit blosser Hand greifen. Bisswunden sofort gründlich auswaschen, sie entzünden sich leicht. Was du bei Rötung, Schwellung oder Fieber tust, steht im Kapitel «Medizin».',
       'Kannst du die Runde nicht mehr zweimal täglich gehen, bau die Fallen ab. Kein Tier soll in einer vergessenen Falle sterben.',
       'Nur von magerem Fleisch (Hase, Kaninchen) kannst du nicht leben. Ohne Fett oder Kohlenhydrate dazu wirst du nach Tagen krank: Durchfall, Übelkeit, Schwäche. Iss Hirn, Leber und Fett mit und such Pflanzenkost dazu.',
     ],
@@ -301,7 +301,7 @@ export default {
       },
       {
         titel: 'Krebse',
-        text: 'In vielen Bächen, Weihern und Seen leben Krebse. Die drei einheimischen Arten (Edelkrebs, Dohlenkrebs, Steinkrebs) sind selten geworden und vielerorts ganz geschützt. Häufig sind dafür eingeschleppte Arten, die die einheimischen verdrängen, vor allem der Signalkrebs: gross, glatt, mit einem hellen, weiss-bläulichen Fleck am Scherengelenk. Wenn überhaupt, nimm diese. Krebse kommen nachts aus ihren Verstecken. Leg bei Dämmerung Fischreste oder Innereien ins flache Wasser, warte eine Stunde und sammle sie mit der Hand von hinten am Rücken auf, oder leg eine Reuse mit Köder aus. Zuerst töten (siehe «Fallen kontrollieren»), dann zehn Minuten in sprudelndem Wasser kochen. Essbar sind Schwanz und Scheren. Trag nie lebende Krebse oder nasses Gerät von einem Gewässer ins andere, so verschleppst du die Krebspest.',
+        text: 'In vielen Bächen, Weihern und Seen leben Krebse. Die drei einheimischen Arten (Edelkrebs, Dohlenkrebs, Steinkrebs) sind selten geworden. Häufig sind dafür eingeschleppte Arten, die die einheimischen verdrängen, vor allem der Signalkrebs: gross, glatt, mit einem hellen, weiss-bläulichen Fleck am Scherengelenk. Wenn überhaupt, nimm diese. Krebse kommen nachts aus ihren Verstecken. Leg bei Dämmerung Fischreste oder Innereien ins flache Wasser, warte eine Stunde und sammle sie mit der Hand von hinten am Rücken auf, oder leg eine Reuse mit Köder aus. Zuerst töten (siehe «Fallen kontrollieren»), dann zehn Minuten in sprudelndem Wasser kochen. Essbar sind Schwanz und Scheren. Trag nie lebende Krebse oder nasses Gerät von einem Gewässer ins andere, so verschleppst du die Krebspest.',
       },
       {
         titel: 'Lagern ohne Strom',
@@ -336,7 +336,6 @@ export default {
     ],
     achtung: [
       NOT,
-      'Auch Fischen und Krebsfang brauchen in der Schweiz normalerweise ein Patent. Reusen und Legeleinen sind für Private in der Regel verboten, die einheimischen Krebse sind selten und vielerorts geschützt, und auch für eingeschleppte Krebse braucht es eine Bewilligung. Schleudern mit Armstütze gelten als verbotene Waffe.',
       'Kein Speer, kein Pfeil, keine Schleuder auf Reh, Hirsch oder Wildschwein. Du tötest sie damit nicht, sie verenden langsam irgendwo im Wald.',
       'Süsswasserfisch und Krebse immer ganz durchgaren, nie roh essen. Sie können Bandwürmer und andere Parasiten tragen.',
       'Schau, was hinter deinem Ziel ist. Ein Stein aus der Schleuder fliegt weit über hundert Schritte.',
@@ -346,21 +345,16 @@ export default {
   },
 
   'fallenrecht-und-ethik': {
-    kurz: 'Fallenstellen ist in der Schweiz im Alltag verboten und in der Not das letzte Mittel. Wenn du es tust, dann so, dass kein Tier unnötig leidet.',
+    kurz: 'Fallenstellen ist in der Not ein Mittel unter mehreren und nie das erste. Wenn du es tust, dann so, dass kein Tier unnötig leidet und auch nächstes Jahr noch Tiere da sind.',
     abschnitte: [
       {
         titel: 'Was gilt',
-        punkte: [
-          'Jagen darf nur, wer eine Jagdprüfung bestanden hat und eine kantonale Berechtigung besitzt.',
-          'Schlingen, Schlagfallen, Leim, Netze und Gift sind für alle verboten, auch für Jäger. Erlaubt sind nur Kastenfallen für den Lebendfang, und nur für Berechtigte.',
-          'Wer es trotzdem tut, macht sich strafbar: wegen Wilderei und, wenn ein Tier leidet, wegen Tierquälerei.',
-          'Das Gesetz kennt den Notstand: Wer in unmittelbarer Gefahr für Leib und Leben keinen anderen Ausweg hat, kann straffrei bleiben. Hunger nach einem verpassten Znacht gehört nicht dazu, und ein Gericht prüft das streng.',
-        ],
+        text: 'Was in normalen Zeiten rechtlich gilt, steht im Kapitel «Recht». Hier geht es um das, was auch dann gilt, wenn niemand mehr kontrolliert: kein unnötiges Leiden, nichts verschwenden, den Bestand schonen und nichts bauen, was Menschen gefährdet. Niemand setzt das durch ausser dir und deiner Gruppe.',
       },
       {
         titel: 'Vorher ehrlich fragen',
         punkte: [
-          'Ist Hilfe wirklich nicht erreichbar? Ein Hof, ein Dorf, eine Hütte sind in der Schweiz selten mehr als ein paar Stunden entfernt.',
+          'Kannst du tauschen oder teilen? Ein Nachbarhof hat vielleicht Fleisch oder Milch übrig und braucht dafür deine Arbeit.',
           'Habe ich Wasser, Wärme und Unterschlupf gelöst? Die sind dringender. Ohne Essen hält ein gesunder Mensch Wochen durch.',
           'Gibt es Pflanzen, Vorräte oder Fisch? Die kosten weniger Kraft und niemandem das Leben auf die harte Art.',
           'Kann ich das Tier töten, ausnehmen und zubereiten? Wenn nein, fang keines.',
@@ -373,20 +367,20 @@ export default {
           'Die Falle wählen, die am wenigsten Leid macht: zuerst Kastenfalle, dann Drückfalle, zuletzt Schlinge.',
           'Morgens und abends kontrollieren, ohne Ausnahme.',
           'Sofort und sicher töten. Nicht zögern, nicht üben am lebenden Tier.',
-          'Keine geschützten Tiere (Liste unter «Fallenarten nach Tier»), keine Haustiere, keine Muttertiere mit Jungen, wenn du es erkennst. Im Frühling und Frühsommer säugen viele Tiere.',
+          'Keine seltenen Tiere («Finger weg»-Liste unter «Fallenarten nach Tier»), keine Haustiere, keine Muttertiere mit Jungen, wenn du es erkennst. Im Frühling und Frühsommer säugen viele Tiere.',
           'Nichts bauen, was Menschen oder Hunde verletzen kann.',
           'Aufhören und alles abbauen, sobald die Not vorbei ist oder du weiterziehst.',
         ],
       },
       {
         titel: 'In normalen Zeiten',
-        text: 'Wenn dich das Thema packt: Mach die Jagdausbildung in deinem Kanton oder den Sachkundenachweis fürs Fischen. Dort lernst du Wildkunde, Spurenlesen, sauberes Töten und Fleischhygiene von Leuten, die es können, und du darfst es dann auch. Knoten, Auslöser und Reusen kannst du jederzeit zu Hause ohne Tier üben.',
+        text: 'Üb, bevor du es brauchst: Knoten, Auslöser und Reusen kannst du jederzeit ohne Tier bauen und auslösen. Wildkunde, Spurenlesen, sauberes Töten und Fleischhygiene lernst du am besten von jemandem, der es kann: einer Jägerin, einem Fischer, einem Metzger in deiner Gruppe oder auf dem Nachbarhof.',
       },
     ],
     achtung: [
       NOT,
-      'Findest du ein verletztes Wildtier oder fährst eines an, ruf in normalen Zeiten die Polizei (117). Sie bietet den Wildhüter oder Jagdaufseher auf. Mitnehmen darfst du es nicht.',
-      'Dieser Text ist keine Rechtsberatung. Regeln ändern sich und sind je nach Kanton verschieden.',
+      'Wer mehr fängt, als nachwächst, hat nächstes Jahr nichts mehr. Sprecht mit den Nachbargruppen ab, wer wo Fallen stellt, und lasst ein Gebiet ruhen, wenn die Fänge zurückgehen.',
+      'Findest du ein schwer verletztes Wildtier, das nicht mehr fliehen kann: Erlöse es rasch (siehe «Fallen kontrollieren») und prüf das Fleisch wie dort beschrieben.',
     ],
     tipp: 'Alte Jäger sagen: Das Tier hat dir nichts geschuldet. Wer das im Kopf hat, baut sorgfältiger, kontrolliert pünktlicher und wirft nichts weg.',
   },

@@ -2,7 +2,7 @@
 export default {
   "huehner": {
     kurz: "Das beste Einsteigertier: wenig Platz, frisst fast alles, gibt fast täglich ein Ei. Mindestens drei Hennen, ein Stall, der nachts dicht ist, und du hast das ganze Jahr Eiweiss.",
-    brauchst: ["Stall mit Sitzstange und Legenest", "Zaun oder Netz", "Tränke und Futtertrog", "Körner oder Legemehl", "Kalk (Muschelgrit oder Eierschalen)", "Einstreu"],
+    brauchst: ["Stall mit Sitzstange und Legenest", "Zaun oder Netz", "Tränke und Futtertrog", "Körner und Eiweissfutter", "Kalk (zerdrückte Eierschalen, Schneckenhäuser)", "Einstreu"],
     abschnitte: [
       {
         titel: "Kennzahlen",
@@ -53,7 +53,7 @@ export default {
           "Krank: sitzt aufgeplustert abseits, Augen zu, Kamm blass oder bläulich, Durchfall, Röcheln, Schwanz hängt.",
           "Rote Vogelmilbe: Hühner sind blass, legen weniger und wollen abends nicht in den Stall. Nachts mit der Lampe die Sitzstangen von unten ansehen. Kleine graue oder rote Punkte, die laufen, sind Milben. Ritzen mit kochendem Wasser ausbrühen, mit Kalkmilch streichen, Stangenenden mit Öl bepinseln.",
           "Federlinge und Kalkbeine (krustige, abstehende Schuppen an den Beinen): Beine mit Fett oder Öl einreiben, mehrmals im Abstand von einigen Tagen.",
-          "Ein krankes Tier sofort von der Gruppe trennen.",
+          "Ein krankes Tier sofort von der Gruppe trennen: trocken, warm und ruhig setzen, eigenes Wasser und Futter, zweimal am Tag ansehen. Wird es nach ein paar Tagen nicht besser oder leidet es, erlöse es. Gegessen wird es nicht.",
         ],
       },
       {
@@ -75,7 +75,7 @@ export default {
             ["Eier, ungewaschen", "kühler, trockener Raum oder Keller, Spitze nach unten", "3 bis 4 Wochen ab Legetag, ab der dritten Woche nur durchgegart"],
             ["Eier in Sommerwärme", "schattigster Platz, täglich einsammeln", "1 bis 2 Wochen (Erfahrungswert)"],
             ["Eier mit Riss oder viel Kot", "nicht lagern, durchgaren", "am gleichen Tag"],
-            ["Eier in Kalkwasser oder Wasserglas", "alte Methode für frische, saubere, unversehrte Eier, im Keller. Fachstellen raten heute davon ab (Salmonellen)", "früher mehrere Monate, nur durchgegart essen"],
+            ["Eier in Kalkwasser oder Wasserglas", "alte Methode für frische, saubere, unversehrte Eier, im Keller. Nicht sicher gegen Salmonellen", "früher mehrere Monate, nur durchgegart essen"],
             ["Fleisch", "Huhn leben lassen, bis du es brauchst. Geschlachtet bei höchstens 4 Grad", "1 bis 2 Tage, wärmer nur Stunden"],
           ],
         },
@@ -83,10 +83,9 @@ export default {
     ],
     achtung: [
       "Hühner können Salmonellen tragen, ohne krank zu wirken. Nach Stallarbeit Hände waschen, Eier mit Rissen oder viel Kot nur durchgegart essen, Fleisch immer ganz durchgaren.",
-      "Sterben mehrere Vögel innert ein, zwei Tagen, mit blauem Kamm, geschwollenem Kopf oder Atemnot, kann es Vogelgrippe (Geflügelpest) sein. Tote Tiere nur mit Handschuhen und Tuch vor Mund und Nase anfassen, nicht essen, tief vergraben oder verbrennen. Im Alltag sofort dem Tierarzt melden.",
+      "Sterben mehrere Vögel innert ein, zwei Tagen, mit blauem Kamm, geschwollenem Kopf oder Atemnot, kann es Vogelgrippe (Geflügelpest) sein. Tote Tiere nur mit Handschuhen und Tuch vor Mund und Nase anfassen, nicht essen, tief vergraben oder verbrennen. Stall ausmisten und mit Kalkmilch streichen, Schuhe und Hände reinigen, keine Tiere und keine Eier tauschen oder weitergeben und die Nachbarhöfe warnen. Eine Behörde, die das für dich tut, gibt es nicht mehr.",
       "Ein Tier, das krank gestorben ist, isst du nicht. Auch nicht gut gekocht.",
       "Keine verschimmelten Reste füttern und nichts mit rohem Fleisch. Grüne oder rohe Kartoffelschalen und Avocado sind für Hühner giftig.",
-      "Im Alltag musst du in der Schweiz jede Hühnerhaltung beim Kanton anmelden, auch drei Hennen, und Speisereste vom Tisch gelten nicht als erlaubtes Hühnerfutter. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
     ],
     tipp: "Gewöhn sie von Anfang an an ein Geräusch beim Füttern, zum Beispiel Körner in einer Blechdose schütteln. Dann kommen sie abends von selbst angerannt und du musst nie ein Huhn durchs Gebüsch jagen.",
   },
@@ -168,15 +167,14 @@ export default {
     achtung: [
       "Enteneier tragen häufiger Salmonellen als Hühnereier. Immer durchgaren, mindestens 10 Minuten kochen, nie roh in Teig oder Crème verwenden.",
       "Tiere mit Botulismus und Tiere, die krank gestorben sind, nicht essen.",
-      "Wasservögel stecken sich bei Wildvögeln leicht mit Vogelgrippe an und zeigen oft kaum Zeichen. Wenn in der Gegend tote Wildvögel liegen oder dein Geflügel plötzlich stirbt: Tiere von offenem Wasser fernhalten, tote Tiere nur mit Handschuhen anfassen, nicht essen. Im Alltag dem Tierarzt melden.",
-      "Auch Enten und Gänse musst du im Alltag in der Schweiz beim Kanton anmelden, und Lebendrupf ist verboten. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
+      "Wasservögel stecken sich bei Wildvögeln leicht mit Vogelgrippe an und zeigen oft kaum Zeichen. Wenn in der Gegend tote Wildvögel liegen oder dein Geflügel plötzlich stirbt: Tiere von offenem Wasser fernhalten, tote Tiere nur mit Handschuhen anfassen, nicht essen, verbrennen oder tief vergraben. Keine Tiere oder Eier tauschen und die Nachbarhöfe warnen.",
     ],
     tipp: "Eine Gans hört und sieht mehr als jeder Hofhund und lässt sich nicht mit einer Wurst bestechen. Dafür weckt sie dich auch, wenn nur der Igel vorbeikommt.",
   },
 
   "schafe": {
     kurz: "Schafe machen aus Gras Fleisch, Wolle und je nach Rasse Milch, auch an steilen Hängen. Sie sind genügsam, brauchen aber Herde, Weide, Heu für den Winter und regelmässige Klauenpflege.",
-    brauchst: ["Weide mit Zaun", "Unterstand", "Heu für den Winter", "Salzleckstein ohne Kupfer", "Klauenmesser oder Rebschere", "Schafschere"],
+    brauchst: ["Weide mit Zaun", "Unterstand", "Heu für den Winter", "Salz", "Klauenmesser oder Rebschere", "Schafschere"],
     abschnitte: [
       {
         titel: "Kennzahlen",
@@ -198,7 +196,7 @@ export default {
         titel: "Weide und Stall",
         punkte: [
           "Nie ein Schaf allein. Mindestens drei, ein einzelnes Schaf leidet und schreit.",
-          "Zaun: vier bis fünf Drähte oder ein Netz, rund 90 cm hoch. Die Wolle isoliert, deshalb muss ein Elektrozaun kräftig Strom führen. Netze täglich kontrollieren, Tiere können sich darin verfangen.",
+          "Zaun: vier bis fünf Drähte oder ein Netz, rund 90 cm hoch. Ein Elektrozaun läuft nur mit selbst erzeugtem Strom (Kapitel «Energie») und muss kräftig sein, weil die Wolle isoliert. Sonst hält ein dichter Holz- oder Flechtzaun, eine Hecke oder jemand, der hütet. Netze täglich kontrollieren, Tiere können sich darin verfangen.",
           "Weide in Stücke teilen und alle ein bis zwei Wochen wechseln. Dann wächst das Gras nach und die Tiere nehmen weniger Würmer auf.",
           "Ein Unterstand mit drei Wänden und trockenem Boden reicht. Rechne mit 1,5 bis 2 m² pro Schaf. Im Sommer brauchen sie Schatten.",
           "Wo Wolf, Luchs oder streunende Hunde sind: nachts in einen Pferch oder Stall nahe beim Haus.",
@@ -225,16 +223,17 @@ export default {
       },
       {
         titel: "Nachwuchs",
-        text: "Die meisten Rassen werden im Herbst brünstig und lammen im Frühling. Ein Bock reicht für 30 und mehr Auen. Kurz vor der Geburt füllt sich das Euter und die Flanken fallen ein, das Schaf sondert sich ab und scharrt. Normal kommen zuerst zwei Vorderfüsse und darauf die Nase, innert etwa einer Stunde nach der Fruchtblase ist das Lamm da. Geht es nicht vorwärts oder liegt das Lamm falsch, hilfst du mit sauberer, eingefetteter Hand und ziehst nur, wenn das Schaf presst. Das Lamm muss in den ersten zwei Stunden die erste Milch (Biestmilch) trinken, sie ist sein Schutz gegen Krankheiten. Nabel in Schnaps oder Jodtinktur tauchen. Böcklein ab vier bis fünf Monaten von den weiblichen Tieren trennen.",
+        text: "Die meisten Rassen werden im Herbst brünstig und lammen im Frühling. Ein Bock reicht für 30 und mehr Auen. Kurz vor der Geburt füllt sich das Euter und die Flanken fallen ein, das Schaf sondert sich ab und scharrt. Normal kommen zuerst zwei Vorderfüsse und darauf die Nase, innert etwa einer Stunde nach der Fruchtblase ist das Lamm da. Geht es nicht vorwärts oder liegt das Lamm falsch, hilfst du mit sauberer, eingefetteter Hand und ziehst nur, wenn das Schaf presst. Das Lamm muss in den ersten zwei Stunden die erste Milch (Biestmilch) trinken, sie ist sein Schutz gegen Krankheiten. Nabel in Schnaps tauchen oder in Jodtinktur, falls du noch welche hast. Böcklein ab vier bis fünf Monaten von den weiblichen Tieren trennen.",
       },
       {
         titel: "Krank erkennen, Fehler vermeiden",
         punkte: [
           "Gesund: frisst und käut wieder, bleibt bei der Herde, Kot in festen Kügelchen, Temperatur im After 38,5 bis 40 Grad.",
           "Krank: steht abseits, frisst nicht, Ohren hängen, knirscht mit den Zähnen, Durchfall, Husten, weiche Schwellung unter dem Kiefer (schwere Verwurmung).",
-          "Lahmt es und kniet beim Fressen, ist es oft Moderhinke: fauliger Geruch zwischen den Klauen. Loses Horn wegschneiden, trocken stellen, von den anderen trennen. Sie steckt die ganze Herde an.",
+          "Lahmt es und kniet beim Fressen, ist es oft Moderhinke: fauliger Geruch zwischen den Klauen. Loses Horn wegschneiden, trocken stellen, von den anderen trennen. Sie steckt die ganze Herde an: Klauenmesser und Hände nach jedem Tier waschen, das abgeschnittene Horn verbrennen, die Weide zwei Wochen leer lassen. Aus einer befallenen Herde gibst du keine Tiere weiter, und die Nachbarn sollen es wissen.",
           "Linke Flanke prall wie eine Trommel heisst Blähung, das ist ein Notfall. Tier vorne hoch stellen, in Bewegung halten, ein Stück Holz quer ins Maul binden, damit es kaut und rülpst, etwas Speiseöl langsam und schluckweise eingeben, damit nichts in die Lunge läuft.",
-          "Fehler: Mineralfutter oder Lecksteine für Rinder und Ziegen geben. Sie enthalten Kupfer, und Kupfer vergiftet Schafe schleichend.",
+          "Fehler: alte Lecksteine oder Mineralfutter für Rinder und Ziegen aufbrauchen. Sie enthalten Kupfer, und Kupfer vergiftet Schafe schleichend. Schafe bekommen nur reines Salz.",
+          "Ein krankes Tier kommt mit einem ruhigen Gefährten in ein trockenes Abteil, bekommt Wasser und das beste Heu, und die erfahrenste Person, die ihr habt, schaut es an. Liegt es fest, frisst es tagelang nicht und leidet, erlöst du es. Ein Tier mit gebrochenem Bein, das sonst gesund und ohne Fieber ist, kannst du sofort schlachten und essen. Ein fiebriges oder krank gestorbenes nicht.",
           "Fehler: zu wenig Heu einlagern, Klauen vergessen, zu lange auf der gleichen Weide, Bock als Lamm verhätscheln. Der zahme Bock greift später an.",
         ],
       },
@@ -258,14 +257,13 @@ export default {
       "Rohe Schafmilch kann krank machen. Abkochen, besonders für Kinder, Schwangere, Alte und Kranke. Milch von einem kranken Tier oder aus einem heissen, harten Euter wegschütten.",
       "Tiere, die krank gestorben sind, nicht essen. Auffällige Lebern, Lungen mit Blasen und Abszesse beim Schlachten wegwerfen und nicht den Hunden geben.",
       "Giftig für Schafe: Eibe (schon eine Handvoll tötet), Rhododendron, Thuja, Kirschlorbeer, Herbstzeitlose, Jakobskreuzkraut. Gartenschnitt gehört nie auf die Weide.",
-      "Im Alltag gilt in der Schweiz: Schafe müssen registriert und mit zwei Ohrmarken gekennzeichnet sein, und jede Schafhaltung wird im Winter auf Moderhinke untersucht. Befallene Herden werden gesperrt, bis sie saniert sind. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
     ],
     tipp: "Mach einen Kessel mit etwas Getreide zu deinem Zeichen. Schafe, die dem Kessel nachlaufen, zügelst du allein. Schafe, die du treiben musst, zügeln dich.",
   },
 
   "ziegen": {
     kurz: "Die Kuh der kleinen Leute: zwei Ziegen geben Milch für eine Familie und fressen Laub, Gestrüpp und Heu. Sie brauchen Gesellschaft, einen trockenen Stall und einen Zaun, der wirklich hält.",
-    brauchst: ["Trockener, zugfreier Stall", "Hoher Zaun", "Heu, Laub und Äste", "Salz- und Mineralleckstein", "Melkeimer", "Klauenmesser"],
+    brauchst: ["Trockener, zugfreier Stall", "Hoher Zaun", "Heu, Laub und Äste", "Salz", "Melkeimer", "Klauenmesser"],
     abschnitte: [
       {
         titel: "Kennzahlen",
@@ -301,7 +299,7 @@ export default {
           "Im Winter gutes Heu, 1,5 bis 2,5 kg am Tag, dazu Äste zum Schälen (Hasel, Weide, Esche, Obstbaum) und getrocknete Laubbündel, die du im Sommer schneidest.",
           "Wer viel Milch will, gibt zum Melken eine bis zwei Handvoll Getreide oder Rüben. Getreide nur in kleinen Mengen, zu viel auf einmal übersäuert den Magen und kann töten.",
           "Wasser muss sauber sein. Aus einem verkoteten Eimer trinken Ziegen lieber gar nicht, und dann fällt die Milch. Im Winter lauwarm anbieten.",
-          "Salz und Mineralleckstein immer frei zugänglich.",
+          "Salz immer frei zugänglich. Einen Mineralleckstein nur, falls du noch einen hast. Laub, Äste und Kräuter von verschiedenen Plätzen liefern vieles davon.",
           "Junge Obstbäume schützen. Ziegen schälen die Rinde rundum ab und der Baum stirbt.",
         ],
       },
@@ -317,14 +315,15 @@ export default {
           "Würmer sind das häufigste Problem: Tier magert ab trotz Futter, Augenlider innen blass statt rosa, Schwellung unter dem Kiefer. Weide wechseln und nicht zu kurz abfressen lassen.",
           "Heisses, hartes Euter oder flockige Milch: Euterentzündung. Mehrmals täglich ganz ausmelken, Milch wegschütten.",
           "Pralle linke Flanke: Blähung, Notfall. Vorgehen wie beim Schaf: vorne hoch stellen, bewegen, Holzstück quer ins Maul, etwas Speiseöl langsam und schluckweise eingeben.",
-          "Beulen an Hals, Schulter oder vor dem Euter können ansteckende Abszesse sein. Nicht im Stall aufstechen, Tier absondern.",
+          "Beulen an Hals, Schulter oder vor dem Euter können ansteckende Abszesse sein. Nicht im Stall aufstechen, Tier absondern und nicht weitergeben.",
+          "Für jede kranke Ziege gilt: absondern, aber in Sichtweite der anderen, trocken und warm stellen, Wasser und Laub anbieten, die erfahrenste Person holen, die ihr habt. Leidet sie ohne Aussicht, erlöst du sie. Fleisch von fiebrigen oder krank gestorbenen Tieren isst niemand.",
         ],
       },
       {
         titel: "Häufige Anfängerfehler",
         punkte: [
           "Zaun unterschätzt. Die Ziege steht am zweiten Tag im Gemüsegarten.",
-          "Eine einzelne Ziege gekauft.",
+          "Nur eine einzelne Ziege geholt.",
           "Ziegen wie Schafe im Regen stehen lassen.",
           "Klauen nicht geschnitten. Alle zwei bis drei Monate nötig, auf weichem Boden wachsen sie schnell.",
           "Böcklein zu spät getrennt, und die Jungziegen sind viel zu früh trächtig.",
@@ -352,14 +351,14 @@ export default {
       "Milch von einer kranken Ziege, aus einem entzündeten Euter oder mit Flocken, Blut oder üblem Geruch nicht trinken und nicht verkäsen.",
       "Schwangere Frauen bleiben von Geburten, Nachgeburten und Fehlgeburten weg. Die Erreger können auch beim Menschen eine Fehlgeburt auslösen.",
       "Eiter aus Abszessen kann auch Menschen anstecken. Handschuhe tragen, Eiter und Lappen verbrennen. Krank gestorbene Tiere nicht essen.",
-      "Enthornen ist ein schwerer Eingriff und im Alltag in der Schweiz nur unter Schmerzausschaltung erlaubt, durch den Tierarzt oder durch Halter mit Kurs und Sachkundenachweis. Ziegen müssen zudem registriert und mit Ohrmarken gekennzeichnet sein. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
+      "Enthornen ist ein schwerer, schmerzhafter Eingriff. Ohne Betäubung lässt du es bleiben: Lass die Hörner dran und gib den Tieren dafür mehr Platz und Ausweichmöglichkeiten.",
     ],
     tipp: "Bau den Zaun und spritz dann einen Eimer Wasser dagegen. Wo Wasser durchkommt, kommt auch eine Ziege durch. Fast kein Witz.",
   },
 
   "rinder": {
     kurz: "Eine Kuh gibt mehr Milch als eine Familie braucht, dazu ein Kalb im Jahr und Mist für den Garten. Sie braucht aber viel Land, viel Heu, viel Wasser und jeden Tag zweimal deine Hände.",
-    brauchst: ["Rund 1 Hektar Gras pro Kuh", "Stall mit trockenem Liegeplatz", "3–4 Tonnen Heu pro Winter", "Viel Wasser", "Salzleckstein", "Melkeimer, Strick und Halfter"],
+    brauchst: ["Rund 1 Hektar Gras pro Kuh", "Stall mit trockenem Liegeplatz", "3–4 Tonnen Heu pro Winter", "Viel Wasser", "Salz", "Melkeimer, Strick und Halfter"],
     abschnitte: [
       {
         titel: "Kennzahlen",
@@ -379,14 +378,14 @@ export default {
       },
       {
         titel: "Lohnt es sich für dich?",
-        text: "Eine Kuh lohnt sich, wenn du genug Land und mehrere Abnehmer für die Milch hast oder käsen kannst. Für eine einzelne Familie sind zwei Ziegen oft die bessere Wahl. Wenn Rind, dann eine robuste Zweinutzungsrasse, die mit Gras und Heu auskommt (Original Braunvieh, Simmentaler, Grauvieh, Hinterwälder), keine Hochleistungskuh. Die braucht Kraftfutter und wird ohne krank. Rinder sind Herdentiere: mindestens zwei, zum Beispiel Kuh und Kalb oder Kuh und Rind. Tu dich mit Nachbarn zusammen, auch wegen des Stiers.",
+        text: "Eine Kuh lohnt sich, wenn du genug Land und mehrere Abnehmer für die Milch hast oder käsen kannst. Für eine einzelne Familie sind zwei Ziegen oft die bessere Wahl. Wenn Rind, dann eine robuste Zweinutzungsrasse, die mit Gras und Heu auskommt (Original Braunvieh, Simmentaler, Grauvieh, Hinterwälder), keine Hochleistungskuh. Die braucht Kraftfutter und wird ohne krank. Rinder sind Herdentiere: mindestens zwei, zum Beispiel Kuh und Kalb oder Kuh und Rind. Tu dich mit Nachbarn zusammen, auch wegen des Stiers. Ein angelerntes Rind oder ein Ochse zieht ausserdem Pflug, Wagen und Holz und ersetzt so den Traktor.",
       },
       {
         titel: "Stall, Weide, Winter",
         punkte: [
           "Liegeplatz trocken und weich mit viel Stroh oder Laub, etwa 4 bis 5 m² pro Kuh, dazu Platz zum Laufen. Eine Kuh liegt den halben Tag.",
           "Kälte bis weit unter null macht Rindern nichts aus. Nässe, Durchzug und Morast schon. Im Sommer brauchen sie Schatten.",
-          "Zaun: ein bis zwei Drähte mit Strom auf Hüfthöhe reichen, wenn die Tiere ihn kennen.",
+          "Zaun: ein bis zwei Drähte mit Strom auf Hüfthöhe reichen, wenn die Tiere ihn kennen und du den Strom selbst erzeugst (Kapitel «Energie»). Sonst brauchst du feste Stangenzäune, Hecken oder jemanden, der hütet.",
           "Weide in Stücke teilen und weiterziehen, wenn das Gras faustkurz ist.",
           "Winter dauert im Mittelland fünf bis sechs Monate, in den Bergen sieben. Pro Kuh brauchst du 3 bis 4 Tonnen gutes Heu unter Dach. Das ist die Ernte von gut einem halben Hektar und die grösste Arbeit des Jahres.",
           "Wasser: Eine Kuh säuft 10 bis 20 l in einem Zug. Im Winter ist Eimertragen harte Arbeit, plane den Stall nah am Brunnen.",
@@ -404,14 +403,15 @@ export default {
           "Krank: käut nicht wieder, steht abseits, Ohren kalt und hängend, trockene Nase, eingesunkene Augen, Milch geht plötzlich zurück.",
           "Euterentzündung: Flocken, Klumpen oder wässrige Milch, ein Viertel ist heiss, hart oder schmerzt. Dieses Viertel alle zwei bis drei Stunden ausmelken, kühlen, Milch wegschütten.",
           "Blähung: linke Flanke hinter den Rippen wölbt sich prall, das Tier atmet schwer. Notfall. Vorne hoch stellen, laufen lassen, Strick oder Holz quer durchs Maul, einen halben Liter Speiseöl langsam und schluckweise eingeben, damit nichts in die Lunge läuft.",
-          "Festliegen kurz nach dem Kalben, kalte Ohren, Kopf zur Seite gelegt: Milchfieber, der Kuh fehlt Kalzium im Blut. Ohne Tierarzt stirbt sie oft. Auf die Brust lagern, warm halten, nur wenig melken.",
-          "Kalb mit Durchfall: weiter Milch geben, dazwischen lauwarmes Wasser mit einer Prise Salz und etwas Zucker.",
+          "Festliegen kurz nach dem Kalben, kalte Ohren, Kopf zur Seite gelegt: Milchfieber, der Kuh fehlt Kalzium im Blut. Retten würde sie Kalzium direkt in die Vene, und das habt ihr kaum. Auf die Brust lagern, warm halten, nur wenig melken und mehrmals am Tag umlagern. Manche stehen wieder auf, viele nicht.",
+          "Kalb mit Durchfall: weiter Milch geben, dazwischen lauwarmes Wasser mit einer Prise Salz und etwas Zucker oder Honig.",
+          "Ein krankes Rind stellst du trocken und ruhig, mit Wasser und gutem Heu, und holst die erfahrenste Person, die ihr habt. Liegt es fest und leidet ohne Aussicht, erlöst ihr es. Ein Tier, das sich nur verletzt hat (Beinbruch) und sonst gesund und ohne Fieber ist, könnt ihr sofort schlachten und essen.",
         ],
       },
       {
         titel: "Häufige Anfängerfehler",
         punkte: [
-          "Heumenge unterschätzt. Im Februar ist der Stock leer und nirgends gibt es Heu zu kaufen.",
+          "Heumenge unterschätzt. Im Februar ist der Stock leer, und kein Nachbar hat Heu übrig.",
           "Eine Hochleistungskuh übernommen und ohne Kraftfutter gehalten.",
           "Nasses, junges Kleegras auf leeren Magen: Blähung.",
           "Unregelmässig gemolken. Das Euter entzündet sich und die Milch versiegt.",
@@ -440,7 +440,6 @@ export default {
       "Runde, kahle, graue Krusten im Fell sind Kälberflechte, ein Hautpilz, der auf Menschen übergeht. Handschuhe, Hände waschen, Kinder fernhalten. Auch Kälberdurchfall steckt Menschen an.",
       "Schwangere Frauen bleiben von Geburten, Nachgeburten und Fehlgeburten weg.",
       "Ein Tier, das festliegt, hohes Fieber hat oder krank gestorben ist, wird nicht gegessen. Knoten und Abszesse in Lunge, Leber oder Lymphknoten beim Schlachten: Fleisch nicht essen.",
-      "Im Alltag müssen Rinder in der Schweiz registriert und mit Ohrmarken gekennzeichnet sein, und jede Geburt und jeder Abgang wird gemeldet. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
     ],
     tipp: "Kühe lieben Gewohnheit. Gleiche Zeit, gleicher Platz, gleiche Reihenfolge, gleiches Lied beim Melken. Du musst nicht schön singen, nur jeden Tag gleich falsch.",
   },
@@ -467,14 +466,14 @@ export default {
       },
       {
         titel: "Lohnt es sich für dich?",
-        text: "Schweine sind keine Grasfresser. Sie brauchen ähnliche Nahrung wie du, also lohnen sie sich, wenn du Überschüsse hast: Molke vom Käsen, kleine Kartoffeln, Rüben, Fallobst, Getreideabfall, Eicheln. Der einfachste Weg ist, im Frühling zwei Ferkel zu kaufen oder zu tauschen und sie im Spätherbst zu schlachten, wenn es kalt genug ist, um Fleisch zu verarbeiten. So musst du keine Sau und keinen Eber über den Winter füttern. Immer mindestens zwei, ein einzelnes Schwein verkümmert und frisst schlechter.",
+        text: "Schweine sind keine Grasfresser. Sie brauchen ähnliche Nahrung wie du, also lohnen sie sich, wenn du Überschüsse hast: Molke vom Käsen, kleine Kartoffeln, Rüben, Fallobst, Getreideabfall, Eicheln. Der einfachste Weg ist, im Frühling zwei Ferkel einzutauschen und sie im Spätherbst zu schlachten, wenn es kalt genug ist, um Fleisch zu verarbeiten. So musst du keine Sau und keinen Eber über den Winter füttern. Immer mindestens zwei, ein einzelnes Schwein verkümmert und frisst schlechter.",
       },
       {
         titel: "Stall und Auslauf",
         punkte: [
           "Eine niedrige, zugfreie Hütte mit trockenem Boden und einem dicken Strohnest genügt. Schweine wärmen sich gegenseitig und graben sich ein.",
           "Schweine sind sauber. Sie koten in eine Ecke weit weg vom Liegeplatz, wenn sie genug Platz haben.",
-          "Zaun: stabil und bodennah. Sie heben Zäune mit dem Rüssel an. Zwei Stromdrähte auf Knöchel- und Kniehöhe halten sie am besten.",
+          "Zaun: stabil und bodennah. Sie heben Zäune mit dem Rüssel an. Zwei Stromdrähte auf Knöchel- und Kniehöhe halten sie am besten, wenn du den Strom selbst erzeugst (Kapitel «Energie»). Sonst Bretter oder Stangen, unten eingegraben oder mit Steinen beschwert.",
           "Sie pflügen den Boden gründlich um. Nutze das: Schweine auf das abgeerntete Feld oder das künftige Beet, dann weiterziehen.",
           "Schweine können nicht schwitzen. Ab etwa 25 Grad brauchen sie Schatten und eine Schlammsuhle. Der Schlamm schützt auch vor Sonnenbrand, helle Schweine verbrennen rasch.",
           "Im Winter mehr Stroh und den Eingang mit einem Sack verhängen. Ferkel brauchen es deutlich wärmer als grosse Tiere.",
@@ -501,9 +500,10 @@ export default {
           "Gesund: kommt gierig zum Trog, Ringelschwanz, glatte Haut, liegt entspannt auf der Seite, Temperatur im After 38,5 bis 39,5 Grad.",
           "Krank: bleibt beim Füttern liegen, Schwanz hängt gerade, verkriecht sich im Stroh, hustet, Durchfall, Haut blau oder rot gefleckt.",
           "Rote, erhabene, eckige Flecken auf der Haut mit hohem Fieber sind Rotlauf.",
+          "Ein krankes Schwein trennst du sofort von den anderen, mit eigenem Trog und Wasser, und versorgst es zuletzt. Wird es nicht besser oder leidet es, erlöst du es. Ein Tier mit Fieber wird nicht gegessen.",
           "Fehler: ein Schwein allein, keine Suhle im Sommer, nasses Lager, zu schwacher Zaun.",
           "Fehler: Trog leer und Wasser vergessen, oder zu fett gemästet. Ab etwa 110 kg setzt ein Schwein fast nur noch Speck an.",
-          "Fehler: Eber ungeschnitten gemästet. Das Fleisch geschlechtsreifer Eber kann beim Braten stark stinken. Weibliche Ferkel kaufen oder Eber vor dem fünften Monat schlachten.",
+          "Fehler: Eber ungeschnitten gemästet. Das Fleisch geschlechtsreifer Eber kann beim Braten stark stinken. Weibliche Ferkel nehmen oder Eber vor dem fünften Monat schlachten.",
         ],
       },
       {
@@ -523,11 +523,10 @@ export default {
     ],
     achtung: [
       "Schweinefleisch immer ganz durchgaren, bis innen nichts mehr rosa ist. So tötest du Trichinen und Bandwurmfinnen, kleine Würmer im Muskel, die du nicht siehst. Bei Wildschwein gilt das doppelt. Pökeln, Räuchern und Trocknen töten sie nicht sicher.",
-      "Küchen- und Speisereste mit Fleisch nie an Schweine füttern. So verbreiten sich Schweinepest und Maul- und Klauenseuche. Im Alltag ist das Verfüttern von Küchen- und Speiseresten an Schweine in der Schweiz seit 2011 ganz verboten, auch gekocht. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
-      "Kontakt zu Wildschweinen verhindern (doppelter Zaun). Sie bringen die Afrikanische Schweinepest. Sterben Schweine plötzlich mit hohem Fieber und blauroten Ohren und Bäuchen: nichts davon essen oder verfüttern, Kadaver tief vergraben oder verbrennen, im Alltag sofort dem Tierarzt melden.",
+      "Küchen- und Speisereste mit Fleisch nie an Schweine füttern. So verbreiten sich Schweinepest und Maul- und Klauenseuche von Hof zu Hof.",
+      "Kontakt zu Wildschweinen verhindern (doppelter Zaun). Sie bringen die Afrikanische Schweinepest. Sterben Schweine plötzlich mit hohem Fieber und blauroten Ohren und Bäuchen: nichts davon essen oder verfüttern, Kadaver tief vergraben oder verbrennen. Stall, Stiefel und Geräte reinigen, keine Tiere, kein Fleisch und kein Futter weitergeben und die Nachbarhöfe warnen, damit die Seuche bei dir endet.",
       "Rotlauf geht über kleine Wunden an den Händen auf den Menschen. Kranke Tiere und ihr Fleisch nur mit Handschuhen anfassen. Ein Tier mit Fieber wird nicht geschlachtet.",
       "Grosse Schweine beissen kräftig. Kinder gehen nicht allein in den Auslauf, und wer stürzt, steht sofort wieder auf.",
-      "Ferkel kastrieren ist im Alltag in der Schweiz nur unter Schmerzausschaltung erlaubt, durch Halter nur in den ersten zwei Lebenswochen und mit Sachkundenachweis. Schweine müssen registriert und gekennzeichnet sein. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
     ],
     tipp: "Ein Schwein treibt man nicht, man lenkt es: ein Brett in der Hand als wandernde Wand und ein Eimer vor der Nase. Wer am Schwanz zieht, lernt nur, wie laut 100 kg schreien können.",
   },
@@ -587,7 +586,7 @@ export default {
           "Ein Kaninchen, das einen halben Tag nichts frisst, ist ein Notfall. Der Darm steht schnell still. Warm halten, Heu und Kräuter anbieten, Wasser einflössen, Bauch sanft massieren.",
           "Durchfall bei Jungtieren kurz nach dem Absetzen ist meist Kokzidiose, ein Darmparasit. Vorbeugen: trockener, sauberer Stall, Futter in die Raufe statt auf den Boden, nicht zu viele Tiere.",
           "Geschwollene, verklebte Augenlider und Knoten an Ohren und Nase: Myxomatose, von Mücken und Flöhen übertragen, fast immer tödlich. Tier erlösen.",
-          "Plötzlich tot ohne Zeichen, manchmal Blut an der Nase: oft die Chinaseuche (RHD), sehr ansteckend.",
+          "Plötzlich tot ohne Zeichen, manchmal Blut an der Nase: oft die Chinaseuche (RHD), sehr ansteckend. Tote Tiere verbrennen oder tief vergraben, Stall ausbrühen, Hände waschen, keine Kaninchen tauschen und die Nachbarn warnen.",
         ],
       },
       {
@@ -627,7 +626,7 @@ export default {
 
   "bienen": {
     kurz: "Bienen liefern Honig, Wachs und bestäuben deine Obstbäume. Ein Volk gibt in guten Jahren 10 bis 20 kg Honig, in schlechten nichts. Ohne Kampf gegen die Varroamilbe überlebt es kaum drei Jahre.",
-    brauchst: ["Bienenkasten mit Rahmen", "Schleier und Handschuhe", "Rauchgerät (Smoker)", "Stockmeissel oder altes Messer", "Zucker für Winterfutter", "Ameisensäure und Oxalsäure gegen Varroa"],
+    brauchst: ["Bienenkasten mit Rahmen", "Schleier und Handschuhe", "Rauchgerät (Smoker)", "Stockmeissel oder altes Messer", "Leere Kästen für Ableger und Schwärme"],
     abschnitte: [
       {
         titel: "Kennzahlen",
@@ -658,21 +657,20 @@ export default {
       {
         titel: "Das Bienenjahr",
         punkte: [
-          "Februar bis März: erster Reinigungsflug an warmen Tagen. Nur von aussen beobachten und Kasten anheben. Ist er leicht, Futterteig oder Honigwaben vom selben Stand geben.",
+          "Februar bis März: erster Reinigungsflug an warmen Tagen. Nur von aussen beobachten und Kasten anheben. Ist er leicht, Honigwaben vom selben Stand geben.",
           "April bis Mai: Volk wächst rasch. Raum geben (Honigraum aufsetzen), wenn die Kirschen blühen und alle Waben besetzt sind.",
           "Mai bis Juni: Schwarmzeit. Alle sieben bis neun Tage auf Schwarmzellen kontrollieren: fingerdicke, nach unten hängende Zapfen am Wabenrand. Dann Ableger bilden, sonst fliegt das halbe Volk mit der alten Königin davon.",
           "Juni bis Juli: Honig ernten. Nur Waben, die mindestens zu zwei Dritteln verdeckelt sind. Spritzt beim ruckartigen Schütteln Nektar heraus, ist der Honig zu nass und gärt später.",
-          "Ende Juli bis August: nach der letzten Ernte sofort gegen Varroa behandeln und auffüttern. Jetzt entstehen die Winterbienen.",
-          "September: zweite Varroa-Behandlung mit Ameisensäure, spätestens Mitte Monat beginnen. Vorrat prüfen, Flugloch verkleinern und Mäusegitter anbringen.",
-          "November bis Dezember: in der brutfreien Zeit Winterbehandlung mit Oxalsäure. Danach in Ruhe lassen.",
+          "Ende Juli bis August: nach der letzten Ernte sofort gegen die Varroa vorgehen (siehe «Krankheiten und Anfängerfehler») und den Wintervorrat sichern. Jetzt entstehen die Winterbienen.",
+          "September: falls du noch Ameisensäure hast, zweite Varroa-Behandlung, spätestens Mitte Monat beginnen. Schwache Völker vereinigen. Vorrat prüfen, Flugloch verkleinern und Mäusegitter anbringen.",
+          "November bis Dezember: in der brutfreien Zeit Winterbehandlung mit Oxalsäure, falls du noch welche hast. Danach in Ruhe lassen.",
         ],
       },
       {
         titel: "Füttern und Überwintern",
         punkte: [
-          "Wenn du Honig nimmst, musst du ersetzen. Ein Volk braucht 15 bis 20 kg Vorrat für den Winter.",
-          "Zuckerwasser zum Auffüttern: 3 Teile Zucker auf 2 Teile Wasser, im August bis Mitte September geben, abends, damit keine Räuberei entsteht. Später im Jahr können sie es nicht mehr verarbeiten.",
-          "Ohne Zucker lässt du ihnen den eigenen Honig und erntest nur den Überschuss im Frühsommer.",
+          "Ein Volk braucht 15 bis 20 kg Vorrat für den Winter. Ohne Zucker, und das ist jetzt der Normalfall, lässt du ihnen den eigenen Honig und erntest nur den Überschuss im Frühsommer.",
+          "Falls du noch Zucker hast: Zuckerwasser zum Auffüttern, 3 Teile Zucker auf 2 Teile Wasser, im August bis Mitte September geben, abends, damit keine Räuberei entsteht. Später im Jahr können sie es nicht mehr verarbeiten.",
           "Dunkler Waldhonig, der in der Wabe hart wie Zement wird, taugt nicht als Winterfutter. Die Bienen bekommen davon Durchfall und können ihn nicht lösen. Solche Waben vor dem Winter entnehmen.",
           "Bienen heizen nicht den Kasten, nur ihre Traube. Im Winter brauchen sie Ruhe, Trockenheit und ein offenes Flugloch für Luft. Erschütterungen kosten Futter. Schnee auf dem Kasten schadet nicht.",
         ],
@@ -685,10 +683,13 @@ export default {
         titel: "Krankheiten und Anfängerfehler",
         punkte: [
           "Gesundes Volk: reger Flug mit Pollenhöschen an den Beinen, geschlossene Brutflächen mit gewölbten, trockenen Deckeln, ruhiges Summen.",
-          "Varroa: stecknadelkopfgrosse rotbraune Milbe auf Bienen und in der Brut. Zeichen für starken Befall sind Bienen mit verkrüppelten Flügeln, die vor dem Kasten krabbeln. Behandeln: im Sommer nach der Ernte und noch einmal im September mit Ameisensäure, im Winter ohne Brut mit Oxalsäure. Dazu im Frühling verdeckelte Drohnenbrut ausschneiden, dort sitzen die meisten Milben.",
+          "Varroa: stecknadelkopfgrosse rotbraune Milbe auf Bienen und in der Brut. Zeichen für starken Befall sind Bienen mit verkrüppelten Flügeln, die vor dem Kasten krabbeln. Die Milbe vermehrt sich nur in verdeckelter Brut, und dort packst du sie.",
+          "Varroa ohne Säure: Im Frühling und Frühsommer verdeckelte Drohnenbrut ausschneiden, dort sitzen die meisten Milben. Nach der Ernte eine Brutpause schaffen: alle verdeckelten Brutwaben entnehmen und einschmelzen, oder die Königin rund drei Wochen in einen kleinen Käfig im Volk sperren. Jedes Jahr Ableger bilden und Schwärme fangen, denn junge Völker tragen weniger Milben. Schwache Völker im Herbst vereinigen. Das bremst die Milbe, besiegt sie aber nicht: Rechne mit Verlusten und zieh mehr Völker nach, als du verlierst.",
+          "Falls du noch Ameisensäure und Oxalsäure hast: im Sommer nach der Ernte und noch einmal im September mit Ameisensäure behandeln, im Winter ohne Brut mit Oxalsäure.",
           "Faulbrut: lückenhafte Brut, eingesunkene, löchrige, dunkle Zelldeckel, fauliger oder saurer Geruch. Streichholz in eine verdächtige Zelle stecken und langsam herausziehen. Zieht die braune Masse einen Faden, ist es die Amerikanische Faulbrut.",
-          "Fehler: Varroa ein Jahr auslassen, zu viel Honig nehmen, zu spät füttern.",
-          "Fehler: bei Trachtlücke Waben oder Zuckerwasser offen stehen lassen. Dann rauben starke Völker die schwachen aus.",
+          "Faulbrut heilt nicht von selbst und wandert von Stand zu Stand. Das befallene Volk am Abend, wenn alle Bienen daheim sind, abtöten und samt Waben verbrennen. Kasten und Werkzeug mit der Flamme abbrennen, bis das Holz braun wird, Hände waschen. Kein Volk, keine Wabe und kein Honig von diesem Stand geht an andere Bienen, und die Imker im Umkreis müssen es von dir erfahren, weil es ihnen sonst niemand sagt. Für Menschen ist der Honig unschädlich.",
+          "Fehler: die Varroa ein Jahr aus den Augen lassen, zu viel Honig nehmen.",
+          "Fehler: bei Trachtlücke Waben oder Futter offen stehen lassen. Dann rauben starke Völker die schwachen aus.",
           "Fehler: bei Gewitterluft, Kälte oder am Abend hastig arbeiten. Ruhig, mit wenig Rauch, um die Mittagszeit an einem warmen Tag.",
         ],
       },
@@ -708,12 +709,11 @@ export default {
       },
     ],
     achtung: [
-      "Bienenstiche können einen allergischen Schock auslösen, auch bei Menschen, die früher nie reagiert haben. Zeichen: Ausschlag am ganzen Körper, Schwellung im Gesicht oder Hals, Atemnot, Schwindel, Kollaps. Sofort Notruf 144, hinlegen, Beine hoch, bei Atemnot sitzend. Wer eine Notfallspritze hat, setzt sie jetzt. Stiche im Mund oder Rachen und sehr viele Stiche auf einmal sind ebenfalls Notfälle.",
+      "Bienenstiche können einen allergischen Schock auslösen, auch bei Menschen, die früher nie reagiert haben. Zeichen: Ausschlag am ganzen Körper, Schwellung im Gesicht oder Hals, Atemnot, Schwindel, Kollaps. Sofort hinlegen, Beine hoch, bei Atemnot sitzend. Wer eine Notfallspritze hat, setzt sie jetzt. Mehr dazu im Kapitel «Medizin». Stiche im Mund oder Rachen und sehr viele Stiche auf einmal sind ebenfalls Notfälle.",
       "Stachel sofort mit dem Fingernagel wegkratzen, nicht quetschen. Danach kühlen.",
       "Kein Honig für Kinder unter einem Jahr. Er kann Keime enthalten, die bei Säuglingen eine lebensgefährliche Lähmung auslösen (Säuglingsbotulismus). Kochen macht ihn nicht sicher.",
-      "Ameisensäure und Oxalsäure verätzen Haut, Augen und Lunge. Nur im Freien, mit Handschuhen und Brille, mit dem Rücken zum Wind, Wasser zum Spülen bereit. Nie behandeln, solange Honigwaben für die Ernte im Volk sind. Menge und Dauer hängen von Mittel, Kastengrösse und Temperatur ab: Halt dich an die Packungsbeilage oder frag den Bieneninspektor. Im Alltag sind nur zugelassene Mittel erlaubt.",
-      "Nie fremden Honig oder fremde Waben an Bienen füttern. Darin können Faulbrutsporen stecken. Befallene Waben und Kästen nicht weitergeben. Im Alltag sind Faulbrut und Sauerbrut in der Schweiz meldepflichtig, beim Verdacht sofort den Bieneninspektor rufen und nichts mehr vom Stand wegbringen.",
-      "Auch Bienenstände musst du im Alltag in der Schweiz beim Kanton anmelden. Siehe Kapitel «Recht», Artikel «Tierschutzgesetze bei Schlachtung», Abschnitt «Tiere halten: Pflichten».",
+      "Ameisensäure und Oxalsäure, falls du noch welche hast, verätzen Haut, Augen und Lunge. Nur im Freien, mit Handschuhen und Brille, mit dem Rücken zum Wind, Wasser zum Spülen bereit. Nie behandeln, solange Honigwaben für die Ernte im Volk sind. Menge und Dauer hängen von Mittel, Kastengrösse und Temperatur ab: Halt dich an die Packungsbeilage. Fehlt sie, frag jemanden, der schon damit gearbeitet hat, und rate nicht.",
+      "Nie fremden Honig oder fremde Waben an Bienen füttern. Darin können Faulbrutsporen stecken. Befallene Waben und Kästen nicht weitergeben. Bei Verdacht nichts mehr vom Stand wegbringen.",
     ],
     tipp: "Die meisten Stiche holst du dir, wenn du es eilig hast. Bienen merken Hektik schneller als jede Schwiegermutter. Atme durch, puste nie in den Kasten und arbeite, als hättest du den ganzen Tag Zeit.",
   },

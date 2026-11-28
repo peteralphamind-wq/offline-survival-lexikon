@@ -54,7 +54,7 @@ export default {
 
   "wurzelgemuese": {
     kurz: "Rüebli, Randen, Pastinaken und Rüben sind das Lagergemüse für den Winter. Sie brauchen tiefen, lockeren Boden ohne frischen Mist und gleichmässige Feuchte beim Keimen.",
-    brauchst: ["Saatgut", "Grabgabel und Rechen", "Schnur für gerade Reihen", "Kiste mit feuchtem Sand fürs Lager"],
+    brauchst: ["Saatgut aus eigener Ernte oder Tausch", "Grabgabel und Rechen", "Schnur für gerade Reihen", "Kiste mit feuchtem Sand fürs Lager"],
     abschnitte: [
       { titel: "Gutes Gelände", punkte: [
         "Sonne, mindestens 5 bis 6 Stunden. Randen und Radiesli kommen auch mit leichtem Halbschatten zurecht.",
@@ -88,7 +88,7 @@ export default {
         "Lange Trockenheit und dann viel Wasser auf einmal lässt Rüebli und Radiesli aufplatzen. Gleichmässig bleiben.",
       ] },
       { titel: "Probleme und Lager", punkte: [
-        "Möhrenfliege: braune Frassgänge im Rüebli. Sicher hilft ein feines Netz über dem Beet von der Saat an. Windige, offene Lagen sind weniger befallen.",
+        "Möhrenfliege: braune Frassgänge im Rüebli. Sicher hilft ein feines Netz oder ein alter Vorhang über dem Beet von der Saat an, falls du so etwas hast. Windige, offene Lagen sind weniger befallen.",
         "Schiessen (die Pflanze blüht, statt eine Wurzel zu bilden): passiert nach Kälte bei zu früher Saat, vor allem bei Randen und Rüben.",
         "Wühlmäuse: fressen Wurzeln von unten. Im Herbst rechtzeitig ernten.",
         "Ins Lager kommen nur gesunde, unverletzte Wurzeln. Angefressene und angehackte isst du zuerst.",
@@ -113,7 +113,7 @@ export default {
 
   "blattgemuese": {
     kurz: "Salat, Spinat, Krautstiel und Kohl liefern schnell Vitamine, manche schon nach 6 Wochen. Sie wurzeln flach: lieber oft und wenig giessen, im Sommer hilft Halbschatten.",
-    brauchst: ["Saatgut oder Setzlinge", "Giesskanne mit Brause", "Netz oder Vlies gegen Raupen und Frost", "Brettchen als Schneckenfalle"],
+    brauchst: ["Eigenes Saatgut oder selbst gezogene Setzlinge", "Giesskanne mit Brause", "Netz oder alter Vorhang gegen Raupen, Reisig gegen Frost", "Brettchen als Schneckenfalle"],
     abschnitte: [
       { titel: "Gutes Gelände", punkte: [
         "Im Frühling und Herbst volle Sonne. Im Hochsommer ist ein Platz ideal, der am Mittag im Schatten eines Baums, einer Bohnenwand oder eines Gebäudes liegt: Salat und Spinat schiessen dort weniger schnell.",
@@ -150,7 +150,7 @@ export default {
       ] },
       { titel: "Häufigste Probleme", punkte: [
         "Schnecken: der Hauptfeind. Bretter auslegen und am Morgen darunter absammeln, Beetrand kahl halten, morgens giessen. Junge Setzlinge sind am meisten gefährdet.",
-        "Kohlweissling: weisser Falter, gelbe Eier in Häufchen auf der Blattunterseite, dann grüne Raupen. Eier zerdrücken, Raupen ablesen oder von Anfang an ein feines Netz darüber.",
+        "Kohlweissling: weisser Falter, gelbe Eier in Häufchen auf der Blattunterseite, dann grüne Raupen. Eier zerdrücken, Raupen ablesen oder von Anfang an ein feines Netz oder einen alten Vorhang darüber.",
         "Erdflöhe: winzige springende Käfer, viele kleine Löcher in jungen Kohl- und Radiesliblättern. Boden feucht halten und oft hacken, sie mögen es trocken.",
         "Schiessen: Die Pflanze treibt in die Höhe und wird bitter. Ursache ist Hitze, Trockenheit und lange Tage. Rechtzeitig ernten.",
         "Mehltau und Fäulnis: zu eng gepflanzt. Abstände einhalten.",
@@ -172,7 +172,7 @@ export default {
 
   "huelsenfruechte": {
     kurz: "Bohnen und Erbsen sind dein Eiweiss aus dem Garten und lassen sich getrocknet jahrelang lagern. Sie holen sich den Stickstoff selber aus der Luft. Bohnen immer gut durchkochen.",
-    brauchst: ["Saatgut", "Stangen von 2,5 m für Stangenbohnen", "Reisig oder Schnüre für Erbsen", "Hacke"],
+    brauchst: ["Saatgut aus eigener Ernte oder Tausch", "Stangen von 2,5 m für Stangenbohnen", "Reisig oder Schnüre für Erbsen", "Hacke"],
     abschnitte: [
       { titel: "Gutes Gelände", punkte: [
         "Bohnen wollen Wärme: volle Sonne, windgeschützt, am liebsten vor einer Südwand oder an einem Südhang. Kalte Mulden und Schattenlagen meiden.",
@@ -224,7 +224,7 @@ export default {
       "Rohe Bohnen sind giftig (Phasin). Schon wenige rohe Kerne oder Hülsen machen Erbrechen und Durchfall, für Kinder kann es gefährlich werden. Grüne Bohnen mindestens 15 Minuten sprudelnd kochen. Dämpfen oder kurz anbraten genügt nicht.",
       "Trockenbohnen über Nacht einweichen, Einweichwasser wegschütten, dann in frischem Wasser weich kochen. Nur warm ziehen lassen, etwa am Ofenrand, genügt nicht: Das Gift wird erst durch richtiges Kochen zerstört.",
       "Feuerbohnen enthalten besonders viel davon. Die Regel gilt dort erst recht.",
-      "Nach rohen Bohnen mit starkem Erbrechen oder Blut im Stuhl: viel trinken und Hilfe holen, bei Kindern sofort.",
+      "Nach rohen Bohnen mit starkem Erbrechen oder Blut im Stuhl: in kleinen Schlucken viel trinken, siehe Kapitel «Medizin». Bei kleinen Kindern ist der Wasserverlust die grösste Gefahr.",
     ],
     tipp: "Drei Kerne mehr pro Stange stecken als nötig: einen für die Schnecke, einen für die Taube, einen für dich. Was übrig bleibt, zupfst du aus.",
   },
@@ -287,7 +287,7 @@ export default {
         "Senfkörner, Koriander und Dillsamen kannst du selber ziehen: blühen lassen, Samenstände braun schneiden.",
         "Minze und Meerrettich überwuchern alles. In einen eingegrabenen Kübel ohne Boden setzen.",
         "Salbei und Thymian verkahlen von unten: jedes Frühjahr um ein Drittel zurückschneiden.",
-        "Pfeffer, Zimt und Salz wachsen hier nicht. Salz gehört in den Vorrat, mehr als du denkst.",
+        "Pfeffer, Zimt und Salz wachsen hier nicht. Salz musst du bergen, aus Salzquellen gewinnen oder eintauschen, und du brauchst mehr, als du denkst.",
       ] },
     ],
     achtung: [
@@ -300,9 +300,9 @@ export default {
 
   "pilze-zuechten": {
     kurz: "Austernseitling, Shiitake und Braunkappe wachsen auf Holz und Stroh, ganz ohne Acker. Sie bringen Geschmack und Eiweiss, aber wenig Kalorien. Ohne Pilzbrut als Start geht es kaum.",
-    brauchst: ["Pilzbrut (Körner- oder Dübelbrut)", "frisches Laubholz oder sauberes Stroh", "Bohrer oder Säge", "grosser Topf oder Fass", "schattiger, feuchter Platz"],
+    brauchst: ["Pilzbrut aus dem Vorrat oder durchwachsenes Material aus einer laufenden Kultur", "frisches Laubholz oder sauberes Stroh", "Bohrer oder Säge", "grosser Topf oder Fass", "schattiger, feuchter Platz"],
     abschnitte: [
-      { titel: "Was realistisch ist", text: "Pilze züchten heisst: Du gibst einem Speisepilz Futter und Vorsprung, bevor fremde Pilze es besiedeln. Dafür brauchst du Brut, also Körner oder Holzdübel, die vom gewünschten Pilz durchwachsen sind. Wer keine im Vorrat hat, kann sie kaum selber herstellen. Hast du aber einmal eine laufende Kultur, kannst du weiss durchwachsenes Stroh oder Holz als Impfmaterial für die nächste nehmen. Rechne mit Pilzen als Zugabe: 100 g frische Pilze haben nur etwa 20 bis 35 Kilokalorien." },
+      { titel: "Was realistisch ist", text: "Pilze züchten heisst: Du gibst einem Speisepilz Futter und Vorsprung, bevor fremde Pilze es besiedeln. Dafür brauchst du Brut, also Körner oder Holzdübel, die vom gewünschten Pilz durchwachsen sind. Wer keine im Vorrat hat, kann sie kaum selber herstellen. Hast du aber einmal eine laufende Kultur, ziehst du sie weiter: eine Handvoll frisch weiss durchwachsenes Stroh unter neues, überbrühtes Stroh mischen, oder eine durchwachsene Stammscheibe fest zwischen zwei frische Stammstücke klemmen. Das gelingt nicht jedes Mal. Lass darum immer mehrere Ansätze laufen und tausch mit anderen, die Pilze ziehen. Rechne mit Pilzen als Zugabe: 100 g frische Pilze haben nur etwa 20 bis 35 Kilokalorien." },
       { titel: "Welcher Pilz auf was", tabelle: { kopf: ["Pilz", "Futter", "Erste Ernte", "Saison"], zeilen: [
         ["Austernseitling", "Buche, Birke, Pappel, Weide; Stroh", "Stamm 6-12 Monate, Stroh 4-8 Wochen", "Herbst bis Winter"],
         ["Shiitake", "Eiche, Buche, Hagebuche", "nach 1-2 Jahren", "Frühling und Herbst"],
@@ -350,7 +350,7 @@ export default {
       "Zuchtpilze nie roh essen. Mindestens 15 Minuten durchgaren. Ungarer Shiitake kann Tage später einen stark juckenden, striemenartigen Hautausschlag auslösen.",
       "Austernseitlinge werfen sehr viele Sporen ab. Im Wohn- oder Schlafraum gezüchtet, können sie Husten, Fieber und eine dauerhafte Allergie der Lunge auslösen. Nur draussen oder im gut gelüfteten Schopf, und jung ernten.",
       "Pilze, die schmierig sind, muffig riechen oder Schimmel zeigen, wegwerfen. Verdorbene Speisepilze machen eine echte Lebensmittelvergiftung.",
-      "Nach einer Pilzmahlzeit mit Erbrechen, Durchfall oder Bauchkrämpfen, besonders wenn es erst nach 6 Stunden oder später beginnt: sofort Hilfe holen und Pilzreste aufbewahren.",
+      "Nach einer Pilzmahlzeit mit Erbrechen, Durchfall oder Bauchkrämpfen, besonders wenn es erst nach 6 Stunden oder später beginnt: Das ist ein Notfall, siehe Kapitel «Medizin». Pilzreste aufbewahren, damit die erfahrenste Person, die ihr habt, sie ansehen kann.",
     ],
     tipp: "Schreib mit dem Messer das Impfjahr und den Pilz in die Rinde. In zwei Jahren weisst du es sonst garantiert nicht mehr, und Raten ist bei Pilzen keine gute Idee.",
   },
@@ -389,19 +389,19 @@ export default {
         "Zweijährig sind Rüebli, Randen, Kohl, Zwiebeln, Lauch, Petersilie, Krautstiel: Sie blühen erst im zweiten Jahr. Die schönsten Wurzeln und Köpfe im Keller überwintern und im Frühling wieder setzen.",
         "Kürbis, Zucchetti, Kohl, Randen, Mais und Rüebli kreuzen sich mit verwandten Sorten in der Nähe, Rüebli auch mit der wilden Möhre auf der Wiese. Pro Art nur eine Sorte blühen lassen.",
         "Kartoffeln vermehrst du über Knollen, nicht über Samen: siehe Artikel «Kartoffeln».",
-        "Steht auf der Packung «F1» oder «Hybrid», lohnt sich die Samengewinnung nicht: Die Nachkommen fallen ganz verschieden aus. Für den Vorrat samenfeste Sorten kaufen.",
+        "Stand auf der alten Packung «F1» oder «Hybrid», fallen die Nachkommen ganz verschieden aus. Hast du nichts anderes, säe sie trotzdem und nimm über die Jahre immer von den besten Pflanzen Samen. Samenfeste Sorten bekommst du durch Tausch.",
       ] },
       { titel: "Was Saatgut verdirbt", punkte: [
         "Feuchte ist der Hauptfeind, dann Wärme. Faustregel: Jedes Grad kühler und jedes bisschen trockener verlängert das Leben der Samen deutlich.",
         "Nicht ganz trockene Samen im dichten Glas schimmeln. Im Zweifel eine Woche länger trocknen und zuerst in Papier lagern.",
-        "Ein Säcklein mit ofengetrocknetem Reis oder ein Stück Holzkohle im Glas zieht Restfeuchte.",
+        "Ein Stück frische Holzkohle im Glas zieht Restfeuchte. Ein Säcklein ofengetrockneter Reis tut es auch, falls du noch welchen hast.",
         "Mäuse finden jede Papiertüte. Darum Glas oder Blech.",
         "Bohnenkäfer: Fallen dir runde Löcher in den Kernen auf, sortier sie aus. Wenn du kannst, stell knochentrockene Bohnen eine Woche in strengen Frost, das tötet die Brut.",
       ] },
     ],
     achtung: [
       "Schmeckt ein selber nachgezogener Kürbis, eine Zucchetti oder Gurke bitter: sofort ausspucken und die ganze Frucht wegwerfen. Durch Einkreuzung von Zierkürbissen können Bitterstoffe (Cucurbitacine) entstehen, die schwere Vergiftungen machen und durch Kochen nicht verschwinden.",
-      "Gekauftes, farbig gebeiztes Saatgut nie essen und nicht an Tiere verfüttern.",
+      "Farbig gebeiztes Saatgut aus alten Packungen nie essen und nicht an Tiere verfüttern.",
       "Iss nie das letzte Saatgut auf. Behalt von jeder Art eine Reserve für ein zweites Jahr zurück, falls eine Saat misslingt.",
     ],
     tipp: "Teil dein Saatgut auf zwei Orte auf, am besten gibst du einem Nachbarn die Hälfte und nimmst seine. Eine Maus, ein Wasserschaden oder ein schlechtes Jahr, und du bist froh darum.",
@@ -428,7 +428,7 @@ export default {
         "Binsen, Kriechender Hahnenfuss, Ackerschachtelhalm: nass oder verdichtet.",
         "Ein einzelnes Pflänzchen sagt nichts. Erst wenn eine Art in Mengen steht, kannst du ihr glauben.",
       ] },
-      { titel: "pH-Wert ohne Messgerät", text: "Der pH-Wert sagt, wie sauer oder kalkig ein Boden ist. Unter 7 ist sauer, über 7 kalkig. Die meisten Gemüse wollen 6 bis 7. Kalkprobe: Gib einen Schluck Essig auf eine Handvoll trockene Erde. Schäumt oder zischt es, ist Kalk drin und der pH liegt über 7. Passiert nichts, ist der Boden neutral bis sauer. Dann helfen die Zeigerpflanzen weiter. Zu saurer Boden: im Herbst kalken oder wenig Holzasche geben. Zu kalkiger Boden lässt sich kaum ändern; viel Kompost puffert, und du baust an, was Kalk mag (Kohl, Randen, Bohnen, Kräuter). Für Kartoffeln nie kalken." },
+      { titel: "pH-Wert ohne Messgerät", text: "Der pH-Wert sagt, wie sauer oder kalkig ein Boden ist. Unter 7 ist sauer, über 7 kalkig. Die meisten Gemüse wollen 6 bis 7. Kalkprobe: Gib einen Schluck Essig auf eine Handvoll trockene Erde. Schäumt oder zischt es, ist Kalk drin und der pH liegt über 7. Passiert nichts, ist der Boden neutral bis sauer. Dann helfen die Zeigerpflanzen weiter. Zu saurer Boden: im Herbst wenig Holzasche geben oder kalken, falls du Kalk hast. Zu kalkiger Boden lässt sich kaum ändern; viel Kompost puffert, und du baust an, was Kalk mag (Kohl, Randen, Bohnen, Kräuter). Für Kartoffeln nie kalken." },
       { titel: "Zurückgeben, was du nimmst", punkte: [
         "Kompost: Grünes (Küchenabfall, Gras, Unkraut ohne Samen) und Braunes (Laub, Stroh, gehäckselte Äste) etwa halb und halb mischen. Feucht wie ein ausgedrückter Schwamm, luftig aufgeschichtet, mindestens 1 Meter breit und hoch. Nach 6 bis 12 Monaten ist er dunkel, krümelig und riecht nach Walderde. 2 bis 5 Liter pro Quadratmeter und Jahr.",
         "Mist: von Rind, Pferd, Schaf, Ziege, Kaninchen, Huhn. Ein halbes Jahr gelagert auf das Beet, oder frisch im Herbst einarbeiten. Hühnermist ist scharf, sparsam verwenden.",
@@ -445,9 +445,9 @@ export default {
       ] } },
       { titel: "Was dazu gehört", punkte: [
         "Pflanzen der gleichen Familie erst nach 3 bis 4 Jahren wieder an die gleiche Stelle. Familien: Kohl mit Radiesli, Rettich und Senf; Kartoffeln mit Tomaten; Rüebli mit Sellerie, Pastinake und Petersilie; Bohnen mit Erbsen.",
-        "Kein Beet bleibt nackt. Was im August leer wird, säst du mit Gründüngung ein: Phacelia, Senf (nicht vor Kohl), Klee, Wicken oder Winterroggen. Vor der Samenreife abhacken und liegen lassen.",
+        "Kein Beet bleibt nackt. Was im August leer wird, säst du mit Gründüngung ein: Phacelia, Senf (nicht vor Kohl), Klee, Wicken oder Winterroggen. Vor der Samenreife abhacken und liegen lassen. Eine Ecke lässt du ausreifen, das ist dein Saatgut fürs nächste Jahr.",
         "Nassen Boden nicht betreten und nicht bearbeiten. Probe: Eine Handvoll zusammendrücken und fallen lassen. Zerfällt sie, kannst du arbeiten. Bleibt sie ein Klumpen: warten.",
-        "Lockern mit der Grabgabel genügt meist. Tiefes Umgraben jedes Jahr bringt die Bodenschichten durcheinander. Nur schweren Lehm im Spätherbst grob umstechen und den Frost arbeiten lassen.",
+        "Lockern mit der Grabgabel genügt meist. Tiefes Umgraben jedes Jahr bringt die Bodenschichten durcheinander. Nur schweren Lehm im Spätherbst grob umstechen und den Frost arbeiten lassen. Für einen Acker, der grösser ist als ein paar Beete, ersetzt ein Rind oder ein Pferd vor dem Pflug den Traktor, sonst zieht ihr ihn zu zweit.",
         "Giessen für den Boden: lieber selten und durchdringend als täglich ein wenig. Nach dem Giessen mit dem Finger prüfen, ob es eine Handbreit tief feucht ist. Hacken nach dem Regen bricht die Kruste und spart den nächsten Guss.",
       ] },
     ],
@@ -501,12 +501,12 @@ export default {
       { titel: "Nährwert und eigene Zucht", text: "Getrocknete Heuschrecken, Grillen und Mehlwürmer bestehen grob zur Hälfte aus Eiweiss, dazu kommt reichlich Fett. Eine Handvoll ersetzt ein Stück Fleisch. Wild gesammelt ist es mühsam: Für eine Mahlzeit bist du eine bis zwei Stunden auf der Wiese. Verlässlicher ist eine Mehlwurmzucht: eine glatte Kiste mit handhoch Kleie oder Haferflocken, ab und zu ein Stück Rüebli oder Apfel für die Feuchte, Zimmerwärme, Luftlöcher. Aus ein paar hundert Würmern werden Käfer, die Eier legen; nach 3 bis 4 Monaten erntest du die nächste Generation. Schimmlige Futterreste sofort entfernen." },
     ],
     achtung: [
-      "Wer auf Krebstiere (Crevetten, Krebse), Weichtiere oder Hausstaubmilben allergisch ist, kann auf Insekten genauso reagieren, bis zum allergischen Schock. Dann nicht essen. Zeichen: Kribbeln im Mund, Schwellung von Lippen und Hals, Ausschlag, Atemnot. Bei Atemnot sofort Notruf 144.",
+      "Wer auf Krebstiere (Crevetten, Krebse), Weichtiere oder Hausstaubmilben allergisch ist, kann auf Insekten genauso reagieren, bis zum allergischen Schock. Dann nicht essen. Zeichen: Kribbeln im Mund, Schwellung von Lippen und Hals, Ausschlag, Atemnot. Atemnot ist ein Notfall, siehe Kapitel «Medizin».",
       "Nie roh essen, auch keine einzelnen. Wilde Insekten können Wurmlarven und Durchfallkeime tragen.",
       "Keine Tiere von gespritzten Flächen und keine, die du tot gefunden hast.",
       "Behaarte Raupen nie anfassen. Die Haare des Eichen- und des Pinien-Prozessionsspinners lösen schwere Hautausschläge und Atemnot aus, auch wenn sie nur durch die Luft fliegen.",
       "Schnecken sind keine Insekten und brauchen eine eigene, gründlichere Behandlung. Nie roh.",
-      "Einige Insekten sind in der Schweiz geschützt, darunter die hügelbauenden Roten Waldameisen (Haufen nie aufgraben) und der Hirschkäfer; die Kantone schützen weitere Arten, und in Naturschutzgebieten ist das Sammeln verboten. Im Alltag gilt das, siehe Kapitel «Recht».",
+      "Lass die hügelbauenden Roten Waldameisen (Haufen nie aufgraben) und den Hirschkäfer in Ruhe. Sie sind selten, und die Ameisen halten den Wald gesund.",
     ],
     tipp: "Der Kopf isst mit. Röste sie richtig knusprig, salz sie gut und denk an Chips statt an Käfer. Nach dem dritten Stück ist es nur noch Znüni.",
   },

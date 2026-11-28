@@ -1,6 +1,6 @@
 // Service Worker: legt beim ersten Besuch alles auf dem Gerät ab.
 // Bei jeder Änderung an der App die Version hochzählen, dann holen sich die Geräte die neue Fassung.
-const VERSION = 'lexikon-v10';
+const VERSION = 'lexikon-v11';
 const DATEIEN = [
   './',
   'index.html',
@@ -27,6 +27,8 @@ const DATEIEN = [
   'js/inhalt/wild.js',
   'js/inhalt/energie.js',
   'js/bilder/energie.js',
+  'js/bilder/fotos.js',
+  'fotos/liste.json',
   'js/inhalt/unterschlupf.js',
   'js/inhalt/medizin.js',
   'js/inhalt/werkzeug.js',
@@ -47,7 +49,12 @@ const DATEIEN = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(DATEIEN)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(async (c) => {
+      await c.addAll(DATEIEN);
+      // Fotos einzeln nachladen: Fehlt eines, läuft die App trotzdem.
+      const fotos = await fetch('fotos/liste.json').then((r) => r.json()).catch(() => []);
+      await Promise.all(fotos.map((f) => c.add(f).catch(() => {})));
+    }).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
