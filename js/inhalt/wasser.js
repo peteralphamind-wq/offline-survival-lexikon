@@ -1,0 +1,243 @@
+// Artikel für das Kapitel «wasser». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
+export default {
+  'auffinden-und-sammeln': {
+    kurz: 'Im Alpenraum gibt es fast überall Wasser. Die Kunst ist, das sauberste zu nehmen und es trotzdem zu behandeln. Rechne mit 2 bis 3 Litern Trinkwasser pro Person und Tag.',
+    abschnitte: [
+      {
+        titel: 'Wo du zuerst suchst',
+        punkte: [
+          'Dorf- und Wanderwegbrunnen: In der Schweiz führen die meisten Trinkwasser, solange kein Schild «Kein Trinkwasser» dran ist. Fliesst er nach einem Stromausfall oder Unwetter noch, behandle das Wasser zur Sicherheit.',
+          'Quellen: Dort, wo das Wasser direkt aus dem Hang oder Fels kommt, ist es am saubersten. Je näher am Austritt, desto besser.',
+          'Bäche: Geh so weit hinauf wie möglich, über Alpweiden, Hütten und Wege. Nimm das Wasser dort, wo es schnell fliesst, nicht aus stillen Becken.',
+          'Regen: Mit Plane, Jacke oder Dach auffangen. Vom Dach die ersten Minuten ablaufen lassen, die spülen Staub und Vogelkot weg.',
+          'Schnee und Eis: Immer schmelzen, nie essen. Eis gibt mehr Wasser als lockerer Schnee.',
+        ],
+      },
+      {
+        titel: 'Wasser im Gelände lesen',
+        punkte: [
+          'Wasser sammelt sich unten: Folge Rinnen, Gräben und Tälern abwärts.',
+          'Sattes Grün zeigt Wasser an: Weiden, Erlen, Schilf, Binsen, Pestwurz mit ihren riesigen Blättern.',
+          'Am Fuss von Felswänden und Schutthalden tritt oft Wasser aus.',
+          'In der Stille hörst du einen Bach oft, bevor du ihn siehst. Bleib stehen und horch.',
+          'In einem trockenen Bachbett an der Aussenseite einer Kurve graben. Wird das Loch nach einer Armlänge nicht feucht, such weiter.',
+        ],
+      },
+      {
+        titel: 'Tau und Schnee nutzen',
+        punkte: [
+          'Tau: Am frühen Morgen ein sauberes Tuch durch nasses Gras ziehen und auswringen. Das gibt in einer halben Stunde gut einen Becher, auf einer Wiese ohne Vieh.',
+          'Schnee schmelzen: Zuerst einen Schluck Wasser in den Topf, dann Schnee nach und nach dazu. Ein trockener Topf voll Schnee brennt an und schmeckt verkohlt.',
+          'Ohne Feuer: Schnee in eine dunkle Flasche oder einen Beutel füllen und in die Sonne legen oder unter der Jacke tragen, aber nicht direkt auf der Haut.',
+        ],
+      },
+      {
+        titel: 'Was du stehen lässt',
+        punkte: [
+          'Wasser unterhalb von Siedlungen, Strassen, Feldern, Fabriken und Deponien.',
+          'Wasser mit Ölfilm, Schaum, chemischem Geruch oder auffälliger Farbe.',
+          'Tümpel mit totem Tier darin oder ohne jedes Leben am Ufer.',
+          'Wasser mit grünen oder blaugrünen Schlieren (Blaualgen). Ihr Gift übersteht das Kochen.',
+        ],
+      },
+    ],
+    achtung: [
+      'Auch glasklares Bergwasser kann krank machen: Oberhalb weiden Kühe, Schafe und Wild. Behandle alles Wasser aus Bächen, Seen und Schnee, am einfachsten durch Kochen.',
+      'Schnee essen kühlt dich von innen aus und macht noch durstiger. Erst schmelzen, wenn möglich anwärmen.',
+      'Trüber Gletscherbach («Gletschermilch») enthält feinen Steinstaub, der den Magen reizt. Ein paar Stunden stehen lassen und das Klare oben abgiessen.',
+      'Wer Durst hat und nur fragliches Wasser findet: Behandeln, so gut es geht, und trinken. Verdursten ist schneller gefährlich als ein Durchfall.',
+    ],
+    tipp: 'Trink dich an jeder guten Wasserstelle satt, bevor du die Flaschen füllst. Der beste Wassertank ist der eigene Bauch, und der drückt nicht auf die Schultern.',
+  },
+
+  'filtern-und-reinigen': {
+    kurz: 'Filtern macht Wasser klar, aber nicht automatisch sicher. Sicher wird es erst durch Kochen, einen guten Filter, Chlor oder Sonnenlicht. Wichtig ist zu wissen, was jede Methode nicht kann.',
+    brauchst: ['Sauberes Tuch', 'Zwei Gefässe', 'Je nach Methode: Wasserfilter, Chlortabletten, PET-Flaschen'],
+    abschnitte: [
+      {
+        titel: 'Immer zuerst: klären',
+        schritte: [
+          'Wasser in einem Gefäss eine halbe Stunde ruhig stehen lassen, bis der Schmutz am Boden liegt.',
+          'Das Klare vorsichtig oben abgiessen, durch ein dicht gewebtes Tuch oder einen Kaffeefilter.',
+          'Erst dieses klare Wasser weiterbehandeln. In trübem Wasser wirken Chlor und Sonnenlicht schlecht, und Filter verstopfen.',
+        ],
+      },
+      {
+        titel: 'Was hilft wogegen',
+        tabelle: {
+          kopf: ['Methode', 'Bakterien, Parasiten', 'Viren', 'Chemie'],
+          zeilen: [
+            ['Kochen', 'ja', 'ja', 'nein'],
+            ['Tragbarer Filter', 'ja', 'meist nein', 'nein'],
+            ['Chlortabletten', 'teils', 'ja', 'nein'],
+            ['Sonne (SODIS)', 'meist', 'meist', 'nein'],
+            ['Tuch, Sand, Kohle', 'nein', 'nein', 'nein'],
+          ],
+        },
+      },
+      {
+        titel: 'Tragbare Wasserfilter',
+        text: 'Hohlfaser- und Keramikfilter halten Bakterien und Parasiten zurück, Viren sind für die meisten zu klein. Im Gebirge reicht das meist, weil Viren fast nur über menschliche Fäkalien ins Wasser kommen. Unterhalb von Siedlungen oder nach einer Überschwemmung zusätzlich kochen oder chloren. Ein Aktivkohle-Teil verbessert Geschmack und Geruch, macht verseuchtes Wasser aber nicht trinkbar. Filter nach Frost nicht mehr vertrauen: Gefrorenes Wasser kann die Fasern unsichtbar sprengen. Im Winter trägst du ihn am Körper.',
+      },
+      {
+        titel: 'Chlor',
+        punkte: [
+          'Tabletten zur Wasserdesinfektion genau nach Packung dosieren. Üblich sind 30 Minuten Wartezeit, bei kaltem Wasser und gegen Giardien (Darmparasiten) bis 2 Stunden.',
+          'Deckel nach ein paar Minuten kurz lösen und die Flasche kippen, damit auch das Gewinde benetzt wird.',
+          'Notlösung Javelwasser: nur reines, ohne Duft und Zusätze. Bei rund 5 % Wirkstoff 2 Tropfen pro Liter klares Wasser, bei rund 2,5 % 4 Tropfen. Mischen, 30 Minuten warten, bei sehr kaltem Wasser eine Stunde. Es soll danach schwach nach Schwimmbad riechen, sonst wiederholen.',
+          'Chlor schafft Kryptosporidien nicht zuverlässig (Parasiten aus Tierkot, häufig unter Viehweiden). Dort lieber kochen oder filtern.',
+        ],
+      },
+      {
+        titel: 'Sonnenlicht (SODIS)',
+        schritte: [
+          'Klares Wasser in saubere, durchsichtige PET- oder Glasflaschen füllen, höchstens 2 Liter pro Flasche. Etiketten ab.',
+          'Flaschen flach in die volle Sonne legen, am besten auf Blech oder einen hellen Stein.',
+          '6 Stunden liegen lassen, wenn die Sonne scheint oder der Himmel höchstens halb bedeckt ist.',
+          'Bei stark bewölktem Himmel 2 volle Tage liegen lassen. Bei Dauerregen funktioniert es nicht.',
+          'Aus der Flasche trinken, nicht umfüllen.',
+        ],
+      },
+      {
+        titel: 'Selbstgebauter Sand-Kohle-Filter',
+        text: 'Eine Flasche ohne Boden, Hals nach unten: unten ein Tuch, dann zerstossene Holzkohle aus dem Feuer, feiner Sand, grober Sand, Kies. Das macht trübes Wasser schön klar und nimmt etwas Geschmack weg. Keime kommen aber durch. Danach also immer noch kochen, chloren oder in die Sonne legen.',
+      },
+    ],
+    achtung: [
+      'Keine dieser Methoden entfernt Chemikalien, Treibstoff, Dünger, Schwermetalle oder Blaualgengift zuverlässig. Riecht oder schillert das Wasser, such anderes.',
+      'Javelwasser ist ätzend und verliert mit den Monaten an Kraft. Nie pur schlucken, nicht in die Augen bringen, nie mit Säure oder anderen Reinigern mischen.',
+      'Sauberes Wasser wird schnell wieder schmutzig: Nie dieselbe Flasche oder Tasse für rohes und behandeltes Wasser brauchen, ohne sie mitzubehandeln.',
+      'Wässriger Durchfall über mehr als zwei Tage, Blut im Stuhl oder hohes Fieber: viel trinken (mit etwas Salz und Zucker) und Hilfe suchen. Siehe Kapitel «Medizin».',
+    ],
+    tipp: 'Wenn du kannst, mach zwei Dinge hintereinander: erst filtern, dann kochen oder chloren. Hosenträger und Gürtel. Dein Darm dankt es dir.',
+  },
+
+  'kochen': {
+    kurz: 'Sprudelnd kochen macht Wasser sicher: Bakterien, Viren und Parasiten überleben das nicht. Es ist die verlässlichste Methode, wenn du Feuer hast.',
+    brauchst: ['Feuer oder Kocher', 'Hitzefester Topf', 'Tuch zum Vorfiltern', 'Sauberes Gefäss mit Deckel'],
+    schritte: [
+      'Trübes Wasser zuerst durch ein Tuch giessen oder stehen lassen, bis sich der Schmutz gesetzt hat.',
+      'Wasser aufkochen, bis grosse Blasen aufsteigen, die auch beim Umrühren nicht aufhören.',
+      'Mindestens 1 Minute sprudelnd kochen lassen. Über 2000 m Höhe: 3 Minuten.',
+      'Zugedeckt abkühlen lassen und nicht mit den Fingern hineinfassen.',
+      'In ein sauberes Gefäss umfüllen und verschliessen.',
+    ],
+    abschnitte: [
+      {
+        titel: 'Wenn Brennstoff knapp ist',
+        punkte: [
+          'Deckel drauf: Das spart viel Holz oder Gas und Zeit.',
+          'Topf vor Wind schützen, mit Steinen oder im Windschatten.',
+          'Schon das Aufkochen bis zum Sprudeln tötet die allermeisten Erreger. Die Minute obendrauf ist die Sicherheitsreserve. Wenn es nur für kurzes Aufwallen reicht, ist das viel besser als nichts.',
+          'Gleich den ganzen Tagesbedarf auf einmal kochen, solange das Feuer brennt.',
+        ],
+      },
+      {
+        titel: 'Ohne Metalltopf',
+        text: 'Wasser lässt sich auch in einer Glasflasche am Rand der Glut erhitzen: offen, langsam, und nie kalt in die Hitze stellen. In einem Holz- oder Rindengefäss geht es mit heissen Steinen: trockene, faustgrosse Steine im Feuer erhitzen und mit zwei Stöcken einen nach dem anderen ins Wasser legen, bis es kocht.',
+      },
+    ],
+    achtung: [
+      'Kochen hilft nicht gegen Chemikalien, Schwermetalle, Treibstoff, Blaualgengift oder Salz. Solches Wasser gar nicht erst verwenden.',
+      'Steine aus dem Bach oder nasse Steine können im Feuer platzen. Nur trockene Steine nehmen und Abstand halten.',
+      'Abgekochtes Wasser bleibt nur sauber, wenn Gefäss, Deckel und Hände sauber sind. Am besten innert ein bis zwei Tagen trinken.',
+    ],
+    tipp: 'Schmeckt das Wasser fad? Giess es ein paarmal zwischen zwei sauberen Gefässen hin und her, dann kommt wieder Luft hinein.',
+  },
+
+  'solar-destillation': {
+    kurz: 'Die Sonne kann Wasser verdampfen und sauber wieder abtropfen lassen. Das klappt, liefert aber wenig: oft nur ein paar Deziliter am Tag. Im Alpenraum findest du fast immer schneller richtiges Wasser.',
+    brauchst: ['Durchsichtige Plastikfolie oder grosser klarer Beutel', 'Becher oder Dose', 'Kleiner Stein', 'Schnur', 'Wenn vorhanden: dünner Schlauch'],
+    abschnitte: [
+      {
+        titel: 'Ehrlich gesagt',
+        text: 'Eine Erdloch-Destille bringt bei guter Sonne und feuchtem Boden vielleicht einen Becher bis einen halben Liter am Tag, auf trockenem Boden fast nichts. Beim Graben schwitzt du leicht mehr aus, als du gewinnst. Sinnvoll ist sie, wenn du Zeit, Sonne und nur schlechtes Wasser hast: Salzwasser, Brackwasser, Schlamm oder Urin kannst du so in trinkbares Wasser verwandeln. Bau wenn möglich mehrere und grab in der Abendkühle.',
+      },
+      {
+        titel: 'Erdloch-Destille bauen',
+        schritte: [
+          'Sonnigen, möglichst feuchten Platz suchen: Senke, Bachbett, Wiesenboden.',
+          'Loch graben, etwa einen Arm tief und einen grossen Schritt breit.',
+          'Becher in die Mitte stellen. Rundherum frisches Grünzeug legen oder schmutziges Wasser in den Boden giessen, aber nicht in den Becher.',
+          'Folie über das Loch spannen und den Rand rundum mit Erde und Steinen luftdicht beschweren.',
+          'Kleinen Stein in die Folienmitte legen, genau über dem Becher. Die Folie soll wie ein Trichter nach unten zeigen und nirgends die Lochwand berühren.',
+          'Einen ganzen Sonnentag in Ruhe lassen. Jedes Öffnen lässt die feuchte Luft entweichen.',
+          'Mit Schlauch vom Becher nach draussen kannst du trinken, ohne zu öffnen.',
+        ],
+      },
+      {
+        titel: 'Einfacher: Beutel um einen Ast',
+        text: 'Stülpe einen klaren Plastikbeutel über einen dicht belaubten, sonnigen Ast eines ungiftigen Laubbaums (Birke, Buche, Ahorn, Weide, Linde) und binde ihn am Ast dicht zu. Eine Ecke soll nach unten hängen, dort sammelt sich das Wasser. Das gibt pro Beutel und Sonnentag etwa einen Schluck bis einen Becher, ganz ohne Graben. Am nächsten Tag einen anderen Ast nehmen.',
+      },
+      {
+        titel: 'Mit Feuer geht es schneller',
+        text: 'Hast du Feuer und einen Topf mit Deckel, destillierst du viel mehr: Schmutz- oder Salzwasser in den Topf, in die Mitte eine Tasse stellen (mit einem Stein beschweren, falls sie schwimmt), Deckel verkehrt herum auflegen, sodass der Griff über der Tasse nach unten zeigt. Leise köcheln lassen. Der Dampf schlägt sich am Deckel nieder und tropft in die Tasse. Kalte Steine oder Schnee auf dem Deckel beschleunigen es.',
+      },
+    ],
+    achtung: [
+      'Destillieren entfernt Salz, Keime und Schwermetalle. Treibstoff, Lösungsmittel und andere Stoffe, die leicht verdunsten, können aber mit ins Trinkwasser wandern. Riecht das Destillat chemisch, nicht trinken.',
+      'Keine giftigen Pflanzen in die Destille oder den Beutel: Eibe, Kirschlorbeer, Thuja, Goldregen, Efeu und alles, was du nicht kennst, bleibt draussen.',
+      'Urin und Salzwasser nie direkt trinken. Beides entzieht dem Körper mehr Wasser, als es bringt.',
+      'Verlass dich nicht auf die Destille als einzige Quelle. Plane sie als Zustupf und such weiter nach Wasser.',
+    ],
+    tipp: 'Die Sonne arbeitet gratis, aber gemächlich. Bau die Destille am Abend, lass sie den ganzen nächsten Tag stehen und kümmere dich in der Zwischenzeit um Besseres.',
+  },
+
+  'lagern-und-transportieren': {
+    kurz: 'Sauberes Wasser bleibt nur in sauberen, dichten Gefässen sauber: kühl, dunkel, verschlossen. Ein Liter wiegt ein Kilo, das bestimmt, wie viel du tragen kannst.',
+    abschnitte: [
+      {
+        titel: 'Wie viel du brauchst',
+        punkte: [
+          'Trinken: 2 bis 3 Liter pro Person und Tag, bei Hitze, Höhe und schwerer Arbeit deutlich mehr.',
+          'Mit Kochen und knapper Hygiene: etwa 4 bis 5 Liter pro Person und Tag.',
+          'Notvorrat zu Hause: Der Bund empfiehlt 9 Liter pro Person, das reicht für drei Tage.',
+          'Dein Urin zeigt, ob es reicht: hellgelb ist gut, dunkel und wenig heisst mehr trinken.',
+        ],
+      },
+      {
+        titel: 'Geeignete Gefässe',
+        punkte: [
+          'Gut: PET-Getränkeflaschen, Trinkwasserkanister, Glasflaschen, Edelstahlflaschen, Einmachgläser.',
+          'Nicht: Kanister, in denen Treibstoff, Öl, Putzmittel oder Spritzmittel waren. Das bringst du nie mehr sauber heraus.',
+          'Milch- und Saftflaschen nur im Notfall. Reste davon lassen Keime schnell wachsen.',
+          'Lieber viele kleine als ein grosses Gefäss: Geht eines kaputt oder wird schmutzig, ist nicht alles verloren.',
+        ],
+      },
+      {
+        titel: 'Abfüllen und lagern',
+        schritte: [
+          'Gefäss und Deckel mit heissem Wasser und etwas Abwaschmittel waschen, gut ausspülen. Wenn möglich mit kochendem Wasser nachspülen (Vorsicht bei PET, das verformt sich).',
+          'Bis knapp unter den Rand füllen und sofort verschliessen.',
+          'Mit Datum und «roh» oder «behandelt» anschreiben.',
+          'Kühl und dunkel lagern, weg von Benzin, Farben und Putzmitteln. Plastik lässt Gerüche durch.',
+          'Zum Ausschenken giessen, nicht mit Tasse oder Hand hineinlangen.',
+        ],
+      },
+      {
+        titel: 'Wie lange es hält',
+        punkte: [
+          'Gekauftes Wasser in der ungeöffneten Flasche: mindestens bis zum aufgedruckten Datum, kühl und dunkel meist lange darüber hinaus.',
+          'Selbst abgefülltes Leitungswasser: etwa alle 6 Monate ersetzen.',
+          'Abgekochtes oder gefiltertes Wasser aus der Natur: innert ein bis zwei Tagen trinken, es hat keinen Schutz gegen neue Keime.',
+          'Riecht es muffig, ist es trüb oder schleimig am Rand: nochmals kochen oder ersetzen und das Gefäss gründlich reinigen.',
+        ],
+      },
+      {
+        titel: 'Unterwegs tragen',
+        punkte: [
+          'Schweres Wasser gehört im Rucksack nah an den Rücken, auf Höhe der Schulterblätter.',
+          'Auf mehrere Flaschen verteilen und eine griffbereit halten. Wer zum Trinken den Rucksack auspacken muss, trinkt zu wenig.',
+          'Für mehr als ein paar Liter über längere Strecken: Kanister an einen Stock binden und zu zweit tragen, oder Schlitten, Velo, Handwagen nehmen.',
+          'Bei Frost: Flasche nur zu etwa vier Fünfteln füllen, mit dem Deckel nach unten tragen (Eis bildet sich oben zuerst) und nachts in den Schlafsack nehmen.',
+        ],
+      },
+    ],
+    achtung: [
+      'Wasser, das im Kanister in der Sonne stand und grünlich wird, hat Algen. Nicht mehr roh trinken, Gefäss reinigen.',
+      'Volle Glasflaschen und ganz volle Kanister platzen beim Gefrieren.',
+      'Rohes und behandeltes Wasser nie im gleichen Gefäss mischen und die Deckel nicht vertauschen.',
+    ],
+    tipp: 'Kleb einen Streifen Klebeband um die Flasche mit rohem Wasser. Das spürst du auch im Dunkeln und mit Handschuhen, und niemand nimmt einen Schluck aus der falschen.',
+  },
+};
