@@ -864,7 +864,7 @@ export default [
   {
     wo: 'kalender/essbare-wildpflanzen-erkennen',
     nach: 'Blätter und Triebe im Frühling',
-    titel: 'Giersch: «drei mal drei». Der Blattstiel teilt sich in drei Stiele mit je drei breiten, eiförmigen, gesägten Blättchen. Die tödlich giftigen Schierlinge und die Hundspetersilie haben fein zerteilte Blätter wie Rüeblikraut.',
+    titel: 'Giersch: «drei mal drei». Der Blattstiel teilt sich in drei Stiele mit je drei eiförmigen, zugespitzten, gesägten Blättchen, jedes breiter als dein Daumen. Die tödlich giftigen Schierlinge und die Hundspetersilie haben fein zerteilte Blätter wie Rüeblikraut.',
     alt: 'Giersch (Aegopodium podagraria), einzelnes junges Blatt mit dreimal drei Blättchen',
     foto: 'fotos/giersch-blatt.jpg',
     autor: 'Krzysztof Ziarnek, Kenraiz',

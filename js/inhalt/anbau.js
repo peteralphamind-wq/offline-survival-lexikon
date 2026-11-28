@@ -621,10 +621,10 @@ export default {
         ["Salat, Spinat, Kräuter", "30 m²", "laufend frisch", "wenig"],
         ["Zusammen", "rund 1300 m²", "", "rund 900 000"],
       ] }, punkte: [
-        "Für eine Familie mit vier Personen sind das 5000 bis 6000 Quadratmeter Acker. Von Hand ist das kaum zu schaffen. Darum lebte man in den Bergen immer zu einem guten Teil von Heu, Milch und Käse: Wiese mähen statt Acker graben. Siehe «Frühling, Sommer, Herbst, Winter», «Heu machen» und «Ziegen».",
+        "Für eine Familie mit vier Personen sind das 5000 bis 6000 Quadratmeter Acker. Von Hand ist das kaum zu schaffen. Darum lebte man in den Bergen immer zu einem guten Teil von Heu, Milch und Käse: Wiese mähen statt Acker graben. Auch das Fett kommt hier oben fast ganz von Milch, Butter und Schlachttier; Haselnüsse sammelst du, Baumnüsse holst du aus dem Tal. Siehe «Frühling, Sommer, Herbst, Winter», «Heu machen» und «Ziegen».",
         "Leg den Acker an den sonnigsten Hang, der früh schneefrei wird. Wann du auf dieser Höhe säst, steht in «Alpenraum: Anbau- und Erntezeiten».",
       ] },
-      { titel: "Familie mit vier Personen", text: "Zwei Erwachsene und zwei Kinder essen etwa so viel wie drei Erwachsene. Gerechnet ist trotzdem für vier: Der Überschuss ist deine Reserve für ein schlechtes Jahr. Das gibt 3600 Quadratmeter, mit Wegen 4000: gut ein halbes Fussballfeld, oder 60 auf 65 lange Schritte. Die Arbeitstage sind Erfahrungswerte für einen geübten Erwachsenen, vom Umstechen bis zum Einlagern. Als Neuling rechne im ersten Jahr mit dem Doppelten. Zusammen sind es 120 bis 160 Tage, und die meisten davon fallen auf April bis Juni und August bis Oktober.", tabelle: { kopf: ["Kultur", "Fläche", "Saatgut", "Arbeit"], zeilen: [
+      { titel: "Familie mit vier Personen", text: "Zwei Erwachsene und zwei Kinder essen etwa so viel wie drei Erwachsene. Gerechnet ist trotzdem für vier: Der Überschuss ist deine Reserve für ein schlechtes Jahr. Ohne Nussbaum, Milch und Schlachtfett muss die Ölsaat viel grösser werden, siehe «Fett: die Lücke im Plan» weiter oben. Das gibt 3600 Quadratmeter, mit Wegen 4000: gut ein halbes Fussballfeld, oder 60 auf 65 lange Schritte. Die Arbeitstage sind Erfahrungswerte für einen geübten Erwachsenen, vom Umstechen bis zum Einlagern. Als Neuling rechne im ersten Jahr mit dem Doppelten. Zusammen sind es 120 bis 160 Tage, und die meisten davon fallen auf April bis Juni und August bis Oktober.", tabelle: { kopf: ["Kultur", "Fläche", "Saatgut", "Arbeit"], zeilen: [
         ["Kartoffeln", "1200 m²", "300 bis 350 Kilo Knollen (45 bis 50 Eimer)", "35 bis 45 Tage"],
         ["Getreide", "1200 m²", "25 Kilo Korn (gut 3 Eimer)", "25 bis 30 Tage"],
         ["Bohnen, Erbsen", "400 m²", "5 bis 6 Kilo Kerne", "12 bis 15 Tage"],
@@ -680,8 +680,8 @@ export default {
       ] },
       { titel: "Zaun und Wildschutz", text: "Ohne Zaun erntest du am Waldrand für Rehe, Hasen und Wildschweine. Der Zaun steht, bevor die Saat aufgeht. Die Masse sind Erfahrungswerte.", punkte: [
         "Rehe springen: Der Zaun muss mindestens 1,5 Meter hoch sein, das ist bis zu deinem Kinn. Wo Hirsche sind, 2 Meter: so hoch, wie du mit gestrecktem Arm reichst.",
-        "Wildschweine springen kaum, sie heben und wühlen. Der Zaun muss unten halten: das Geflecht eine Handspanne tief eingraben oder am Boden nach aussen umlegen und alle zwei Schritte mit einem Astgabel-Haken festnageln. Pfähle armdick, alle drei Schritte, ein Drittel der Länge im Boden.",
-        "Hasen und Kaninchen: unten enges Geflecht bis Kniehöhe, in das keine Faust passt, ebenfalls eingegraben.",
+        "Wildschweine springen kaum, sie heben und wühlen. Der Zaun muss unten halten: das Geflecht zwei Handspannen tief eingraben oder eine Armlänge breit am Boden nach aussen umlegen, beschweren und alle zwei Schritte mit einem Astgabel-Haken festnageln. Pfähle armdick, alle drei Schritte, ein Drittel der Länge im Boden.",
+        "Hasen und Kaninchen: unten enges Geflecht bis Hüfthöhe, durch dessen Maschen höchstens zwei Finger passen, ebenfalls eingegraben.",
         "Material: Knotengitter, Maschendraht, Pfähle und Draht holst du von verlassenen Weiden, Gärten und Baustellen.",
         "Ohne Draht: zwei Reihen Pfähle, eine Armlänge auseinander, dazwischen Äste und Dornengestrüpp (Schwarzdorn, Weissdorn, Brombeere) brusthoch und dicht aufschichten und jedes Jahr nachlegen. Rehe springen ungern über etwas Breites, hinter das sie nicht sehen. Gegen Wildschweine hält so ein Wall nur, wenn unten dicke Stämme liegen.",
         "Was nicht reicht: Haare, Lappen, Geruch und Geklapper wirken ein paar Tage, dann gewöhnen sich die Tiere daran. Ein Hund beim Acker hilft mehr, ebenso ein Acker nahe am Haus.",
