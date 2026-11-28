@@ -190,8 +190,8 @@ export default [
   {
     wo: 'tiere/schweine',
     nach: 'Stall und Auslauf',
-    titel: 'Schweineauslauf im Grundriss: Strohnest in der Hütte, Kotecke weit davon entfernt, Suhle und Schatten für heisse Tage, Wasser immer da.',
-    alt: 'Grundriss eines eingezäunten Auslaufs: oben links die Hütte mit Strohnest, oben rechts die Kotecke, unten links eine Suhle, unten rechts Trog und Wasser',
+    titel: 'Schweineauslauf im Grundriss: Strohnest in der Hütte, Kotecke weit davon entfernt, Suhle und Schatten für heisse Tage, Wasser immer da. Der Zaun ist aus Brettern oder Stangen und unten eingegraben; Stromdrähte gehen nur mit eigenem Strom.',
+    alt: 'Grundriss eines mit Brettern oder Stangen eingezäunten Auslaufs: oben links die Hütte mit Strohnest, oben rechts die Kotecke, unten links eine Suhle, unten rechts Trog und Wasser',
     svg: svg(204,
       re(20, 14, 300, 160, { rx: 6, d: 1, c: M })
       + re(30, 26, 92, 70, { c: A, fo: 0.2 }) + t(76, 50, 'Hütte', { b: 1 }) + t(76, 67, 'Strohnest') + t(76, 84, '1 m² je Tier', { m: 1 })
@@ -201,7 +201,7 @@ export default [
       + t(140, 140, 'und Schatten', { a: 'start' })
       + re(240, 118, 70, 14, { rx: 2 }) + t(275, 110, 'Trog')
       + '<circle cx="298" cy="154" r="9" fill="var(--g3)" fill-opacity="0.5" stroke="var(--g3)" stroke-width="2"/>' + t(283, 159, 'Wasser', { a: 'end' })
-      + t(20, 194, 'Zaun: Stromdrähte auf Knöchel- und Kniehöhe', { a: 'start', m: 1 })),
+      + t(20, 194, 'Zaun: Bretter oder Stangen, unten eingegraben', { a: 'start', m: 1 })),
   },
   {
     wo: 'tiere/kaninchen',
@@ -259,33 +259,36 @@ export default [
   {
     wo: 'tiere/bienen',
     nach: 'Das Bienenjahr',
-    titel: 'Das Bienenjahr als Monatsband: Die drei Varroa-Behandlungen (rot) sind so wichtig wie die Honigernte.',
-    alt: 'Monatsband: Februar und März Reinigungsflug und Gewicht prüfen, April und Mai Honigraum aufsetzen, Mai und Juni Schwarmkontrolle alle sieben bis neun Tage, Juni und Juli Honig ernten, Ende Juli und August Varroa behandeln und auffüttern, September zweite Varroa-Behandlung, November und Dezember Oxalsäure und Ruhe',
-    svg: svg(232,
-      raster(28, 222) + monate(20)
+    titel: 'Das Bienenjahr als Monatsband: Die Arbeit gegen die Varroamilbe (rot) ist so wichtig wie die Honigernte. Sie geht ohne Säure: Drohnenbrut ausschneiden, Ableger bilden, Brutpause. Ameisen- und Oxalsäure kommen nur dazu, falls du noch welche hast.',
+    alt: 'Monatsband: Februar und März Reinigungsflug und Gewicht prüfen, April und Mai Honigraum aufsetzen, April bis Juni Drohnenbrut ausschneiden, Mai und Juni Schwarmkontrolle alle sieben bis neun Tage und Ableger bilden, Juni und Juli Honig ernten, Ende Juli und August Brutpause und Vorrat sichern, September schwache Völker vereinigen, November und Dezember Ruhe. Fusszeile: Ameisen- und Oxalsäure nur, falls noch vorhanden',
+    svg: svg(292,
+      raster(28, 246) + monate(20)
       + re(45, 34, 50, 16, { c: G3, fo: 0.45, rx: 3, sw: 1.5 }) + t(101, 47, 'Reinigungsflug, Gewicht prüfen', { a: 'start' })
       + re(95, 60, 50, 16, { c: G2, fo: 0.45, rx: 3, sw: 1.5 }) + t(151, 73, 'Honigraum aufsetzen', { a: 'start' })
-      + re(120, 86, 50, 16, { c: G4, fo: 0.45, rx: 3, sw: 1.5 }) + t(176, 99, 'Schwarmkontrolle', { a: 'start' }) + t(176, 115, 'alle 7–9 Tage', { a: 'start', m: 1 })
-      + re(145, 126, 50, 16, { c: A, fo: 0.5, rx: 3, sw: 1.5 }) + t(201, 139, 'Honig ernten', { a: 'start' })
-      + re(188, 152, 32, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(182, 165, 'Varroa behandeln, auffüttern', { a: 'end' })
-      + re(220, 178, 25, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(214, 191, '2. Varroa-Behandlung', { a: 'end' })
-      + re(270, 204, 50, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(264, 217, 'Oxalsäure, dann Ruhe', { a: 'end' })),
+      + re(95, 86, 75, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(176, 99, 'Drohnenbrut schneiden', { a: 'start' })
+      + re(120, 112, 50, 16, { c: G4, fo: 0.45, rx: 3, sw: 1.5 }) + t(176, 125, 'Schwarmkontrolle', { a: 'start' }) + t(176, 141, 'alle 7–9 Tage, Ableger', { a: 'start', m: 1 })
+      + re(145, 152, 50, 16, { c: A, fo: 0.5, rx: 3, sw: 1.5 }) + t(201, 165, 'Honig ernten', { a: 'start' })
+      + re(188, 178, 32, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(182, 191, 'Brutpause, Vorrat sichern', { a: 'end' })
+      + re(220, 204, 25, 16, { c: 'var(--danger)', fo: 0.45, rx: 3, sw: 1.5 }) + t(214, 217, 'Schwache Völker vereinigen', { a: 'end' })
+      + re(270, 230, 50, 16, { c: G3, fo: 0.45, rx: 3, sw: 1.5 }) + t(264, 243, 'In Ruhe lassen', { a: 'end' })
+      + t(20, 266, 'Ameisen- und Oxalsäure nur, falls noch vorhanden:', { a: 'start', m: 1, f: 12 })
+      + t(20, 282, 'August, September und im Winter ohne Brut', { a: 'start', m: 1, f: 12 })),
   },
   // ---------- Tierische Produkte ----------
   {
     wo: 'tierprodukte/milch-verarbeiten',
     nach: 'Schritt für Schritt',
-    titel: 'Der Weg der Milch: sauber melken, abseihen, zum Trinken erhitzen, sofort kühlen und kalt lagern.',
-    alt: 'Ablauf in fünf Stationen: 1 melken und die ersten Strahlen ansehen, 2 durch ein sauberes Tuch abseihen, 3 erhitzen auf 72 Grad für 15 bis 30 Sekunden oder 63 Grad für 30 Minuten, 4 in kaltem fliessendem Wasser kühlen, 5 unter 5 Grad lagern, roh zwei bis drei Tage, abgekocht drei bis fünf Tage',
+    titel: 'Der Weg der Milch: sauber melken, abseihen, zum Trinken einmal aufkochen, sofort kühlen und im Brunnen oder Bach kalt stellen.',
+    alt: 'Ablauf in fünf Stationen: 1 melken und die ersten Strahlen ansehen, 2 durch ein sauberes Tuch abseihen, 3 einmal aufkochen, bis die Milch hochsteigt, 4 in kaltem fliessendem Wasser kühlen, 5 im Brunnentrog oder Bach kalt stellen: unter 5 Grad hält sie roh zwei bis drei Tage, abgekocht drei bis fünf Tage',
     svg: svg(246,
       st(60, 10, 1, '<path d="M-15 12L-11 44L11 44L15 12Z"/><path d="M-15 12Q0 -10 15 12" stroke-width="1.5"/>' + fl('M-13.3 26L-11 44L11 44L13.3 26Z'), ['Melken', 'erste Strahlen', 'ansehen'])
       + weiter(60, 10)
       + st(170, 10, 2, '<path d="M-13 26L-13 46L13 46L13 26"/><path d="M-20 20Q0 40 20 20" stroke="var(--accent)"/><path d="M0 2L0 24" stroke-width="4"/><path d="M0 36L0 41" stroke-width="2"/>', ['Abseihen', 'durch sauberes', 'Tuch'])
       + weiter(170, 10)
-      + st(280, 10, 3, topf(imTopf(24)) + dampf + flamme, ['Erhitzen', '72 °C: 15–30 s', '63 °C: 30 min'])
+      + st(280, 10, 3, topf(imTopf(24)) + dampf + flamme, ['Aufkochen', 'einmal, bis sie', 'hochsteigt'])
       + st(100, 130, 4, '<path d="M-26 22L-22 46L22 46L26 22"/>' + fl('M-24.5 31L-22 46L22 46L24.5 31Z', G3, 0.4) + '<path d="M-9 8L-9 38L9 38L9 8Z" fill="var(--surface)"/>' + fl('M-8 18L8 18L8 37L-8 37Z'), ['Sofort kühlen', 'zugedeckt in kaltes,', 'fliessendes Wasser'])
       + pf(136, 158, 196, 158)
-      + st(250, 130, 5, glas(imGlas(20)), ['Lagern unter 5 °C', 'roh 2–3 Tage,', 'abgekocht 3–5 Tage'])),
+      + st(250, 130, 5, glas(imGlas(20)), ['Im Brunnen lagern', 'unter 5 °C: roh 2–3,', 'abgekocht 3–5 Tage'])),
   },
   {
     wo: 'tierprodukte/kaese-und-joghurt',
