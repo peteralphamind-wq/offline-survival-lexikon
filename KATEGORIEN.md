@@ -171,6 +171,7 @@ Ein netzunabhängiges Nachschlagewerk für Selbstversorgung und Überleben. Kein
 - Wasserrad bauen
 - Windrad bauen
 - Generator aus alten Motoren
+- Dynamo selbst wickeln
 - Batterien laden und pflegen
 - Leitungen, Sicherungen und Sicherheit
 - Kraft ohne Strom: Mühle, Säge, Pumpe

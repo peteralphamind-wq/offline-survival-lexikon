@@ -171,7 +171,7 @@ const roh = [
     name: 'Energie', titel: 'Energie selbst erzeugen',
     hinweis: 'Strom gibt es nur noch, wenn du ihn selbst machst. Vieles geht aber auch ganz ohne: mit Wasser, Wind, Feuer und Muskelkraft.',
     themen: [
-      'Strom verstehen: Volt, Ampere, Watt', 'Wasserrad bauen', 'Windrad bauen', 'Generator aus alten Motoren',
+      'Strom verstehen: Volt, Ampere, Watt', 'Wasserrad bauen', 'Windrad bauen', 'Generator aus alten Motoren', 'Dynamo selbst wickeln',
       'Batterien laden und pflegen', 'Leitungen, Sicherungen und Sicherheit', 'Kraft ohne Strom: Mühle, Säge, Pumpe', 'Licht ohne Steckdose',
     ],
   },
