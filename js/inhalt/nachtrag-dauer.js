@@ -31,7 +31,7 @@ export default {
         titel: 'Schärfen',
         punkte: [
           'Axt festhalten: Kopf auf den Hackstock legen, Schneide steht über die Kante vor, mit dem Knie oder einem Keil sichern.',
-          'Scharten und grobe Arbeit mit der Feile: schräg von der Wange zur Schneide hin schieben, nur im Schub, ohne Druck zurück. Die freie Hand liegt auf dem Axtkopf, nie vor der Schneide.',
+          'Scharten und grobe Arbeit mit der Feile: in langen Schüben schräg über die schräge Fläche der Schneide führen, nur im Schub drücken, zurück ohne Druck. Beide Hände bleiben hinter der Schneide, die Feile hat einen Griff (ein aufgestecktes Holzstück genügt).',
           'Die Schneide ist leicht bauchig, nicht hohl geschliffen: So bricht sie nicht aus. Für die Fällaxt und das Beil schlanker (etwa so spitz wie ein Tortenstück, wenn du die Torte in zwölf Stücke schneidest), für die Spaltaxt stumpfer.',
           'Fein machen mit dem nassen Stein: in kleinen Kreisen der Schneide entlang, erst die eine Seite, dann die andere, bis der Grat weg ist. Finger hinter der Steinkante.',
           'Probe: Halt die Schneide ins Licht und schau von vorn darauf. Was glänzt, ist stumpf. Eine scharfe Axt schneidet Späne, eine stumpfe prallt ab und springt dir ans Bein.',
@@ -56,7 +56,7 @@ export default {
           'Baum lesen: Wohin neigt er sich, wo hängt die schwere Seite der Krone, woher kommt der Wind? Hängen dürre Äste oben? Fäll als Anfänger nur gerade, gesunde Bäume bis Oberschenkeldicke, und in die Richtung, in die sie ohnehin fallen wollen.',
           'Fallrichtung festlegen und prüfen, dass dort kein anderer Baum steht, in dem er hängen bleibt. Niemand hält sich im Umkreis von zwei Baumlängen auf.',
           'Stammfuss freiräumen. Dann zwei Fluchtwege schräg nach hinten freimachen, links und rechts, jeweils ein paar Schritte weit. Nie gerade nach hinten: Der Stamm kann über den Stock zurückschnellen.',
-          'Fallkerb: auf der Seite, auf die der Baum fallen soll, kniehoch einen Keil aus dem Stamm schlagen oder sägen. Unten ein waagrechter Schnitt, darüber ein schräger. Der Kerb reicht ein Fünftel bis ein Drittel tief in den Stamm und zeigt genau in die Fallrichtung.',
+          'Fallkerb: auf der Seite, auf die der Baum fallen soll, so tief, wie du bequem arbeiten kannst (etwa kniehoch), einen Keil aus dem Stamm schlagen oder sägen. Unten ein waagrechter Schnitt, darüber ein schräger. Der Kerb reicht ein Fünftel bis ein Drittel tief in den Stamm und zeigt genau in die Fallrichtung.',
           'Fällschnitt: von der Gegenseite waagrecht sägen, zwei bis drei Fingerbreit höher als der Boden des Fallkerbs.',
           'Aufhören, bevor du den Kerb erreichst: Es bleibt ein Steg stehen, etwa ein Zehntel des Stammes breit, bei schenkeldicken Bäumen zwei Fingerbreit. Diese Bruchleiste ist das Scharnier, das den Baum führt. Sägst du sie durch, fällt er, wohin er will.',
           'Sobald der Schnitt eine Handbreit tief ist, einen Keil hinter die Säge stecken, damit das Blatt nicht einklemmt. Fällt der Baum nicht von selbst, treibst du den Keil nach.',
@@ -96,7 +96,7 @@ export default {
       'Axtwunden gehen tief und bluten stark, meist an Schienbein, Fuss oder der Haltehand. Sofort fest draufdrücken: «Wunden und Blutungen».',
     ],
     tipp: 'Der Wagner sagt: Zehn Minuten für die Schneide sparen eine Stunde am Holz. Und er zählt nach dem Spalten seine Finger nicht, weil er sie nie auf den Hackstock legt.',
-    stichworte: ['Holz hacken', 'Holz spalten', 'Baum fällen', 'holzen', 'Brennholz machen', 'Axtstiel', 'Stiel locker', 'sägen', 'Säge stumpf', 'Balken', 'Bretter machen', 'entasten'],
+    stichworte: ['Holz hacken', 'Holz spalten', 'Baum fällen', 'holzen', 'Brennholz machen', 'Stiel locker', 'sägen', 'Säge stumpf', 'Balken', 'Bretter machen'],
   },
 
   'werkzeug/schnur-seil-und-koerbe': {
@@ -156,7 +156,7 @@ export default {
         titel: 'Achterknoten: Seilende sichern',
         schritte: [
           'Leg das Ende über den festen Teil. So entsteht ein Auge.',
-          'Führ das Ende einmal ganz hinter dem festen Teil herum.',
+          'Führ das Ende hinter dem festen Teil durch, zurück auf die Seite, von der es gekommen ist.',
           'Steck es von vorne durch das Auge und zieh an. Der Knoten sieht aus wie eine Acht. Er verdickt das Seilende, damit es nicht durch eine Öse oder einen anderen Knoten rutscht, und geht leicht wieder auf.',
         ],
       },
@@ -183,7 +183,7 @@ export default {
       'Naturfaser fault. Schnur und Seil trocken und luftig aufhängen, nie nass auf dem Boden liegen lassen.',
     ],
     tipp: 'Schnur drehen ist Abendarbeit am Feuer: Es geht im Halbdunkel, beim Reden, und Kinder können es nach zehn Minuten. Zwei Abende zu viert geben die Leinen für ein ganzes Lager.',
-    stichworte: ['Schnur machen', 'Seil drehen', 'Faden', 'Kordel', 'Strick', 'Brennnessel', 'Bast', 'Korb flechten', 'Weiden', 'Knoten', 'Achterknoten', 'Kreuzknoten', 'halber Schlag'],
+    stichworte: ['Schnur machen', 'Seil drehen', 'Faden', 'Strick', 'Brennnessel', 'Bast', 'Korb flechten', 'Achterknoten', 'Kreuzknoten', 'halber Schlag'],
   },
 
   'werkzeug/kleidung-fuer-kaelte-und-naesse': {
@@ -273,7 +273,7 @@ export default {
       'Schuhe und Wickel nie so fest binden, dass die Zehen kribbeln oder taub werden. Abgeschnürte Füsse erfrieren zuerst.',
     ],
     tipp: 'Die alte Bergregel: Zieh dich an, bevor du frierst, und zieh dich aus, bevor du schwitzt. Wer das zwei Wochen lang jedes Mal wirklich macht, hat für den Rest des Lebens wärmer.',
-    stichworte: ['frieren', 'kalt', 'Kälte', 'Winterkleider', 'anziehen', 'nass', 'Regen', 'warm bleiben', 'kalte Füsse', 'Handschuhe', 'Mütze', 'Poncho', 'Fusslappen', 'Kleider trocknen'],
+    stichworte: ['frieren', 'kalt', 'Winterkleider', 'anziehen', 'nass', 'warm bleiben', 'kalte Füsse', 'Handschuhe', 'Fusslappen', 'Kleider trocknen'],
   },
 
   'werkzeug/tragen-schlitten-und-karren': {
@@ -285,8 +285,8 @@ export default {
           'Die Last gehört hoch und eng an den Rücken. Schweres liegt oben zwischen den Schulterblättern, Leichtes unten. Alles, was baumelt, kostet Kraft.',
           'Für weite Wege höchstens ein Viertel deines Körpergewichts, wer es gewohnt ist, bis ein Drittel. Lieber zweimal gehen als einmal den Rücken verheben.',
           'Aufheben: in die Knie, Rücken gerade, Last nah an den Körper, mit den Beinen aufstehen. Schwere Kraxen von einem Stein, einer Bank oder mit Hilfe aufnehmen.',
-          'Kraxe: zwei daumendicke Stangen von der Hüfte bis über den Kopf, drei Querhölzer mit Kreuzbund angebunden (siehe «Seile und Bindungen»). Unten trägt ein Brett oder zwei nach hinten abstehende Astgabeln die Last. Tragriemen handbreit und gepolstert, sonst schneiden sie ein. Am Rücken ein Polster aus Filz, Fell oder einem Sack mit Heu.',
-          'Tragjoch für zwei Eimer: eine armdicke Stange, anderthalb Armlängen lang, in der Mitte für den Nacken flach und rund ausgeschnitzt und gepolstert, an beiden Enden eine Kerbe. Daran hängen die Eimer an Schnüren, so lang, dass du die Henkel mit hängenden Armen führen kannst. Die Schultern tragen, die Hände halten nur ruhig.',
+          'Kraxe: zwei Stangen, zwei Finger dick, von der Hüfte bis über den Kopf, drei Querhölzer mit Kreuzbund angebunden (siehe «Seile und Bindungen»). Unten trägt ein Brett oder zwei nach hinten abstehende Astgabeln die Last. Tragriemen handbreit und gepolstert, sonst schneiden sie ein. Am Rücken ein Polster aus Filz, Fell oder einem Sack mit Heu.',
+          'Tragjoch für zwei Eimer: eine handgelenkdicke Stange aus zähem Holz, anderthalb Armlängen lang, in der Mitte für den Nacken flach und rund ausgeschnitzt und gepolstert, an beiden Enden eine Kerbe. Daran hängen die Eimer an Schnüren, so lang, dass du die Henkel mit hängenden Armen führen kannst. Die Schultern tragen, die Hände halten nur ruhig.',
           'Wasser schwappt weniger, wenn zwei halbvolle Eimer statt eines vollen hängen und in jedem ein Brettchen oder ein grosses Blatt schwimmt.',
           'Tragtuch: Last in die Mitte eines Leintuchs oder einer Blache, zwei gegenüberliegende Ecken über der Last verknoten, die beiden anderen über Schulter und Brust. Für Heu, Laub, Wäsche, Reisig.',
           'Zu zweit an einer Stange: Die Last hängt in der Mitte, kurz angebunden, damit sie nicht pendelt. Die Stange liegt auf derselben Schulter beider Träger, mit einem Polster.',
@@ -356,6 +356,6 @@ export default {
       'Schwere Last und schlechter Weg: Knöchel und Knie sind jetzt nicht mehr zu ersetzen. Mit Stock gehen, Tritte prüfen, nicht springen.',
     ],
     tipp: 'Bevor du etwas Schweres trägst, frag dich: Kann ich es ziehen? Bevor du es ziehst: Kann ich es rollen? Und bevor du es rollst: Muss es überhaupt dorthin, oder kann die Arbeit zum Holz kommen statt das Holz zur Arbeit?',
-    stichworte: ['Transport', 'schleppen', 'schwer tragen', 'Rucksack bauen', 'Wasser tragen', 'Trage', 'Bahre', 'Verletzten tragen', 'Wagen', 'Rad bauen', 'Handwagen', 'Kraxe', 'Tragjoch'],
+    stichworte: ['Transport', 'schleppen', 'schwer tragen', 'Rucksack bauen', 'Trage', 'Bahre', 'Verletzten tragen', 'Wagen', 'Rad bauen', 'Handwagen'],
   },
 };

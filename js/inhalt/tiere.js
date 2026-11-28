@@ -692,7 +692,7 @@ export default {
           "Das Flugloch soll nicht auf einen Weg oder zum Nachbarn zeigen. Eine Hecke oder Wand zwei Meter davor zwingt die Bienen, hoch wegzufliegen.",
           "Wasser in der Nähe: eine flache Schale mit Moos oder Steinen, damit sie nicht ertrinken.",
           "Beginne mit zwei oder drei Völkern. Dann kannst du vergleichen und einem schwachen oder weisellosen Volk (ohne Königin) mit einer Brutwabe aus dem anderen helfen.",
-          "Woher die Bienen kommen: Gibt es in der Gegend noch jemanden, der Bienen hält, tausch einen Ableger oder Schwarm ein und schau ihm eine Saison lang zu. Sonst such verlassene Bienenstände ab, in denen noch ein Volk fliegt, und fang im Mai und Juni Schwärme (siehe «Vermehren»). Ein leerer Kasten mit alten Waben an einem sonnigen Waldrand lockt Schwärme an.",
+          "Woher die Bienen kommen: Gibt es in der Gegend noch jemanden, der Bienen hält, tausch einen Ableger oder Schwarm ein und schau ihm eine Saison lang zu. Sonst such verlassene Bienenstände ab, in denen noch ein Volk fliegt, und fang im Mai und Juni Schwärme (siehe unten beim Vermehren). Ein leerer Kasten mit alten Waben an einem sonnigen Waldrand lockt Schwärme an.",
         ],
       },
       {
@@ -934,7 +934,7 @@ export default {
           "Tier anbinden und Futter geben.",
           "Euter und Zitzen mit der trockenen Hand oder einem Tuch abwischen. Ist das Euter verdreckt, mit lauwarmem Wasser waschen und trocken reiben. Von nassen Zitzen läuft Dreckwasser in die Milch.",
           "Anrüsten: Knete das Euter mit beiden Händen und stoss sanft von unten dagegen, wie es das Junge mit dem Kopf tut, bis du langsam auf 60 gezählt hast. Die Zitzen werden prall.",
-          "Melk die ersten zwei, drei Strahlen jeder Zitze in den Becher und schau sie an. Glatt und weiss ist gut. Flocken, Klümpchen oder Blut: siehe «Euterentzündung erkennen». Den Becher schüttest du draussen weg.",
+          "Melk die ersten zwei, drei Strahlen jeder Zitze in den Becher und schau sie an. Glatt und weiss ist gut. Flocken, Klümpchen oder Blut: siehe unten bei der Euterentzündung. Den Becher schüttest du draussen weg.",
           "Griff, erstens: Leg die Zitze in die offene Hand. Schliess Daumen und Zeigefinger ganz oben am Euter zu einem Ring. Jetzt ist die Milch in der Zitze eingeschlossen und kann nicht zurück.",
           "Zweitens: Schliess Mittelfinger, Ringfinger und kleinen Finger nacheinander von oben nach unten. Die Milch spritzt unten heraus. Der Ring oben bleibt zu, die Hand bleibt, wo sie ist. Nicht nach unten ziehen.",
           "Drittens: Öffne die ganze Hand, auch den Ring. Die Zitze füllt sich neu. Dann wieder von vorn.",

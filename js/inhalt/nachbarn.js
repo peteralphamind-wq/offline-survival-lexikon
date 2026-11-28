@@ -305,7 +305,7 @@ export default {
       'In die Liste kommt, was jemand kann, nicht, was er im Keller hat. Über das eigene Lager redet jeder selbst.',
     ],
     tipp: 'Frag nie «Wer kennt sich mit Erster Hilfe aus?», da meldet sich keiner. Frag «Wer hat einmal einen Nothelferkurs gemacht?». Plötzlich sind es acht, und drei davon wissen sogar noch etwas.',
-    stichworte: ['Schule', 'Dorfschule', 'Unterricht', 'Kinder lernen', 'lesen lernen', 'Lehrling', 'Handwerk lernen', 'wer kann was', 'Hebamme', 'alte Leute fragen', 'Dorfheft'],
+    stichworte: ['Schule', 'Dorfschule', 'Unterricht', 'Kinder lernen', 'Lehrling', 'Handwerk lernen', 'wer kann was', 'Hebamme', 'alte Leute fragen', 'Dorfheft'],
   },
 
   'netzwerk-ohne-digitale-spuren': {

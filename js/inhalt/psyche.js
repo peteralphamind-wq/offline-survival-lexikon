@@ -183,7 +183,7 @@ export default {
       'Schliesst niemanden aus, weil er wenig beitragen kann. Wer krank oder alt ist, wird mitgetragen und hütet dafür das Feuer, die Kinder oder das Wissen. Jede Gruppe ist nur so sicher, wie sie mit ihren Schwächsten umgeht.',
     ],
     tipp: 'Die wichtigste Rolle steht in keiner Tabelle: jemand, der merkt, wenn die Stimmung kippt, und dann Tee kocht. Wenn ihr so jemanden habt, behandelt ihn gut.',
-    stichworte: ['Gruppe', 'Familie', 'zusammenleben', 'Aufgaben verteilen', 'wer entscheidet', 'Nachtwache', 'Diebstahl', 'Dieb', 'Überfall', 'Fremde drohen', 'ansteckend', 'Kranke absondern', 'Sicherheit'],
+    stichworte: ['Gruppe', 'Aufgaben verteilen', 'wer entscheidet', 'Nachtwache', 'Diebstahl', 'Dieb', 'Überfall', 'bedroht', 'ansteckend', 'Sicherheit'],
   },
 
   'konflikte-loesen': {
@@ -249,7 +249,7 @@ export default {
       'Wirkt jemand im Streit völlig ausser sich, verwirrt oder redet er wirr, steckt vielleicht eine seelische Krise dahinter. Ruhig bleiben, Gefährliches wegräumen und jemanden dazuholen, dem die Person traut. Mehr in «Schock erkennen und behandeln».',
     ],
     tipp: 'Faustregel: Nach zehn Uhr abends wird kein Problem mehr gelöst, nur noch vergrössert. «Darüber reden wir morgen nach dem Frühstück» ist kein Ausweichen, sondern Taktik.',
-    stichworte: ['Streit', 'streiten', 'Krach', 'Zoff', 'wütend', 'Wut', 'Schlägerei', 'schlichten', 'Gewalt', 'gestohlen', 'vermitteln'],
+    stichworte: ['Streit', 'streiten', 'Krach', 'Zoff', 'wütend', 'Wut', 'Schlägerei', 'schlichten', 'Gewalt', 'vermitteln'],
   },
 
   'wissen-weitergeben': {
@@ -319,7 +319,7 @@ export default {
       'Überfordere niemanden, der gerade Schlimmes erlebt hat. Wer starr, verwirrt oder völlig erschöpft wirkt, braucht zuerst Ruhe und jemanden bei sich, siehe «Trauma nach Unfällen». Gelernt wird später.',
     ],
     tipp: 'Die Hände auf den Rücken nehmen ist das Schwierigste am Lehren. Wer dem anderen das Seil aus der Hand nimmt, hat nachher ein schönes Seil und einen Schüler, der immer noch keinen Knoten kann.',
-    stichworte: ['lehren', 'beibringen', 'lernen', 'Schule', 'Unterricht', 'Kinder lesen lernen', 'schreiben', 'rechnen', 'Lehrling', 'aufschreiben', 'Lesebuch'],
+    stichworte: ['lehren', 'beibringen', 'lernen', 'Schule', 'Unterricht', 'lesen lernen', 'schreiben', 'rechnen', 'Lehrling', 'aufschreiben'],
   },
 
   'rituale-und-hoffnung': {
@@ -378,6 +378,6 @@ export default {
       'Rituale sind ein Angebot, kein Zwang. Wer nicht mitsingen mag, darf zuhören.',
     ],
     tipp: 'Die Abendrunde mit den drei guten Dingen wirkt am ersten Tag gekünstelt und ab dem vierten fehlt sie allen, wenn sie ausfällt. Am besten macht man sie, solange die Suppe noch warm ist.',
-    stichworte: ['Hoffnung', 'Mut', 'Sinn', 'Trauer', 'gestorben', 'Kalender', 'Datum', 'welcher Tag ist heute', 'Sonnenwende', 'Feste', 'beten', 'verzweifelt'],
+    stichworte: ['Hoffnung', 'Mut', 'Sinn', 'Trauer', 'Kalender', 'Datum', 'welcher Tag', 'Sonnenwende', 'Feste', 'verzweifelt'],
   },
 };

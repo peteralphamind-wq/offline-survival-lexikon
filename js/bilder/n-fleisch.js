@@ -131,7 +131,7 @@ export default [
     titel: 'Entscheidungsweg bei einem leidenden Tier: Kannst du nicht heilen, erlöst du es am gleichen Tag. Ob das Fleisch essbar ist, hängt davon ab, ob das Tier vorher gesund war.',
     alt: 'Ablauf mit Pfeilen: Tier leidet. Frage: heilen oder lindern möglich? Ja: pflegen und täglich neu entscheiden. Nein: heute erlösen, betäuben und sofort entbluten. Frage: war es bis zum Unfall gesund? Ja: sofort ausweiden, Organe prüfen, essen. Nein: nicht essen, tief vergraben',
     svg: svg(286,
-      kasten(60, 6, 220, 40, ['Tier leidet', 'Bein gebrochen, liegt fest, frisst nicht'], { b: 1 })
+      kasten(30, 6, 280, 40, ['Tier leidet', 'Bein gebrochen, liegt fest, frisst nicht'], { b: 1 })
       + pf(170, 46, 170, 60) + kasten(80, 62, 180, 30, ['Heilen oder lindern möglich?'])
       + pf(80, 77, 52, 100) + t(58, 80, 'ja', { m: 1 }) + kasten(6, 104, 110, 40, ['pflegen, täglich', 'neu entscheiden'])
       + pf(220, 92, 220, 106) + t(236, 103, 'nein', { m: 1, a: 'start' })
@@ -146,17 +146,18 @@ export default [
     titel: 'Huhn betäuben: an den Beinen halten, der Kopf liegt auf dem Hackstock, ein kräftiger Schlag mit dem Rundholz auf den Hinterkopf. Sofort danach der Schnitt direkt unter dem Kiefer. Schema.',
     alt: 'Huhn hängt an den Beinen gehalten kopfüber, der Kopf liegt auf einem Hackstock. Ein Rundholz zeigt mit Pfeil auf den Hinterkopf, dort ein Kreuz. Eine rote gepunktete Linie am Hals direkt beim Kopf zeigt den Schnitt',
     svg: svg(232,
-      re(60, 176, 150, 50, { fo: 0.08 }) + t(135, 208, 'Hackstock', { m: 1 })
+      re(50, 180, 150, 46, { fo: 0.08 }) + t(125, 210, 'Hackstock', { m: 1 })
       + '<circle cx="236" cy="22" r="13" fill="var(--surface)" stroke-width="2"/>' + t(256, 27, 'Hand hält', { a: 'start' }) + t(256, 43, 'beide Beine', { a: 'start' })
       + li('M232 34L212 70M240 34L224 74', { sw: 2.5, c: G1 })
+      + li('M240 84L264 76M242 94L268 94M238 104L262 112', { sw: 2 })
       + li('M226 66C250 86 244 124 216 140C196 150 172 144 164 128C156 108 176 72 226 66Z', { f: 'currentColor', fo: 0.07 })
-      + li('M232 84C220 96 204 120 196 138', { sw: 1.5, c: M }) + li('M166 128C150 142 136 152 122 160', { sw: 9, c: 'var(--surface)' })
-      + li('M172 120C156 136 140 148 124 156M164 136C150 148 138 158 126 166')
-      + '<ellipse cx="114" cy="165" rx="12" ry="9" fill="var(--surface)" stroke-width="2.5"/>' + li('M103 168L90 172L104 162', { sw: 2 }) + '<circle cx="111" cy="165" r="2" fill="currentColor" stroke="none"/>'
-      + li('M128 150L136 164', { c: D, sw: 3, d: '2 6' })
-      + li('M40 60L96 136', { sw: 8, c: G1 }) + pf(100, 110, 114, 148, A, 3) + kreuz(120, 158)
-      + t(28, 48, 'Rundholz', { a: 'start' }) + t(8, 150, 'Schlag auf den', { a: 'start' }) + t(8, 166, 'Hinterkopf', { a: 'start' })
-      + li('M232 150L262 150', { c: D, sw: 3, d: '2 6' }) + t(232, 172, 'Schnitt direkt', { a: 'start' }) + t(232, 188, 'unter dem Kiefer,', { a: 'start' }) + t(232, 204, 'sofort danach', { a: 'start' })),
+      + li('M232 84C220 96 204 120 196 138', { sw: 1.5, c: M })
+      + li('M170 122C154 136 138 148 122 158M166 140C152 152 138 164 124 174')
+      + '<ellipse cx="110" cy="168" rx="15" ry="10" fill="var(--surface)" stroke-width="2.5"/>' + li('M97 171L80 175L98 163', { sw: 2 }) + '<circle cx="105" cy="167" r="2" fill="currentColor" stroke="none"/>'
+      + li('M131 142L143 172', { c: D, sw: 3.5, d: '2 7' })
+      + li('M34 58L88 130', { sw: 8, c: G1 }) + pf(94, 112, 110, 150, A, 3) + kreuz(114, 158)
+      + t(8, 28, 'Rundholz: ein Schlag', { a: 'start' }) + t(8, 44, 'auf den Hinterkopf', { a: 'start' })
+      + li('M226 152L258 152', { c: D, sw: 3.5, d: '2 7' }) + t(226, 174, 'Schnitt direkt', { a: 'start' }) + t(226, 190, 'unter dem Kiefer,', { a: 'start' }) + t(226, 206, 'sofort danach', { a: 'start' })),
   },
   {
     wo: 'tierprodukte/schlachtung-schritt-fuer-schritt',
@@ -182,30 +183,30 @@ export default [
     nach: 'Huhn: nur mit Beil und Hackstock',
     titel: 'Hackstock von oben: Der Hals liegt zwischen zwei Nägeln, ein leichter Zug an den Beinen streckt ihn. Der Hieb fällt direkt hinter dem Kopf.',
     alt: 'Runder Hackstock von oben gesehen mit zwei Nägeln. Der Hals des Huhns liegt zwischen den Nägeln, der Kopf links davon. Eine rote gepunktete Linie quer über den Hals direkt hinter dem Kopf zeigt den Hieb. Ein Pfeil am Körper zeigt den Zug an den Beinen nach rechts',
-    svg: svg(190,
-      '<circle cx="120" cy="92" r="72" fill="currentColor" fill-opacity="0.07" stroke-width="2"/><circle cx="120" cy="92" r="50" stroke="var(--muted)" stroke-width="1"/><circle cx="120" cy="92" r="26" stroke="var(--muted)" stroke-width="1"/>'
-      + li('M96 86C130 84 170 82 214 78M96 98C130 100 170 102 214 106')
-      + '<ellipse cx="84" cy="92" rx="14" ry="10" fill="var(--surface)" stroke-width="2.5"/>' + li('M70 88L56 92L70 96', { sw: 2 }) + '<circle cx="80" cy="89" r="2" fill="currentColor" stroke="none"/>'
-      + li('M214 78C240 56 300 56 322 76C334 88 334 98 322 108C300 128 240 128 214 106', { f: 'currentColor', fo: 0.07 })
-      + '<circle cx="136" cy="74" r="5" fill="currentColor" stroke="none"/><circle cx="136" cy="110" r="5" fill="currentColor" stroke="none"/>'
-      + li('M106 62L106 122', { c: D, sw: 3.5, d: '2 7' })
-      + pf(250, 142, 310, 142, A, 3)
-      + t(150, 62, '2 Nägel', { a: 'start' }) + t(106, 50, 'Hieb', { b: 1 }) + t(120, 182, 'Hackstock von oben', { m: 1 })
-      + t(280, 162, 'an den Beinen', {}) + t(280, 178, 'ziehen', {})),
+    svg: svg(200,
+      '<circle cx="120" cy="100" r="72" fill="currentColor" fill-opacity="0.07" stroke-width="2"/>'
+      + li('M96 94C130 92 170 90 214 86M96 106C130 108 170 110 214 114')
+      + '<ellipse cx="84" cy="100" rx="14" ry="10" fill="var(--surface)" stroke-width="2.5"/>' + li('M70 96L56 100L70 104', { sw: 2 }) + '<circle cx="80" cy="97" r="2" fill="currentColor" stroke="none"/>'
+      + li('M214 86C240 64 300 64 322 84C334 96 334 104 322 116C300 136 240 136 214 114', { f: 'currentColor', fo: 0.07 })
+      + '<circle cx="136" cy="82" r="5" fill="currentColor" stroke="none"/><circle cx="136" cy="118" r="5" fill="currentColor" stroke="none"/>'
+      + li('M106 66L106 134', { c: D, sw: 3.5, d: '2 7' })
+      + pf(250, 150, 310, 150, A, 3)
+      + t(150, 72, '2 Nägel', { a: 'start' }) + t(106, 54, 'Hieb', { b: 1 }) + t(120, 192, 'Hackstock von oben', { m: 1 }) + t(268, 104, 'Körper', { m: 1 })
+      + t(280, 172, 'an den Beinen', {}) + t(280, 188, 'ziehen', {})),
   },
   {
     wo: 'tierprodukte/schlachtung-schritt-fuer-schritt',
     nach: 'Kaninchen',
     titel: 'Kaninchen: Die Schlagstelle liegt auf dem Hinterkopf direkt hinter den Ohren. Sofort danach der Halsschnitt unter dem Kiefer. Schema.',
     alt: 'Kopf und Vorderkörper eines Kaninchens von der Seite. Ein Kreuz direkt hinter dem Ansatz der Ohren, ein Pfeil zeigt von oben hinten darauf. Eine rote gepunktete Linie am Hals unter dem Kiefer zeigt den Schnitt',
-    svg: svg(196,
+    svg: svg(202,
       li('M40 108C50 90 70 80 90 80M40 108C36 116 40 124 50 126C66 130 80 130 92 132C106 136 118 146 126 160L126 186M112 88C132 96 160 100 196 96C230 92 262 110 276 150')
       + li('M88 80C82 54 86 28 98 10C108 28 108 58 102 84M100 84C100 60 108 36 122 22C128 40 124 66 112 88', { f: 'var(--surface)' })
       + '<circle cx="68" cy="100" r="3.5" fill="currentColor" stroke="none"/>' + li('M42 116L52 114', { sw: 1.5 })
       + li('M94 134L104 96', { c: D, sw: 3, d: '2 7' })
       + pf(166, 52, 130, 84, A, 3) + kreuz(123, 91)
       + t(174, 44, 'Schlag direkt hinter', { a: 'start' }) + t(174, 60, 'den Ohren', { a: 'start' })
-      + li('M150 150L182 150', { c: D, sw: 3, d: '2 7' }) + t(190, 146, 'Halsschnitt unter', { a: 'start' }) + t(190, 162, 'dem Kiefer, sofort', { a: 'start' })),
+      + li('M150 178L182 178', { c: D, sw: 3, d: '2 7' }) + t(190, 174, 'Halsschnitt unter', { a: 'start' }) + t(190, 190, 'dem Kiefer, sofort', { a: 'start' })),
   },
   {
     wo: 'tierprodukte/schlachtung-schritt-fuer-schritt',
