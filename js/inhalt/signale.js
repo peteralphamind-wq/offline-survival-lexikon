@@ -7,18 +7,18 @@ export default {
       'Stell dich so hin, dass du Sonne und Ziel gleichzeitig vor dir hast. Steht die Sonne genau hinter dir, wird es schwierig: Dann geht nur noch ein flacher Streifblitz.',
       'Halt den Spiegel dicht neben ein Auge, die spiegelnde Seite zum Ziel.',
       'Streck den anderen Arm ganz aus und spreiz Zeige- und Mittelfinger zu einem V.',
-      'Dreh dich, bis das Ziel (Helikopter, Hütte, Menschen am Gegenhang) genau im V zwischen den Fingern steht.',
+      'Dreh dich, bis das Ziel (Hütte, Hof, Menschen am Gegenhang) genau im V zwischen den Fingern steht.',
       'Kipp den Spiegel, bis der helle Lichtfleck auf deine zwei Finger fällt. Jetzt geht der Strahl durch das V zum Ziel.',
       'Wackle ganz leicht mit dem Spiegel, sodass der Fleck über die Finger hin und her wandert. Beim Ziel blitzt es dann.',
-      'Gib das alpine Notsignal: sechs Blitze in einer Minute, eine Minute Pause, wiederholen.',
-      'Siehst du niemanden: Fahr mit dem Strahl langsam den Horizont, die Gegenhänge und den Himmel ab, immer wieder.',
+      'Gib das alpine Notsignal: sechs Blitze in einer Minute, eine Minute Pause, wiederholen. Alles dazu steht unter «Notfall-Signale».',
+      'Siehst du niemanden: Fahr mit dem Strahl langsam die Gegenhänge, Wege, Höfe und Alpen ab, immer wieder.',
     ],
     abschnitte: [
       {
         titel: 'Was als Spiegel taugt',
         punkte: [
           'Taschenspiegel, Spiegel im Kompassdeckel, Schminkspiegel: am besten.',
-          'Handybildschirm im ausgeschalteten Zustand: gut.',
+          'Dunkler Bildschirm eines alten Handys: gut.',
           'CD, polierter Topfdeckel, Boden einer Getränkedose, Uhrenglas, Brille, blanke Messerklinge: brauchbar.',
           'Rettungsdecke oder Alufolie: glatt über einen flachen Gegenstand gespannt. Zerknittert streut sie das Licht, das fällt als grosse, flimmernde Fläche trotzdem auf.',
           'Den Boden einer Aludose kannst du mit feiner Erde, Zahnpasta oder Asche und einem Lappen blank polieren.',
@@ -30,19 +30,20 @@ export default {
       },
       {
         titel: 'Ohne Sonne und bei Nacht',
-        text: 'Dann ersetzt eine Lampe den Spiegel. Stirnlampe oder Handylicht in Richtung Tal oder Hütte halten und mit der Hand abdecken und freigeben: sechsmal pro Minute, eine Minute Pause. Blinkmodus spart Strom, ist aber kein klares Notsignal. Der Rhythmus von Hand ist eindeutiger. Nachts sieht man selbst ein kleines Licht am Berg sehr weit.',
+        text: 'Dann ersetzt eine Lampe, eine Laterne oder ein brennender Kienspan den Spiegel. Das Licht in Richtung Tal oder Hütte halten und mit der Hand, einem Hut oder Brett abdecken und freigeben: sechsmal pro Minute, eine Minute Pause. Nachts sieht man selbst ein kleines Licht am Berg sehr weit. Wie du zu Licht kommst, steht im Kapitel «Energie» unter «Licht ohne Steckdose».',
       },
     ],
     achtung: [
-      'Sobald der Helikopter klar auf dich zufliegt, hör auf zu blinken. Blende die Besatzung im Anflug nicht.',
-      'Nie Autofahrer oder Menschen aus der Nähe blenden und nie selbst über den Spiegel in die Sonne schauen.',
-      'Blink nur im Notfall in Richtung Flugzeuge, Hütten und Siedlungen. Es wird als Hilferuf verstanden.',
+      'Sobald dich jemand bemerkt hat und auf dich zukommt, hör auf zu blenden. Wer absteigt oder klettert, braucht seine Augen.',
+      'Nie Menschen aus der Nähe blenden und nie selbst über den Spiegel in die Sonne schauen.',
+      'Blink nur im Notfall oder zur abgemachten Zeit in Richtung Hütten und Siedlungen. Es wird als Hilferuf verstanden.',
     ],
     tipp: 'Üb das Zielen einmal an einer Hauswand im Schatten: V machen, Fleck auf die Finger holen, loslassen. Wer das einmal gesehen hat, vergisst es nie mehr, und Kinder lieben es sowieso.',
+    stichworte: ['blinken', 'Lichtzeichen', 'Sonne', 'Hilfe rufen', 'weit weg', 'Zeichen geben', 'Taschenlampe', 'gesehen werden'],
   },
 
   'trillerpfeife-und-reichweite': {
-    kurz: 'Eine Pfeife trägt um ein Mehrfaches weiter als deine Stimme und kostet fast keine Kraft. Sechs Pfiffe pro Minute, eine Minute Pause: Das versteht in den Bergen jeder Retter.',
+    kurz: 'Eine Pfeife trägt um ein Mehrfaches weiter als deine Stimme und kostet fast keine Kraft. Sechs Pfiffe pro Minute, eine Minute Pause ist das Notsignal. Alle anderen Notzeichen stehen unter «Notfall-Signale».',
     brauchst: ['Pfeife, am besten ohne Kugel', 'Schnur zum Umhängen'],
     abschnitte: [
       {
@@ -95,24 +96,25 @@ export default {
       },
     ],
     achtung: [
-      'Pfeif das Notsignal nie zum Spass. Wer es hört, nimmt es ernst und holt Hilfe, und ein Fehlalarm kann teuer werden.',
+      'Pfeif das Notsignal nie zum Spass. Wer es hört, nimmt es ernst, lässt alles liegen und kommt. Nach zwei Fehlalarmen kommt keiner mehr.',
       'Bleib an Ort, wenn du Antwort bekommst. Zwei, die sich im Nebel gegenseitig suchen, laufen aneinander vorbei.',
     ],
-    tipp: 'Eine Pfeife wiegt zehn Gramm und kostet weniger als ein Kaffee. Es gibt wenig Ausrüstung, bei der das Verhältnis von Preis zu «hat mich gerettet» so gut ist.',
+    tipp: 'Eine Pfeife wiegt zehn Gramm. Es gibt wenig Ausrüstung, bei der das Verhältnis von Gewicht zu «hat mich gerettet» so gut ist. Häng jedem in der Gruppe eine um, auch den Kindern.',
+    stichworte: ['pfeifen', 'rufen', 'schreien', 'Hilfe rufen', 'gehört werden', 'Kind verloren', 'Lärm machen', 'Pfiff'],
   },
 
   'moos-als-warnfarbe': {
-    kurz: 'Grünes Moos im grünen Wald sieht niemand. Sichtbar wird ein Zeichen durch Kontrast, Grösse, gerade Linien und Bewegung. Moos taugt nur dort, wo der Untergrund hell ist: auf Schnee oder Fels.',
+    kurz: 'Hier geht es um Zeichen am Boden und was man davon aus der Ferne wirklich sieht. Moos ist keine Warnfarbe: Sichtbar macht Kontrast, Grösse und gerade Linien. Moos taugt nur auf hellem Grund wie Schnee oder Fels.',
     abschnitte: [
       {
         titel: 'Ehrlich gesagt',
-        text: 'Moos ist keine Warnfarbe. Es ist grün bis braun wie fast alles um dich herum, und aus der Luft verschwindet es auf Wiese und Waldboden völlig. Wer ein Zeichen aus Moos auf eine Wiese legt, hat viel gearbeitet und ist nicht sichtbarer als vorher. Die Idee hat aber einen brauchbaren Kern: Moos lässt sich in grossen, dunklen Polstern schnell sammeln, und dunkel auf hell sieht man sehr gut.',
+        text: 'Moos ist keine Warnfarbe. Es ist grün bis braun wie fast alles um dich herum, und aus der Ferne verschwindet es auf Wiese und Waldboden völlig. Wer ein Zeichen aus Moos auf eine Wiese legt, hat viel gearbeitet und ist nicht sichtbarer als vorher. Die Idee hat aber einen brauchbaren Kern: Moos lässt sich in grossen, dunklen Polstern schnell sammeln, und dunkel auf hell sieht man sehr gut.',
       },
       {
         titel: 'Was das Auge wirklich fängt',
         punkte: [
           'Kontrast: dunkel auf hell oder hell auf dunkel. Das ist das Wichtigste.',
-          'Grösse: Aus einem Helikopter ist ein Mensch ein Punkt. Zeichen müssen mehrere Meter gross sein.',
+          'Grösse: Vom Gegenhang aus ist ein Mensch ein Punkt. Zeichen müssen mehrere Meter gross sein.',
           'Geometrie: gerade Linien, rechte Winkel, Dreiecke, Buchstaben. Die Natur macht krumme Formen, ein gerader Strich fällt sofort auf.',
           'Bewegung: Ein geschwenktes Tuch sieht man viel eher als ein liegendes.',
           'Glanz und Licht: Rettungsdecke, Spiegel, Lampe, Feuer bei Nacht.',
@@ -131,13 +133,13 @@ export default {
       {
         titel: 'Zeichen aus Naturmaterial legen',
         schritte: [
-          'Such eine offene Fläche, die von oben und vom Gegenhang einsehbar ist: Lichtung, Schneefeld, Kiesbank, Alpweide.',
+          'Such eine offene Fläche, die von Wegen, vom Tal und vom Gegenhang einsehbar ist: Lichtung, Schneefeld, Kiesbank, Alpweide.',
           'Schau, ob der Untergrund hell oder dunkel ist, und nimm das Gegenteil: auf Schnee dunkle Äste, Moos, Erde. Auf dunkler Wiese helle Steine, entrindete Äste, helles Holz, Kleider.',
-          'Leg ein V (Hilfe nötig), ein X (Arzt nötig) oder SOS. Mindestens drei Meter hoch, besser sechs bis zehn.',
+          'Leg ein V, ein X, einen Pfeil oder SOS. Was welches Zeichen bedeutet, steht unter «Notfall-Signale». Mindestens zweieinhalb Meter lang, also drei grosse Schritte, besser sechs bis zehn.',
           'Mach die Striche breit, etwa einen halben bis ganzen Meter, mit geraden Kanten.',
           'Bau die Striche in die Höhe: aufgeschichtete Äste oder Steine werfen Schatten, und Schatten ist Kontrast, vor allem bei tiefer Sonne.',
           'Leg alles Bunte und Glänzende dazu: Rettungsdecke, Regenjacke, Rucksackhülle. Mit Steinen beschweren.',
-          'Geh ein Stück weg und schau zurück. Was du auf hundert Meter nicht erkennst, erkennt auch der Pilot nicht.',
+          'Geh ein Stück weg und schau zurück. Was du auf hundert Meter nicht erkennst, erkennt vom Gegenhang niemand.',
         ],
       },
       {
@@ -163,22 +165,16 @@ export default {
       'Leg Kleider nur aus, wenn du sie nicht zum Warmhalten brauchst.',
     ],
     tipp: 'Eine Rettungsdecke hat eine goldene und eine silberne Seite und wiegt so viel wie eine Tafel Schokolade. Sie ist das beste «Moos», das du mitnehmen kannst. Die Schokolade nimmst du trotzdem mit.',
+    stichworte: ['Zeichen am Boden', 'Bodenzeichen', 'sichtbar machen', 'gesehen werden', 'SOS legen', 'Kontrast', 'auffallen', 'Rettungsdecke', 'Hilfe rufen'],
   },
 
   'rauchzeichen-muster': {
-    kurz: 'Rauch am Tag und Flammen in der Nacht sieht man kilometerweit. Geheime Muster brauchst du nicht: Drei Feuer in einer Reihe oder im Dreieck gelten als Notzeichen, und eine dicke Rauchsäule fällt immer auf.',
-    brauchst: ['Feuerzeug oder Zündhölzer', 'Trockenes Holz und Zunder', 'Grüne Äste, feuchtes Laub oder Gras', 'Wasser oder Erde zum Löschen'],
+    kurz: 'Rauch am Tag und Flammen in der Nacht sieht man kilometerweit. Geheime Muster brauchst du nicht: Drei Feuer in einer Reihe oder im Dreieck werden als Notzeichen gelesen, und eine dicke Rauchsäule fällt immer auf.',
+    brauchst: ['Ein Feuer, das schon gut brennt', 'Grüne Äste, feuchtes Laub oder Gras', 'Wasser oder Erde zum Löschen'],
     abschnitte: [
       {
         titel: 'Signalfeuer vorbereiten',
-        schritte: [
-          'Wähl eine offene Stelle, die weit einsehbar ist: Lichtung, Kuppe, Kiesbank. Unter Bäumen bleibt der Rauch im Geäst hängen.',
-          'Räum den Boden im Umkreis von zwei Schritten bis auf Erde oder Stein frei.',
-          'Schicht ein Feuer fertig auf, ohne es anzuzünden: Zunder, darüber dünnes, trockenes Holz, darüber dickeres.',
-          'Deck den Zunder mit Rinde oder einer Jacke gegen Regen ab.',
-          'Leg daneben einen grossen Haufen Rauchmaterial bereit: grüne Tannäste, feuchtes Laub, Gras, Moos.',
-          'Hörst du einen Helikopter oder siehst Menschen: anzünden, gut brennen lassen, dann das Rauchmaterial auflegen.',
-        ],
+        text: 'Kurz: offene, weit einsehbare Stelle, Boden zwei Schritte im Umkreis freigeräumt, das Feuer fertig aufgeschichtet und gegen Regen abgedeckt, daneben ein grosser Haufen Rauchmaterial. Angezündet wird erst, wenn Menschen in Sicht- oder Hörweite sind oder die abgemachte Zeit da ist. Die ganze Anleitung Schritt für Schritt steht unter «Signalfeuer». Hier geht es um den Rauch selbst.',
       },
       {
         titel: 'Die richtige Rauchfarbe',
@@ -196,7 +192,7 @@ export default {
       },
       {
         titel: 'Drei Feuer',
-        text: 'Drei Feuer in einer geraden Reihe oder als Dreieck gelten international als Notzeichen. Leg sie 20 bis 30 Schritte auseinander, damit man sie aus der Ferne als drei einzelne Feuer erkennt. Drei Feuer zu unterhalten braucht viel Holz und Kraft. Wenn du allein bist, bereite drei vor und halte eines am Brennen. Auch ein einzelnes Feuer an einem Ort, wo keines hingehört, wird bemerkt.',
+        text: 'Drei Feuer in einer geraden Reihe oder als Dreieck, je etwa 25 grosse Schritte auseinander, gelten vielerorts als Notzeichen. Wie du sie anlegst, steht unter «Signalfeuer». Drei Feuer zu unterhalten braucht viel Holz und Kraft: Wenn du allein bist, bereite drei vor und halte eines am Brennen. Auch ein einzelnes Feuer an einem Ort, wo keines hingehört, wird bemerkt. Zwischen Nachbarhöfen könnt ihr eigene Zeichen abmachen, zum Beispiel: Rauch am abgemachten Platz zu ungewohnter Zeit heisst «kommt».',
       },
       {
         titel: 'Rauchstösse mit der Decke',
@@ -207,18 +203,19 @@ export default {
         punkte: [
           'Bei starkem Wind wird er flach weggeblasen und verdünnt sich.',
           'Bei Nebel und tiefen Wolken sieht ihn niemand.',
-          'An kalten, klaren Morgen kann der Rauch in geringer Höhe flach auseinanderlaufen, statt aufzusteigen. Aus der Luft sieht man die Schicht trotzdem gut.',
-          'Für den Helikopter ist Rauch doppelt nützlich: Er zeigt dem Piloten, wo du bist und woher der Wind kommt.',
+          'An kalten, klaren Morgen kann der Rauch in geringer Höhe flach auseinanderlaufen, statt aufzusteigen. Von weiter oben am Hang sieht man die Schicht trotzdem gut.',
+          'Rauch zeigt denen, die zu dir unterwegs sind, die Richtung. Halt ihn am Leben, bis sie da sind.',
         ],
       },
     ],
     achtung: [
       'Bei Trockenheit kann ein Signalfeuer einen Waldbrand auslösen und dich selbst einschliessen. Nur auf blankem Boden, mit Abstand zu Bäumen und dürrem Gras, und nie unbeaufsichtigt.',
       'Rauch von Gummi und Kunststoff ist giftig. Bleib auf der Seite, von der der Wind kommt, und verbrenn so etwas nur im echten Notfall.',
-      'Feuer im Freien ist in der Schweiz bei Waldbrandgefahr und an vielen Orten verboten. In einer echten Notlage geht dein Leben vor. Siehe Kapitel «Recht» und «Feuer».',
-      'Mach das Feuer nicht dort, wo der Helikopter landen soll. Der Rotorwind verteilt Glut und Asche.',
+      'Ein Signalfeuer ist nur so gut wie sein Platz. Lies «Brandschutz» im Kapitel «Feuer», bevor du bei Trockenheit eines anzündest.',
+      'Wer den Rauch sieht, kommt zu Fuss und braucht vielleicht Stunden. Teil das Holz ein und bleib beim Feuer.',
     ],
-    tipp: 'Das Rauchmaterial am Abend sammeln, nicht erst, wenn der Helikopter schon brummt. Der fliegt nämlich immer genau dann vorbei, wenn man gerade Holz holen ist.',
+    tipp: 'Das Rauchmaterial am Abend sammeln, nicht erst, wenn drüben am Hang schon jemand vorbeigeht. Die Leute kommen nämlich immer genau dann vorbei, wenn man gerade Holz holen ist.',
+    stichworte: ['Rauch machen', 'Rauchsignal', 'Signalfeuer', 'Hilfe rufen', 'gesehen werden', 'weisser Rauch', 'schwarzer Rauch', 'Zeichen geben'],
   },
 
   'verstaendigung-ohne-sprache': {
@@ -245,7 +242,7 @@ export default {
           'Jedes Zeichen wird vom anderen wiederholt. Erst dann gilt es als verstanden.',
           'Gross und langsam zeigen, mit dem ganzen Arm, vor ruhigem Hintergrund. Auf Distanz verschwinden Finger.',
           'Bei Dunkelheit dasselbe mit der Lampe: Kreis heisst «alles gut», schnelles Hin und Her heisst «Stopp» oder «Problem». Auch das vorher abmachen.',
-          'Festgelegt und überall gleich sind nur die Notzeichen: Y und N für den Helikopter, sechs Zeichen pro Minute, SOS. Siehe «Notfall-Signale» im Kapitel «Orientierung».',
+          'Von früher weit herum bekannt sind die Notzeichen: Y und N mit den Armen, sechs Zeichen pro Minute, SOS. Siehe «Notfall-Signale» im Kapitel «Orientierung».',
         ],
       },
       {
@@ -257,7 +254,7 @@ export default {
         schritte: [
           'Schreib auf Papier, Karton, Rinde oder mit Kohle auf einen hellen Stein oder ein Brett.',
           'Schreib: Datum und Uhrzeit, wer und wie viele ihr seid, wie es euch geht, wohin ihr geht und auf welchem Weg.',
-          'Leg die Nachricht dorthin, wo jemand suchen würde: Hüttentür, Wegweiser, Auto hinter der Scheibe, Lagerplatz.',
+          'Leg die Nachricht dorthin, wo jemand suchen würde: Hüttentür, Wegweiser, Brunnen, Lagerplatz.',
           'Schütz sie vor Regen (Plastiksack, unter einen Stein mit Dach) und mach sie auffällig: ein Steinmann, ein buntes Band.',
           'Leg einen Pfeil aus Steinen oder Ästen in die Richtung, in die ihr gegangen seid.',
         ],
@@ -285,9 +282,10 @@ export default {
       },
     ],
     achtung: [
-      'Winken mit beiden Armen wird von Rettern als Hilferuf gelesen. Wenn alles gut ist und ein Helikopter kreist: nicht winken.',
+      'Winken mit beiden Armen wird als Hilferuf gelesen. Wenn alles gut ist: nicht winken, sondern klar das N zeigen.',
       'Ein unklares Zeichen an einer gefährlichen Stelle ist schlimmer als keines. Wenn du nicht sicher bist, ob der andere verstanden hat: warten, hingehen, klären.',
     ],
     tipp: 'Das wichtigste Zeichen ist das Zurückschauen. Wer vorne geht und sich alle paar Minuten umdreht, braucht den Rest der Tabelle selten.',
+    stichworte: ['Handzeichen', 'Zeichensprache', 'Fremdsprache', 'Nachricht hinterlassen', 'Zettel', 'Wegzeichen', 'Steinmann', 'Klopfzeichen', 'verständigen'],
   },
 };

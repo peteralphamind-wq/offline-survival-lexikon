@@ -1,6 +1,6 @@
 // Service Worker: legt beim ersten Besuch alles auf dem Gerät ab.
 // Bei jeder Änderung an der App die Version hochzählen, dann holen sich die Geräte die neue Fassung.
-const VERSION = 'lexikon-v5';
+const VERSION = 'lexikon-v22';
 const DATEIEN = [
   './',
   'index.html',
@@ -8,6 +8,15 @@ const DATEIEN = [
   'js/app.js',
   'js/data.js',
   'js/icons.js',
+  'js/bilder/handwerk.js',
+  'js/bilder/pflanzen.js',
+  'js/bilder/zeichen.js',
+  'js/bilder/grundlagen.js',
+  'js/bilder/garten.js',
+  'js/bilder/hof.js',
+  'js/bilder/vorrat.js',
+  'js/bilder/gesundheit.js',
+  'js/bilder/miteinander.js',
   'js/inhalt/wasser.js',
   'js/inhalt/anbau.js',
   'js/inhalt/tiere.js',
@@ -15,6 +24,24 @@ const DATEIEN = [
   'js/inhalt/vorrat.js',
   'js/inhalt/feuer.js',
   'js/inhalt/jagd.js',
+  'js/inhalt/wild.js',
+  'js/inhalt/energie.js',
+  'js/bilder/energie.js',
+  'js/bilder/fotos.js',
+  'js/bilder/n-medizin.js',
+  'js/bilder/n-grund.js',
+  'js/inhalt/nachtrag-grund.js',
+  'js/inhalt/nachtrag-medizin.js',
+  'js/inhalt/nachtrag-dauer.js',
+  'js/bilder/n-anbau.js',
+  'js/bilder/n-wild.js',
+  'js/bilder/n-tiere.js',
+  'js/bilder/n-fleisch.js',
+  'js/bilder/n-vorrat.js',
+  'js/bilder/n-jagd.js',
+  'js/bilder/n-erste.js',
+  'js/bilder/n-dauer.js',
+  'fotos/liste.json',
   'js/inhalt/unterschlupf.js',
   'js/inhalt/medizin.js',
   'js/inhalt/werkzeug.js',
@@ -35,7 +62,12 @@ const DATEIEN = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(DATEIEN)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(async (c) => {
+      await c.addAll(DATEIEN);
+      // Fotos einzeln nachladen: Fehlt eines, läuft die App trotzdem.
+      const fotos = await fetch('fotos/liste.json').then((r) => r.json()).catch(() => []);
+      await Promise.all(fotos.map((f) => c.add(f).catch(() => {})));
+    }).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {

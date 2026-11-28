@@ -28,19 +28,20 @@ export default {
       {
         titel: 'Kreislaufschock behandeln',
         schritte: [
-          'Sichtbare Blutung sofort stoppen: fest draufdrücken, Druckverband.',
-          'Notruf 144 (oder 112). Ohne Netz: jemanden losschicken, selbst beim Verletzten bleiben.',
+          'Sichtbare Blutung sofort stoppen: fest draufdrücken, Druckverband (siehe «Wunden und Blutungen»).',
+          'Jemanden aus der Gruppe rufen, der Decken und Wasser bringt. Du selbst bleibst bei der Person.',
           'Flach auf den Rücken legen, auf eine Unterlage, nicht auf den nackten Boden.',
-          'Beine 20 bis 30 cm hochlagern, zum Beispiel auf einen Rucksack. Ausnahmen siehe unten.',
-          'Warm halten: Decke oder Jacke unter und über die Person, Rettungsdecke, Mütze.',
-          'Nichts zu trinken und nichts zu essen geben, auch wenn der Durst gross ist. Lippen befeuchten ist in Ordnung.',
-          'Dableiben, ruhig reden, alle paar Minuten Atmung und Ansprechbarkeit prüfen.',
-          'Reagiert die Person nicht mehr, atmet aber: in die Seitenlage drehen. Atmet sie nicht normal: Herzdruckmassage, 100 bis 120 Mal pro Minute, mitten auf dem Brustkorb.',
+          'Nur wenn sicher nichts verletzt ist (zum Beispiel nach einem Kreislaufkollaps): Beine 20 bis 30 cm hochlagern, etwa auf einen Rucksack. Das hilft nur kurz. Nach einem Unfall bleiben die Beine flach.',
+          'Warm halten: Decke oder Jacke unter und über die Person, Mütze, lauwarme Flaschen im Tuch an den Rumpf.',
+          'Trinken: nur wenn die Person wach und klar ist, sicher schluckt, nicht erbricht und der Bauch nicht verletzt ist. Dann alle paar Minuten einen Schluck Wasser oder Trinklösung (siehe «Verdauung und Magen»). Sonst nur die Lippen befeuchten.',
+          'Dableiben, ruhig reden, alle paar Minuten Atmung, Puls und Ansprechbarkeit prüfen. Besser: Puls wird langsamer und kräftiger, Haut wärmer, die Person klarer. Schlechter: Puls schneller und schwächer, sie wird still und schläfrig.',
+          'Reagiert die Person nicht mehr, atmet aber: in die Seitenlage drehen. Atmet sie nicht normal: Herzdruckmassage, 100 bis 120 Mal pro Minute, mitten auf dem Brustkorb (siehe «Erste Hilfe ohne Werkzeug»).',
         ],
       },
       {
         titel: 'Wann die Beine nicht hochkommen',
         punkte: [
+          'Nach jedem Unfall und bei jeder Verletzung: flach lassen. Hochlagern ist nur sinnvoll, wenn keine Verletzung im Spiel ist.',
           'Kopfverletzung: flach lagern, Oberkörper leicht erhöht.',
           'Brustverletzung, Atemnot, Verdacht auf Herzproblem: Oberkörper erhöht, halb sitzend, anlehnen lassen.',
           'Bauchverletzung: Rückenlage, Knie angewinkelt mit einer Rolle darunter.',
@@ -61,18 +62,20 @@ export default {
           'Kurze, einfache Sätze. Nichts versprechen, was du nicht weisst. Schweigen aushalten.',
           'Eine kleine Aufgabe geben: «Halt bitte die Lampe.» Etwas tun können holt Menschen zurück.',
           'Wenn die Person sicher unverletzt ist: Wasser oder warmen Tee in kleinen Schlucken anbieten.',
-          'In den nächsten Stunden nicht allein lassen und nicht ans Steuer lassen.',
+          'In den nächsten Stunden nicht allein lassen, nicht allein losziehen lassen und keine Arbeit mit Axt, Feuer oder in der Höhe geben.',
         ],
       },
     ],
     achtung: [
       'Im Zweifel immer wie einen Kreislaufschock behandeln. Innere Blutungen sieht man nicht, und ein Kreislaufschock kann sich über eine Stunde oder länger schleichend entwickeln.',
-      'Kreislaufschock ist immer ein Fall für den Rettungsdienst: 144. Er geht nicht von selbst vorbei.',
-      'Schock nach Insektenstich, Essen oder Medikament mit Schwellung im Gesicht, Hautausschlag oder Atemnot ist ein allergischer Schock: sofort 144. Hat die Person eine Notfallspritze (Adrenalin-Pen) dabei, hilf ihr, sie in den äusseren Oberschenkel zu setzen.',
-      'Kein Alkohol, keine Zigarette, keine fremden Beruhigungsmittel, weder beim körperlichen noch beim seelischen Schock.',
-      'Seelischer Schock: Spricht jemand davon, nicht mehr leben zu wollen, erkennt er dich oder die Umgebung nicht mehr oder bleibt er über Stunden nicht ansprechbar, hol Fachhilfe: 144, im Gespräch auch Die Dargebotene Hand 143, für Kinder und Jugendliche 147.',
+      'Ein Kreislaufschock geht nicht von selbst vorbei, solange die Ursache weiterläuft. Gibt es noch ärztliche Hilfe: sofort holen. Eine Blutung nach aussen kannst du stoppen, Flüssigkeit nach Verbrennung oder Durchfall kannst du schluckweise ersetzen. Eine Blutung nach innen kann nur eine Operation stillen. Dann bleibt: flach und ruhig lagern, warm halten, beruhigen, dabeibleiben.',
+      'Zum Trinken: Früher galt «nichts geben», weil eine Operation bevorstand. Ohne Operation und ohne Infusion ist schluckweises Trinken der einzige Weg, verlorene Flüssigkeit zu ersetzen. Nie einflössen, nie bei Benommenheit, und bei Verdacht auf eine Bauchverletzung nur die Lippen befeuchten.',
+      'Schock nach Insektenstich, Essen oder Medikament mit Schwellung im Gesicht, Hautausschlag oder Atemnot ist ein allergischer Schock. Hat die Person noch eine Notfallspritze (Adrenalin-Pen), hilf ihr sofort, sie in den äusseren Oberschenkel zu setzen. Sonst: bei Atemnot sitzen lassen, bei Schwindel flach mit erhöhten Beinen, dabeibleiben.',
+      'Kein Alkohol, kein Tabak, keine fremden Beruhigungsmittel, weder beim körperlichen noch beim seelischen Schock.',
+      'Seelischer Schock: Spricht jemand davon, nicht mehr leben zu wollen, erkennt er dich oder die Umgebung nicht mehr oder bleibt er über Stunden nicht ansprechbar, bleibt ab jetzt immer jemand bei ihm, auch nachts. Mehr dazu im Artikel «Trauma nach Unfällen».',
     ],
     tipp: 'Der ruhigste Mensch am Platz ist ansteckend. Bevor du zu jemandem hingehst, atme selbst einmal lang aus. Das dauert vier Sekunden und macht dich für die nächste Stunde brauchbarer.',
+    stichworte: ['blass', 'kalter Schweiss', 'schwacher Puls', 'Kreislauf', 'kollabiert', 'umgekippt', 'unter Schock', 'steht starr da', 'zittert'],
   },
 
   'panikattacken-beruhigen': {
@@ -129,11 +132,12 @@ export default {
       },
     ],
     achtung: [
-      'Nicht jede Atemnot ist Panik. Sofort 144 bei: Druck oder Schmerz in der Brust, der in Arm, Kiefer, Rücken oder Oberbauch zieht, Beschwerden, die nach 20 bis 30 Minuten nicht nachlassen, blauen Lippen, pfeifender Atmung, Ohnmacht, Lähmung oder Sprachstörung, bekannter Herzkrankheit, Asthma oder Allergie.',
-      'Bei der ersten solchen Attacke im Leben und immer, wenn du unsicher bist: als körperlichen Notfall behandeln.',
-      'Kommen Attacken immer wieder, traut sich jemand deswegen nichts mehr zu oder kommen Gedanken dazu, nicht mehr leben zu wollen: Das ist gut behandelbar und gehört zu einer Fachperson. Erste Anlaufstelle am Telefon: Die Dargebotene Hand 143, Kinder und Jugendliche 147.',
+      'Nicht jede Atemnot ist Panik. Körperlich und ernst ist es bei: Druck oder Schmerz in der Brust, der in Arm, Kiefer, Rücken oder Oberbauch zieht, Beschwerden, die nach 20 bis 30 Minuten nicht nachlassen, blauen Lippen, pfeifender Atmung, Ohnmacht, Lähmung oder Sprachstörung, bekannter Herzkrankheit, Asthma oder Allergie. Gibt es noch ärztliche Hilfe: sofort holen. Sonst: halb sitzend lagern, völlige Ruhe, warm halten, dabeibleiben (siehe Kapitel «Medizin», «Atemwege»).',
+      'Bei der ersten solchen Attacke im Leben und immer, wenn du unsicher bist: als körperlichen Notfall behandeln. Das ruhige Atmen und Dabeibleiben schadet in keinem Fall.',
+      'Kommen Attacken immer wieder oder traut sich jemand deswegen nichts mehr zu: Das lässt sich üben. Die Atemübung täglich machen, auch an guten Tagen. Jemanden in der Gruppe einweihen, der weiss, was zu tun ist. Dem Gefürchteten in kleinen Schritten wieder nähern statt ausweichen. Wenig Kaffee, kein Alkohol, genug Schlaf. Rechne mit Wochen bis Monaten. Kommen Gedanken dazu, nicht mehr leben zu wollen: siehe «Trauma nach Unfällen».',
     ],
     tipp: 'Kaltes Wasser über die Handgelenke oder ein nasses Tuch im Nacken bremst erstaunlich gut. Und wer mitzählt, kann nicht gleichzeitig Katastrophen ausrechnen. Das Hirn ist da zum Glück ziemlich einspurig.',
+    stichworte: ['Angst', 'Panik', 'Herzrasen', 'hyperventilieren', 'Atemübung', 'Todesangst', 'durchdrehen', 'Kribbeln in den Händen'],
   },
 
   'trauma-nach-unfaellen': {
@@ -162,6 +166,19 @@ export default {
         ],
       },
       {
+        titel: 'Wenn du nicht schlafen kannst',
+        punkte: [
+          'Der Schlaf fängt am Morgen an: jeden Tag zur gleichen Zeit aufstehen, auch nach einer schlechten Nacht. Am Vormittag ans Tageslicht und den Körper müde arbeiten. Tagsüber höchstens ein kurzes Nickerchen, nicht nach dem frühen Nachmittag.',
+          'Abends herunterfahren: in der letzten Stunde keine schweren Gespräche und keine Pläne, wenig Licht. Was dich umtreibt, vorher aufschreiben oder jemandem sagen: «Darum kümmere ich mich morgen.» Warme Füsse, weder hungrig noch übervoll.',
+          'Kein Alkohol zum Einschlafen. Er macht müde, aber den Schlaf flach, und mitten in der Nacht bist du wach. Kaffee und Schwarztee nur bis zum Mittag.',
+          'Liegst du wach und merkst, dass du grübelst oder dich ärgerst: nicht liegen bleiben und kämpfen. Steh auf, setz dich an die Glut oder ins schwache Licht, tu etwas Ruhiges mit den Händen und leg dich erst wieder hin, wenn die Augen schwer werden. So bleibt der Schlafplatz der Ort, an dem du schläfst.',
+          'Im Liegen: bis 4 einatmen, bis 6 ausatmen (siehe «Panikattacken beruhigen»). Oder geh den Körper durch, von den Füssen bis zum Gesicht: jedes Stück einmal fest anspannen und loslassen.',
+          'Wache teilen: Wer weiss, dass jemand anderes wacht und das Feuer hütet, kann loslassen. Legt feste Wachen fest und löst euch so ab, dass jede Person ein langes Stück am Stück schlafen kann.',
+          'Albträume: Erzähl den Traum am Tag jemandem und erfinde ein anderes Ende. Geh dieses neue Ende vor dem Einschlafen ein paar Mal im Kopf durch. Das nimmt vielen Träumen innert Wochen die Wucht.',
+          'Ruhen zählt auch. Wer still und warm im Dunkeln liegt, erholt sich, selbst ohne Schlaf. Ein, zwei schlechte Nächte holt der Körper von selbst nach. Mehrere Nächte ganz ohne Schlaf: siehe Achtung.',
+        ],
+      },
+      {
         titel: 'So hilfst du jemand anderem',
         schritte: [
           'Sorg zuerst für das Einfache: sicherer Ort, Wärme, Wasser, Essen, Schlafplatz.',
@@ -169,7 +186,7 @@ export default {
           'Dräng niemanden zum Erzählen und frag nicht nach Einzelheiten. Wer reden will, redet.',
           'Sag ehrlich, was du weisst und was nicht. Keine Versprechen wie «Alles wird gut».',
           'Gib kleine, sinnvolle Aufgaben. Gebraucht werden hilft mehr als Schonung.',
-          'Hilf, Angehörige zu erreichen oder zu finden. Das ist oft das Dringendste.',
+          'Hilf, Angehörige zu finden oder Nachricht von ihnen zu bekommen. Das ist oft das Dringendste.',
           'Schau in den nächsten Tagen wieder vorbei, auch wenn die Person sagt, es gehe schon.',
         ],
       },
@@ -187,14 +204,27 @@ export default {
           'Sätze wie «Andere hat es schlimmer getroffen» oder «Du musst jetzt stark sein».',
         ],
       },
+      {
+        titel: 'Wenn jemand nicht mehr leben will',
+        schritte: [
+          'Frag direkt: «Denkst du daran, dir das Leben zu nehmen?» Das bringt niemanden auf die Idee. Es zeigt, dass man mit dir darüber reden kann.',
+          'Hör zu, ohne zu werten, zu trösten oder zu widersprechen. «Danke, dass du es mir sagst. Ich bleibe bei dir.» Versprich nicht, es geheim zu halten.',
+          'Lass die Person nicht allein. Teilt euch in der Gruppe ab, auch nachts, bis das Schlimmste vorbei ist. Wählt dafür Menschen, denen sie traut.',
+          'Räumt weg, womit sie sich etwas antun könnte: Waffen, Messer, Seile, Medikamente, Gifte. Nicht heimlich, sondern offen: «Das nehme ich jetzt zu mir.»',
+          'Sorgt für das Einfache: Schlaf, Essen, Wärme, kein Alkohol. Nach zwei Nächten Schlaf sieht vieles anders aus.',
+          'Gebt eine Aufgabe und einen Platz im Tag, neben jemandem, nicht allein: Holz, Küche, Tiere, Kinder.',
+          'Der stärkste Drang hält meist Stunden bis wenige Tage an. Die Schwere darunter braucht länger. Fragt in den nächsten Wochen immer wieder nach.',
+        ],
+      },
     ],
     achtung: [
-      'Sofort Hilfe holen, wenn jemand davon spricht, sich etwas anzutun oder nicht mehr leben zu wollen. Frag direkt danach, das bringt niemanden auf die Idee. Lass die Person nicht allein und räum weg, womit sie sich verletzen könnte. Notruf 144, Die Dargebotene Hand 143, Kinder und Jugendliche 147.',
-      'Dringend Fachhilfe auch bei: mehreren Nächten ganz ohne Schlaf, Stimmen hören oder Dinge sehen, die nicht da sind, völliger Verwirrtheit über Ort und Zeit, nicht mehr essen und trinken, sich oder andere gefährden.',
-      'Werden die Beschwerden nach etwa vier Wochen nicht weniger oder sogar stärker, oder schafft jemand seinen Alltag nicht mehr, braucht es eine Fachperson (Hausarzt, Psychologin, Notfallseelsorge, Care Team). Das ist gut behandelbar, je früher, desto besser.',
+      'Spricht jemand davon, sich etwas anzutun oder nicht mehr leben zu wollen, ist das ernst, auch wenn es beiläufig klingt. Dann alles andere liegen lassen und so vorgehen, wie im Abschnitt «Wenn jemand nicht mehr leben will» beschrieben.',
+      'Ebenfalls ernst: mehrere Nächte ganz ohne Schlaf, Stimmen hören oder Dinge sehen, die nicht da sind, völlige Verwirrtheit über Ort und Zeit, nicht mehr essen und trinken, sich oder andere gefährden. Dann bleibt immer jemand Ruhiges dabei. Wenig Reize, wenig Leute, einfache Sätze, nicht über das Gesehene streiten. Schlaf, Trinken und Essen sichern und auf Fieber oder Verletzung prüfen: Verwirrtheit kommt oft vom Körper.',
+      'Werden die Beschwerden nach etwa vier Wochen nicht weniger oder sogar stärker, ist das kein Versagen. Manche Wunden der Seele brauchen Monate, manche hinterlassen eine Narbe. Was trägt: ein Mensch, der regelmässig zuhört, ein fester Tagesablauf, Arbeit mit den Händen, Schlaf, und dass die Gruppe Geduld hat.',
       'Helfen belastet auch. Wenn du selbst nicht mehr schläfst oder nur noch funktionierst, gilt das alles genauso für dich.',
     ],
     tipp: 'Die beste Frage ist selten «Wie geht es dir?», sondern «Was brauchst du gerade?». Und wenn die Antwort «Weiss nicht» ist: einen Tee hinstellen und sitzen bleiben. Das ist schon ziemlich viel Notfallpsychologie.',
+    stichworte: ['Suizid', 'Selbstmord', 'umbringen', 'sich umbringen', 'sterben wollen', 'sterben will', 'will sterben', 'will nicht mehr', 'nicht mehr leben', 'lebensmüde', 'kann nicht schlafen', 'Schlaflosigkeit', 'Albtraum', 'Trauer', 'Schuldgefühle', 'schlimme Bilder'],
   },
 
   'langeweile-und-isolation-vorbeugen': {
@@ -236,12 +266,12 @@ export default {
       },
       {
         titel: 'Enge in der Gruppe',
-        text: 'Wer auf engem Raum zusammensitzt, geht sich nach ein paar Tagen auf die Nerven. Das ist normal. Gebt jedem einen eigenen Platz, und sei es nur eine Ecke mit Decke, und jedem täglich eine Stunde für sich, in der niemand etwas will. Wechselt bei lästigen Arbeiten ab. Kinder brauchen feste Zeiten für Spiel, Lernen und Austoben, sonst toben sie den ganzen Tag.',
+        text: 'Wer auf engem Raum zusammensitzt, geht sich nach ein paar Tagen auf die Nerven. Das ist normal. Gebt jedem einen eigenen Platz, und sei es nur eine Ecke mit Decke, und jedem täglich eine Stunde für sich, in der niemand etwas will. Wechselt bei lästigen Arbeiten ab. Kinder brauchen feste Zeiten für Spiel, Lernen und Austoben, sonst toben sie den ganzen Tag. Wie ihr Streit austragt, bevor er die Gruppe spaltet, steht in «Konflikte lösen».',
       },
       {
         titel: 'Warnzeichen bei dir und anderen',
         punkte: [
-          'Tag und Nacht verschieben sich, jemand bleibt liegen.',
+          'Tag und Nacht verschieben sich, jemand bleibt liegen. Was gegen schlaflose Nächte hilft, steht in «Trauma nach Unfällen» im Abschnitt zum Schlafen.',
           'Waschen, Essen und Aufräumen werden egal.',
           'Jemand zieht sich zurück und redet kaum noch.',
           'Dauerndes Grübeln, Gereiztheit wegen Kleinigkeiten.',
@@ -250,11 +280,12 @@ export default {
       },
     ],
     achtung: [
-      'Wenn jemand über zwei Wochen fast jeden Tag niedergeschlagen ist, kaum noch schläft oder isst, an nichts mehr Freude hat oder sagt, alles sei sinnlos, ist das mehr als Langeweile. Sprich es an und hol Hilfe: Hausarzt, Die Dargebotene Hand 143, Kinder und Jugendliche 147.',
-      'Bei Gedanken, nicht mehr leben zu wollen, oder wenn jemand Dinge sieht und hört, die nicht da sind: nicht allein lassen, Notruf 144.',
+      'Wenn jemand über zwei Wochen fast jeden Tag niedergeschlagen ist, kaum noch schläft oder isst, an nichts mehr Freude hat oder sagt, alles sei sinnlos, ist das mehr als Langeweile. Sprich es unter vier Augen an und hör zu, ohne Ratschläge. Dann holt die Gruppe die Person jeden Tag ab: gemeinsam aufstehen, essen, eine Aufgabe neben jemandem, Tageslicht, Bewegung. Das wirkt langsam, über Wochen, aber es wirkt.',
+      'Bei Gedanken, nicht mehr leben zu wollen, oder wenn jemand Dinge sieht und hört, die nicht da sind: nicht allein lassen, Gefährliches wegräumen, weiter wie im Artikel «Trauma nach Unfällen».',
       'Alkohol macht lange Tage kurzfristig kürzer und die Stimmung danach deutlich schlechter. Halt ihn knapp.',
     ],
     tipp: 'Schreib den Plan für morgen am Abend auf einen Zettel, drei Punkte reichen. Wer am Morgen schon weiss, wofür er aufsteht, steht auf. Und häng den Zettel auf: Durchstreichen ist das billigste Vergnügen, das es gibt.',
+    stichworte: ['einsam', 'Lagerkoller', 'Tagesplan', 'Spiele', 'niedergeschlagen', 'Depression', 'antriebslos', 'eingesperrt', 'Streit'],
   },
 
   'mentale-staerke-aufbauen': {
@@ -263,7 +294,7 @@ export default {
       'Stopp: Bleib stehen oder setz dich hin. Nichts ist so dringend, dass 30 Sekunden schaden.',
       'Atme: drei Mal bis 4 ein und bis 6 aus.',
       'Schau: Was ist wirklich los? Bin ich verletzt, ist es kalt, wird es dunkel, was habe ich dabei?',
-      'Ordne: Was ist das Dringendste? Meist in dieser Reihenfolge: Gefahr weg, Verletzungen, Wärme, Wasser, Hilfe rufen.',
+      'Ordne: Was ist das Dringendste? Meist in dieser Reihenfolge: Gefahr weg, Verletzungen, Wärme, Wasser, die anderen holen.',
       'Entscheide dich für einen einzigen nächsten Schritt, der in zehn Minuten machbar ist.',
       'Mach ihn. Dann von vorn.',
     ],
@@ -285,7 +316,7 @@ export default {
       {
         titel: 'Der Körper trägt den Kopf',
         punkte: [
-          'Schlaf: Nach einer schlechten Nacht sieht alles schwärzer aus, als es ist. Triff grosse Entscheidungen wenn möglich ausgeschlafen.',
+          'Schlaf: Nach einer schlechten Nacht sieht alles schwärzer aus, als es ist. Triff grosse Entscheidungen wenn möglich ausgeschlafen. Was hilft, wenn der Schlaf nicht kommt, steht in «Trauma nach Unfällen».',
           'Trinken und essen: Durst und Hunger fühlen sich an wie Verzweiflung. Erst einen Schluck und einen Bissen, dann urteilen.',
           'Wärme: Wer friert, denkt eng. Trockene Schicht anziehen, bevor du planst.',
           'Bewegung: Zehn Minuten zügig gehen vertreibt Grübeln besser als jede Überlegung.',
@@ -306,9 +337,10 @@ export default {
       },
     ],
     achtung: [
-      'Durchbeissen hat eine Grenze. Wenn du mehrere Nächte kaum schläfst, nur noch funktionierst, dich oder andere gefährdest oder daran denkst, nicht mehr leben zu wollen, ist das kein Zeichen von Schwäche, sondern der Moment für Hilfe: Die Dargebotene Hand 143, Kinder und Jugendliche 147, im Notfall 144.',
+      'Durchbeissen hat eine Grenze. Wenn du mehrere Nächte kaum schläfst, nur noch funktionierst, dich oder andere gefährdest oder daran denkst, nicht mehr leben zu wollen, ist das kein Zeichen von Schwäche, sondern der Moment, es jemandem in der Gruppe zu sagen. Gib Aufgaben ab, schlaf, iss, und lass für eine Weile jemand anderen entscheiden. Bei Gedanken ans Sterben: siehe «Trauma nach Unfällen».',
       'Mentale Stärke ersetzt keine Vorsicht. Wer sich einredet, Kälte, Erschöpfung oder Schmerzen seien nur Kopfsache, übersieht echte Warnsignale des Körpers.',
     ],
     tipp: 'Ein guter Satz für schlechte Momente: «So fühlt es sich jetzt an, nicht für immer.» Stimmt praktisch immer. Meistens reicht schon eine Suppe, um es zu beweisen.',
+    stichworte: ['durchhalten', 'Mut', 'Angst', 'aufgeben', 'überfordert', 'verzweifelt', 'Hoffnung', 'erschöpft', 'Stress', 'Nerven'],
   },
 };

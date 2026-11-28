@@ -1,7 +1,7 @@
 // Artikel für das Kapitel «werkzeug». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
 export default {
   'messer-und-klingen': {
-    kurz: 'Ein scharfes Messer ist sicherer als ein stumpfes, weil du weniger Kraft brauchst und nicht abrutschst. Sicher schneiden, schärfen und pflegen ist wichtiger als das teuerste Modell.',
+    kurz: 'Ein scharfes Messer ist sicherer als ein stumpfes, weil du weniger Kraft brauchst und nicht abrutschst. Sicher schneiden, schärfen und pflegen ist wichtiger als die beste Klinge.',
     brauchst: ['Messer, am besten mit feststehender Klinge', 'Schleifstein oder feiner, flacher Flussstein', 'Wasser', 'Ledergürtel zum Abziehen', 'Etwas Öl oder Fett'],
     abschnitte: [
       {
@@ -19,12 +19,12 @@ export default {
         titel: 'Schärfen auf dem Stein',
         schritte: [
           'Stein nass machen und auf eine rutschfeste Unterlage legen, zum Beispiel auf ein feuchtes Tuch.',
-          'Klinge flach auflegen und den Rücken so weit anheben, dass etwa zwei Münzen darunter passen würden. Das ergibt rund 20 Grad.',
+          'Klinge flach auflegen und den Rücken um etwa ein Drittel der Klingenbreite anheben. Das ergibt rund 20 Grad. Bei einer schmalen Taschenmesserklinge passen dann etwa zwei Münzen darunter, bei einer breiten Klinge entsprechend mehr.',
           'Mit leichtem Druck die Schneide voran über den Stein schieben, als wolltest du eine dünne Scheibe vom Stein abschneiden. Dabei von der Klingenwurzel bis zur Spitze ziehen.',
           'Den Winkel immer gleich halten. Das ist wichtiger als Kraft oder Tempo.',
           'Etwa zehn Züge auf einer Seite, dann zehn auf der anderen. Wiederholen, bis du auf der Gegenseite mit dem Fingernagel einen feinen Grat spürst (ein hauchdünner umgebogener Rand).',
           'Mit immer leichteren Zügen abwechselnd links und rechts den Grat wegnehmen.',
-          'Zum Schluss auf einem gespannten Ledergürtel abziehen: Klinge flach, Rücken voran, zehn bis zwanzig Mal pro Seite.',
+          'Zum Schluss auf einem gespannten Ledergürtel abziehen: Klinge flach, Rücken voran, zehn bis zwanzig Mal pro Seite. Hier ziehst du also von der Schneide weg, sonst schneidest du ins Leder.',
         ],
       },
       {
@@ -47,16 +47,17 @@ export default {
           'Klingen, die rosten können (Kohlenstoffstahl), hauchdünn mit Speiseöl oder Fett einreiben.',
           'Nicht dauerhaft in einer nassen Lederscheide lagern, dort rostet die Klinge.',
           'Ein Messer ist kein Hebel und kein Schraubenzieher. Die Spitze bricht schneller, als man denkt.',
-          'Holz spalten mit dem Messer geht nur mit feststehender, kräftiger Klinge: Klinge quer aufs Stirnholz setzen und mit einem Holzknüppel auf den Rücken schlagen, nie mit einem Stein.',
+          'Holz spalten mit dem Messer geht nur mit feststehender, kräftiger Klinge: Klinge quer aufs Stirnholz setzen und mit einem Holzknüppel auf den Rücken schlagen, nie mit einem Stein. Für mehr als Anzündholz nimmst du das Beil, siehe «Axt, Beil und Säge».',
         ],
       },
     ],
     achtung: [
-      'Tiefer Schnitt: sofort fest draufdrücken und die Stelle hochhalten. Wie es weitergeht, steht im Kapitel «Medizin» unter Wunden und Blutungen.',
+      'Tiefer Schnitt: sofort fest draufdrücken und die Stelle hochhalten. Wie es weitergeht, steht in «Wunden und Blutungen».',
       'Klappmesser ohne Verriegelung können beim Stechen oder Hebeln zuklappen. Nur ziehend schneiden.',
-      'Manche Messer sind in der Schweiz verboten, und auch ein erlaubtes Messer kann in der Stadt Ärger geben. Siehe Kapitel «Recht».',
+      'Ein gutes Messer lässt sich nicht mehr ersetzen. Trag es am Körper, leg es nie ins Gras (dort bleiben die meisten liegen) und brauch es nicht für Arbeiten, an denen die Klinge bricht.',
     ],
     tipp: 'Lieber alle paar Tage zwei Minuten abziehen als einmal im Jahr eine Stunde schleifen. Ein Messer, das Tomaten zerdrückt statt schneidet, hat schon lange um Hilfe gerufen.',
+    stichworte: ['schärfen', 'schleifen', 'stumpf', 'wetzen', 'Schleifstein', 'schnitzen', 'Sackmesser', 'Taschenmesser', 'abziehen', 'geschnitten'],
   },
 
   'seile-und-bindungen': {
@@ -64,37 +65,26 @@ export default {
     brauchst: ['Seil oder Schnur', 'Zum Üben: einen Ast oder Pfosten'],
     abschnitte: [
       {
-        titel: 'Drei Wörter vorweg',
-        text: 'Das «Ende» ist das lose Stück, mit dem du arbeitest. Der «feste Teil» ist der lange Rest, an dem später gezogen wird. Eine «Bucht» ist ein Stück Seil, das du zu einem U zusammenlegst, ohne dass es sich kreuzt. Ein «Auge» ist ein kleiner Ring, bei dem sich das Seil kreuzt.',
-      },
-      {
         titel: 'Achterschlinge: feste Schlaufe',
         schritte: [
           'Leg das Seil auf einer Unterarmlänge doppelt. Das geschlossene U ist deine Bucht, die beiden Stränge daneben liegen parallel.',
-          'Leg die Bucht quer über den Doppelstrang, sodass ein Auge entsteht.',
+          'Leg die Bucht quer über den Doppelstrang, sodass ein Ring entsteht (das Auge).',
           'Führ die Bucht hinter dem Doppelstrang herum auf die andere Seite.',
           'Steck die Bucht von vorne durch das Auge. Es muss wie eine liegende Acht aussehen.',
-          'Zieh an allen vier Strängen einzeln nach, bis die Stränge sauber nebeneinander liegen.',
+          'Zieh an allen vier Strängen einzeln nach, bis sie sauber nebeneinander liegen. Sieht der Knoten wie eine saubere Acht aus, stimmt er.',
         ],
-      },
-      {
-        titel: 'Wofür die Achterschlinge taugt',
-        text: 'Sie hält zuverlässig und lässt sich gut kontrollieren: Sieht sie wie eine saubere Acht aus, stimmt sie. Gut zum Einhängen, Aufhängen und als Griffschlaufe. Machst du den gleichen Knoten nur mit einem einzelnen Strang, hast du einen dicken Stopperknoten für das Seilende.',
       },
       {
         titel: 'Palstek: Schlaufe um etwas herum',
         schritte: [
-          'Führ das Ende um den Baum oder durch den Ring. Jetzt hast du in einer Hand das Ende und in der anderen den festen Teil, der zur Last wegführt.',
+          'Führ das Ende um den Baum oder durch den Ring. Jetzt hast du in einer Hand das lose Ende und in der anderen den festen Teil, der zur Last wegführt.',
           'Dreh in den festen Teil ein kleines Auge. Wichtig: An der Kreuzung liegt der Strang, der zum Baum läuft, oben, und der Strang, der zur Last wegführt, unten.',
           'Steck das Ende von unten durch das Auge nach oben.',
           'Führ es hinter dem Strang herum, der zur Last wegführt.',
           'Steck es von oben zurück durch das Auge, neben sich selbst.',
           'Halt das Ende und den Schlaufenstrang zusammen fest und zieh am festen Teil. Das Ende soll mindestens eine Handbreit herausschauen.',
+          'Merkhilfe: Die Schlange kommt aus dem Teich, kriecht hinter dem Baum herum und taucht wieder in den Teich. Löst sich das Auge beim Anziehen einfach auf, lag es verkehrt herum: noch einmal von vorn.',
         ],
-      },
-      {
-        titel: 'Wofür der Palstek taugt',
-        text: 'Merkhilfe: Die Schlange kommt aus dem Teich (dem Auge), kriecht hinter dem Stamm herum (dem festen Teil) und taucht wieder in den Teich. Löst sich das Auge beim Anziehen einfach auf, lag es verkehrt herum: noch einmal von vorn. Der Palstek zieht sich nicht zu und geht auch nach starkem Zug leicht wieder auf. Gut zum Festmachen an Bäumen, Ringen und Pfosten. Bei ruckelnder Last und steifem, glattem Seil kann er sich lockern: Sichere das Ende dann mit einem einfachen Knoten um den Schlaufenstrang.',
       },
       {
         titel: 'Mastwurf: schnell an eine Stange',
@@ -110,17 +100,17 @@ export default {
         schritte: [
           'Leg das dickere Seil am Ende zu einer Bucht (U) und halt sie fest.',
           'Steck das Ende des dünneren Seils von unten durch die Bucht.',
-          'Führ es einmal hinten um beide Stränge der Bucht herum.',
+          'Führ es zuerst über den kurzen Strang der Bucht (das Ende des dicken Seils), dann einmal hinten um beide Stränge herum.',
           'Steck es vorne unter sich selbst durch, also zwischen dem dünnen Seil und der Bucht. Nicht noch einmal durch die Bucht.',
-          'Festziehen. Beide kurzen Enden sollen auf derselben Seite herausschauen.',
+          'Festziehen. Beide kurzen Enden sollen auf derselben Seite herausschauen. Schauen sie auf verschiedenen Seiten heraus, hält der Knoten schlechter: lösen und in Schritt 3 über den anderen Strang beginnen.',
           'Bei glatten oder sehr verschieden dicken Seilen: zweimal herumführen statt einmal, dann unter sich selbst durchstecken.',
         ],
       },
       {
         titel: 'Spannknoten: Leine nachspannen',
         schritte: [
-          'Führ das Ende um den Hering oder Ast und zurück zum festen Teil.',
-          'Wickle das Ende zweimal um den festen Teil, und zwar innerhalb der Schlaufe, also in Richtung Hering.',
+          'Führ das Ende um den Hering oder Ast und zurück zum festen Teil. So entsteht eine grosse Schlaufe.',
+          'Wickle das Ende zweimal um den festen Teil, und zwar innerhalb der Schlaufe: Die zweite Windung liegt näher beim Hering als die erste.',
           'Führ das Ende über diese zwei Windungen hinweg auf die andere Seite, also weiter weg vom Hering.',
           'Mach dort noch eine Windung um den festen Teil in derselben Drehrichtung und steck das Ende unter sich selbst durch.',
           'Zieh den Knoten zusammen. Jetzt lässt er sich von Hand auf der Leine verschieben und hält unter Zug.',
@@ -139,40 +129,37 @@ export default {
       {
         titel: 'Welcher Knoten wofür',
         tabelle: {
-          kopf: ['Aufgabe', 'Knoten'],
+          kopf: ['Aufgabe', 'Knoten', 'Merke'],
           zeilen: [
-            ['Feste Schlaufe im Seil', 'Achterschlinge'],
-            ['Seil um Baum oder Ring', 'Palstek'],
-            ['Schnell an Stange', 'Mastwurf'],
-            ['Zwei Seile verbinden', 'Schotstek'],
-            ['Zeltleine, Wäscheleine', 'Spannknoten'],
-            ['Gestell, Dreibein, Bahre', 'Kreuzbund'],
-            ['Seilende sichern', 'Achterknoten'],
+            ['Feste Schlaufe im Seil', 'Achterschlinge', 'Einhängen, aufhängen, Griff'],
+            ['Seil um Baum oder Ring', 'Palstek', 'Zieht sich nicht zu, geht leicht auf'],
+            ['Schnell an Stange', 'Mastwurf', 'Ende zusätzlich sichern'],
+            ['Zwei Seile verbinden', 'Schotstek', 'Auch für ungleich dicke'],
+            ['Zeltleine, Wäscheleine', 'Spannknoten', 'Verschiebbar, hält unter Zug'],
+            ['Gestell, Dreibein, Bahre', 'Kreuzbund', 'Jede Runde hart anziehen'],
+            ['Seilende sichern', 'Achterknoten', 'Wie Achterschlinge, mit einem Strang'],
+            ['Bündel, Verband zubinden', 'Kreuzknoten', 'Nie für Last'],
+            ['Ende zusätzlich sichern', 'Zwei halbe Schläge', 'Zweimal gleich herum'],
           ],
         },
       },
       {
-        titel: 'Schnur selber drehen',
-        schritte: [
-          'Nimm lange Fasern: Bast unter der Rinde von toten Linden- oder Weidenästen, trockene Brennnesselstängel (aufbrechen, das holzige Innere entfernen) oder Streifen aus Stoff oder Plastiksäcken.',
-          'Leg ein Faserbündel so zusammen, dass ein Teil länger ist als der andere, und halt es am Knick mit der linken Hand.',
-          'Dreh den oberen Strang zwischen Daumen und Zeigefinger fest von dir weg.',
-          'Leg ihn zu dir hin über den unteren Strang. Jetzt ist der andere Strang oben.',
-          'Wiederholen: von dir weg drehen, zu dir hin überlegen. Die Schnur hält sich durch die Gegendrehung selbst.',
-          'Wird ein Strang kurz, leg neue Fasern mit einigen Fingerbreit Überlappung dazu und dreh sie mit ein. Nie beide Stränge an derselben Stelle verlängern.',
-        ],
+        titel: 'Die drei kleinen Knoten',
+        text: 'Achterknoten, Kreuzknoten und zwei halbe Schläge sind in «Schnur, Seil und Körbe» Schritt für Schritt erklärt und gezeichnet. Dort steht auch, wie du Schnur und Seil selbst drehst, wenn das gekaufte ausgeht.',
       },
     ],
     achtung: [
-      'Der Kreuzknoten (rechts über links, dann links über rechts) ist nur zum Zubinden von Bündeln und Verbänden. Zum Verbinden von Seilen unter Last kann er umschlagen und aufgehen.',
-      'Der Mastwurf kann an glatten Stangen und bei wechselndem Zug rutschen. Sichere das Ende mit zwei halben Schlägen um den festen Teil.',
-      'Häng dein Leben nie an selbst gedrehte, alte, angescheuerte oder unbekannte Seile. Diese Anleitung ersetzt keine Kletterausbildung.',
+      'Der Kreuzknoten (rechts über links, dann links über rechts) ist nur zum Zubinden von Bündeln und Verbänden. Als Verbindung zweier Seile unter Last kann er sich lösen, vor allem bei glatten oder ungleich dicken Seilen.',
+      'Der Mastwurf kann an glatten Stangen und bei wechselndem Zug rutschen. Sichere das Ende mit zwei halben Schlägen um den festen Teil (gezeichnet in «Schnur, Seil und Körbe»).',
+      'Der Palstek kann sich bei ruckelnder Last und steifem, glattem Seil lockern. Sichere das Ende dann mit einem einfachen Knoten um den Schlaufenstrang.',
+      'Häng dein Leben nie an selbst gedrehte, alte, angescheuerte oder unbekannte Seile. Selbst gedrehte Schnur ist für Bündel, Zeltleinen und Gestelle, nicht zum Abseilen. Diese Anleitung ersetzt keine Kletterausbildung.',
     ],
     tipp: 'Fädle dir einen Meter Schnur in die Jackentasche und knote beim Warten. Wer den Palstek im Dunkeln hinter dem Rücken kann, kann ihn auch bei Regen mit klammen Fingern.',
+    stichworte: ['Knoten', 'knüpfen', 'festbinden', 'anbinden', 'Schlaufe', 'Strick', 'Schnur', 'Zeltleine spannen', 'zusammenbinden', 'Stangen verbinden'],
   },
 
   'behaelter-und-gefaesse': {
-    kurz: 'Ohne Gefäss kein Wasser holen, kein Kochen, kein Vorrat. Am schnellsten hilft, was herumliegt: Flaschen, Dosen, Säcke. Aus Rinde und Holz geht es auch.',
+    kurz: 'Ohne Gefäss kein Wasser holen, kein Kochen, kein Vorrat. Am schnellsten hilft, was herumliegt: Flaschen, Dosen, Säcke. Aus Rinde und Holz geht es auch, und auf Dauer aus Ton.',
     abschnitte: [
       {
         titel: 'Zuerst suchen, dann basteln',
@@ -181,12 +168,12 @@ export default {
           'Konservendosen und Getränkedosen: die besten Kochtöpfe für den Notfall. Deckel nicht ganz abtrennen, dann hast du einen Griff, oder zwei Löcher am Rand für einen Drahtbügel bohren.',
           'Plastiksäcke: in eine Socke, einen Ärmel oder eine Mütze gestellt tragen sie mehrere Liter, ohne zu reissen.',
           'Rettungsdecke oder Regenjacke: in eine Mulde im Boden gelegt geben sie ein Becken zum Sammeln von Regenwasser.',
-          'Gläser mit Schraubdeckel: schwer, aber ideal für Vorräte, weil keine Maus hineinkommt.',
+          'Gläser mit Schraubdeckel: schwer, aber ideal für Vorräte, weil keine Maus hineinkommt. Jedes aufheben, mit Deckel.',
         ],
       },
       {
         titel: 'Kochen in der Dose',
-        text: 'Dosen sind innen meist dünn beschichtet. Für den Notfall ist das in Ordnung. Brenn die leere Dose vor dem ersten Kochen einmal im Feuer aus und reib sie mit Sand und Wasser sauber. Stell sie neben die Flammen auf die Glut oder häng sie darüber, nie mitten ins lodernde Feuer. Aluminiumdosen sind dünn: Nur mit Wasser gefüllt erhitzen, sonst brennen sie durch.',
+        text: 'Dosen sind innen meist mit einem dünnen Kunststofflack beschichtet, der beim Erhitzen Stoffe ans Essen abgeben kann. Für den Alltag ist das nichts, für ein paar Tage in der Not ist es das kleinere Übel als ungekochtes Wasser. Brenn die leere Dose vor dem ersten Kochen einmal im Feuer aus, bleib dabei aus dem Rauch und reib sie danach mit Sand und Wasser sauber. Stell sie neben die Flammen auf die Glut oder häng sie darüber, nie mitten ins lodernde Feuer. Aluminiumdosen sind dünn: Nur mit Wasser gefüllt erhitzen, sonst brennen sie durch.',
       },
       {
         titel: 'Schale aus Birkenrinde falten',
@@ -213,19 +200,70 @@ export default {
       },
       {
         titel: 'Kochen mit heissen Steinen',
-        text: 'In Rinde und Holz kannst du nicht über dem Feuer kochen, aber mit Steinen. Leg faustgrosse Steine eine gute halbe Stunde in die Glut. Heb sie mit zwei Stecken wie mit einer Zange heraus, tauch sie kurz in ein Gefäss mit Wasser, um die Asche abzuspülen, und leg sie dann ins Kochgefäss. Wechsle die Steine laufend aus, bis das Wasser sprudelt. Wie lange es kochen muss, steht im Kapitel «Wasser».',
+        text: 'In Rinde und Holz kannst du nicht über dem Feuer kochen, aber mit Steinen. Leg faustgrosse Steine eine gute halbe Stunde in die Glut. Heb sie mit zwei Stecken wie mit einer Zange heraus, tauch sie kurz in ein Gefäss mit Wasser, um die Asche abzuspülen, und leg sie dann ins Kochgefäss. Wechsle die Steine laufend aus, bis das Wasser sprudelt. Wie lange es kochen muss, steht in «Kochen».',
       },
       {
-        titel: 'Was sich nicht lohnt',
-        text: 'Töpfe aus Lehm zu brennen dauert Tage, braucht den richtigen Ton und viel Erfahrung, und die ersten Versuche zerspringen meistens. Für eine Notlage ist das der falsche Weg. Eine gefundene Dose ist mehr wert als der schönste Plan für einen Tontopf.',
+        titel: 'Töpfern: erst später, dann richtig',
+        text: 'In den ersten Wochen ist eine gefundene Dose mehr wert als jeder Plan für einen Tontopf. Auf Jahre hinaus gehen Dosen und Flaschen aber aus, und dann braucht ihr Gefässe aus Ton. Fangt damit an, solange noch Dosen da sind: Die ersten Töpfe zerspringen fast immer, das gehört zum Lernen.',
+      },
+      {
+        titel: 'Ton finden und prüfen',
+        punkte: [
+          'Suchen: an Bachufern, in Baugruben und Hanganrissen, unter der dunklen Humusschicht. Ton ist dort, wo nach Regen das Wasser in Pfützen stehen bleibt. Feucht fühlt er sich fettig und glatt an und klebt an den Fingern.',
+          'Probe: eine fingerdicke Wurst rollen und um den Finger biegen. Bleibt sie ganz, taugt der Ton. Bricht sie, ist zu viel Sand drin: weitersuchen.',
+          'Reinigen: Steinchen und Wurzeln herauslesen. Bei schmutzigem Ton: trocknen, zerstossen, in einem Gefäss mit viel Wasser aufrühren, kurz warten und die trübe Brühe ohne den Bodensatz abgiessen. Stehen lassen, das klare Wasser oben abschütten, den Schlamm auf einem Brett eindicken lassen.',
+          'Magern: Auf vier Handvoll Ton kommt eine Handvoll grober Sand oder zerstossene, schon gebrannte Scherben. Ohne das reisst der Topf beim Trocknen und Brennen.',
+          'Kneten, bis keine Luftblasen mehr drin sind: Klumpen durchschneiden, zusammenschlagen, wiederholen. Der Ton ist richtig, wenn er nicht an der Hand klebt und beim Biegen nicht reisst.',
+        ],
+      },
+      {
+        titel: 'Topf aus Wülsten aufbauen',
+        schritte: [
+          'Boden: eine Kugel flach drücken, etwa so dick wie dein kleiner Finger und handgross.',
+          'Eine fingerdicke Wurst rollen und als Ring auf den Rand des Bodens legen.',
+          'Den Wulst innen nach unten und aussen nach oben mit dem Daumen fest verstreichen, bis keine Fuge mehr zu sehen ist. In den Fugen reisst der Topf.',
+          'Wulst um Wulst aufsetzen. Jeden einzeln verstreichen. Die Wand bleibt überall etwa kleinfingerdick.',
+          'Wird die Wand weich und sackt ein: eine Stunde stehen lassen, dann weiterbauen.',
+          'Wenn der Topf fest wie Leder ist, aussen und innen mit einem glatten Kiesel oder einem Löffel reiben. Das verdichtet die Oberfläche, der Topf schwitzt später weniger.',
+          'Langsam im Schatten trocknen, ohne Zugluft und Sonne, ein bis zwei Wochen. Trocken ist er, wenn er hell geworden ist und sich an der Wange nicht mehr kühl anfühlt.',
+        ],
+      },
+      {
+        titel: 'Brennen in der Grube',
+        schritte: [
+          'Nur ganz trockene Töpfe brennen. Stell sie am Brenntag zuerst zwei Stunden ans Feuer, rück sie langsam näher und dreh sie. Restwasser im Ton sprengt den Topf.',
+          'Grube knietief ausheben, an einem windstillen Tag, weit weg von allem, was brennt.',
+          'Boden mit trockenen Ästen auslegen, die warmen Töpfe mit der Öffnung zur Seite darauflegen, mit etwas Abstand zueinander.',
+          'Rundherum und darüber Holz, Rinde und getrockneten Mist schichten. Am Rand anzünden und das Feuer langsam über die Töpfe wachsen lassen.',
+          'Nachlegen, bis die Töpfe in der Glut rot leuchten, und sie eine gute halbe Stunde so halten, etwa so lange, wie ein Topf Kartoffeln zum Garwerden braucht.',
+          'Mit Scherben, Asche und Erde zudecken und bis zum nächsten Tag auskühlen lassen. Nicht vorher herausholen: Kalte Luft lässt heisse Töpfe springen.',
+          'Probe: Ein guter Topf klingt hell, wenn du mit dem Fingerknöchel daran klopfst, und wird im Wasser nicht mehr weich. Klingt er dumpf, hat er einen Riss.',
+        ],
+      },
+      {
+        titel: 'Was Grubentöpfe können',
+        text: 'Ehrlich gesagt: Am Anfang übersteht höchstens jeder zweite Topf den Brand. Formt darum immer mehrere. Töpfe aus der Grube sind nicht glasiert und lassen Wasser langsam durchschwitzen. Zum Wasserholen stört das nicht, es hält das Wasser sogar kühl. Dichter werden sie, wenn du Milch darin aufkochst oder den noch warmen Topf innen mit Fett, Harz oder Bienenwachs ausreibst (Wachs nur für Kaltes). Kochen geht, wenn du den Topf langsam erwärmst, nie leer aufs Feuer stellst und nie Kaltes in den heissen Topf giesst. Eine Glasur braucht einen gemauerten Ofen und viel mehr Hitze: Das ist Handwerk für später.',
+      },
+      {
+        titel: 'Fass, Eimer, Korb',
+        punkte: [
+          'Fass: Ein dichtes Fass aus Dauben zu bauen, ist Küferarbeit und braucht Monate Übung. Sucht alte Holzfässer, Kunststofffässer, Milchkannen und Wannen und hütet sie. Ein Holzfass darf nie austrocknen, sonst schrumpfen die Dauben und die Reifen fallen ab. War es lange leer: mit Wasser füllen und nachgiessen, bis es wieder dicht gequollen ist.',
+          'Trog und Eimer aus dem Stamm: einen Stammabschnitt aushöhlen wie die Schale oben, mit Glut und Schaben. Schwer, aber dicht und fast unzerstörbar. Gut als Tränke, Waschtrog und Wasservorrat.',
+          'Eimer aus Rinde: ein grosses Stück Birken- oder Fichtenrinde zum Rohr biegen, die Naht überlappen und mit dünnen Wurzeln oder Schnur vernähen, einen runden Holzboden einsetzen. Naht und Boden mit warmem Harz abdichten. Für Wasser auf kurzen Wegen und für Beeren, Korn und Mehl.',
+          'Schlauch und Beutel: Leder, Magen und Blase grosser Tiere tragen Wasser. Gut waschen, aufgeblasen trocknen, vor Gebrauch einweichen.',
+          'Korb: für alles Trockene das leichteste Gefäss. Wie du einen flichtst, steht in «Schnur, Seil und Körbe». Mit Lehm ausgestrichen und getrocknet rieselt auch Korn und Mehl nicht mehr durch.',
+        ],
       },
     ],
     achtung: [
       'Steine aus Bächen, vom nassen Boden und geschichtete, blättrige Steine können im Feuer mit Wucht zerspringen. Nimm nur dichte Steine von trockenen Stellen und halt beim Aufheizen Abstand.',
+      'Verzinkte Eimer, Wannen und Giesskannen taugen zum Wasserholen, aber nicht zum Kochen und nicht für Saures: Dabei löst sich Zink.',
       'Keine Behälter verwenden, in denen Treibstoff, Öl, Farbe, Putzmittel oder Pflanzenschutzmittel waren. Das bekommst du nicht mehr heraus.',
-      'Rinde von lebenden Bäumen zu schälen, schadet dem Baum schwer und ist auf fremdem Boden nicht erlaubt. Siehe Kapitel «Recht».',
+      'Rinde von lebenden Bäumen zu schälen, schadet dem Baum schwer. Nimm sie von gefällten oder umgestürzten Stämmen, den stehenden Wald braucht ihr noch.',
+      'Grubenbrand ist ein grosses, offenes Feuer. Nie bei Trockenheit und Wind, Wasser und Schaufel bereit, und springende Töpfe werfen heisse Scherben: Abstand halten, solange es knallt.',
     ],
     tipp: 'Die erste Dose, die du findest, behältst du. Die zweite auch. Mit zwei Gefässen kannst du gleichzeitig Wasser abkochen und daraus trinken, das ändert den ganzen Tag.',
+    stichworte: ['Topf', 'Kochtopf', 'Eimer', 'Kessel', 'Schüssel', 'töpfern', 'Ton', 'Lehm brennen', 'Fass', 'Wasser tragen'],
   },
 
   'werkzeug-aus-holz-und-stein': {
@@ -262,9 +300,21 @@ export default {
         titel: 'Kleine Helfer aus Astgabeln',
         punkte: [
           'Topfhaken: Ast mit einer Seitengabel, Gabel kurz geschnitten, oben eine Kerbe für die Schnur.',
-          'Zange: fingerdicken, grünen Ast in der Mitte dünner schnitzen, über der Glut wärmen und zusammenbiegen.',
+          'Zange: einen fingerdicken, grünen Ast von zwei Unterarmlängen in der Mitte auf einer Handbreit halb so dünn schnitzen, diese Stelle über der Glut wärmen und langsam zusammenbiegen. Damit hebst du heisse Steine und Glut.',
           'Heringe: daumendick, eine Handspanne lang, unten spitz, oben eine Kerbe gegen den Zug der Leine.',
           'Ahle und Nadel: aus einem Knochensplitter oder hartem Dorn, an einem Stein spitz geschliffen.',
+        ],
+      },
+      {
+        titel: 'Holz verbinden ohne Nägel',
+        punkte: [
+          'Überblattung, für Balken, die sich kreuzen oder verlängern: An beiden Hölzern die halbe Dicke wegnehmen. Zwei Sägeschnitte bis zur Mitte, das Holz dazwischen mit Beil oder Stemmeisen herausschlagen. Ineinanderlegen und mit einem Holznagel sichern.',
+          'Zapfen und Zapfenloch, für Pfosten auf Schwelle und Riegel am Pfosten: Am einen Holz bleibt ein Zapfen stehen, ein Drittel so dick wie das Holz. Ins andere kommt das passende Loch: Umriss anreissen, eine Reihe Löcher bohren oder brennen, den Rest mit dem Stemmeisen ausräumen. Der Zapfen soll mit leichten Schlägen hineingehen, nicht von selbst hineinfallen.',
+          'Holznagel: aus trockenem, geradfasrigem Hartholz (Eiche, Esche, Robinie) spalten, nicht sägen, dann achtkantig schnitzen, daumendick, vorn leicht verjüngt, eine Spur dicker als das Loch. In frisches Bauholz geschlagen, sitzt er nach dem Trocknen eisern, weil das Loch schwindet und der trockene Nagel nicht.',
+          'Zusammenziehen: Das Loch im Zapfen bohrst du einen Messerrücken näher zur Schulter des Zapfens als das Loch im anderen Holz. Der Nagel zieht die Verbindung beim Einschlagen stramm.',
+          'Löcher brennen, wenn kein Bohrer da ist: einen Eisenstab (Armierungseisen, grosser Nagel, alter Schraubenzieher) in der Glut rotglühend machen, mit Zange oder Holzgriff fassen und unter leichtem Drehen ins Holz drücken. Er brennt sich einen Fingerbreit ein, dann zurück in die Glut. Zwei Eisen im Wechsel sparen Zeit. Von beiden Seiten her brennen, damit das Loch gerade wird, und die Kohleschicht zum Schluss ausschaben.',
+          'Bohrer suchen: Schlangenbohrer mit Bohrwinde oder Quergriff hängen in alten Werkstätten und Scheunen. Für kleine Löcher reicht ein Nagel, dessen Spitze du flach hämmerst und zur Schneide feilst, in einem Quergriff aus Holz. Wie du Eisen dafür zurichtest, steht in «Schmieden und Metall richten».',
+          'Was nicht halten muss wie ein Haus, bindest du: Kreuzbund in «Seile und Bindungen».',
         ],
       },
       {
@@ -280,15 +330,17 @@ export default {
       },
       {
         titel: 'Was Stein kann und was nicht',
-        text: 'Ein Steinsplitter schneidet erstaunlich gut, wird aber schnell stumpf und bricht beim Hebeln. Nimm einfach den nächsten. Der dicke Rest des Steins mit seiner groben Kante dient als Hacker für Äste und Knochen. Der Boden einer Glasflasche splittert ähnlich und gibt sehr scharfe Kanten. Ein Steinbeil mit Stiel ist dagegen Arbeit für Tage und hält bei Ungeübten selten: Dafür reicht die Zeit in einer Notlage kaum. Ein rauer Sandstein ist dafür eine brauchbare Feile für Holz und Knochen.',
+        text: 'Ein Steinsplitter schneidet erstaunlich gut, wird aber schnell stumpf und bricht beim Hebeln. Nimm einfach den nächsten. Der dicke Rest des Steins mit seiner groben Kante dient als Hacker für Äste und Knochen. Der Boden einer Glasflasche splittert ähnlich und gibt sehr scharfe Kanten. Ein Steinbeil mit Stiel ist dagegen Arbeit für Tage und hält bei Ungeübten selten: Dafür reicht die Zeit in einer Notlage kaum. Such lieber in Schöpfen und Kellern nach einem alten Axtkopf und setz einen neuen Stiel ein, siehe «Axt, Beil und Säge». Ein rauer Sandstein ist dafür eine brauchbare Feile für Holz und Knochen.',
       },
     ],
     achtung: [
+      'Glühendes Eisen beim Löcherbrennen: Schwarz gewordenes Eisen ist noch heiss genug für eine tiefe Brandwunde. Immer am selben Platz ablegen, Eimer Wasser daneben, nicht in der Hütte auf dem Holzboden.',
       'Steinsplitter fliegen weit und sind so scharf wie Glas. Augen schützen, Abstand halten, Splitter danach einsammeln, wenn du dort barfuss oder mit Kindern unterwegs bist.',
       'Eibe ist in allen Teilen ausser dem roten Fruchtfleisch giftig. Kein Besteck, keine Schalen und keine Spiesse aus Eibenholz.',
-      'Äste und Stämmchen im Wald zu schneiden, ist auf fremdem Boden nicht einfach erlaubt. Siehe Kapitel «Recht».',
+      'Schneide im Wald nur, was du brauchst, und nicht alles am selben Ort. Wo andere denselben Wald nutzen, sprecht euch ab.',
     ],
     tipp: 'Fang mit dem Schlegel an. Er ist in zehn Minuten fertig, sieht nach nichts aus, und du wirst ihn für jedes weitere Werkzeug brauchen.',
+    stichworte: ['Hammer', 'Keil', 'Grabstock', 'graben', 'Hering', 'Zange', 'Steinklinge', 'kein Messer', 'schnitzen', 'Holznagel', 'Zapfen', 'bohren', 'keine Nägel'],
   },
 
   'kleidung-naehen-und-flicken': {
@@ -355,18 +407,31 @@ export default {
           'Faden: Zahnseide ist sehr reissfest. Auch die dünnen Innenfäden einer Reepschnur oder aufgedrehte Fäden aus einem Saum gehen.',
           'Nadel: Löcher mit einem Dorn, einem spitzen Draht oder der Messerspitze vorstechen und den Faden mit einem Hölzchen durchschieben.',
           'Sicherheitsnadeln, Draht, Kabelbinder und Klebeband halten einen Riss, bis du Zeit zum Nähen hast.',
+          'Klebeband und gekaufter Faden gehen aus. Spar Klebeband für Dichtes wie Regenjacke und Blache auf und zieh Fäden aus Kleidern, die nicht mehr zu retten sind. Die geben auch Flicken und Zunderstoff: Weggeworfen wird nichts.',
+        ],
+      },
+      {
+        titel: 'Wenn nichts mehr zu flicken ist',
+        punkte: [
+          'Aus Alt mach Neu: Trenn Kleider, die nicht mehr zu retten sind, an den Nähten auf. Die guten Stücke geben Kinderkleider, Fäustlinge, Flicken und Fusslappen. Gestrickte Pullover lassen sich aufziehen: Das Garn wickelst du zum Knäuel und strickst oder stopfst damit.',
+          'Poncho, Wickelgamasche, Fäustling und Fusslappen brauchen keinen Schnittbogen. Die Zuschnitte stehen mit Zeichnung in «Kleidung für Kälte und Nässe».',
+          'Decke: zwei Lagen Stoff aufeinanderlegen, dazwischen eine Schicht gewaschene Rohwolle, Federn oder zerzupfte Lumpen. Rundherum zunähen und dann kreuz und quer im Abstand einer Handbreit durch alle Lagen steppen (Vorstich), damit die Füllung nicht verrutscht.',
+          'Neuer Stoff: Garn spinnen und Filz machen steht in «Wolle scheren und verarbeiten». Filz ist der schnellste Weg von der Wolle zum warmen Kleidungsstück, er muss weder gesponnen noch gewoben werden.',
+          'Leder und Fell: siehe «Häute gerben». Fell trägst du mit dem Haar nach innen. Leder nähst du mit Ahle und gewachstem Faden durch vorgestochene Löcher.',
+          'Stricken und Weben lernt man an einem Nachmittag von jemandem, der es kann, aber kaum aus einem Text. Fragt im Dorf herum, bevor diese Hände fehlen. Stricknadeln schnitzt du aus hartem, geradem Holz und schleifst sie glatt.',
         ],
       },
     ],
     achtung: [
-      'Nasse und kaputte Kleidung kühlt dich aus, vor allem Baumwolle. Flick Löcher an Handschuhen, Socken und Jacke, bevor es kalt wird, nicht erst am Abend.',
+      'Nasse und kaputte Kleidung kühlt dich aus, vor allem Baumwolle. Flick Löcher an Handschuhen, Socken und Jacke, bevor es kalt wird, nicht erst am Abend. Wie du dich für Kälte anziehst, steht in «Kleidung für Kälte und Nässe».',
     ],
-    tipp: 'Wickle dir zwei Meter Zahnseide um eine Nadel, steck beides in ein Stück Klebeband und kleb das in den Rucksackdeckel. Wiegt nichts und hat mir schon zweimal die Hose und einmal die Würde gerettet.',
+    tipp: 'Wickle dir zwei Meter Zahnseide um eine Nadel, steck beides in ein Stück Klebeband und kleb das in den Rucksackdeckel. Wiegt nichts und rettet dir irgendwann die Hose und mit ihr die Würde.',
+    stichworte: ['Kleider', 'Loch', 'Riss', 'Hose gerissen', 'stopfen', 'Nadel und Faden', 'Knopf', 'Reissverschluss', 'Decke', 'Decke nähen', 'Wolldecke', 'Socken'],
   },
 
   'schuhe-aus-leder': {
-    kurz: 'Deine Schuhe sind dein Fahrzeug. Richtig getrocknet und gefettet halten Lederschuhe Jahre, und eine lose Sohle lässt sich unterwegs so flicken, dass du heimkommst.',
-    brauchst: ['Zeitungspapier oder trockenes Gras', 'Bürste oder Lappen', 'Schuhwachs oder Lederfett', 'Klebeband, Schnur oder Kabelbinder', 'Ersatzschnürsenkel'],
+    kurz: 'Deine Schuhe sind dein Fahrzeug. Richtig getrocknet und gefettet halten Lederschuhe Jahre, eine lose Sohle lässt sich flicken, und neue Sohlen schneidest du aus Reifen oder Holz.',
+    brauchst: ['Zeitungspapier oder trockenes Gras', 'Bürste oder Lappen', 'Lederfett, Bienenwachs oder Talg', 'Klebeband, Schnur oder Kabelbinder', 'Ersatzschnürsenkel'],
     abschnitte: [
       {
         titel: 'Nasse Schuhe trocknen',
@@ -380,7 +445,7 @@ export default {
       },
       {
         titel: 'Fetten und wachsen',
-        text: 'Leder, das austrocknet, wird hart und bricht in den Gehfalten. Trag Wachs oder Fett dünn auf das saubere, noch leicht feuchte Leder auf und reib es mit den Fingern ein, vor allem in die Nähte und in die Falte über den Zehen. Über Nacht einziehen lassen, den Rest abwischen. Wachs macht dicht und lässt das Leder fest. Viel Fett oder Öl macht es weich: gut für hartes Leder, schlecht für den Halt im Schaft. Im Notfall gehen Bienenwachs, Talg oder ungesalzenes Fett. Lieber oft und wenig als selten und dick.',
+        text: 'Leder, das austrocknet, wird hart und bricht in den Gehfalten. Trag Wachs oder Fett dünn auf das saubere, noch leicht feuchte Leder auf und reib es mit den Fingern ein, vor allem in die Nähte und in die Falte über den Zehen. Über Nacht einziehen lassen, den Rest abwischen. Wachs macht dicht und lässt das Leder fest. Viel Fett oder Öl macht es weich: gut für hartes Leder, schlecht für den Halt im Schaft. Ist das alte Schuhwachs aufgebraucht, nimmst du Bienenwachs, Talg oder ungesalzenes Fett. Lieber oft und wenig als selten und dick.',
       },
       {
         titel: 'Sohle löst sich',
@@ -389,7 +454,7 @@ export default {
           'Klebeband mehrmals straff um Schuh und Sohle wickeln: einmal vorne über die Zehen, einmal über den Rist. Trocken und sauber hält es am besten.',
           'Ohne Klebeband: Schnur, Kabelbinder, Draht oder einen Riemen um Sohle und Schuh binden. Den Knoten oben auf den Schuh legen.',
           'Eine über den Schuh gezogene Socke hält eine Sohle erstaunlich lange, vor allem auf Schnee.',
-          'Mit Kleber: beide Flächen trocknen, aufrauen, beidseitig dünn bestreichen, antrocknen lassen, bis es nicht mehr an den Finger klebt, dann kräftig zusammenpressen und über Nacht festbinden. Halt dich an die Angaben auf der Tube, falls welche draufstehen.',
+          'Mit Kleber, falls du noch eine Tube findest, die nicht eingetrocknet ist: beide Flächen trocknen, aufrauen, beidseitig dünn bestreichen, antrocknen lassen, bis es nicht mehr an den Finger klebt, dann kräftig zusammenpressen und über Nacht festbinden. Halt dich an die Angaben auf der Tube, falls welche draufstehen.',
         ],
       },
       {
@@ -414,15 +479,37 @@ export default {
         ],
       },
       {
+        titel: 'Woher das Leder kommt',
+        punkte: [
+          'Zuerst aus dem, was herumliegt: alte Stiefelschäfte, Ledertaschen, Gürtel, Sättel, Zaumzeug, Sofa- und Autositze aus echtem Leder. Ein Stiefelschaft gibt zwei Paar Riemen und ein Oberleder.',
+          'Auf Dauer aus den Häuten eurer Schlachttiere und des Wilds. Wie aus der Haut Leder wird, steht in «Häute gerben». Rechne von der Haut bis zum Leder mit Wochen bis Monaten: Gerbt, bevor die Schuhe durch sind.',
+          'Rohhaut (getrocknete, ungegerbte Haut) ist hart wie Sperrholz und gibt gute Sohlen und Riemen. Nass wird sie weich und schmierig: nur für trockenes Wetter, oder gut gefettet.',
+          'Für Sohlen nimmst du das dickste Leder, vom Rücken und Nacken des Rinds. Für das Oberleder das weichere von Flanke und Bauch, oder Ziege, Schaf und Reh.',
+        ],
+      },
+      {
+        titel: 'Sohle aus Reifen oder Holz',
+        punkte: [
+          'Gummisohle: am leichtesten aus dem Mantel eines Velo- oder Töffreifens, aus einem Förderband oder einer dicken Gummimatte. Beim Autoreifen nimmst du die Seitenwand. In der Lauffläche liegen feine Stahldrähte, an denen jedes Messer stumpf wird und die später in den Fuss stechen.',
+          'Schneiden: Fuss auf den Gummi stellen, Umriss mit einem Fingerbreit Zugabe anzeichnen. Die Klinge immer wieder nass machen, dann gleitet sie durch den Gummi. Vom Körper weg schneiden, in mehreren Zügen.',
+          'Auf einen alten Schuh setzen: Sohle und Schuhboden aufrauen, kleben, falls du Kleber hast, und rundherum annähen. Löcher alle zwei Fingerbreit mit der Ahle oder einem heissen Nagel vorstechen, mit gewachstem Faden oder dünnem Draht nähen. Schneide eine flache Rille in den Gummi, in der die Stiche versenkt liegen, sonst läufst du sie durch.',
+          'Sandale: drei Schlitze in die Sohle (einer zwischen grosser und zweiter Zehe, je einer links und rechts vor dem Knöchel), einen Riemen durchziehen und um die Ferse binden. Mit Socken oder Fusslappen geht das auch im Herbst.',
+          'Holzsohle: ein Brett aus leichtem, zähem Holz (Pappel, Weide, Erle, Linde), zwei Fingerbreit dick. Fussumriss mit einem Fingerbreit Zugabe aussägen, vorne unten abschrägen, damit der Fuss abrollt, die Kanten brechen. Das Oberleder (alter Schuhschaft oder zwei breite Riemen) mit kurzen Nägeln seitlich an die Sohlenkante schlagen, unter die Nägel einen Lederstreifen legen, damit sie nicht ausreissen.',
+          'Holz biegt sich nicht: Geh mit kurzen Schritten und dicken Socken. Nagle Gummi- oder Lederstreifen unter Ferse und Ballen, dann rutscht die Sohle weniger und hält länger. Im nassen Schnee klebt er an Holz fest: öfter abklopfen.',
+        ],
+      },
+      {
         titel: 'Was der Notschuh kann',
         text: 'Er schützt vor Kälte, Dornen und scharfen Steinen, mehr nicht. Du spürst jeden Stein, er rutscht auf nassem Gras und Schnee, und er stützt den Knöchel nicht. Geh damit langsam und auf Wegen. Für Kälte: zwei Lagen Socken oder Stoffwickel, darüber ein Plastiksack, darüber der Schuh. So bleibt die Wärme drin, auch wenn der Fuss dabei feucht wird.',
       },
     ],
     achtung: [
       'Leder direkt am Feuer oder auf dem Ofen wird hart, schrumpft und reisst. Der Kleber der Sohle wird weich, und sie fällt dir am nächsten Tag ab.',
-      'Nasse Füsse in der Kälte über Stunden sind gefährlich. Werden die Zehen weiss und gefühllos: anhalten, trockene Socken, am Körper aufwärmen. Siehe Kapitel «Medizin».',
+      'Nasse Füsse in der Kälte über Stunden sind gefährlich. Werden die Zehen weiss und gefühllos: anhalten, trockene Socken, am Körper aufwärmen. Siehe «Kälte, Hitze und Bisse».',
       'Mit geflickter Sohle oder Notschuhen nicht in steiles, ausgesetztes Gelände. Wähl den einfachsten Weg ins Tal.',
+      'Gummi schneiden braucht Kraft, und die Klinge rutscht leicht ab. Das Werkstück liegt auf einem Brett, nie auf dem Knie, und die Haltehand ist hinter der Klinge.',
     ],
     tipp: 'Zwei Meter Klebeband um die Trinkflasche oder den Wanderstock gewickelt, und du hast die Schuhwerkstatt immer dabei. Sohlen lösen sich nämlich mit Vorliebe am weitesten Punkt der Tour.',
+    stichworte: ['Stiefel', 'Sohle ab', 'barfuss', 'Schuh kaputt', 'nasse Schuhe', 'Sandale', 'Holzschuh', 'Reifensohle', 'Schuhe trocknen', 'Leder fetten'],
   },
 };

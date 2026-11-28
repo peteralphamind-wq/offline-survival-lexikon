@@ -29,7 +29,6 @@ export default {
         titel: 'Weitere Zeichen am Himmel',
         punkte: [
           'Wolken ziehen in der Höhe in eine andere Richtung als der Wind am Boden: Das Wetter ändert sich.',
-          'Kondensstreifen bleiben lange stehen und werden breit: Die Luft in der Höhe ist feucht, eine Front kann unterwegs sein. Lösen sie sich sofort auf, ist die Luft trocken.',
           'Abendrot im Westen bei klarem Himmel: gutes Zeichen, denn das Wetter kommt meist von Westen. Morgenrot mit aufziehenden Wolken: eher schlecht. Beides ist ein Hinweis, keine Garantie.',
           'Sehr gute Fernsicht, die Berge wirken zum Greifen nah: oft Föhn oder feuchte Luft vor einem Umschwung.',
           'Gipfel bekommen eine Haube oder Fahne: starker Wind und zunehmende Feuchte in der Höhe.',
@@ -38,7 +37,7 @@ export default {
       },
       {
         titel: 'Gewitter: wie weit weg?',
-        text: 'Zähl die Sekunden zwischen Blitz und Donner und teil durch drei. Das Ergebnis ist die Distanz in Kilometern. Neun Sekunden sind also drei Kilometer. Unter zehn Sekunden bist du in Gefahr, und ein Gewitter kann schneller ziehen, als du gehst. Nach dem letzten Donner eine halbe Stunde abwarten, bevor du wieder auf den Grat oder ins freie Gelände gehst.',
+        text: 'Zähl die Sekunden zwischen Blitz und Donner und teil durch drei. Das Ergebnis ist grob die Distanz in Kilometern. Neun Sekunden sind also drei Kilometer. Merk dir zweimal dreissig: Unter 30 Sekunden (rund 10 km) suchst du Schutz, denn Blitze schlagen auch weit vor dem Regen ein und ein Gewitter kann schneller ziehen, als du gehst. Unter 10 Sekunden bist du in akuter Gefahr. Nach dem letzten Donner 30 Minuten abwarten, bevor du wieder auf den Grat oder ins freie Gelände gehst.',
       },
       {
         titel: 'Gewitter in den Bergen',
@@ -50,17 +49,18 @@ export default {
           'Leg Stöcke, Pickel und andere lange Metallteile einige Meter von dir weg.',
           'Kauer dich klein zusammen, die Füsse dicht nebeneinander, am besten auf dem Rucksack oder dem aufgerollten Seil. Nicht hinlegen, nicht anlehnen.',
           'In der Gruppe: einige Meter Abstand voneinander, damit nicht alle gleichzeitig getroffen werden.',
-          'Halt Abstand zu Felswänden und stell dich nicht in kleine Nischen oder unter Überhänge. Der Strom fliesst dem nassen Fels entlang und springt über.',
+          'Halt mindestens anderthalb Meter Abstand zu Felswänden und stell dich nicht in kleine Nischen oder unter Überhänge. Der Strom fliesst dem nassen Fels entlang und springt über.',
         ],
       },
     ],
     achtung: [
       'Sicher bist du bei Gewitter in einem Gebäude oder einem geschlossenen Auto. Offene Unterstände, Zelte und kleine Höhlen schützen nicht vor dem Blitz.',
       'Auf Klettersteigen und an Drahtseilen: so schnell wie möglich weg vom Stahl, aber im Absturzgelände gesichert bleiben. Ein Sturz ist dort die grössere Gefahr.',
-      'Wer vom Blitz getroffen wurde, steht nicht unter Strom. Du kannst und musst sofort helfen: Atmung prüfen, wenn nötig beatmen und Herzdruckmassage. Siehe Kapitel «Medizin».',
+      'Wer vom Blitz getroffen wurde, steht nicht unter Strom. Du kannst und musst sofort helfen: Atmung prüfen, wenn nötig beatmen und Herzdruckmassage. Siehe Kapitel «Medizin» unter «Erste Hilfe ohne Werkzeug».',
       'Im Gebirge kann es auch ohne Vorwarnung gewittern, weil der Berg dir die Sicht auf die Wolken dahinter nimmt.',
     ],
     tipp: 'Schau beim Frühstück an den Himmel und dann wieder beim Znüni. Nicht die Wolke ist die Nachricht, sondern der Unterschied zwischen den zwei Blicken.',
+    stichworte: ['Regen kommt', 'Gewitter', 'Blitz', 'Donner', 'Blitzschlag', 'Grat', 'Gewitter am Grat', 'Gewitter in den Bergen', 'Himmel', 'Wetter vorhersagen', 'Sturm', 'schlechtes Wetter', 'Unwetter'],
   },
 
   'windrichtung-und-luftdruck': {
@@ -94,7 +94,7 @@ export default {
         titel: 'Luftdruck ohne Barometer',
         punkte: [
           'Stell dich mit dem Rücken zum Wind: Das Tiefdruckgebiet liegt links vor dir. Das gilt für den freien Wind, nicht für den Wind im engen Tal.',
-          'Hast du eine Uhr mit Höhenmesser: Zeigt sie am selben Ort mehr Höhe an als vorher, ist der Druck gefallen. Zeigt sie weniger, ist er gestiegen.',
+          'Hast du noch eine Uhr mit Höhenmesser, die läuft: Zeigt sie am selben Ort mehr Höhe an als vorher, ist der Druck gefallen. Zeigt sie weniger, ist er gestiegen.',
           '8 bis 10 Meter mehr auf der Anzeige entsprechen etwa 1 Hektopascal weniger Druck.',
           '10 bis 20 Meter Schwankung über einen Tag sind normal. 40 bis 50 Meter mehr innert weniger Stunden heissen: Es kommt etwas, und zwar bald.',
           'Fällt der Druck langsam über einen Tag, kommt meist längeres Schlechtwetter. Steigt er langsam und stetig, wird es länger schön. Schnelle Änderungen bringen kurze, heftige Wechsel.',
@@ -116,7 +116,7 @@ export default {
       },
       {
         titel: 'Wind macht kalt',
-        text: 'Wind bläst die warme Luftschicht an deiner Haut weg. Bei null Grad und kräftigem Wind kühlt die Haut etwa so schnell aus wie bei minus acht bis minus zehn Grad ohne Wind. Nasse Kleider verstärken das noch einmal deutlich. Eine winddichte Schicht zuäusserst und ein Platz im Windschatten bringen mehr als ein zusätzlicher Pullover.',
+        text: 'Wind bläst die warme Luftschicht an deiner Haut weg. Bei null Grad und kräftigem Wind von 30 bis 50 km/h kühlt die Haut etwa so schnell aus wie bei minus sechs bis minus acht Grad ohne Wind. Nasse Kleider verstärken das noch einmal deutlich. Eine winddichte Schicht zuäusserst und ein Platz im Windschatten bringen mehr als ein zusätzlicher Pullover.',
       },
     ],
     achtung: [
@@ -125,6 +125,7 @@ export default {
       'Föhn lässt im Frühling den Schnee schnell nass werden. Die Lawinengefahr steigt dann im Lauf des Tages stark.',
     ],
     tipp: 'Finger nass machen und in die Luft halten funktioniert tatsächlich: Die kalte Seite ist die, von der der Wind kommt. Sieht nach Pfadfinder aus, ist aber Physik.',
+    stichworte: ['Föhn', 'Bise', 'Sturm', 'Westwind', 'Wetterumschlag', 'Wetter vorhersagen', 'Windchill', 'kalter Wind'],
   },
 
   'barometer-aus-einer-flasche': {
@@ -177,7 +178,8 @@ export default {
       'Verlass dich bei einer Tourenentscheidung nie allein auf die Flasche. Sie ist ein grober Anzeiger und kein Messgerät.',
       'Bei Frost gefriert das Wasser und sprengt Glas und Flasche. Im Winter frostfrei aufstellen.',
     ],
-    tipp: 'Führ eine Woche lang eine kleine Strichliste: Stand am Morgen, Wetter am Nachmittag. Danach weisst du, was deine Flasche kann und wo sie flunkert. Meine flunkert vor allem, wenn jemand den Ofen einheizt.',
+    tipp: 'Führ eine Woche lang eine kleine Strichliste: Stand am Morgen, Wetter am Nachmittag. Danach weisst du, was deine Flasche kann und wo sie flunkert. Die meisten flunkern vor allem, wenn jemand den Ofen einheizt.',
+    stichworte: ['Wetterglas', 'Luftdruck messen', 'Wetter vorhersagen', 'selber bauen', 'Regen kommt', 'Wetterstation'],
   },
 
   'tierverhalten-als-wetterindikator': {
@@ -224,10 +226,11 @@ export default {
       },
     ],
     achtung: [
-      'Plan keine Bergtour, Überquerung oder Seefahrt nach Tierzeichen. Für Entscheide mit Risiko zählen Wolken, Wind, Druck und, wenn du sie hast, eine richtige Wetterprognose.',
+      'Plan keine Bergtour, Überquerung oder Seefahrt nach Tierzeichen. Für Entscheide mit Risiko zählen Wolken, Wind und Druck.',
       'Dass Tiere ruhig sind, ist kein Beweis für sicheres Wetter. Gewitter in den Bergen kommen auch, wenn die Kühe friedlich grasen.',
     ],
     tipp: 'Das zuverlässigste Wettertier ist der alte Älpler, der vor der Hütte in den Himmel schaut und «hm» sagt. Frag ihn. Er hat vierzig Sommer Messreihe im Kopf.',
+    stichworte: ['Schwalben', 'Wetterfrosch', 'Tannzapfen', 'Wetterzeichen', 'Regen kommt', 'Wetter vorhersagen', 'Bauernregel', 'Tiere'],
   },
 
   'saisonale-vorhersagen': {
@@ -261,7 +264,7 @@ export default {
         punkte: [
           'Eisheilige (11. bis 15. Mai): Bis Mitte Mai gibt es im Flachland immer wieder Frostnächte. Die Regel «empfindliche Pflanzen erst danach hinaus» ist vernünftig. An die genauen Tage hält sich der Frost nicht, und in höheren Lagen friert es noch später.',
           'Schafskälte (um Mitte Juni): Ein Kälteeinbruch im Juni kommt in vielen Jahren vor, mit Schnee bis gegen 2000 Meter. Nicht jedes Jahr und nicht auf den Tag.',
-          'Siebenschläfer (27. Juni): Der einzelne Tag sagt nichts. Aber die Wetterlage, die sich Ende Juni und Anfang Juli einstellt, hält sich öfter als zufällig über mehrere Wochen. Eine Tendenz, keine Garantie.',
+          'Siebenschläfer (27. Juni): Der einzelne Tag sagt nichts. Aber die Wetterlage, die sich Ende Juni und Anfang Juli einstellt, hält sich in etwa sechs bis sieben von zehn Jahren über mehrere Wochen. Eine Tendenz, keine Garantie.',
           'Hundstage (Ende Juli bis Ende August): im Schnitt die wärmste Zeit des Jahres. Das stimmt.',
           'Altweibersommer (Ende September, Oktober): Stabile, sonnige Wochen mit kühlen Nächten und Nebel am Morgen sind im Herbst häufig.',
           'Weihnachtstauwetter: Milde, nasse Tage um Weihnachten kommen im Flachland in vielen Jahren vor.',
@@ -293,5 +296,6 @@ export default {
       'Die Jahreszeiten sind in den letzten Jahrzehnten wärmer geworden und Extreme häufiger. Alte Erfahrungswerte für Schneegrenze, Frostdaten und Gletscherwege stimmen nicht mehr überall.',
     ],
     tipp: 'Die einzige Bauernregel, die immer stimmt: «Kräht der Hahn auf dem Mist, ändert sich das Wetter oder es bleibt, wie es ist.» Alle anderen behandelst du mit freundlichem Misstrauen.',
+    stichworte: ['Bauernregeln', 'Eisheilige', 'Jahreszeiten', 'Frost', 'erster Schnee', 'Winter', 'Wetter planen', 'Hundertjähriger Kalender', 'Schafskälte'],
   },
 };

@@ -580,3 +580,51 @@ ul, ol { list-style: none; }
 }
 
 .notrufhinweis { margin-top: 10px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+
+/* ---------- Zeichnungen ---------- */
+
+.bild { margin: 16px 0 0; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); }
+.bild svg { display: block; width: 100%; height: auto; max-width: 460px; margin: 0 auto; }
+.bild svg text { font-family: inherit; }
+.bild figcaption { margin-top: 10px; color: var(--muted); font-size: .9rem; line-height: 1.45; text-align: center; }
+
+.bild.foto { padding: 0; overflow: hidden; }
+.bild.foto img { display: block; width: 100%; height: auto; max-height: 420px; object-fit: cover; background: var(--surface-2); }
+.bild.foto figcaption { margin: 0; padding: 10px 12px 12px; }
+.bild.foto figcaption small { display: block; margin-top: 4px; font-size: .75rem; opacity: .8; overflow-wrap: anywhere; }
+
+.quellen { margin-top: 16px; }
+.quellen li { padding: 12px 0; border-top: 1px solid var(--line); font-size: .92rem; line-height: 1.5; overflow-wrap: anywhere; }
+.quellen li span { color: var(--muted); font-size: .8rem; }
+
+/* ---------- Verweise, Sprungmarken, Einstiege, Lupe ---------- */
+
+.verweis { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+
+.marken { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.marken button {
+  min-height: 44px; padding: 0 14px; border-radius: 99px; text-align: left;
+  background: var(--surface); border: 1px solid var(--line); font-size: .9rem; font-weight: 600; color: var(--text);
+}
+.marken button:active { background: var(--surface-2); }
+.artikel .titel, .artikel .hinweis { scroll-margin-top: calc(env(safe-area-inset-top) + 84px); }
+
+.einstiege { display: grid; gap: 8px; margin-top: 12px; }
+.einstiege a {
+  display: flex; flex-direction: column; justify-content: center; min-height: 60px; padding: 10px 16px;
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px var(--radius) var(--radius) 6px;
+}
+.einstiege a:active { background: var(--surface-2); }
+.einstiege b { font-size: 1.05rem; }
+.einstiege small { color: var(--muted); font-size: .85rem; }
+
+.bild { cursor: zoom-in; }
+.lupe {
+  position: fixed; inset: 0; z-index: 50; overflow: auto; cursor: zoom-out;
+  background: var(--bg); padding: calc(env(safe-area-inset-top) + 12px) 12px calc(env(safe-area-inset-bottom) + 12px);
+}
+.lupe-innen { width: 220%; min-width: 700px; }
+.lupe .bild { margin: 0; }
+.lupe .bild svg { max-width: none; }
+.lupe .bild.foto img { max-height: none; }
+.lupe > p { margin: 0 0 10px; color: var(--muted); font-size: .85rem; position: sticky; left: 0; }
