@@ -34,8 +34,8 @@ const zitze = (c, zu) => {
 
 // ---- Lamm im Geburtsweg (Kopf rechts = Ausgang). o.kopf: 'vorn' | 'zurueck', o.bein2: 'vorn' | 'zurueck' ----
 const lamm = (x, y, o = {}) => {
-  let s = li(`M${x + 150} ${y + 28}Q${x + 70} ${y - 6} ${x + 14} ${y + 36}Q${x - 6} ${y + 62} ${x + 14} ${y + 88}Q${x + 70} ${y + 124} ${x + 150} ${y + 92}`, { c: M, sw: 1.5, d: 1 })
-    + li(`M${x + 150} ${y + 28}L${x + 196} ${y + 36}M${x + 150} ${y + 92}L${x + 196} ${y + 84}`, { c: M, sw: 2 });
+  let s = li(`M${x + 120} ${y + 26}Q${x + 62} ${y - 4} ${x + 14} ${y + 34}Q${x - 6} ${y + 62} ${x + 14} ${y + 90}Q${x + 62} ${y + 126} ${x + 120} ${y + 96}`, { c: M, sw: 1.5, d: 1 })
+    + li(`M${x + 120} ${y + 26}L${x + 198} ${y + 34}M${x + 120} ${y + 96}L${x + 198} ${y + 88}`, { c: M, sw: 2 });
   // Rumpf, Hinterbein, Schwanz
   s += el(x + 66, y + 60, 42, 23) + li(`M${x + 40} ${y + 78}L${x + 26} ${y + 90}L${x + 46} ${y + 96}M${x + 24} ${y + 56}L${x + 16} ${y + 64}`);
   // erstes Vorderbein gestreckt
@@ -93,22 +93,23 @@ export default [
       + li('M8 204L206 204', { c: M, sw: 1.5 })
       // Figur
       + '<circle cx="62" cy="44" r="11"/>' + li('M62 55L66 124M66 124L50 202M66 124L86 202M50 202L60 202M86 202L96 202')
-      + li('M63 68L84 98M63 68L104 128', { sw: 2 })
+      + li('M63 66L68 94L84 98M63 66L76 114L104 128', { sw: 2.5 })
       // Sense: Stiel, Griffe, Blatt
       + li('M72 80L150 198', { c: A, sw: 3.5 }) + li('M84 98L76 103M104 128L96 133', { c: A, sw: 3.5 })
       + li('M150 198Q174 193 198 202', { c: A, sw: 3.5 })
       + t(96, 46, 'Rücken gerade', { a: 'start' })
       + pf(124, 112, 110, 124) + t(120, 106, 'Griff: Hüfthöhe', { a: 'start' })
       + t(150, 224, 'Blatt flach am Boden')
-      // von oben
-      + li('M232 70L232 84M246 62L246 78M260 58L260 74M274 56L274 72M288 58L288 74M302 62L302 78M316 68L316 84M240 86L240 96M254 80L254 92M268 78L268 90M284 78L284 90M298 80L298 92M312 86L312 96', { c: G2, sw: 2 })
-      + el(278, 156, 17, 8) + '<circle cx="278" cy="156" r="7" fill="var(--bg)"/>'
-      + li('M290 152L318 146M266 152L296 140', { sw: 2 })
-      + li('M326 154A48 48 0 0 0 230 154' + spitze(231, 142, 230, 154), { c: A, sw: 3 })
-      + li('M318 146L296 108', { c: A, sw: 3.5 })
-      + t(280, 44, 'rechts nach links')
-      + li('M222 160Q216 170 222 180Q228 190 222 200Q216 210 222 220', { c: G2, sw: 4 })
-      + t(232, 236, 'Mahd', { a: 'start' }) + t(300, 196, 'gemäht', { m: 1 })),
+      // von oben: Figur schaut nach oben, Blatt startet rechts
+      + li('M236 92L236 106M250 84L250 100M264 80L264 96M278 78L278 94M292 80L292 96M306 84L306 100M320 92L320 106M243 108L243 118M257 102L257 114M271 100L271 112M287 100L287 112M301 102L301 114M315 108L315 118', { c: G2, sw: 2 })
+      + li('M330 172A48 48 0 0 0 234 172' + spitze(235, 160, 234, 172), { c: A, sw: 2, d: 1 })
+      + li('M330 172A48 48 0 0 0 316 138', { c: A, sw: 5 })
+      + li('M296 160L330 172', { c: A, sw: 3.5 })
+      + li('M264 176L300 176', { sw: 7 }) + '<circle cx="282" cy="176" r="9" fill="var(--bg)"/>'
+      + li('M298 174L296 160M268 172L296 160', { sw: 2.5 })
+      + t(280, 44, 'Schwung von') + t(280, 60, 'rechts nach links')
+      + li('M226 176Q220 186 226 196Q232 206 226 216Q220 226 226 232', { c: G2, sw: 4 })
+      + t(236, 222, 'Mahd', { a: 'start' }) + t(298, 206, 'gemäht', { m: 1 })),
   },
   {
     wo: 'tiere/heu-machen',
@@ -203,10 +204,9 @@ export default [
     titel: 'Normallage: Zwei Vorderfüsse kommen zuerst, die Sohlen nach unten, die Nase liegt auf den Beinen. So braucht die Mutter keine Hilfe. Schema, rechts ist der Ausgang.',
     alt: 'Schema eines Lamms in der Gebärmutter von der Seite: beide Vorderbeine sind nach vorn gestreckt in den Geburtsweg, der Kopf liegt auf den Beinen, die Hinterbeine sind angewinkelt',
     svg: svg(158,
-      lamm(20, 14)
-      + pf(232, 74, 262, 74, A) + t(266, 78, 'Ausgang', { a: 'start' })
-      + pf(250, 36, 172, 60) + t(254, 30, 'Nase auf', { a: 'start' }) + t(254, 46, 'den Beinen', { a: 'start' })
-      + pf(214, 122, 200, 94) + t(236, 138, 'zwei Füsse voraus') + t(60, 150, 'Normallage', { b: 1 })),
+      lamm(8, 14)
+      + t(220, 40, 'Normallage', { a: 'start', b: 1 }) + t(220, 60, 'Zwei Füsse voraus,', { a: 'start' }) + t(220, 76, 'Sohlen unten.', { a: 'start' }) + t(220, 92, 'Nase liegt auf', { a: 'start' }) + t(220, 108, 'den Beinen.', { a: 'start' })
+      + pf(150, 140, 200, 140, A) + t(206, 144, 'Ausgang', { a: 'start' })),
   },
   {
     wo: 'tiere/geburt-und-klauenpflege',
@@ -263,7 +263,7 @@ export default [
       + li('M246 130L244 200M258 132L258 200M290 130L294 200', { sw: 3 })
       + li('M300 124L312 150L326 134', { c: A, sw: 3.5 }) + punkt(327, 133, 3.5, A)
       + li('M338 118L328 130', { sw: 2 })
-      + t(262, 62, 'Fuss nach hinten hoch', { f: 12 }) + pf(318, 70, 322, 124)
+      + t(274, 56, 'Fuss nach hinten hoch', { f: 12 }) + pf(318, 64, 322, 124)
       + t(266, 220, 'Ziege steht angebunden', { f: 12 })),
   },
   // ------------------------------------------------------------------ Hühner: Kalkwasser
@@ -304,14 +304,14 @@ export default [
       + li('M130 88L136 98M210 88L204 98', { sw: 3 })
       + li('M170 126L170 134M164 134L164 140M176 136L176 142', { c: G1, sw: 2.5 })
       + li('M141 150L199 150L198 159L142 159Z', { c: G1, sw: 0, f: G1, fo: 0.45 })
-      + t(170, 74, 'Tuch', {}) + t(170, 182, 'warm abtropfen') + t(170, 198, '1 bis 2 Tage')
+      + t(170, 74, 'Tuch', {}) + t(170, 182, 'warm abtropfen', { f: 12 }) + t(170, 198, '1 bis 2 Tage', { f: 12 })
       // 3 Wachs
       + li('M246 92L246 152Q246 160 254 160L306 160Q314 160 314 152L314 92', { sw: 3 })
       + re(248, 116, 64, 42, { c: G3, fo: 0.14, sw: 0, rx: 0 })
       + re(249, 106, 62, 10, { c: G1, fo: 0.6, sw: 2, rx: 2 })
       + pf(290, 70, 284, 102) + t(282, 62, 'Wachsscheibe')
       + t(280, 140, 'Wasser', { m: 1, f: 12 })
-      + t(280, 182, 'Reste schmelzen,') + t(280, 198, 'erkalten lassen')
+      + t(280, 182, 'Reste schmelzen,', { f: 12 }) + t(280, 198, 'erkalten lassen', { f: 12 })
       + li('M114 50L114 200M224 50L224 200', { c: 'var(--line)', sw: 1 })),
   },
 ];
