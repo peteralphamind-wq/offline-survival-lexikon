@@ -1,3 +1,229 @@
 // Artikel für das Kapitel «recht». Schlüssel = Slug des Themas (siehe tools/pruefen.mjs).
+const KEINE_BERATUNG = 'Das ist ein Überblick und keine Rechtsberatung. Vieles regeln Kantone und Gemeinden verschieden, und Regeln ändern sich. Frag in normalen Zeiten nach, bevor du etwas tust.';
+
 export default {
+  'schweiz-jagdrecht-und-fallen': {
+    kurz: 'Jagen darf in der Schweiz nur, wer ausgebildet ist und eine kantonale Berechtigung hat. Schlingen und fast alle Fallen sind für alle verboten.',
+    abschnitte: [
+      {
+        titel: 'Wer jagen darf',
+        punkte: [
+          'Der Bund gibt den Rahmen vor (Jagdgesetz): welche Tiere geschützt sind, welche gejagt werden dürfen, Schonzeiten, verbotene Mittel. Alles Weitere regeln die Kantone.',
+          'Wer jagen will, braucht eine bestandene Jagdprüfung. Die Ausbildung dauert je nach Kanton ein bis zwei Jahre, mit Theorie, Praxis und Schiessnachweis.',
+          'Dazu kommt die Berechtigung: In Patentkantonen (zum Beispiel Graubünden, Wallis, Bern) löst du ein Patent beim Kanton. In Revierkantonen (zum Beispiel Zürich, Aargau, St. Gallen) pachtet eine Jagdgesellschaft das Revier von der Gemeinde, und du musst dort Mitglied oder Gast sein.',
+          'Im Kanton Genf jagen Private gar nicht. Dort regulieren staatliche Wildhüter den Bestand.',
+          'Wild gehört nicht dem, der es findet. Auch tot aufgefundene oder angefahrene Tiere darfst du nicht mitnehmen.',
+        ],
+      },
+      {
+        titel: 'Fallen und verbotene Mittel',
+        punkte: [
+          'Verboten für alle, auch für Jäger: Schlingen, Schlagfallen und Tellereisen, Leimruten, Netze, Gift, Sprengstoff.',
+          'Erlaubt sind nur Kastenfallen für den Lebendfang, und nur für Berechtigte nach kantonalen Regeln. Sie müssen täglich kontrolliert werden.',
+          'Mäuse- und Rattenfallen in Haus, Stall und Garten sind keine Jagd und erlaubt. Sie müssen sofort töten. Leimfallen, an denen Tiere kleben bleiben, sind es nicht.',
+          'Wer auf seinem Grundstück Schaden durch Marder, Fuchs oder Dachs hat, wendet sich an den Wildhüter oder Jagdaufseher. Was Grundeigentümer selbst tun dürfen, ist kantonal sehr verschieden.',
+        ],
+      },
+      {
+        titel: 'Fischen',
+        punkte: [
+          'Auch Fischen ist kantonal geregelt und braucht in der Regel ein Patent oder eine Tageskarte.',
+          'Für längere Patente verlangen die Kantone einen Sachkundenachweis: einen kurzen Kurs über Fische, Gesetz und tierschonendes Töten.',
+          'An einigen grösseren Seen gilt ein Freiangelrecht: vom Ufer aus mit einer einfachen Rute ohne Patent. Wo und mit welchen Auflagen, sagt dir das kantonale Fischereiamt.',
+          'Es gibt Schonzeiten und Mindestmasse je nach Fischart und Gewässer. Reusen, Netze und Legeleinen sind Berufsfischern vorbehalten.',
+        ],
+      },
+      {
+        titel: 'Was droht, und der Notstand',
+        text: 'Wilderei, also Jagen ohne Berechtigung, in der Schonzeit, auf geschützte Tiere oder mit verbotenen Mitteln, ist ein Vergehen. Es drohen Geldstrafe oder Freiheitsstrafe, dazu Schadenersatz für das Tier. Leidet ein Tier, kommt Tierquälerei dazu. Das Strafgesetzbuch kennt den Notstand: Wer eine unmittelbare Gefahr für Leib und Leben nicht anders abwenden kann, handelt unter Umständen rechtmässig oder wird milder bestraft. Das ist eine enge Ausnahme für echte Lebensgefahr und kein Freipass. Solange du Hilfe holen, ein Dorf erreichen oder etwas anderes essen kannst, greift sie nicht.',
+      },
+      {
+        titel: 'Wo nachfragen',
+        punkte: [
+          'Kantonales Amt für Jagd und Fischerei (heisst je nach Kanton etwas anders).',
+          'Wildhüter oder Jagdaufseher deiner Region. Die Gemeinde hat die Nummer.',
+          'Kantonaler Jagdverband für Ausbildung und Prüfung.',
+          'Bei Wildunfall oder verletztem Wild: Polizei 117. Einen Wildunfall musst du melden.',
+        ],
+      },
+    ],
+    achtung: [
+      KEINE_BERATUNG,
+      'Fass verletzte oder zahm wirkende Wildtiere nicht an. Sie können beissen und Krankheiten übertragen. Melden und Abstand halten.',
+    ],
+    tipp: 'Wildhüter reden meist gern über ihr Revier. Ein Kaffee mit dem Wildhüter bringt dir mehr über die Tiere vor deiner Tür bei als jedes Buch, und du hast dann eine Nummer, die du im Ernstfall kennst.',
+  },
+
+  'feuer-im-wald-verbote-und-ausnahmen': {
+    kurz: 'Ein Feuer im Wald ist an den meisten Orten erlaubt, solange kein Feuerverbot gilt. Bei Trockenheit verhängen Kantone und Gemeinden Verbote, und für Schäden haftest du.',
+    abschnitte: [
+      {
+        titel: 'Grundregel',
+        text: 'Ein schweizweites Verbot, im Wald Feuer zu machen, gibt es nicht. Ob und wo du darfst, regeln Kantone und Gemeinden, und einige sind deutlich strenger als andere, vor allem auf der Alpensüdseite. In Naturschutzgebieten und im Nationalpark ist Feuer ganz verboten. Wo es erlaubt ist, gilt: am besten eine bestehende, befestigte Feuerstelle benutzen, das Feuer nie allein lassen und ganz löschen.',
+      },
+      {
+        titel: 'Gefahrenstufen',
+        tabelle: {
+          kopf: ['Stufe', 'Gefahr', 'Was das heisst'],
+          zeilen: [
+            ['1', 'gering', 'Feuer mit normaler Vorsicht'],
+            ['2', 'mässig', 'aufpassen, nur gute Feuerstellen'],
+            ['3', 'erheblich', 'nur feste Feuerstellen, bei Wind keines'],
+            ['4', 'gross', 'meist Verbot in Kraft, kein Feuer'],
+            ['5', 'sehr gross', 'kein Feuer im Freien'],
+          ],
+        },
+      },
+      {
+        titel: 'Feuerverbot',
+        punkte: [
+          'Die Stufe ist eine Warnung. Verbindlich ist das Verbot, das Kanton oder Gemeinde aussprechen. Es kann schon bei Stufe 3 kommen.',
+          'Feuerverbot im Wald und in Waldesnähe: kein Feuer im Wald und in einem Abstand davon, den der Kanton festlegt, oft 50 bis 200 Meter.',
+          'Absolutes Feuerverbot im Freien: nirgends draussen Feuer, auch nicht im Garten, meist auch kein Feuerwerk.',
+          'Ob fest gebaute Grillstellen, Gasgrill und Gaskocher ausgenommen sind, steht in der jeweiligen Verfügung. Nicht raten, nachlesen.',
+          'Ein Verbot gilt, bis es ausdrücklich aufgehoben wird. Ein Gewitter hebt es nicht auf.',
+        ],
+      },
+      {
+        titel: 'Wenn Feuer erlaubt ist',
+        punkte: [
+          'Bestehende Feuerstelle nehmen. Sonst nackter Boden oder Steine, weg von Stämmen, Wurzeln, dürrem Gras und überhängenden Ästen.',
+          'Bei starkem Wind kein Feuer, auch ohne Verbot.',
+          'Nur dürres Holz vom Boden nehmen. Keine Äste abbrechen, keine Bäume fällen: Der Wald gehört jemandem.',
+          'Keinen Abfall verbrennen. Das ist verboten und stinkt zu Recht.',
+          'Zum Schluss mit Wasser löschen und umrühren, bis du die Hand in die Asche legen kannst.',
+        ],
+      },
+      {
+        titel: 'Was dich ein Fehler kostet',
+        text: 'Wer ein Feuerverbot missachtet, zahlt eine Busse. Wer durch Unachtsamkeit einen Brand auslöst, macht sich strafbar, auch ohne Absicht, und haftet für den Schaden: Löscheinsatz, Wald, Gebäude. Das kann ein Leben lang nicht abzuzahlen sein. In echter Not, etwa bei Unterkühlung, geht ein Leben vor. Dann machst du das kleinste Feuer, das reicht, am sichersten Platz, und löschst es ganz.',
+      },
+      {
+        titel: 'Wo nachsehen',
+        punkte: [
+          'Aktuelle Lage: Waldbrandgefahr-Karte des Bundes und die Wetter-App von MeteoSchweiz. Schau nach, solange du Netz hast.',
+          'Vor Ort: Tafeln am Waldeingang, an Parkplätzen und Feuerstellen.',
+          'Gemeindekanzlei, Revierförster oder kantonales Forstamt.',
+          'Wenn es brennt: Feuerwehr 118.',
+        ],
+      },
+    ],
+    achtung: [
+      KEINE_BERATUNG,
+      'Ohne Netz und ohne Auskunft: Hat es wochenlang nicht richtig geregnet, raschelt das Laub und knackt das Gras, dann behandle es wie ein Feuerverbot.',
+      'Ein Feuer auf Waldboden kann im Humus und in Wurzeln unsichtbar weiterglimmen und Tage später ausbrechen. Darum nie auf dickem Nadel- oder Torfboden feuern.',
+    ],
+    tipp: 'Schau dir die offiziellen Feuerstellen in deiner Umgebung an, bevor du sie brauchst. Die Gemeinde hat sie dort gebaut, wo wenig passieren kann, und oft liegt sogar Holz bereit.',
+  },
+
+  'wildpflanzen-sammeln-was-ist-erlaubt': {
+    kurz: 'Wald und Weide darfst du betreten und Beeren, Pilze und Kräuter für den eigenen Bedarf sammeln. Grenzen setzen geschützte Arten, Schutzgebiete und kantonale Pilzregeln.',
+    abschnitte: [
+      {
+        titel: 'Das Jedermannsrecht',
+        text: 'Das Zivilgesetzbuch erlaubt allen, Wald und Weide zu betreten und wildwachsende Beeren, Pilze und Ähnliches im ortsüblichen Umfang mitzunehmen, auch wenn der Boden jemand anderem gehört. Ortsüblich heisst: so viel, wie man für sich und die Familie braucht. Ein Körbchen, nicht der Kofferraum. Wer zum Verkaufen sammelt, braucht eine Bewilligung des Kantons.',
+      },
+      {
+        titel: 'Was du darfst',
+        punkte: [
+          'Wald und Weiden zu Fuss betreten, auch abseits der Wege, solange kein Schutzgebiet oder Verbot besteht.',
+          'Beeren, Nüsse, Pilze, Bärlauch, Brennnesseln und andere häufige Wildkräuter für den Eigenbedarf pflücken.',
+          'Einen Handstrauss nicht geschützter Blumen mitnehmen.',
+          'Tannzapfen und etwas dürres Holz vom Boden nehmen ist vielerorts geduldet. Ein Recht darauf hast du aber nicht, frag den Förster.',
+        ],
+      },
+      {
+        titel: 'Was nicht geht',
+        punkte: [
+          'Geschützte Pflanzen pflücken, ausgraben oder beschädigen. Dazu gehören alle wilden Orchideen und viele Alpenblumen. Die Kantone schützen zusätzlich weitere Arten, oft Edelweiss, Enziane, Alpenrosen oder Türkenbund.',
+          'In Naturschutzgebieten sammeln oder die Wege verlassen. Im Nationalpark darfst du gar nichts mitnehmen.',
+          'Pflanzen mit der Wurzel ausreissen oder ganze Bestände abernten.',
+          'Durch hohes Gras, Äcker und Kulturen laufen. Das Betretungsrecht gilt für Wald und Weide, nicht für die Heuwiese vor dem Schnitt und nicht für den Garten.',
+          'Obst von Bäumen, Nüsse vom Hofbaum, Gemüse vom Feld: Das gehört dem Bauern, auch wenn es am Boden liegt. Fragen kostet nichts.',
+          'Äste absägen, Rinde schälen, Bäume anzapfen oder fällen.',
+        ],
+      },
+      {
+        titel: 'Pilze: kantonal sehr verschieden',
+        punkte: [
+          'Viele Kantone begrenzen die Menge pro Person und Tag, häufig auf ein bis zwei Kilo. Andere kennen keine Grenze.',
+          'Einige Kantone und Gemeinden haben Schontage, an denen gar nicht gesammelt werden darf, oft in den ersten Tagen des Monats.',
+          'Mancherorts ist das Sammeln in organisierten Gruppen oder bei Nacht verboten.',
+          'Die Regeln stehen bei der Gemeinde, beim kantonalen Amt für Wald oder Natur und bei der amtlichen Pilzkontrolle.',
+          'Zeig unbekannte Pilze in normalen Zeiten immer der Pilzkontrollstelle. Das ist meist gratis.',
+        ],
+      },
+      {
+        titel: 'Rücksichtsvoll sammeln',
+        punkte: [
+          'Höchstens ein Drittel von einem Bestand nehmen, den Rest stehen lassen.',
+          'Nur nehmen, was du sicher kennst und heute oder morgen verarbeitest.',
+          'Blätter und Triebe schneiden statt reissen. Wurzeln nur von häufigen Pflanzen und nur vereinzelt.',
+          'Im Frühling und Frühsommer Hunde an die Leine und nicht durchs Dickicht: Dort liegen Jungtiere und brüten Vögel. Viele Kantone schreiben das vor.',
+          'Wildruhezonen im Winter nicht betreten. Sie sind markiert.',
+        ],
+      },
+    ],
+    achtung: [
+      KEINE_BERATUNG,
+      'Erlaubt heisst nicht essbar. Das Gesetz schützt die Pflanze, nicht dich. Zum Erkennen siehe die Kapitel «Anbau» und «Medizin» (Giftpflanzen).',
+      'Welche Arten in deinem Kanton geschützt sind, weiss die kantonale Naturschutzfachstelle. Wenn du eine seltene, auffällige Blume nicht kennst, lass sie stehen.',
+    ],
+    tipp: 'Wer den Bauern fragt, ob er das Fallobst unter dem alten Hochstamm haben darf, bekommt meistens ein Ja, oft eine Leiter dazu und manchmal einen Nachbarn fürs Leben.',
+  },
+
+  'tierschutzgesetze-bei-schlachtung': {
+    kurz: 'Ein Tier darf in der Schweiz nur töten, wer es kann, und nur nach vorheriger Betäubung. Hausschlachtung für den eigenen Tisch ist eng begrenzt.',
+    abschnitte: [
+      {
+        titel: 'Die drei Grundsätze',
+        punkte: [
+          'Betäubung: Ein Wirbeltier muss vor dem Töten betäubt werden, also sofort bewusstlos sein, bevor es entblutet wird. Schlachten von Säugetieren ohne Betäubung ist verboten.',
+          'Fachkunde: Töten dürfen nur Personen, die es gelernt haben, unter Anleitung von jemandem mit Erfahrung, und die es sicher beherrschen.',
+          'Kein unnötiges Leid: Niemand darf einem Tier ungerechtfertigt Schmerzen, Leiden oder Angst zufügen. Das gilt auch für den Weg zur Schlachtung und das Festhalten.',
+        ],
+      },
+      {
+        titel: 'Wo geschlachtet wird',
+        punkte: [
+          'Rinder, Schweine, Schafe, Ziegen und Pferde werden grundsätzlich in bewilligten Schlachtbetrieben geschlachtet, mit amtlicher Kontrolle von Tier und Fleisch.',
+          'Fleisch, das du verkaufen oder weitergeben willst, muss aus einem solchen Betrieb kommen und kontrolliert sein.',
+          'Hof- und Weidetötung sind möglich, brauchen aber eine Bewilligung des Kantons und geschultes Personal.',
+          'Dein Metzger im Dorf oder ein Lohnschlachtbetrieb schlachtet auch einzelne Tiere von Hobbyhaltern.',
+        ],
+      },
+      {
+        titel: 'Hausschlachtung für dich selbst',
+        punkte: [
+          'Geflügel und Kaninchen aus eigener Haltung darfst du für den Eigengebrauch zu Hause schlachten, wenn du fachkundig bist und richtig betäubst.',
+          'Bei grösseren Tieren ist die Schlachtung für den Eigengebrauch nur unter Auflagen möglich. Was genau gilt, sagt dir das kantonale Veterinäramt.',
+          'Eigengebrauch heisst: für deinen Haushalt. Nicht verkaufen, nicht an Dritte abgeben, nicht in der Beiz auftischen.',
+          'Schlachtabfälle gehören in die Tierkörpersammelstelle der Gemeinde, nicht in den Kompost, den Bach oder den Wald.',
+        ],
+      },
+      {
+        titel: 'Fische, Krebse, Wild',
+        punkte: [
+          'Fische musst du nach dem Fang sofort betäuben und töten. Darum der Sachkundenachweis für Angler.',
+          'Auch Krebse und Hummer müssen vor dem Töten betäubt werden. Lebend in kochendes Wasser ist im Alltag nicht mehr erlaubt.',
+          'Wild erlegen und versorgen dürfen nur Jagdberechtigte.',
+          'Ein schwer verletztes oder leidendes Tier soll rasch erlöst werden, aber von jemandem, der es kann: Tierarzt, Wildhüter, Polizei (117), Metzger.',
+        ],
+      },
+      {
+        titel: 'Lernen, bevor du es brauchst',
+        text: 'Wer Hühner oder Kaninchen hält, sollte das Schlachten einmal richtig lernen: bei einem Kleintierzüchterverein, einem Geflügelkurs oder beim Metzger. Dort übst du Betäubung und Entbluten unter Aufsicht, und genau das meint das Gesetz mit fachkundig. Wer es nie gelernt hat, bringt das Tier zum Metzger. Zur Haltung und Verarbeitung siehe die Kapitel «Tiere» und «Tierprodukte».',
+      },
+      {
+        titel: 'Was droht',
+        text: 'Wer ein Tier quält, misshandelt oder auf qualvolle Art tötet, begeht ein Vergehen und riskiert Geldstrafe oder Freiheitsstrafe, dazu oft ein Tierhalteverbot. Auch Fahrlässigkeit ist strafbar: «Ich wusste nicht, wie es geht» schützt nicht.',
+      },
+    ],
+    achtung: [
+      KEINE_BERATUNG,
+      'Auskunft gibt das kantonale Veterinäramt. Es ist auch für Bewilligungen und für Meldungen bei Tierquälerei zuständig.',
+      'Fleisch von kranken, verendeten oder unbekannt gestorbenen Tieren nicht essen und nicht verfüttern. Bei Verdacht auf eine Seuche sofort den Tierarzt rufen.',
+    ],
+    tipp: 'Die Betäubung ist nicht Bürokratie, sondern der Teil, der für das Tier zählt. Wer sie einmal sauber gelernt hat, schläft danach auch selber besser.',
+  },
 };
