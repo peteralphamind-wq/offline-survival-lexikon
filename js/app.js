@@ -276,7 +276,10 @@ function bewerte(e, ws, phrase) {
       else if (e.rest.includes(phrase)) punkte += 15;
     }
   }
-  return { ...e, punkte: punkte * e.gewicht, abschnitt };
+  // Bei Gleichstand gewinnt der Artikel, in dem die Wörter am häufigsten vorkommen.
+  const alles = e.titel + e.kurz + e.rest + e.abschnitte.map((x) => x.w).join('');
+  const haeufig = ws.reduce((n, w) => n + Math.min(20, alles.split(' ' + w).length - 1), 0);
+  return { ...e, punkte: punkte * e.gewicht + haeufig * 0.5, abschnitt };
 }
 
 function treffer(frage) {

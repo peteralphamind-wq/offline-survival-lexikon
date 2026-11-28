@@ -21,7 +21,7 @@ export default {
           'Alten Stielrest aus dem Loch im Axtkopf (dem Auge) schlagen: Kopf auf zwei Holzklötze legen und den Rest mit einem Rundholz von oben nach unten heraustreiben. Nicht im Feuer ausbrennen, die Hitze macht die Schneide weich.',
           'Den neuen Stiel oben so zuschnitzen, dass er streng ins Auge passt. Immer wieder anprobieren. Wo das Auge dunkle Druckstellen hinterlässt, nimmst du Holz weg.',
           'Mit der Säge von oben einen Schlitz in den Stielkopf sägen, in der Längsrichtung des Auges, gut halb so tief wie das Auge hoch ist.',
-          'Kopf aufstecken. Dann den Stiel senkrecht hängend halten, Kopf unten, und mit dem Schlegel auf das untere Stielende schlagen. Der Kopf wandert bei jedem Schlag ein Stück höher, bis er fest sitzt. Oben soll der Stiel eine Fingerbreite herausschauen.',
+          'Kopf aufstecken. Dann den Stiel senkrecht halten, sodass der Kopf unten hängt, und mit dem Schlegel von oben auf das Griffende schlagen. Der schwere Kopf bleibt träge, der Stiel fährt Schlag um Schlag tiefer ins Auge, bis er fest sitzt. Der Stiel soll eine Fingerbreite über den Kopf herausschauen.',
           'Einen Keil aus trockenem Hartholz schnitzen, so breit wie das Auge lang ist, und mit dem Schlegel in den Schlitz treiben, bis er nicht mehr weitergeht.',
           'Überstand des Keils absägen, zwei Messerrücken über dem Kopf. Rüttelprobe.',
           'Lockert sich der Kopf später: nachkeilen. Die Axt über Nacht ins Wasser zu stellen, hilft nur für einen Tag. Das Holz quillt, wird zerdrückt und sitzt danach lockerer als vorher.',

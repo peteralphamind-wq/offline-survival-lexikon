@@ -760,10 +760,9 @@ export default {
       {
         titel: 'Wald und Hecke',
         punkte: [
-          'Tollkirsche: Staude auf Waldlichtungen, bis 2 m. Die Beere ist kirschgross, glänzend schwarz, süss und sitzt einzeln in einem grünen, fünfzackigen Stern. Für ein Kind können 3 bis 4 Beeren lebensgefährlich sein.',
+          'Tollkirsche: Staude auf Waldlichtungen und an Waldwegen, bis 2 m hoch. Die Merkmale der Beere stehen oben bei den unbekannten Beeren. Für ein Kind können 3 bis 4 Beeren lebensgefährlich sein.',
           'Eibe: weiche, flache, dunkelgrüne Nadeln, unten hellgrün ohne weisse Streifen. Kein Harz, keine Zapfen, dafür rote Scheinbeeren. Nadeln, Holz und Kern sind stark giftig. Die Weisstanne hat zwei weisse Streifen auf der Nadelunterseite und riecht harzig.',
           'Seidelbast: kleiner Strauch. Rosa, duftende Blüten im Vorfrühling am kahlen Holz, im Sommer rote, erbsengrosse Beeren ohne Stiel direkt am Zweig (Johannisbeeren hängen in Trauben). Wenige Beeren sind gefährlich, der Saft macht Blasen auf der Haut.',
-          'Einbeere: vier Blätter im Kreuz, darüber eine einzelne blauschwarze Beere. Steht oft zwischen Heidelbeeren.',
         ],
       },
       {
