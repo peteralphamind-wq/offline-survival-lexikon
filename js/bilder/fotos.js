@@ -272,6 +272,16 @@ export default [
     quelle: 'https://commons.wikimedia.org/wiki/File:Atropa_belladonna_kz10.jpg',
   },
   {
+    wo: 'kalender/essbare-wildpflanzen-erkennen',
+    nach: 'Beeren und Wildobst',
+    titel: 'Tollkirsche am Zweig, tödlich giftig: Die schwarzen Beeren sitzen einzeln, jede in ihrem Sternkelch, zwischen grossen, eiförmigen Blättern an einer hüft- bis mannshohen Staude.',
+    alt: 'Tollkirsche (Atropa belladonna), Zweig mit Blättern und reifen Beeren',
+    foto: 'fotos/tollkirsche-zweig-mit-beeren.jpg',
+    autor: 'Krzysztof Ziarnek, Kenraiz',
+    lizenz: 'CC BY-SA 4.0',
+    quelle: 'https://commons.wikimedia.org/wiki/File:Atropa_belladonna_kz10.jpg',
+  },
+  {
     wo: 'medizin/giftpflanzen-erkennen',
     nach: 'Wald und Hecke',
     titel: 'Eibe, tödlich giftig: weiche, flache, dunkelgrüne Nadeln und rote, becherförmige Scheinbeeren, in denen der Kern sichtbar ist. Keine Zapfen, kein Harz. Nadeln und Kern sind stark giftig.',
@@ -814,7 +824,7 @@ export default [
   {
     wo: 'jagd/hase-murmeltier-und-kleinwild',
     nach: 'Murmeltier',
-    titel: 'Alpenmurmeltier vor seinem Bau zwischen Felsblöcken: gedrungen, graubraun, kurzer Schwanz. Im Spätsommer ist es am schwersten.',
+    titel: 'Alpenmurmeltier zwischen Felsblöcken auf der Alpweide: gedrungen, graubraun, kurzer Schwanz. Im Spätsommer ist es am schwersten.',
     alt: 'Alpenmurmeltier (Marmota marmota), ganzes Tier von der Seite auf einer Alpweide',
     foto: 'fotos/alpenmurmeltier.jpg',
     autor: 'Photography captured by Giles Laurent',

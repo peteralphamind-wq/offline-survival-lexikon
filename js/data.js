@@ -175,7 +175,7 @@ const roh = [
   },
   {
     id: 'kalender', nr: '17', gruppe: 'g2', icon: 'kalender',
-    name: 'Jetzt essen', titel: 'Saisonkalender: was jetzt wächst',
+    name: 'Jetzt essen', titel: 'Jetzt essen: der Saisonkalender',
     themen: ['Alpenraum: Anbau- und Erntezeiten', 'Frühling, Sommer, Herbst, Winter', 'Was wann gesammelt und geerntet wird', 'Vorbereitungszeiten vor dem Winter',
       'Das erste Jahr: Essen vor der ersten Ernte', 'Essbare Wildpflanzen erkennen'],
   },
@@ -219,10 +219,11 @@ export const BILDER = [...bilderHandwerk, ...bilderPflanzen, ...bilderZeichen, .
 const notfallEintrag = ([kat, thema, ab, label, tun]) => ({ kat, slug: slug(thema), ab, label, tun });
 export const NOTFALL = [
   ['medizin', 'Erste Hilfe ohne Werkzeug', 'Schritt für Schritt', 'Reagiert nicht, atmet nicht', 'Auf harten Boden legen. Mitte der Brust drücken: 5 bis 6 cm tief, knapp zweimal pro Sekunde. Nicht aufhören.'],
+  ['medizin', 'Erste Hilfe ohne Werkzeug', 'Kinder und Ertrunkene', 'Kind oder Ertrunkener atmet nicht', 'Zuerst 5 Mal beatmen, dann 30 Mal drücken und 2 Mal beatmen, immer im Wechsel.'],
   ['medizin', 'Erste Hilfe ohne Werkzeug', 'Verschluckt, bekommt keine Luft', 'Verschluckt, bekommt keine Luft', '5 kräftige Schläge zwischen die Schulterblätter, dann 5 Stösse in den Oberbauch. Abwechseln.'],
   ['medizin', 'Wunden und Blutungen', 'Schritt für Schritt', 'Blutet stark', 'Mit Stoff fest draufdrücken, mindestens 10 Minuten, nicht nachschauen.'],
   ['medizin', 'Erste Hilfe ohne Werkzeug', 'Stabile Seitenlage', 'Bewusstlos, atmet aber', 'Auf die Seite drehen, Kopf nach hinten, Mund nach unten. Dabeibleiben.'],
-  ['medizin', 'Kälte, Hitze und Bisse', null, 'Unterkühlt', 'Aus Wind und Nässe, trocken einpacken, wärmen. Wer nicht mehr zittert: kaum bewegen.'],
+  ['medizin', 'Kälte, Hitze und Bisse', 'Unterkühlt: was du tust', 'Unterkühlt', 'Aus Wind und Nässe, trocken einpacken, wärmen. Wer nicht mehr zittert: kaum bewegen.'],
   ['medizin', 'Giftpflanzen erkennen', 'Bei Verdacht auf Vergiftung', 'Etwas Giftiges gegessen', 'Reste aus dem Mund, Pflanze aufheben, nicht zum Erbrechen bringen.'],
   ['medizin', 'Erste Hilfe ohne Werkzeug', 'Verbrennung', 'Verbrannt', '10 bis 15 Minuten mit kühlem Wasser übergiessen, kein Eis. Blasen nicht öffnen.'],
   ['medizin', 'Erste Hilfe ohne Werkzeug', 'Schienen und Verbände', 'Knochen gebrochen', 'Ruhig stellen und schienen, über beide Gelenke. Finger und Zehen prüfen: warm, rosa, Gefühl?'],
@@ -239,5 +240,7 @@ export const ERSTE_STUNDEN = [
   ['wasser', 'Kochen', null, 'Wasser trinkbar machen', 'Sprudelnd aufkochen genügt'],
   ['orientierung', 'Verirrt: was jetzt', null, 'Verirrt', 'Stehen bleiben, überlegen, markieren'],
   ['orientierung', 'Notfall-Signale', null, 'Andere Menschen erreichen', '6 Zeichen pro Minute, 1 Minute Pause'],
+  ['wetter', 'Wolkenformen lesen', 'Gewitter in den Bergen', 'Gewitter', 'Weg von Grat und Gipfel, Füsse zusammen, klein machen.'],
+  ['orientierung', 'Lawinen, Eis und Wasser', null, 'Lawine oder ins Eis eingebrochen', 'Verschüttete sofort suchen und graben. Eis: flach hinlegen, zum Ufer robben.'],
 ].map(notfallEintrag);
 

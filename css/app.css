@@ -627,4 +627,4 @@ ul, ol { list-style: none; }
 .lupe .bild { margin: 0; }
 .lupe .bild svg { max-width: none; }
 .lupe .bild.foto img { max-height: none; }
-.lupe > p { position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom) + 10px); margin: 0; text-align: center; color: var(--muted); font-size: .85rem; pointer-events: none; }
+.lupe > p { margin: 0 0 10px; color: var(--muted); font-size: .85rem; position: sticky; left: 0; }

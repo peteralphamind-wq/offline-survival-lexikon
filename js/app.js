@@ -147,7 +147,7 @@ const schritte = (liste) => `<ol class="schritte">${liste.map((s) => `<li><span>
 
 // Kurzes Stichwort vor einem Doppelpunkt («Faustregel: …») fett setzen: so lassen sich lange Listen überfliegen.
 function punkt(text) {
-  const m = /^([^:.!?]{2,60}):\s/.exec(text);
+  const m = /^([^:.!?«»]{2,60}):\s/.exec(text);
   return m ? `<b>${esc(m[1])}:</b> ${txt(text.slice(m[0].length))}` : txt(text);
 }
 const punkte = (liste) => `<ul class="punkte">${liste.map((p) => `<li>${punkt(p)}</li>`).join('')}</ul>`;
@@ -164,8 +164,8 @@ function tabelle(t) {
 
 const fotoQuelle = (b) => `Foto: ${esc(b.autor)}, ${esc(b.lizenz)}, Wikimedia Commons`;
 const bild = (b) => b.foto
-  ? `<figure class="bild foto"><img src="${esc(b.foto)}" alt="${esc(b.alt)}" loading="lazy" decoding="async"><figcaption>${esc(b.titel)}<small>${fotoQuelle(b)}</small></figcaption></figure>`
-  : `<figure class="bild">${b.svg.replace('<svg ', `<svg role="img" aria-label="${esc(b.alt)}" `)}<figcaption>${esc(b.titel)}</figcaption></figure>`;
+  ? `<figure class="bild foto"><img src="${esc(b.foto)}" alt="${esc(b.alt)}" loading="lazy" decoding="async"><figcaption>${txt(b.titel)}<small>${fotoQuelle(b)}</small></figcaption></figure>`
+  : `<figure class="bild">${b.svg.replace('<svg ', `<svg role="img" aria-label="${esc(b.alt)}" `)}<figcaption>${txt(b.titel)}</figcaption></figure>`;
 
 function abschnitt(ab, bilder = []) {
   let h = `<h2 class="titel" id="${anker(ab.titel)}">${esc(ab.titel)}</h2>`;
@@ -193,7 +193,7 @@ function artikel(kat, thema) {
     // Sprungmarken: in langen Artikeln direkt zum Abschnitt.
     const marken = [...(a.schritte ? ['Schritt für Schritt'] : []), ...(a.abschnitte || []).map((ab) => ab.titel), ...(a.achtung ? ['Achtung'] : [])];
     if (marken.length >= 4) inhalt += `<nav class="marken" aria-label="Inhalt dieses Artikels">${marken.map((m) => `<button data-springe="${anker(m)}">${esc(m)}</button>`).join('')}</nav>`;
-    if (a.brauchst) inhalt += `<h2 class="label">Das brauchst du</h2><ul class="chips">${a.brauchst.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
+    if (a.brauchst) inhalt += `<h2 class="label">Das brauchst du</h2><ul class="chips">${a.brauchst.map((s) => `<li>${txt(s)}</li>`).join('')}</ul>`;
     if (a.schritte) inhalt += `<h2 class="titel" id="${anker('Schritt für Schritt')}">Schritt für Schritt</h2>${schritte(a.schritte)}`;
     // Zeichnungen stehen beim Abschnitt mit passendem Titel, «Schritt für Schritt» bei den Schritten, alle übrigen am Schluss.
     const bilder = BILDER.filter((b) => b.wo === key);
@@ -250,7 +250,8 @@ function bewerte(e, ws, phrase) {
   let punkte = 0;
   let abschnitt = null;
   for (const w of ws) {
-    const anfang = ' ' + w;
+    // Kurze Wörter zählen nur als ganzes Wort («Ei» soll nicht «Einkochen» treffen).
+    const anfang = w.length <= 3 ? ' ' + w + ' ' : ' ' + w;
     let p = 0;
     if (e.titel.includes(anfang + ' ')) p = 100;
     else if (e.titel.includes(anfang)) p = 70;
@@ -288,9 +289,45 @@ function treffer(frage) {
   const suche = (liste) => SUCH_INDEX.map((e) => bewerte(e, liste, ' ' + liste.join(' '))).filter(Boolean)
     .sort((a, b) => b.punkte - a.punkte).slice(0, 30);
   let liste = suche(ws);
-  // Nichts gefunden: mit gekürzten Wörtern nochmals (fängt Endungen und viele Tippfehler am Wortende auf).
+  // Nichts gefunden: mit gekürzten Wörtern nochmals (fängt Endungen auf) ...
   if (!liste.length) liste = suche(ws.map((w) => (w.length >= 6 ? w.slice(0, Math.max(4, w.length - 2)) : w)));
+  // ... und dann mit dem ähnlichsten bekannten Wort (fängt Tippfehler auf).
+  if (!liste.length) {
+    const ersatz = ws.map((w) => aehnlichstes(w) || w);
+    if (ersatz.join(' ') !== ws.join(' ')) liste = suche(ersatz);
+  }
   return liste;
+}
+
+// Wortschatz aus Titeln, Stichworten und Abschnittstiteln für die Tippfehler-Korrektur.
+const WORTSCHATZ = [...new Set(SUCH_INDEX.flatMap((e) => (e.titel + e.stich + e.abschnitte.map((x) => x.w).join(' ')).split(' ')).filter((w) => w.length >= 4))];
+function abstand(a, b, max) {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let vor = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const zeile = [i];
+    let klein = i;
+    for (let j = 1; j <= b.length; j++) {
+      zeile[j] = Math.min(vor[j] + 1, zeile[j - 1] + 1, vor[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) zeile[j] = Math.min(zeile[j], vor[j - 2] !== undefined ? zeile[j] : zeile[j]);
+      klein = Math.min(klein, zeile[j]);
+    }
+    if (klein > max) return max + 1;
+    vor = zeile;
+  }
+  return vor[b.length];
+}
+function aehnlichstes(w) {
+  if (w.length < 4) return null;
+  const max = w.length >= 8 ? 2 : 1;
+  let best = null;
+  let bestD = max + 1;
+  for (const v of WORTSCHATZ) {
+    // Auch Wortanfänge vergleichen: «kartofeln» gegen «kartoffeln».
+    const d = Math.min(abstand(w, v, max), v.length > w.length ? abstand(w, v.slice(0, w.length + 1), max) : max + 1);
+    if (d < bestD) { bestD = d; best = v; }
+  }
+  return best;
 }
 
 function trefferZeile(e) {
@@ -314,8 +351,16 @@ function suchErgebnis() {
     return `<div class="leer">${leerBild('suche')}<b>Nichts gefunden für «${esc(q)}»</b>
       <p>Probier ein kürzeres Wort, zum Beispiel nur «Feuer» statt «Feuer machen».</p></div>`;
   }
+  // Passt die Eingabe auf ein ganzes Kapitel («Wasser», «Feuer»), steht das Kapitel zuoberst.
+  const ws = worte(q).trim().split(' ').filter(Boolean);
+  const kapitel = KATEGORIEN.filter((k) => ws.every((w) => worte(k.name + ' ' + k.titel).includes(' ' + w + ' '))).slice(0, 2);
+  const kapitelZeilen = kapitel.map((k) => `<li><a class="zeile" href="#/k/${k.id}">
+    <span class="wappen" style="${farbe(k)}">${icon(k.icon)}</span>
+    <span class="txt"><b>${esc(k.titel)}</b><small>Ganzes Kapitel, ${anzahl(k.themen.length)}</small></span>
+    ${icon('weiter', 'pfeil')}
+  </a></li>`).join('');
   return `<h2 class="label">${liste.length === 1 ? '1 Treffer' : liste.length + ' Treffer'}</h2>
-  <ul class="liste">${liste.map(trefferZeile).join('')}</ul>`;
+  <ul class="liste">${kapitelZeilen}${liste.map(trefferZeile).join('')}</ul>`;
 }
 
 function suche() {
@@ -361,7 +406,7 @@ function notfall() {
   return `
   <div class="kopf oben">
     <h1>Notfall</h1>
-    <p class="sub">Erst durchatmen. Dann einen Schritt nach dem anderen. Niemand kommt, aber du kannst mehr, als du denkst.</p>
+    <p class="sub">Erst durchatmen. Dann ein Schritt nach dem anderen.</p>
   </div>
   <h2 class="label">Jemand ist in Gefahr</h2>
   ${notfallListe(NOTFALL, true)}
@@ -484,13 +529,14 @@ function route() {
   if (letzterPfad !== null) zustand.scroll[letzterPfad] = window.scrollY;
   const zurueck = letzterPfad !== null && letzterPfad !== pfad && letzterPfad.startsWith(pfad === '/' ? '/k' : pfad + '/');
   const gleich = letzterPfad === pfad;
-  const y = gleich ? window.scrollY : zurueck ? zustand.scroll[pfad] || 0 : 0;
+  const y = gleich ? window.scrollY : (zurueck || ausVerlauf) ? zustand.scroll[pfad] || 0 : 0;
 
   view.innerHTML = `<div class="${gleich ? '' : 'page'}">${html}</div>`;
   zeichneTabs(tab);
   document.title = titel === 'Survival-Lexikon' ? titel : `${titel} · Survival-Lexikon`;
   window.scrollTo(0, y);
-  if (teile[0] === 'k' && teile.length === 4 && !gleich) {
+  document.querySelectorAll('.lupe').forEach((l) => l.remove());
+  if (teile[0] === 'k' && teile.length === 4 && !gleich && !ausVerlauf) {
     const ziel = document.getElementById('ab-' + teile[3]);
     if (ziel) ziel.scrollIntoView();
   }
@@ -522,15 +568,16 @@ document.addEventListener('click', (e) => {
     return;
   }
   const gross = e.target.closest('.lupe');
-  if (gross) { gross.remove(); return; }
+  if (gross) { if (history.state && history.state.lupe) history.back(); else gross.remove(); return; }
   const fig = e.target.closest('figure.bild');
   if (fig && !e.target.closest('a')) {
     const lupe = document.createElement('div');
     lupe.className = 'lupe';
     lupe.setAttribute('role', 'dialog');
     lupe.setAttribute('aria-label', 'Bild vergrössert. Antippen zum Schliessen.');
-    lupe.innerHTML = `<div class="lupe-innen">${fig.outerHTML}</div><p>Antippen zum Schliessen</p>`;
+    lupe.innerHTML = `<p>Antippen zum Schliessen</p><div class="lupe-innen">${fig.outerHTML}</div>`;
     document.body.appendChild(lupe);
+    try { history.pushState({ lupe: true }, ''); } catch (_) { /* geht auch ohne */ }
     return;
   }
   const merk = e.target.closest('[data-merken]');
@@ -578,6 +625,14 @@ document.addEventListener('keydown', (e) => {
   if (e.target.id === 'q' && e.key === 'Enter') e.target.blur();
 });
 
+// Zurück-Taste: schliesst zuerst ein vergrössertes Bild; sonst merken wir uns, dass es ein Zurück war (Scrollposition).
+let ausVerlauf = false;
+window.addEventListener('popstate', () => {
+  const lupe = document.querySelector('.lupe');
+  if (lupe) lupe.remove();
+  ausVerlauf = true;
+  setTimeout(() => { ausVerlauf = false; }, 0);
+});
 window.addEventListener('hashchange', route);
 
 // Feine Linie unter der Kopfleiste, sobald Inhalt darunter durchläuft.
