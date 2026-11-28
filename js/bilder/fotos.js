@@ -64,7 +64,7 @@ export default [
   {
     wo: 'medizin/giftpflanzen-erkennen',
     nach: 'Bärlauch und seine Doppelgänger',
-    titel: 'Herbstzeitlose im Frühling, tödlich giftig: steife, glänzende Blätter ohne Stiel, wie eine Tüte ineinandergesteckt, in der Mitte die Samenkapsel. Sie steht in der Wiese, nicht im Waldboden.',
+    titel: 'Herbstzeitlose im Frühling, tödlich giftig: steife, glänzende Blätter ohne Stiel, wie eine Tüte ineinandergesteckt, in der Mitte die Samenkapsel. Sie steht meist in feuchten Wiesen, aber auch am Waldrand und im lichten Auwald mitten im Bärlauch. Der Standort schützt dich nicht: Prüf jedes Blatt.',
     alt: 'Herbstzeitlose (Colchicum autumnale), Blätter im Frühling mit Samenkapsel in der Mitte',
     foto: 'fotos/herbstzeitlose-blaetter-samenkapsel.jpg',
     autor: 'Danny S.',
@@ -74,7 +74,7 @@ export default [
   {
     wo: 'kalender/was-wann-gesammelt-und-geerntet-wird',
     nach: 'Bärlauch sicher erkennen',
-    titel: 'Herbstzeitlose im Frühling, tödlich giftig: steife, glänzende Blätter ohne Stiel, wie eine Tüte ineinandergesteckt, in der Mitte die Samenkapsel. Sie steht in der Wiese, nicht im Waldboden.',
+    titel: 'Herbstzeitlose im Frühling, tödlich giftig: steife, glänzende Blätter ohne Stiel, wie eine Tüte ineinandergesteckt, in der Mitte die Samenkapsel. Sie steht meist in feuchten Wiesen, aber auch am Waldrand und im lichten Auwald mitten im Bärlauch. Der Standort schützt dich nicht: Prüf jedes Blatt.',
     alt: 'Herbstzeitlose (Colchicum autumnale), Blätter im Frühling mit Samenkapsel in der Mitte',
     foto: 'fotos/herbstzeitlose-blaetter-samenkapsel.jpg',
     autor: 'Danny S.',
@@ -84,7 +84,7 @@ export default [
   {
     wo: 'kalender/essbare-wildpflanzen-erkennen',
     nach: 'Blätter und Triebe im Frühling',
-    titel: 'Herbstzeitlose im Frühling, tödlich giftig: steife, glänzende Blätter ohne Stiel, wie eine Tüte ineinandergesteckt, in der Mitte die Samenkapsel. Sie steht in der Wiese, nicht im Waldboden.',
+    titel: 'Herbstzeitlose im Frühling, tödlich giftig: steife, glänzende Blätter ohne Stiel, wie eine Tüte ineinandergesteckt, in der Mitte die Samenkapsel. Sie steht meist in feuchten Wiesen, aber auch am Waldrand und im lichten Auwald mitten im Bärlauch. Der Standort schützt dich nicht: Prüf jedes Blatt.',
     alt: 'Herbstzeitlose (Colchicum autumnale), Blätter im Frühling mit Samenkapsel in der Mitte',
     foto: 'fotos/herbstzeitlose-blaetter-samenkapsel.jpg',
     autor: 'Danny S.',
