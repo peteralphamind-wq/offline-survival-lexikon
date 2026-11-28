@@ -21,6 +21,7 @@ const mass = (x1, y1, x2, y2, c = M) => `<path d="M${x1} ${y1}L${x2} ${y2}${spit
 const re = (x, y, w, h, o = {}) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.rx ?? 4}" stroke="${o.s || o.c || 'currentColor'}" stroke-width="${o.sw ?? 2}"${o.fo ? ` fill="${o.c || 'currentColor'}" fill-opacity="${o.fo}"` : ''}${o.d ? ' stroke-dasharray="5 5"' : ''}/>`;
 const li = (d, o = {}) => `<path d="${d}"${o.c ? ` stroke="${o.c}"` : ''}${o.sw ? ` stroke-width="${o.sw}"` : ''}${o.d ? ' stroke-dasharray="5 5"' : ''}${o.f ? ` fill="${o.f}"` : ''}${o.fo ? ` fill-opacity="${o.fo}"` : ''}/>`;
 const monate = (y, x0 = 20, b = 25) => 'JFMAMJJASOND'.split('').map((m, i) => t(x0 + b * i + b / 2, y, m, { m: 1 })).join('');
+const gitter = (xs, y1, y2) => li(xs.map((x) => `M${x} ${y1}L${x} ${y2}`).join(''), { c: 'var(--line)', sw: 1 });
 const raster = (y1, y2, x0 = 20, b = 25) => li(Array.from({ length: 13 }, (_, i) => `M${x0 + b * i} ${y1}L${x0 + b * i} ${y2}`).join(''), { c: 'var(--line)', sw: 1 });
 
 // Station eines Ablaufs: Nummer, Bildzeichen (um den Ursprung gezeichnet, 50 hoch), Zeilen (erste fett)
@@ -35,6 +36,7 @@ const glas = (inhalt = '') => `${inhalt}<path d="M-11 12L-11 42Q-11 46 -7 46L7 4
 const imGlas = (y, c, o) => fl(`M-10 ${y}L10 ${y}L10 42Q10 45 7 45L-7 45Q-10 45 -10 42Z`, c, o);
 const schale = (inhalt = '') => `${inhalt}<path d="M-25 18L-19 44L19 44L25 18"/>`;
 const inSchale = (y, c, o) => { const d = 25 - (y - 18) * 6 / 26; return fl(`M${-d} ${y}L-19 44L19 44L${d} ${y}Z`, c, o); };
+const wolke = () => '<path d="M-16 40Q-27 40 -24 29Q-27 18 -14 18Q-12 8 0 10Q10 4 16 14Q27 14 24 27Q28 40 16 40Z" fill="currentColor" fill-opacity="0.2" stroke-width="2"/>';
 const uhr = (x, y) => `<circle cx="${x}" cy="${y}" r="8" fill="var(--surface)" stroke-width="1.5"/><path d="M${x} ${y - 4}L${x} ${y}L${x + 3} ${y + 2}" stroke-width="1.5"/>`;
 
 export default [
@@ -377,7 +379,7 @@ export default [
     titel: 'Schema eines Vierbeiners: Wo ein Stück sitzt, bestimmt, wie du es zubereitest. Zarte Stücke vom Rücken kurz braten, alles mit viel Sehne lange sieden.',
     alt: 'Schematische Seitenansicht eines Vierbeiners mit farbigen Zonen: Kopf, Hals, Schulter, Brust, Rücken mit dem innen liegenden Filet, Bauch, Keule, Haxen, Füsse und Schwanz; darunter eine Legende, welches Stück wie zubereitet wird',
     svg: svg(296,
-      '<g stroke-width="1.5">'
+      '<g transform="translate(-12 0)"><g stroke-width="1.5">'
       + li('M84 60Q66 52 54 68L34 82Q30 92 40 94L62 98Q76 102 86 94ZM70 58L74 44L82 58', { f: 'var(--surface-2)' })
       + li('M84 60L104 52L104 108L86 94Z', { f: G2, fo: 0.4 })
       + li('M104 52Q120 47 136 47L136 94L104 94Z', { f: G2, fo: 0.4 })
@@ -392,7 +394,7 @@ export default [
       + li('M168 86L234 86', { sw: 1.5, d: 1 }) + t(200, 78, 'Filet (innen)', { f: 12 })
       + li('M94 30L94 52M124 30L122 46M196 30L196 42M268 30L268 50', { c: M, sw: 1.2 })
       + t(40, 40, 'Kopf') + t(88, 24, 'Hals') + t(132, 24, 'Schulter') + t(196, 24, 'Rücken') + t(268, 24, 'Keule')
-      + t(100, 154, 'Brust', { a: 'end' }) + t(190, 164, 'Bauch') + t(278, 154, 'Haxe', { a: 'start' }) + t(274, 176, 'Fuss', { a: 'start' }) + t(334, 118, 'Schwanz', { a: 'end' })
+      + t(100, 154, 'Brust', { a: 'end' }) + t(190, 164, 'Bauch') + t(278, 154, 'Haxe', { a: 'start' }) + t(274, 176, 'Fuss', { a: 'start' }) + t(348, 116, 'Schwanz', { a: 'end' }) + '</g>'
       + [[G1, 0.45, 'Filet, Rücken: kurz braten'], [G3, 0.4, 'Keule: Braten, trocknen, pökeln'], [G2, 0.4, 'Schulter, Hals: schmoren, Wurst'], [G4, 0.4, 'Brust, Bauch: sieden, Speck'], [M, 0.45, 'Haxen, Schwanz: lange sieden, Brühe'], ['var(--surface-2)', 1, 'Kopf, Füsse: Sulz, Brühe']]
         .map(([c, o, x], i) => `<rect x="20" y="${191 + i * 17}" width="14" height="11" rx="2" fill="${c}" fill-opacity="${o}" stroke="currentColor" stroke-width="1"/>` + t(42, 201 + i * 17, x, { a: 'start' })).join('')),
   },
@@ -402,7 +404,7 @@ export default [
     titel: 'Salz pro Kilo Fleisch: Je länger etwas ungekühlt halten soll, desto mehr Salz braucht es. Wiegen statt schätzen.',
     alt: 'Balkendiagramm auf einer Skala von 0 bis 50 Gramm Salz pro Kilo Fleisch: Bratwurst und Kochwurst 18 bis 20 Gramm, Rohwurst 26 bis 30 Gramm, Speck und Rohschinken 35 bis 50 Gramm',
     svg: svg(200,
-      raster(14, 148, 30, 56 / 12 * 5)
+      gitter([30, 86, 142, 198, 254, 310], 14, 148)
       + [['Bratwurst, Kochwurst: 18–20 g', 18, 20, G2], ['Rohwurst: 26–30 g', 26, 30, G1], ['Speck, Rohschinken: 35–50 g', 35, 50, G4]]
         .map(([x, a, b, c], i) => t(30, 28 + i * 44, x, { a: 'start' }) + re(30, 35 + i * 44, a * 5.6, 14, { c, fo: 0.15, rx: 2, sw: 0 }) + re(30 + a * 5.6, 35 + i * 44, Math.max((b - a) * 5.6, 4), 14, { c, fo: 0.8, rx: 2, sw: 1.5 })).join('')
       + li('M30 148L310 148', { c: M, sw: 1.5 })
@@ -421,7 +423,7 @@ export default [
       + t(150, 40, '40 g Salz pro kg', { a: 'start', b: 1 }) + t(150, 57, 'rundum einreiben', { a: 'start', m: 1 })
       + t(150, 80, 'kühl: 2–5 °C', { a: 'start', b: 1 }) + t(150, 97, 'alle 2–3 Tage umschichten', { a: 'start', m: 1 })
       + li('M136 120L148 120', { c: A, sw: 2 }) + t(152, 124, 'Schwarte unten, Lake', { a: 'start' })
-      + raster(150, 212, 40, 45).replace(/M(3[5-9]\d|[4-9]\d\d)[^M]*/g, '')
+      + gitter([40, 85, 130, 175, 220, 265, 310], 150, 212)
       + t(40, 162, 'Flacher Speck: 2–3 Wochen', { a: 'start' }) + re(40, 167, 90, 10, { c: G1, fo: 0.15, rx: 2, sw: 0 }) + re(130, 167, 45, 10, { c: G1, fo: 0.8, rx: 2, sw: 1.5 })
       + t(40, 194, 'Schinken, dicke Stücke: 4–6 Wochen', { a: 'start' }) + re(40, 199, 180, 10, { c: G4, fo: 0.15, rx: 2, sw: 0 }) + re(220, 199, 90, 10, { c: G4, fo: 0.8, rx: 2, sw: 1.5 })
       + li('M40 212L310 212', { c: M, sw: 1.5 })
@@ -436,11 +438,122 @@ export default [
     svg: svg(246,
       st(60, 10, 1, [-16, -5, 6].map((x) => `<rect x="${x}" y="10" width="7" height="36" rx="2" fill="var(--g1)" fill-opacity="0.6" stroke="var(--g1)" stroke-width="1.5"/>`).join('') + '<path d="M20 6L24 30L20 30Z" fill="currentColor" stroke-width="1.5"/><path d="M20 30L21 44" stroke-width="3.5"/>', ['Schneiden', 'mager, höchstens', '½ cm dick'])
       + weiter(60, 10)
-      + st(170, 10, 2, [-14, -3, 8].map((x) => `<rect x="${x}" y="16" width="7" height="30" rx="2" fill="var(--g1)" fill-opacity="0.6" stroke="var(--g1)" stroke-width="1.5"/>`).join('') + '<g fill="currentColor" stroke="none"><circle cx="-12" cy="4" r="1.6"/><circle cx="-4" cy="9" r="1.6"/><circle cx="3" cy="3" r="1.6"/><circle cx="10" cy="8" r="1.6"/><circle cx="16" cy="2" r="1.6"/><circle cx="-18" cy="10" r="1.6"/></g>', ['Salzen', '20–30 g pro kg,', 'kühl ziehen lassen'])
+      + st(170, 10, 2, [-14, -3, 8].map((x) => `<rect x="${x}" y="16" width="7" height="30" rx="2" fill="var(--g1)" fill-opacity="0.6" stroke="var(--g1)" stroke-width="1.5"/>`).join('') + '<g fill="currentColor" stroke="none"><circle cx="-12" cy="4" r="1.6"/><circle cx="-4" cy="9" r="1.6"/><circle cx="3" cy="3" r="1.6"/><circle cx="10" cy="8" r="1.6"/><circle cx="16" cy="2" r="1.6"/><circle cx="-18" cy="10" r="1.6"/></g>', ['Salzen', '20–30 g pro kg,', 'kühl ziehen'])
       + weiter(170, 10)
       + st(280, 10, 3, topf(imTopf(24, G3, 0.4)) + dampf + flamme, ['Durchgaren', '71 °C im Kern,', 'bis grau'])
-      + st(100, 130, 4, '<path d="M-34 8L34 8" stroke-width="2"/>' + [-28, -12, 4, 20].map((x) => `<rect x="${x}" y="8" width="8" height="36" rx="2" fill="var(--g1)" fill-opacity="0.6" stroke="var(--g1)" stroke-width="1.5"/>`).join(''), ['Trocknen', 'einzeln, bei 55–70 °C', 'oder im Wind, im Schatten'])
+      + st(100, 130, 4, '<path d="M-22 8L38 8" stroke-width="2"/>' + [-18, -3, 12, 27].map((x) => `<rect x="${x}" y="8" width="8" height="36" rx="2" fill="var(--g1)" fill-opacity="0.6" stroke="var(--g1)" stroke-width="1.5"/>`).join(''), ['Trocknen', 'einzeln, bei 55–70 °C', 'oder im Wind, im Schatten'])
       + pf(144, 158, 196, 158)
       + st(250, 130, 5, '<path d="M-24 42Q-16 16 -3 12M3 12Q16 16 24 42" stroke="var(--g1)" stroke-width="7"/><path d="M-3 4L0 9L3 4M0 14L0 20" stroke-width="1.5"/>', ['Fertig', 'reisst beim Biegen,', 'bricht faserig'])),
+  },
+  {
+    wo: 'tierprodukte/haeute-gerben',
+    nach: 'Schritt für Schritt',
+    titel: 'Hirngerbung in sechs Stationen. Für Pelz fällt die Aschenlauge weg, und der Hirnbrei kommt nur auf die Fleischseite.',
+    alt: 'Ablauf in sechs Stationen: 1 Haut abziehen und gleich verarbeiten oder einsalzen, 2 über einem Stamm entfleischen, 3 zwei bis fünf Tage in Aschenlauge legen und Haare abschaben, 4 Hirnbrei einmassieren und über Nacht ruhen lassen, 5 weich arbeiten, bis die Haut ganz trocken ist, 6 über schwelender Glut räuchern, bis sie gelbbraun ist',
+    svg: svg(264,
+      st(60, 10, 1, '<path d="M-14 6L-6 10L6 10L14 6L19 14L12 20L12 32L19 40L13 47L5 43L-5 43L-13 47L-19 40L-12 32L-12 20L-19 14Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/>', ['Haut abziehen', 'gleich weiter oder', 'dick einsalzen'])
+      + weiter(60, 10)
+      + st(170, 10, 2, '<path d="M-20 44L20 10" stroke="var(--muted)" stroke-width="10"/><path d="M-6 30L18 9" stroke="var(--g1)" stroke-width="5"/><path d="M-14 22L-2 36" stroke-width="3"/>' + pf(-12, 18, -22, 30, 'currentColor'), ['Entfleischen', 'über dem Stamm,', 'stumpfe Klinge'])
+      + weiter(170, 10)
+      + st(280, 10, 3, schale(inSchale(26, M, 0.5)) + '<path d="M-12 36Q0 28 12 36" stroke="var(--g1)" stroke-width="4"/><g fill="var(--muted)" stroke="none"><circle cx="-8" cy="8" r="1.8"/><circle cx="0" cy="13" r="1.8"/><circle cx="7" cy="6" r="1.8"/><circle cx="-2" cy="3" r="1.8"/></g>', ['Aschenlauge', '2–5 Tage, dann', 'Haare abschaben'])
+      + st(60, 130, 4, '<path d="M-14 6L-6 10L6 10L14 6L19 14L12 20L12 32L19 40L13 47L5 43L-5 43L-13 47L-19 40L-12 32L-12 20L-19 14Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/><ellipse cx="0" cy="27" rx="7" ry="9" fill="var(--accent)" stroke="none"/>', ['Hirnbrei', 'einmassieren,', 'über Nacht ruhen'])
+      + weiter(60, 130)
+      + st(170, 130, 5, '<rect x="-12" y="14" width="24" height="26" rx="4" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/>' + pf(-14, 27, -27, 27, 'currentColor') + pf(14, 27, 27, 27, 'currentColor'), ['Weich arbeiten', 'ziehen, dehnen,', 'bis ganz trocken'])
+      + weiter(170, 130)
+      + st(280, 130, 6, '<path d="M0 0L-15 32L15 32Z" fill="var(--g1)" fill-opacity="0.4" stroke-width="2"/><path d="M-5 44Q-9 40 -5 36M5 44Q1 40 5 36" stroke="var(--muted)" stroke-width="1.5"/><ellipse cx="0" cy="49" rx="9" ry="2.5" fill="var(--accent)" stroke="none"/>', ['Räuchern', 'nur Rauch, bis', 'gelbbraun'])
+      + t(170, 256, 'Für Pelz: Station 3 auslassen', { m: 1 })),
+  },
+  {
+    wo: 'tierprodukte/wolle-scheren-und-verarbeiten',
+    nach: 'Kämmen und spinnen',
+    titel: 'Vom Schaf zum Garn: scheren, Vlies säubern, ohne Bewegung waschen, kämmen, spinnen und zwei Fäden zusammen zwirnen.',
+    alt: 'Ablauf in sechs Stationen: 1 scheren im Frühling an einem trockenen Tag, 2 Vlies von Kot, Stroh und Filz säubern, 3 in gut handwarmem Wasser waschen, ohne zu rühren, 4 kämmen, bis alle Fasern in eine Richtung liegen, 5 mit der Spindel spinnen, 6 zwei Fäden in Gegenrichtung zwirnen',
+    svg: svg(246,
+      st(60, 10, 1, '<path d="M-13 4L9 32M13 4L-9 32"/><circle cx="-12" cy="38" r="6"/><circle cx="12" cy="38" r="6"/>', ['Scheren', 'im Frühling, an', 'trockenem Tag'])
+      + weiter(60, 10)
+      + st(170, 10, 2, wolke() + '<g fill="var(--g1)" stroke="none"><circle cx="27" cy="12" r="2.2"/><circle cx="24" cy="3" r="2.2"/><circle cx="17" cy="6" r="2.2"/></g>', ['Vlies säubern', 'Kot, Stroh, Filz', 'wegzupfen'])
+      + weiter(170, 10)
+      + st(280, 10, 3, `<g transform="translate(0 2) scale(0.62)">${wolke()}</g>` + schale(inSchale(24, G3, 0.4)), ['Waschen', 'gut handwarm,', 'nicht rühren'])
+      + st(60, 130, 4, '<rect x="-26" y="12" width="24" height="22" rx="2"/><path d="M-14 34L-14 48" stroke-width="4"/><path d="M-20 18L-8 18M-20 23L-8 23M-20 28L-8 28" stroke-width="1.5" stroke-dasharray="1 3"/><path d="M2 16L28 16M2 23L28 23M2 30L28 30" stroke="var(--accent)" stroke-width="2"/>', ['Kämmen', 'alle Fasern in', 'eine Richtung'])
+      + weiter(60, 130)
+      + st(170, 130, 5, `<g transform="translate(0 -3) scale(0.42)">${wolke()}</g>` + '<path d="M0 12L0 20" stroke="var(--accent)" stroke-width="2"/><path d="M0 20L0 50"/><ellipse cx="0" cy="31" rx="5" ry="8" fill="var(--accent)" stroke="none"/><ellipse cx="0" cy="42" rx="11" ry="3.5" fill="currentColor" stroke="none"/>', ['Spinnen', 'Spindel dreht', 'Fasern zu Garn'])
+      + weiter(170, 130)
+      + st(280, 130, 6, '<path d="M-24 26Q-16 12 -8 26Q0 40 8 26Q16 12 24 26" stroke="var(--accent)"/><path d="M-24 26Q-16 40 -8 26Q0 12 8 26Q16 40 24 26"/>', ['Zwirnen', '2 Fäden, in', 'Gegenrichtung'])),
+  },
+  {
+    wo: 'tierprodukte/federn-und-daunen',
+    nach: 'Welche Feder wofür?',
+    titel: 'Drei Sorten, drei Haufen: Schwungfedern mit festem Kiel, kleine weiche Deckfedern und Daunen ohne festen Kiel. Schon beim Rupfen sortieren.',
+    alt: 'Drei Federn nebeneinander: links eine lange Schwungfeder mit festem Kiel für Pfeile, Schreibkiel, Pinsel und Besen; in der Mitte eine kleine, weiche Deckfeder für Kissen und Polster; rechts ein flauschiges Daunenbüschel ohne festen Kiel für Decken, Jacken und Schlafsack',
+    svg: svg(242,
+      li('M60 12Q80 40 78 92Q76 118 62 128Q52 112 50 88Q48 40 60 12Z', { sw: 2, f: 'currentColor', fo: 0.15 }) + li('M60 12L62 150', { sw: 2.5 })
+      + li('M61 44L74 34M61 62L77 52M62 80L78 70M62 98L76 90M61 50L52 42M61 70L51 62M62 90L52 82M62 108L56 102', { c: M, sw: 1.2 })
+      + li('M170 74Q192 84 188 108Q182 126 170 128Q158 126 152 108Q148 84 170 74Z', { sw: 2, f: 'currentColor', fo: 0.15 }) + li('M170 74L170 146', { sw: 2 })
+      + li('M170 92L184 86M170 106L186 100M170 92L156 86M170 106L154 100M170 132L180 138M170 132L160 138M170 138L178 146M170 138L162 146', { c: M, sw: 1.2 })
+      + li('M280 140Q250 120 246 92M280 140Q262 112 264 84M280 140Q278 108 280 80M280 140Q296 112 298 84M280 140Q310 120 314 94M280 140Q254 132 244 114M280 140Q306 132 316 116M280 140Q270 110 272 90M280 140Q290 110 290 90', { sw: 1.3 })
+      + t(60, 170, 'Schwungfeder', { b: 1 }) + t(170, 170, 'Deckfeder', { b: 1 }) + t(280, 170, 'Daune', { b: 1 })
+      + t(60, 186, 'fester Kiel', { m: 1 }) + t(170, 186, 'klein, weich', { m: 1 }) + t(280, 186, 'ohne festen Kiel', { m: 1 })
+      + t(60, 206, 'Pfeile, Schreib-') + t(60, 222, 'kiel, Pinsel, Besen')
+      + t(170, 206, 'Kissen, Polster,') + t(170, 222, 'Auflagen')
+      + t(280, 206, 'Decken, Jacken,') + t(280, 222, 'Schlafsack')),
+  },
+  {
+    wo: 'tierprodukte/federn-und-daunen',
+    nach: 'Pfeile befiedern',
+    titel: 'Pfeil befiedern: drei gespaltene Schwungfedern vom gleichen Flügel, eine Handbreit lang, in gleichen Abständen rund um das Schaftende.',
+    alt: 'Links das Ende eines Pfeils von der Seite mit Federn von einer Handbreit Länge, rechts der Schaft von hinten gesehen mit drei Federn im gleichen Abstand',
+    svg: svg(150,
+      li('M14 60L226 60', { sw: 4 }) + li('M226 54L226 66', { sw: 2.5 })
+      + li('M120 58L136 34L204 34L212 58Z', { f: G3, fo: 0.4, sw: 2 }) + li('M120 62L132 72L206 72L212 62Z', { f: G3, fo: 0.25, sw: 2 })
+      + li('M112 60L120 60M212 60L218 60', { c: A, sw: 6 })
+      + mass(120, 90, 212, 90) + t(166, 108, 'eine Handbreit')
+      + '<circle cx="286" cy="58" r="6" fill="currentColor" stroke="none"/>'
+      + li('M286 50L286 22M293 62L317 76M279 62L255 76', { c: G3, sw: 3.5 })
+      + t(286, 108, 'gleiche Abstände')
+      + t(170, 138, 'Drei Schwungfedern vom gleichen Flügel', { m: 1 })),
+  },
+  {
+    wo: 'tierprodukte/knochen-und-mark-nutzen',
+    nach: 'Schritt für Schritt',
+    titel: 'Kochzeit für Knochenbrühe: Je grösser das Tier, desto länger. Immer nur leise sieden, Gemüse und Salz erst in der letzten Stunde.',
+    alt: 'Balkendiagramm auf einer Skala von 0 bis 12 Stunden: Geflügel 2 bis 4 Stunden, Schwein, Schaf und Wild 4 bis 6 Stunden, Rind 6 bis 12 Stunden',
+    svg: svg(204,
+      gitter([34, 80, 126, 172, 218, 264, 310], 14, 148)
+      + [['Geflügel: 2–4 Stunden', 2, 4, G2], ['Schwein, Schaf, Wild: 4–6 Stunden', 4, 6, G1], ['Rind: 6–12 Stunden', 6, 12, G4]]
+        .map(([x, a, b, c], i) => t(34, 28 + i * 44, x, { a: 'start' }) + re(34, 35 + i * 44, a * 23, 14, { c, fo: 0.15, rx: 2, sw: 0 }) + re(34 + a * 23, 35 + i * 44, (b - a) * 23, 14, { c, fo: 0.8, rx: 2, sw: 1.5 })).join('')
+      + li('M34 148L310 148', { c: M, sw: 1.5 })
+      + [0, 2, 4, 6, 8, 10, 12].map((h) => t(34 + h * 23, 164, h, { m: 1 })).join('')
+      + t(34, 184, 'Stunden leise sieden, nicht wallend kochen', { a: 'start', m: 1 })),
+  },
+  {
+    wo: 'tierprodukte/innereien-verwerten',
+    nach: 'Zuerst prüfen',
+    titel: 'Jedes Organ zuerst ansehen: Gesundes wird gekühlt und in ein bis zwei Tagen durchgegart gegessen, Verändertes kommt weg.',
+    alt: 'Entscheidungsweg: Organ am Schlachttag prüfen. Links: glatt, glänzend, gleichmässige Farbe, dann kühlen und in ein bis zwei Tagen durchgegart essen. Rechts: Knoten, Eiter, Blasen, Würmer, übler Geruch oder stark vergrössert, dann wegwerfen; sind mehrere Organe verändert, ist das ganze Tier verdächtig',
+    svg: svg(262,
+      re(66, 8, 208, 28, { c: M, sw: 1.5 }) + t(170, 27, 'Organ am Schlachttag prüfen', { b: 1 })
+      + pf(120, 38, 92, 60) + pf(220, 38, 248, 60)
+      + re(14, 64, 150, 76, { c: G2, fo: 0.15 }) + t(89, 84, 'Gesund', { b: 1 }) + t(89, 102, 'glatt, glänzend,') + t(89, 118, 'gleichmässige Farbe,') + t(89, 134, 'ohne Knoten')
+      + re(176, 64, 150, 76, { c: 'var(--danger)', fo: 0.15 }) + t(251, 84, 'Verändert', { b: 1 }) + t(251, 102, 'Knoten, Eiter, Blasen,') + t(251, 118, 'Würmer, übler Geruch,') + t(251, 134, 'stark vergrössert')
+      + pf(89, 142, 89, 160) + pf(251, 142, 251, 160)
+      + re(14, 164, 150, 46, { c: G2 }) + t(89, 184, 'Kühlen, in 1–2 Tagen', { b: 1 }) + t(89, 201, 'durchgegart essen', { b: 1 })
+      + re(176, 164, 150, 30, { c: 'var(--danger)' }) + t(251, 184, 'Wegwerfen', { b: 1 })
+      + pf(251, 196, 251, 212)
+      + re(176, 216, 150, 40, { c: 'var(--danger)', d: 1 }) + t(251, 233, 'Mehrere Organe:') + t(251, 249, 'ganzes Tier verdächtig')),
+  },
+  {
+    wo: 'tierprodukte/innereien-verwerten',
+    nach: 'Leber richtig behandeln',
+    titel: 'Schema der Leber: Die grünliche Gallenblase mit etwas Lebergewebe grosszügig wegschneiden, ohne sie anzustechen. Sonst schmeckt alles bitter.',
+    alt: 'Schematische Leber mit der kleinen grünen Gallenblase am unteren Rand; eine gestrichelte Linie zeigt den Schnitt, der die Gallenblase mit etwas Lebergewebe abtrennt',
+    svg: svg(222,
+      li('M44 70Q60 26 134 32Q204 26 252 58Q272 80 242 108Q204 134 154 122Q104 138 62 120Q32 102 44 70Z', { f: 'var(--danger)', fo: 0.3, sw: 2 })
+      + li('M154 122Q146 88 162 56', { c: M, sw: 1.5 })
+      + '<ellipse cx="172" cy="130" rx="9" ry="17" fill="var(--g2)" fill-opacity="0.85" stroke="var(--g2)" stroke-width="2" transform="rotate(-14 172 130)"/>'
+      + li('M146 126Q150 94 174 96Q196 100 194 122', { c: A, sw: 2.5, d: 1 })
+      + t(92, 82, 'Leber', { b: 1, f: 15 })
+      + li('M184 138L206 148', { c: M, sw: 1.5 }) + t(210, 152, 'Gallenblase:', { a: 'start' }) + t(210, 168, 'nicht anstechen', { a: 'start', m: 1 })
+      + li('M144 118L126 144', { c: M, sw: 1.5 }) + t(132, 158, 'Schnitt: mit etwas', { a: 'end' }) + t(132, 174, 'Leber wegschneiden', { a: 'end', m: 1 })
+      + t(20, 198, 'Fingerdicke Scheiben kurz und heiss braten,', { a: 'start', m: 1 }) + t(20, 214, 'erst am Schluss salzen.', { a: 'start', m: 1 })),
   },
 ];
