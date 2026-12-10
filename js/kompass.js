@@ -47,6 +47,10 @@ const k = {
   ort: lesen('ort', null),
   kurs: null,          // wohin die Oberkante des Handys zeigt, in Grad
   gedreht: 0,          // aufsummierter Drehwinkel der Rose, damit sie nie den langen Weg nimmt
+  ziel: 0,             // dorthin will die Rose; der Sensor setzt das Ziel, die Rose gleitet nach
+  bild: null,          // laufende Animation
+  zuletzt: 0,          // Zeit des letzten Bildes
+  textZeit: 0,         // Zeit der letzten Textanzeige
   sensor: 'warten',    // warten | fragen | laeuft | fehlt | verweigert
   ortStatus: '',       // '' | 'sucht' | Fehlertext
   ortWahl: false,
@@ -162,16 +166,32 @@ function neu() {
 }
 
 // Nur Rose und Zahlen nachführen, damit Knöpfe und Eingabefelder nicht bei jeder Bewegung neu entstehen.
-function zeige() {
-  const r = document.getElementById('k-rose');
-  if (!r) return;
-  r.style.transform = `rotate(${(-k.gedreht).toFixed(1)}deg)`;
-  const a = anzeige();
+function zeigeText() {
   const g = document.getElementById('k-gross');
+  if (!g) return;
+  const a = anzeige();
   const kl = document.getElementById('k-klein');
   if (g.textContent !== a.gross) g.textContent = a.gross;
   if (kl.textContent !== a.klein) kl.textContent = a.klein;
   document.getElementById('k-bild').classList.toggle('gut', a.gut);
+}
+
+// Die Rose gleitet bei jedem Bild ein Stück auf das Ziel zu. So dreht sie gleichmässig,
+// auch wenn der Sensor nur ein paar Mal pro Sekunde und in Sprüngen meldet.
+function bild(jetzt) {
+  k.bild = requestAnimationFrame(bild);
+  const dt = Math.min(0.1, (jetzt - (k.zuletzt || jetzt)) / 1000);
+  k.zuletzt = jetzt;
+  if (k.kurs === null) return;
+  const rest = k.ziel - k.gedreht;
+  if (Math.abs(rest) > 0.02) {
+    k.gedreht += rest * (1 - Math.exp(-dt / 0.16));
+    k.kurs = norm(k.gedreht);
+    const r = document.getElementById('k-rose');
+    if (r) r.style.transform = `rotate(${(-k.gedreht).toFixed(2)}deg)`;
+  }
+  // Die Zahlen nur einige Male pro Sekunde wechseln, sonst flimmern sie.
+  if (jetzt - k.textZeit > 150) { k.textZeit = jetzt; zeigeText(); }
 }
 
 function bildschirmWinkel() {
@@ -185,12 +205,15 @@ function beiBewegung(e) {
   else if ((e.absolute || e.type === 'deviceorientationabsolute') && typeof e.alpha === 'number') kurs = 360 - e.alpha; // Android
   if (kurs === null) return;
   kurs = norm(kurs + bildschirmWinkel());
-  const erst = k.kurs === null;
-  // Sanft nachführen und immer den kurzen Weg drehen.
-  const schritt = ((kurs - norm(k.gedreht) + 540) % 360) - 180;
-  k.gedreht += erst ? schritt : schritt * 0.35;
-  k.kurs = norm(k.gedreht);
-  if (k.sensor !== 'laeuft') { k.sensor = 'laeuft'; neu(); } else zeige();
+  if (k.kurs === null) {
+    // Erste Meldung: ohne Schwung direkt hinstellen.
+    k.ziel = kurs; k.gedreht = kurs; k.kurs = kurs;
+  } else {
+    // Immer den kurzen Weg drehen; Zittern unter einem Viertelgrad bleibt weg.
+    const schritt = ((kurs - norm(k.ziel) + 540) % 360) - 180;
+    if (Math.abs(schritt) > 0.25) k.ziel += schritt;
+  }
+  if (k.sensor !== 'laeuft') { k.sensor = 'laeuft'; neu(); }
 }
 
 function horche() {
@@ -198,6 +221,8 @@ function horche() {
     k.laeuft = true;
     window.addEventListener('deviceorientationabsolute', beiBewegung, true);
     window.addEventListener('deviceorientation', beiBewegung, true);
+    k.zuletzt = 0;
+    k.bild = requestAnimationFrame(bild);
   }
   clearTimeout(k.uhr);
   k.uhr = setTimeout(() => { if (k.sensor === 'warten') { k.sensor = 'fehlt'; neu(); } }, 2500);
@@ -217,6 +242,7 @@ export function kompassAus() {
   if (!k.laeuft) return;
   k.laeuft = false;
   clearTimeout(k.uhr);
+  cancelAnimationFrame(k.bild);
   window.removeEventListener('deviceorientationabsolute', beiBewegung, true);
   window.removeEventListener('deviceorientation', beiBewegung, true);
   k.kurs = null;
