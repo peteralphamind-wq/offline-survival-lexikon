@@ -1,6 +1,6 @@
 // Service Worker: legt beim ersten Besuch alles auf dem Gerät ab.
 // Bei jeder Änderung an der App die Version hochzählen, dann holen sich die Geräte die neue Fassung.
-const VERSION = 'lexikon-v22';
+const VERSION = 'lexikon-v23';
 const DATEIEN = [
   './',
   'index.html',
@@ -8,6 +8,7 @@ const DATEIEN = [
   'js/app.js',
   'js/data.js',
   'js/icons.js',
+  'js/kompass.js',
   'js/bilder/handwerk.js',
   'js/bilder/pflanzen.js',
   'js/bilder/zeichen.js',

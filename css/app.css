@@ -544,7 +544,7 @@ ul, ol { list-style: none; }
     -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
   }
 }
-.tabs ul { display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; max-width: 640px; }
+.tabs ul { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; max-width: 640px; }
 .tabs a {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
   height: var(--tabs-h); color: var(--muted); font-size: .72rem; font-weight: 600; line-height: 1.2;
@@ -578,6 +578,25 @@ ul, ol { list-style: none; }
   .tabs, .bar, .blaettern, .zum-kapitel, .skip { display: none; }
   #view { padding-bottom: 0; }
 }
+
+/* ---------- Kompass ---------- */
+
+.k-bild { margin: 18px auto 0; max-width: 360px; color: var(--text); }
+.k-bild svg { display: block; width: 100%; height: auto; }
+.k-bild #k-rose { transition: transform .12s linear; }
+.k-bild.gut svg > path { fill: var(--g2); }
+.k-gross { margin-top: 10px; text-align: center; font-size: 1.9rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.k-bild.gut + .k-gross { color: var(--g2); }
+.k-klein { margin-top: 4px; text-align: center; color: var(--muted); }
+.k-knoepfe { display: grid; gap: 8px; margin-top: 12px; }
+.k-knoepfe .knopf, .k-hand .knopf { margin-top: 0; width: 100%; justify-content: center; }
+.k-orte { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.k-orte button { min-height: 44px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface-2); font-weight: 600; }
+.k-hand { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+.k-hand label { display: grid; gap: 4px; font-size: .9rem; font-weight: 600; color: var(--muted); }
+.k-hand input { min-height: 48px; min-width: 0; padding: 8px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); font: inherit; }
+.k-hand .knopf { grid-column: 1 / -1; }
+.karte .knopf { margin-top: 4px; }
 
 .notrufhinweis { margin-top: 10px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
 
