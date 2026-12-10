@@ -599,6 +599,37 @@ ul, ol { list-style: none; }
 .k-hand .knopf { grid-column: 1 / -1; }
 .karte .knopf { margin-top: 4px; }
 
+/* Gebetszeiten */
+.g-karte { margin-top: 16px; padding: 20px 20px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); }
+.g-karte header { display: grid; gap: 2px; }
+.g-ort { font-weight: 800; font-size: 1.15rem; letter-spacing: -.01em; }
+.g-datum { color: var(--muted); font-size: .92rem; }
+.g-naechstes {
+  display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 12px; row-gap: 2px;
+  margin-top: 16px; padding: 14px 16px; border-radius: 16px;
+  background: var(--surface-2); background: color-mix(in srgb, var(--accent) 13%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+}
+.g-naechstes span { grid-column: 1 / -1; color: var(--muted); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.g-naechstes b { font-size: 1.5rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+.g-naechstes time { font-size: 1.9rem; font-weight: 800; letter-spacing: -.03em; line-height: 1; font-variant-numeric: tabular-nums; color: var(--accent); }
+.g-naechstes em { grid-column: 1 / -1; font-style: normal; color: var(--muted); font-size: .95rem; }
+.g-liste { margin-top: 10px; }
+.g-liste li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 2px; border-bottom: 1px solid var(--line); font-weight: 650; font-size: 1.08rem; }
+.g-liste li:last-child { border-bottom: 0; }
+.g-liste time { font-variant-numeric: tabular-nums; font-weight: 750; letter-spacing: -.01em; }
+.g-liste li.neben { color: var(--muted); font-weight: 500; font-size: .98rem; }
+.g-liste li.neben time { font-weight: 600; }
+.g-liste li.vorbei { color: var(--muted); }
+.g-liste li.dran { color: var(--accent); }
+.g-liste li.dran span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 10px; border-radius: 50%; background: var(--accent); vertical-align: middle; transform: translateY(-1px); }
+.g-fuss { margin-top: 8px; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; line-height: 1.4; }
+.g-wahl { display: grid; gap: 8px; margin-top: 14px; }
+.g-wahl > button { display: grid; gap: 2px; text-align: left; min-height: 52px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-2); }
+.g-wahl > button small { color: var(--muted); font-size: .85rem; }
+.g-wahl > button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 12%, var(--surface)); }
+.g-wahl .wahl { margin-top: 0; }
+
 .notrufhinweis { margin-top: 10px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
 
 /* ---------- Zeichnungen ---------- */
