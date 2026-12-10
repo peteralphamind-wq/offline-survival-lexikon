@@ -666,7 +666,21 @@ window.addEventListener('beforeinstallprompt', (e) => {
 window.addEventListener('appinstalled', () => { zustand.installFrage = null; route(); });
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
+  // Neue Fassung: sobald sie fertig auf dem Gerät liegt, einmal neu laden, damit sie sofort zu sehen ist.
+  const hatteFassung = !!navigator.serviceWorker.controller;
+  let neuGeladen = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!hatteFassung || neuGeladen) return;
+    neuGeladen = true;
+    try { sessionStorage.setItem('osl.nachladen', String(window.scrollY)); } catch (_) {}
+    location.reload();
+  });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
+    // Auch nachsehen, wenn die App aus dem Hintergrund wieder nach vorn kommt (installierte Apps laden sonst selten neu).
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') reg.update().catch(() => {});
+    });
+  }).catch(() => {});
   // Den Browser bitten, die gespeicherten Daten nicht von sich aus wegzuräumen.
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
   navigator.serviceWorker.ready.then(() => {
@@ -677,3 +691,8 @@ if ('serviceWorker' in navigator) {
 
 wendeEinstellungenAn();
 route();
+// Nach dem Neuladen wegen einer neuen Fassung an derselben Stelle weiterlesen.
+try {
+  const y = sessionStorage.getItem('osl.nachladen');
+  if (y !== null) { sessionStorage.removeItem('osl.nachladen'); window.scrollTo(0, Number(y) || 0); }
+} catch (_) {}

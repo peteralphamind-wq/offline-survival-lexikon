@@ -1,6 +1,6 @@
 // Service Worker: legt beim ersten Besuch alles auf dem Gerät ab.
 // Bei jeder Änderung an der App die Version hochzählen, dann holen sich die Geräte die neue Fassung.
-const VERSION = 'lexikon-v23';
+const VERSION = 'lexikon-v24';
 const DATEIEN = [
   './',
   'index.html',
@@ -64,7 +64,8 @@ const DATEIEN = [
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then(async (c) => {
-      await c.addAll(DATEIEN);
+      // Am Zwischenspeicher des Browsers vorbei holen, sonst landet die alte Fassung im neuen Speicher.
+      await c.addAll(DATEIEN.map((d) => new Request(d, { cache: 'reload' })));
       // Fotos einzeln nachladen: Fehlt eines, läuft die App trotzdem.
       const fotos = await fetch('fotos/liste.json').then((r) => r.json()).catch(() => []);
       await Promise.all(fotos.map((f) => c.add(f).catch(() => {})));
