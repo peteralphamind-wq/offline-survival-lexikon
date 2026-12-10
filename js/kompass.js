@@ -47,6 +47,8 @@ const k = {
   ort: lesen('ort', null),
   kurs: null,          // wohin die Oberkante des Handys zeigt, in Grad
   gedreht: 0,          // aufsummierter Drehwinkel der Rose, damit sie nie den langen Weg nimmt
+  mitte: 0,            // Zwischenstufe: glättet die Sprünge des Sensors, bevor die Rose folgt
+  trifft: false,       // steht man gerade in Richtung Mekka (mit Spielraum, damit die Anzeige nicht flackert)
   ziel: 0,             // dorthin will die Rose; der Sensor setzt das Ziel, die Rose gleitet nach
   bild: null,          // laufende Animation
   zuletzt: 0,          // Zeit des letzten Bildes
@@ -99,7 +101,9 @@ function anzeige() {
   }
   if (k.modus === 'nord') return { gross: `${Math.round(k.kurs) % 360}° ${himmel(k.kurs, KURZ)}`, klein: `Du schaust nach ${himmel(k.kurs)}`, gut: false };
   const ab = ((q - k.kurs + 540) % 360) - 180; // positiv: Mekka liegt rechts
-  if (Math.abs(ab) <= 4) return { gross: 'Richtung stimmt', klein: `Du schaust nach Mekka (${Math.round(q)}°, ${himmel(q)})`, gut: true };
+  // Einmal getroffen, bleibt die Anzeige stehen, bis man deutlich daneben ist.
+  k.trifft = Math.abs(ab) <= (k.trifft ? 7 : 4);
+  if (k.trifft) return { gross: 'Richtung stimmt', klein: `Du schaust nach Mekka (${Math.round(q)}°, ${himmel(q)})`, gut: true };
   return { gross: `${Math.round(Math.abs(ab))}° nach ${ab > 0 ? 'rechts' : 'links'}`, klein: `Dreh dich, bis der Würfel oben beim Pfeil steht`, gut: false };
 }
 
@@ -183,15 +187,18 @@ function bild(jetzt) {
   const dt = Math.min(0.1, (jetzt - (k.zuletzt || jetzt)) / 1000);
   k.zuletzt = jetzt;
   if (k.kurs === null) return;
-  const rest = k.ziel - k.gedreht;
-  if (Math.abs(rest) > 0.02) {
-    k.gedreht += rest * (1 - Math.exp(-dt / 0.16));
+  // Zwei Stufen hintereinander: Die Rose läuft weich an und bremst weich ab, statt jedem Sprung nachzuzucken.
+  const f = 1 - Math.exp(-dt / 0.13);
+  k.mitte += (k.ziel - k.mitte) * f;
+  const rest = k.mitte - k.gedreht;
+  if (Math.abs(rest) > 0.01 || Math.abs(k.ziel - k.mitte) > 0.01) {
+    k.gedreht += rest * f;
     k.kurs = norm(k.gedreht);
     const r = document.getElementById('k-rose');
     if (r) r.style.transform = `rotate(${(-k.gedreht).toFixed(2)}deg)`;
   }
   // Die Zahlen nur einige Male pro Sekunde wechseln, sonst flimmern sie.
-  if (jetzt - k.textZeit > 150) { k.textZeit = jetzt; zeigeText(); }
+  if (jetzt - k.textZeit > 250) { k.textZeit = jetzt; zeigeText(); }
 }
 
 function bildschirmWinkel() {
@@ -207,11 +214,11 @@ function beiBewegung(e) {
   kurs = norm(kurs + bildschirmWinkel());
   if (k.kurs === null) {
     // Erste Meldung: ohne Schwung direkt hinstellen.
-    k.ziel = kurs; k.gedreht = kurs; k.kurs = kurs;
+    k.ziel = kurs; k.mitte = kurs; k.gedreht = kurs; k.kurs = kurs;
   } else {
     // Immer den kurzen Weg drehen; Zittern unter einem Viertelgrad bleibt weg.
     const schritt = ((kurs - norm(k.ziel) + 540) % 360) - 180;
-    if (Math.abs(schritt) > 0.25) k.ziel += schritt;
+    if (Math.abs(schritt) > 0.6) k.ziel += schritt;
   }
   if (k.sensor !== 'laeuft') { k.sensor = 'laeuft'; neu(); }
 }

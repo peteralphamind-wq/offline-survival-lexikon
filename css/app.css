@@ -584,8 +584,9 @@ ul, ol { list-style: none; }
 .k-bild { margin: 18px auto 0; max-width: 360px; color: var(--text); }
 .k-bild svg { display: block; width: 100%; height: auto; }
 .k-bild #k-rose { will-change: transform; }
+.k-bild svg > path { transition: fill .3s ease; }
 .k-bild.gut svg > path { fill: var(--g2); }
-.k-gross { margin-top: 10px; text-align: center; font-size: 1.9rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.k-gross { transition: color .3s ease; margin-top: 10px; text-align: center; font-size: 1.9rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; font-variant-numeric: tabular-nums; }
 .k-bild.gut + .k-gross { color: var(--g2); }
 .k-klein { margin-top: 4px; text-align: center; color: var(--muted); }
 .k-knoepfe { display: grid; gap: 8px; margin-top: 12px; }
