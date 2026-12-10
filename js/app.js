@@ -1,3 +1,4 @@
+import { kompassHtml, kompassAn, kompassAus } from './kompass.js';
 import { GRUPPEN, KATEGORIEN, ARTIKEL, BILDER, NOTFALL, ERSTE_STUNDEN, TIER_IN_NOT, slug } from './data.js';
 import { icon } from './icons.js';
 
@@ -480,6 +481,7 @@ const TABS = [
   ['#/', 'Lexikon', 'buch'],
   ['#/suche', 'Suche', 'suche'],
   ['#/gemerkt', 'Gemerkt', 'merken'],
+  ['#/kompass', 'Kompass', 'orientierung'],
   ['#/notfall', 'Notfall', 'notfall'],
 ];
 
@@ -515,6 +517,8 @@ function route() {
     html = suche(); tab = '#/suche'; titel = 'Suche';
   } else if (pfad === '/gemerkt') {
     html = gemerkt(); tab = '#/gemerkt'; titel = 'Gemerkt';
+  } else if (pfad === '/kompass') {
+    html = kompassHtml(); tab = '#/kompass'; titel = 'Kompass';
   } else if (pfad === '/notfall') {
     html = notfall(); tab = '#/notfall'; titel = 'Notfall';
   } else if (pfad === '/einstellungen') {
@@ -549,6 +553,8 @@ function route() {
     const ziel = document.getElementById('ab-' + teile[3]);
     if (ziel) ziel.scrollIntoView();
   }
+  // Der Kompass hört nur auf den Sensor, solange seine Seite offen ist.
+  if (pfad === '/kompass') { if (!gleich) kompassAn(); } else kompassAus();
   beimScrollen();
   // Marke im Verlauf: Nur ein Eintrag, der schon einmal gezeigt wurde, ist ein echtes «Zurück».
   try { if (!(history.state && history.state.lupe)) history.replaceState({ besucht: true }, ''); } catch (_) {}
