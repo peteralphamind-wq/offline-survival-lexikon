@@ -1,6 +1,7 @@
 // Kompass mit zwei Anzeigen: Norden und Gebetsrichtung (Mekka).
 // Braucht kein Netz: Die Richtung kommt vom Magnetsensor des Handys, der Standort vom GPS oder von Hand.
 import { icon } from './icons.js';
+import { gebetszeiten, WEISEN } from './gebet.js';
 
 const KAABA = { lat: 21.4225, lon: 39.8262 };
 // Solange kein Standort bekannt ist, wird von der Mitte der Schweiz aus gerechnet.
@@ -43,10 +44,15 @@ function schreiben(key, wert) {
 }
 
 const k = {
-  modus: lesen('kompass', 'nord') === 'mekka' ? 'mekka' : 'nord',
+  modus: ['nord', 'mekka', 'gebet'].includes(lesen('kompass', 'nord')) ? lesen('kompass', 'nord') : 'nord',
+  gebet: { weise: 'mwl', hanafi: false, ...lesen('gebet', {}) },
+  gebetOffen: false,   // Einstellungen der Rechenweise aufgeklappt
+  takt: null,          // Uhr für die Anzeige «in … Minuten»
   ort: lesen('ort', null),
   kurs: null,          // wohin die Oberkante des Handys zeigt, in Grad
   gedreht: 0,          // aufsummierter Drehwinkel der Rose, damit sie nie den langen Weg nimmt
+  mitte: 0,            // Zwischenstufe: glättet die Sprünge des Sensors, bevor die Rose folgt
+  trifft: false,       // steht man gerade in Richtung Mekka (mit Spielraum, damit die Anzeige nicht flackert)
   ziel: 0,             // dorthin will die Rose; der Sensor setzt das Ziel, die Rose gleitet nach
   bild: null,          // laufende Animation
   zuletzt: 0,          // Zeit des letzten Bildes
@@ -99,7 +105,9 @@ function anzeige() {
   }
   if (k.modus === 'nord') return { gross: `${Math.round(k.kurs) % 360}° ${himmel(k.kurs, KURZ)}`, klein: `Du schaust nach ${himmel(k.kurs)}`, gut: false };
   const ab = ((q - k.kurs + 540) % 360) - 180; // positiv: Mekka liegt rechts
-  if (Math.abs(ab) <= 4) return { gross: 'Richtung stimmt', klein: `Du schaust nach Mekka (${Math.round(q)}°, ${himmel(q)})`, gut: true };
+  // Einmal getroffen, bleibt die Anzeige stehen, bis man deutlich daneben ist.
+  k.trifft = Math.abs(ab) <= (k.trifft ? 7 : 4);
+  if (k.trifft) return { gross: 'Richtung stimmt', klein: `Du schaust nach Mekka (${Math.round(q)}°, ${himmel(q)})`, gut: true };
   return { gross: `${Math.round(Math.abs(ab))}° nach ${ab > 0 ? 'rechts' : 'links'}`, klein: `Dreh dich, bis der Würfel oben beim Pfeil steht`, gut: false };
 }
 
@@ -113,11 +121,7 @@ function sensorHinweis() {
   return `<p class="klein">Halt das Handy flach wie einen Teller. Springt die Nadel, beschreib mit dem Handy ein paar Mal eine liegende Acht und geh weg von Metall, Autos und Stromleitungen.</p>`;
 }
 
-function ortKarte() {
-  const o = ort();
-  const q = mekkaKurs();
-  const km = Math.round(distanzKm(o, KAABA) / 10) * 10;
-  const name = o.name ? o.name : `${Math.abs(o.lat).toFixed(2)}° ${o.lat >= 0 ? 'Nord' : 'Süd'}, ${Math.abs(o.lon).toFixed(2)}° ${o.lon >= 0 ? 'Ost' : 'West'}`;
+function ortStatusUndWahl() {
   const status = k.ortStatus === 'sucht' ? '<p class="klein">Standort wird bestimmt … Unter freiem Himmel geht es am schnellsten.</p>'
     : k.ortStatus ? `<p class="klein">${k.ortStatus}</p>` : '';
   const wahl = k.ortWahl ? `<div class="k-orte">${ORTE.map(([n], i) => `<button data-kompass="ort" data-nr="${i}">${n}</button>`).join('')}</div>
@@ -127,6 +131,14 @@ function ortKarte() {
       <button class="knopf leise" type="submit">Übernehmen</button>
     </form>
     <p class="klein">Breite und Länge in Grad mit Punkt, wie sie auf einer Karte am Rand stehen. Südlich des Äquators und westlich von Greenwich mit Minus.</p>` : '';
+  return status + wahl;
+}
+
+function ortKarte() {
+  const o = ort();
+  const q = mekkaKurs();
+  const km = Math.round(distanzKm(o, KAABA) / 10) * 10;
+  const name = o.name ? o.name : `${Math.abs(o.lat).toFixed(2)}° ${o.lat >= 0 ? 'Nord' : 'Süd'}, ${Math.abs(o.lon).toFixed(2)}° ${o.lon >= 0 ? 'Ost' : 'West'}`;
   return `<section class="karte">
     <p><b>Gerechnet ab: ${name}</b>${o.ungefaehr ? ' (ungefähr)' : ''}</p>
     <p class="klein">Mekka liegt von hier ${Math.round(q)} Grad vom Norden aus im Uhrzeigersinn, also im ${himmel(q)}, rund ${km} Kilometer weit weg.</p>
@@ -135,16 +147,90 @@ function ortKarte() {
       <button class="knopf leise" data-kompass="gps">Meinen Standort bestimmen</button>
       <button class="knopf leise" data-kompass="wahl">${k.ortWahl ? 'Auswahl schliessen' : 'Ort selbst wählen'}</button>
     </div>
-    ${status}${wahl}
+    ${ortStatusUndWahl()}
   </section>`;
 }
 
+const GEBETE = [['fajr', 'Fadschr'], ['aufgang', 'Sonnenaufgang'], ['dhuhr', 'Dhuhr'], ['asr', 'Asr'], ['maghrib', 'Maghrib'], ['isha', 'Ischa']];
+const tagVon = (d) => ({ jahr: d.getFullYear(), monat: d.getMonth() + 1, tag: d.getDate() });
+const uhr = (d) => (d ? `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}` : '–');
+
+function dauer(ms) {
+  const min = Math.max(1, Math.round(ms / 60000));
+  if (min < 60) return `in ${min} Min.`;
+  const h = Math.floor(min / 60);
+  const m = min % 60;
+  return m ? `in ${h} Std. ${m} Min.` : `in ${h} Std.`;
+}
+
+function datumZeile(jetzt) {
+  let zeile = jetzt.toLocaleDateString('de-CH', { weekday: 'long', day: 'numeric', month: 'long' });
+  try {
+    // Islamisches Datum, wo das Gerät den Kalender kennt. Er kann vom gesichteten Mond um einen Tag abweichen.
+    const h = new Intl.DateTimeFormat('de-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(jetzt);
+    if (/\d/.test(h) && !/^\d+\.\s*\d+\./.test(h)) zeile += ` · ${h.replace(/\s*AH$/, '')}`;
+  } catch (_) { /* dann nur das gewohnte Datum */ }
+  return zeile;
+}
+
+function gebetTeil() {
+  const jetzt = new Date();
+  const o = ort();
+  const heute = gebetszeiten(tagVon(jetzt), o, k.gebet.weise, k.gebet.hanafi);
+  const morgen = gebetszeiten(tagVon(new Date(jetzt.getFullYear(), jetzt.getMonth(), jetzt.getDate() + 1)), o, k.gebet.weise, k.gebet.hanafi);
+  // Das nächste Gebet: das erste, das noch kommt; nach Ischa das Fadschr von morgen. Der Sonnenaufgang ist kein Gebet.
+  const kommend = GEBETE.filter(([key]) => key !== 'aufgang').find(([key]) => heute[key] && heute[key] > jetzt);
+  const naechstes = kommend ? { key: kommend[0], name: kommend[1], zeit: heute[kommend[0]], morgen: false }
+    : morgen.fajr ? { key: 'fajr', name: 'Fadschr', zeit: morgen.fajr, morgen: true } : null;
+  const name = o.name ? o.name : `${Math.abs(o.lat).toFixed(2)}° ${o.lat >= 0 ? 'N' : 'S'}, ${Math.abs(o.lon).toFixed(2)}° ${o.lon >= 0 ? 'O' : 'W'}`;
+  const w = WEISEN[k.gebet.weise] || WEISEN.mwl;
+  const zeilen = GEBETE.map(([key, titel]) => {
+    const dran = naechstes && !naechstes.morgen && naechstes.key === key;
+    const vorbei = heute[key] && heute[key] <= jetzt;
+    return `<li class="${dran ? 'dran' : ''}${key === 'aufgang' ? ' neben' : ''}${vorbei ? ' vorbei' : ''}"><span>${titel}</span><time>${uhr(heute[key])}</time></li>`;
+  }).join('');
+  const einstellungen = k.gebetOffen ? `<div class="g-wahl">
+      <p class="klein"><b>Rechenweise</b></p>
+      ${Object.entries(WEISEN).map(([id, x]) => `<button data-kompass="weise" data-wert="${id}" aria-pressed="${k.gebet.weise === id}"><b>${x.name}</b><small>${x.kurz}</small></button>`).join('')}
+      <p class="klein"><b>Asr</b></p>
+      <div class="wahl" role="group" aria-label="Asr">
+        <button data-kompass="asr" data-wert="standard" aria-pressed="${!k.gebet.hanafi}">Schafi, Maliki, Hanbali</button>
+        <button data-kompass="asr" data-wert="hanafi" aria-pressed="${k.gebet.hanafi}">Hanafi</button>
+      </div>
+      <p class="klein">Die Rechenweise legt fest, wie tief die Sonne für Fadschr und Ischa unter dem Horizont steht. Nimm die, nach der deine Moschee rechnet; im Zweifel bleib bei der Muslimischen Weltliga.</p>
+    </div>` : '';
+  return `<section class="g-karte" id="g-karte">
+      <header>
+        <p class="g-ort">${name}${o.ungefaehr ? ' (ungefähr)' : ''}</p>
+        <p class="g-datum">${datumZeile(jetzt)}</p>
+      </header>
+      ${naechstes ? `<div class="g-naechstes"><span>Als Nächstes</span><b>${naechstes.name}</b><time>${uhr(naechstes.zeit)}</time><em id="g-bis">${naechstes.morgen ? 'morgen früh, ' : ''}${dauer(naechstes.zeit - jetzt)}</em></div>` : ''}
+      <ul class="g-liste">${zeilen}</ul>
+      <p class="g-fuss">${w.name}${k.gebet.hanafi ? ', Asr nach Hanafi' : ''}${heute.angepasst ? ' · Fadschr und Ischa für helle Sommernächte angepasst' : ''}</p>
+    </section>
+    <section class="karte">
+      ${o.ungefaehr ? '<p class="klein">Gerechnet ab der Mitte der Schweiz. Mit deinem Standort stimmen die Zeiten auf die Minute für deinen Ort.</p>' : ''}
+      <div class="k-knoepfe">
+        <button class="knopf leise" data-kompass="gps">Meinen Standort bestimmen</button>
+        <button class="knopf leise" data-kompass="wahl">${k.ortWahl ? 'Auswahl schliessen' : 'Ort selbst wählen'}</button>
+        <button class="knopf leise" data-kompass="gebet-wahl">${k.gebetOffen ? 'Rechenweise schliessen' : 'Rechenweise ändern'}</button>
+      </div>
+      ${ortStatusUndWahl()}${einstellungen}
+    </section>
+    <section class="karte">
+      <p class="klein">Die Zeiten werden auf dem Handy aus dem Sonnenstand gerechnet, ohne Netz, und in der Uhrzeit deines Handys gezeigt. Stell also Uhr und Datum richtig. Gegenüber dem Kalender einer Moschee können sie um wenige Minuten abweichen, weil jede Gemeinde etwas anders rundet und Sicherheitsminuten dazugibt.</p>
+    </section>`;
+}
+
 function inhalt() {
-  const a = anzeige();
-  return `<div class="wahl" role="group" aria-label="Anzeige">
+  const umschalter = `<div class="wahl" role="group" aria-label="Anzeige">
       <button data-kompass="modus" data-wert="nord" aria-pressed="${k.modus === 'nord'}">Norden</button>
       <button data-kompass="modus" data-wert="mekka" aria-pressed="${k.modus === 'mekka'}">Mekka</button>
-    </div>
+      <button data-kompass="modus" data-wert="gebet" aria-pressed="${k.modus === 'gebet'}">Gebetszeiten</button>
+    </div>`;
+  if (k.modus === 'gebet') return umschalter + gebetTeil();
+  const a = anzeige();
+  return `${umschalter}
     <div class="k-bild${a.gut ? ' gut' : ''}" id="k-bild">${rose()}</div>
     <p class="k-gross" id="k-gross" aria-live="polite">${a.gross}</p>
     <p class="k-klein" id="k-klein">${a.klein}</p>
@@ -157,7 +243,7 @@ function inhalt() {
 }
 
 export function kompassHtml() {
-  return `<div class="kopf oben"><h1>Kompass</h1><p class="sub">Norden finden oder die Richtung nach Mekka.</p></div><div id="kompass">${inhalt()}</div>`;
+  return `<div class="kopf oben"><h1>Kompass</h1><p class="sub">Norden, die Richtung nach Mekka und die Gebetszeiten.</p></div><div id="kompass">${inhalt()}</div>`;
 }
 
 function neu() {
@@ -183,15 +269,18 @@ function bild(jetzt) {
   const dt = Math.min(0.1, (jetzt - (k.zuletzt || jetzt)) / 1000);
   k.zuletzt = jetzt;
   if (k.kurs === null) return;
-  const rest = k.ziel - k.gedreht;
-  if (Math.abs(rest) > 0.02) {
-    k.gedreht += rest * (1 - Math.exp(-dt / 0.16));
+  // Zwei Stufen hintereinander: Die Rose läuft weich an und bremst weich ab, statt jedem Sprung nachzuzucken.
+  const f = 1 - Math.exp(-dt / 0.13);
+  k.mitte += (k.ziel - k.mitte) * f;
+  const rest = k.mitte - k.gedreht;
+  if (Math.abs(rest) > 0.01 || Math.abs(k.ziel - k.mitte) > 0.01) {
+    k.gedreht += rest * f;
     k.kurs = norm(k.gedreht);
     const r = document.getElementById('k-rose');
     if (r) r.style.transform = `rotate(${(-k.gedreht).toFixed(2)}deg)`;
   }
   // Die Zahlen nur einige Male pro Sekunde wechseln, sonst flimmern sie.
-  if (jetzt - k.textZeit > 150) { k.textZeit = jetzt; zeigeText(); }
+  if (jetzt - k.textZeit > 250) { k.textZeit = jetzt; zeigeText(); }
 }
 
 function bildschirmWinkel() {
@@ -207,11 +296,11 @@ function beiBewegung(e) {
   kurs = norm(kurs + bildschirmWinkel());
   if (k.kurs === null) {
     // Erste Meldung: ohne Schwung direkt hinstellen.
-    k.ziel = kurs; k.gedreht = kurs; k.kurs = kurs;
+    k.ziel = kurs; k.mitte = kurs; k.gedreht = kurs; k.kurs = kurs;
   } else {
     // Immer den kurzen Weg drehen; Zittern unter einem Viertelgrad bleibt weg.
     const schritt = ((kurs - norm(k.ziel) + 540) % 360) - 180;
-    if (Math.abs(schritt) > 0.25) k.ziel += schritt;
+    if (Math.abs(schritt) > 0.6) k.ziel += schritt;
   }
   if (k.sensor !== 'laeuft') { k.sensor = 'laeuft'; neu(); }
 }
@@ -229,6 +318,7 @@ function horche() {
 }
 
 export function kompassAn() {
+  if (!k.takt) k.takt = setInterval(takt, 30000);
   if (typeof DeviceOrientationEvent === 'undefined') { k.sensor = 'fehlt'; neu(); return; }
   // iPhone und neuere Browser geben den Sensor erst nach einem Antippen frei. Zugehört wird trotzdem sofort:
   // Wo keine Erlaubnis nötig ist, läuft der Kompass dann von selbst los.
@@ -238,7 +328,12 @@ export function kompassAn() {
   neu();
 }
 
+function takt() {
+  if (k.modus === 'gebet' && !k.ortWahl && !k.gebetOffen && document.getElementById('g-karte')) neu();
+}
+
 export function kompassAus() {
+  clearInterval(k.takt); k.takt = null;
   if (!k.laeuft) return;
   k.laeuft = false;
   clearTimeout(k.uhr);
@@ -261,7 +356,7 @@ document.addEventListener('click', (e) => {
   if (!b) return;
   const was = b.dataset.kompass;
   if (was === 'modus') {
-    k.modus = b.dataset.wert === 'mekka' ? 'mekka' : 'nord';
+    k.modus = ['mekka', 'gebet'].includes(b.dataset.wert) ? b.dataset.wert : 'nord';
     schreiben('kompass', k.modus);
     neu();
   } else if (was === 'start') {
@@ -269,6 +364,17 @@ document.addEventListener('click', (e) => {
       if (antwort === 'granted') { k.sensor = 'warten'; horche(); } else k.sensor = 'verweigert';
       neu();
     }).catch(() => { k.sensor = 'verweigert'; neu(); });
+  } else if (was === 'gebet-wahl') {
+    k.gebetOffen = !k.gebetOffen;
+    neu();
+  } else if (was === 'weise') {
+    if (WEISEN[b.dataset.wert]) k.gebet.weise = b.dataset.wert;
+    schreiben('gebet', k.gebet);
+    neu();
+  } else if (was === 'asr') {
+    k.gebet.hanafi = b.dataset.wert === 'hanafi';
+    schreiben('gebet', k.gebet);
+    neu();
   } else if (was === 'wahl') {
     k.ortWahl = !k.ortWahl;
     neu();
